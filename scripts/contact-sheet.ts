@@ -1,7 +1,7 @@
 /**
  * Contact sheets of every self-hosted product image, for eyeballing the
  * ingest (scripts/ingest-images.ts): 30 per sheet (5 columns x 6 rows),
- * 200px tiles on mid-grey so white boxes and transparent padding both show,
+ * 160px tiles on mid-grey so white boxes and transparent padding both show,
  * slug under each.
  *
  *   bun scripts/contact-sheet.ts           # dev deployment
@@ -15,12 +15,12 @@ import { convexRun, pool } from "./convex-run";
 
 const COLS = 5;
 const ROWS = 6;
-const TILE = 200;
+const TILE = 160;
 const GAP = 16;
-const LABEL = 22;
+const LABEL = 44;
 const MARGIN = 24;
 const BG = { r: 128, g: 128, b: 128, alpha: 1 };
-const MAX_LABEL = 30;
+const MAX_LABEL = 23;
 
 const prod = process.argv.includes("--prod");
 const ROOT = new URL("..", import.meta.url).pathname;
@@ -31,10 +31,12 @@ function esc(s: string) {
 }
 
 function label(slug: string): Buffer {
-  const text = slug.length > MAX_LABEL ? `${slug.slice(0, MAX_LABEL - 1)}…` : slug;
+  const lines = slug.match(new RegExp(`.{1,${MAX_LABEL}}`, "g")) ?? [slug];
   return Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${TILE}" height="${LABEL}">` +
-      `<text x="${TILE / 2}" y="15" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#fff">${esc(text)}</text>` +
+      lines.map((line, i) =>
+        `<text x="${TILE / 2}" y="${12 + i * 11}" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="10" fill="#fff">${esc(line)}</text>`,
+      ).join("") +
       `</svg>`,
   );
 }
@@ -92,3 +94,4 @@ for (let s = 0; s * perSheet < items.length; s++) {
   written.push(path);
 }
 console.log(written.join("\n"));
+if (tiles.some((t) => t === null)) process.exitCode = 1;
