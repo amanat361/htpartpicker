@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+/*
+ * HT Part Picker design tokens. See docs/design.md.
+ *
+ * The resolved theme lives on <html data-theme="dark|light">. An inline script in
+ * app/layout.tsx sets it before first paint from localStorage ("theme" = dark | light | system).
+ * Components use these tokens only: no raw Tailwind palette colors outside this file.
+ *
+ * Surfaces step up in lightness for depth: bg < panel < raised.
+ * One accent (warm amber) for the primary action, selection and focus.
+ * Status tones: ok = sage, warn = ochre, err = brick, info = slate blue.
+ */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Surfaces: warm graphite, a theater room with the lights down */
+  --bg: oklch(0.163 0.005 67);
+  --panel: oklch(0.198 0.006 67);
+  --raised: oklch(0.238 0.007 67);
+  --overlay: oklch(0.218 0.007 67);
+  --border: oklch(0.93 0.02 75 / 0.085);
+  --border-strong: oklch(0.93 0.02 75 / 0.16);
+
+  /* Text */
+  --fg: oklch(0.955 0.007 80);
+  --fg-muted: oklch(0.755 0.011 72);
+  --fg-subtle: oklch(0.585 0.011 68);
+
+  /* Accent: the glow of a receiver display */
+  --accent: oklch(0.815 0.142 74);
+  --accent-hover: oklch(0.855 0.13 78);
+  --accent-fg: oklch(0.215 0.035 60);
+  --accent-soft: oklch(0.815 0.142 74 / 0.13);
+  --accent-ink: oklch(0.835 0.13 76);
+
+  /* Status */
+  --ok: oklch(0.775 0.075 150);
+  --ok-soft: oklch(0.775 0.075 150 / 0.14);
+  --warn: oklch(0.81 0.11 86);
+  --warn-soft: oklch(0.81 0.11 86 / 0.14);
+  --err: oklch(0.7 0.13 33);
+  --err-soft: oklch(0.7 0.13 33 / 0.15);
+  --info: oklch(0.76 0.06 252);
+  --info-soft: oklch(0.76 0.06 252 / 0.15);
+
+  /* Depth */
+  --shadow-card: 0 1px 0 0 oklch(1 0 0 / 0.03) inset, 0 1px 2px oklch(0 0 0 / 0.35), 0 4px 14px -6px oklch(0 0 0 / 0.45);
+  --shadow-pop: 0 1px 0 0 oklch(1 0 0 / 0.04) inset, 0 12px 32px -8px oklch(0 0 0 / 0.6), 0 2px 6px oklch(0 0 0 / 0.35);
+  --scrim: oklch(0.08 0.005 67 / 0.62);
+  --glow: oklch(0.815 0.142 74 / 0.16);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surfaces: warm paper, panels lift to near-white */
+  --bg: oklch(0.966 0.004 80);
+  --panel: oklch(0.991 0.002 80);
+  --raised: oklch(1 0 0);
+  --overlay: oklch(0.995 0.002 80);
+  --border: oklch(0.3 0.02 60 / 0.11);
+  --border-strong: oklch(0.3 0.02 60 / 0.2);
+
+  /* Text */
+  --fg: oklch(0.205 0.008 60);
+  --fg-muted: oklch(0.44 0.012 60);
+  --fg-subtle: oklch(0.585 0.011 62);
+
+  /* Accent: same amber, deeper so it holds on paper */
+  --accent: oklch(0.775 0.15 70);
+  --accent-hover: oklch(0.735 0.155 66);
+  --accent-fg: oklch(0.205 0.035 55);
+  --accent-soft: oklch(0.775 0.15 70 / 0.16);
+  --accent-ink: oklch(0.54 0.125 58);
+
+  /* Status */
+  --ok: oklch(0.5 0.075 150);
+  --ok-soft: oklch(0.6 0.08 150 / 0.13);
+  --warn: oklch(0.55 0.11 72);
+  --warn-soft: oklch(0.72 0.12 80 / 0.17);
+  --err: oklch(0.52 0.15 32);
+  --err-soft: oklch(0.6 0.15 32 / 0.12);
+  --info: oklch(0.49 0.08 255);
+  --info-soft: oklch(0.6 0.07 252 / 0.13);
+
+  /* Depth */
+  --shadow-card: 0 1px 2px oklch(0.3 0.02 60 / 0.06), 0 3px 10px -4px oklch(0.3 0.02 60 / 0.08);
+  --shadow-pop: 0 12px 32px -8px oklch(0.3 0.02 60 / 0.18), 0 2px 6px oklch(0.3 0.02 60 / 0.08);
+  --scrim: oklch(0.25 0.01 60 / 0.28);
+  --glow: oklch(0.775 0.15 70 / 0.18);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-overlay: var(--overlay);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-err: var(--err);
+  --color-err-soft: var(--err-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-scrim: var(--scrim);
+
+  --shadow-card: var(--shadow-card);
+  --shadow-pop: var(--shadow-pop);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@theme {
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-shimmer: shimmer 1.6s ease-in-out infinite;
+
+  @keyframes shimmer {
+    0% {
+      background-position: 100% 0;
+    }
+    100% {
+      background-position: -100% 0;
+    }
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--fg);
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01" 0, "cv11" 1;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--fg);
+  }
+
+  /* Numbers are the content */
+  .tabular,
+  table,
+  [data-numeric] {
+    font-variant-numeric: tabular-nums;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  /* Accent focus ring, offset, rounded to the element */
+  :where(a, button, [role="button"], [tabindex], summary):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  :where(input, select, textarea):focus {
+    outline: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
