@@ -11,7 +11,7 @@
  * builds carry over when they sign up).
  *
  * Photos: up to 6, resized in the browser (resize-image.ts) and uploaded straight to Convex
- * storage through `community.generateUploadUrl`. The first photo is the gallery cover.
+ * storage through `uploads.generateUploadUrl` and `uploads.registerUpload`. The first photo is the gallery cover.
  */
 import { useMutation, useQuery } from 'convex/react'
 import type { FunctionReturnType } from 'convex/server'
@@ -130,7 +130,8 @@ function SignInFirst({ onClose }: { onClose: () => void }) {
 }
 
 function PublishForm({ buildId, state, onClose }: { buildId: Id<'builds'>; state: State; onClose: () => void }) {
-  const generateUploadUrl = useMutation(api.community.generateUploadUrl)
+  const generateUploadUrl = useMutation(api.uploads.generateUploadUrl)
+  const registerUpload = useMutation(api.uploads.registerUpload)
   const publish = useMutation(api.community.publish)
   const unpublish = useMutation(api.community.unpublish)
 
@@ -171,10 +172,11 @@ function PublishForm({ buildId, state, onClose }: { buildId: Id<'builds'>; state
       items.map(async ({ key, file, src }) => {
         try {
           const blob = await resizeImage(file)
-          const url = await generateUploadUrl()
+          const { uploadId, url } = await generateUploadUrl()
           const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': blob.type }, body: blob })
           if (!res.ok) throw new Error(`upload ${res.status}`)
           const { storageId } = (await res.json()) as { storageId: Id<'_storage'> }
+          await registerUpload({ uploadId, storageId })
           setPhotos((prev) => prev.map((p) => (p.key === key ? { key, status: 'uploaded', id: storageId, src } : p)))
         } catch (e) {
           const message =

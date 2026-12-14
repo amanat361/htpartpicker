@@ -15,12 +15,15 @@ import type * as buildView from "../buildView.js";
 import type * as builds from "../builds.js";
 import type * as catalogStats from "../catalogStats.js";
 import type * as community from "../community.js";
+import type * as crons from "../crons.js";
 import type * as guided from "../guided.js";
 import type * as http from "../http.js";
+import type * as lib_names from "../lib/names.js";
 import type * as lib_session from "../lib/session.js";
 import type * as products from "../products.js";
 import type * as seed from "../seed.js";
 import type * as sitemap from "../sitemap.js";
+import type * as uploads from "../uploads.js";
 import type * as users from "../users.js";
 
 import type {
@@ -37,12 +40,15 @@ declare const fullApi: ApiFromModules<{
   builds: typeof builds;
   catalogStats: typeof catalogStats;
   community: typeof community;
+  crons: typeof crons;
   guided: typeof guided;
   http: typeof http;
+  "lib/names": typeof lib_names;
   "lib/session": typeof lib_session;
   products: typeof products;
   seed: typeof seed;
   sitemap: typeof sitemap;
+  uploads: typeof uploads;
   users: typeof users;
 }>;
 

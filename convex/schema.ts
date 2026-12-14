@@ -107,6 +107,7 @@ export default defineSchema({
     .index("by_slug", ["slug"])
     .index("by_category", ["category", "bestPrice"])
     .index("by_family", ["family"])
+    .index("by_imageStorage", ["imageStorageId"])
     .searchIndex("search", {
       searchField: "searchText",
       filterFields: ["category", "hidden"],
@@ -149,6 +150,23 @@ export default defineSchema({
   })
     .index("by_build", ["buildId", "createdAt"])
     .index("by_user", ["userId"]),
+
+  /**
+   * Build photo uploads (convex/uploads.ts). A row is written when an upload
+   * URL is handed out (the per-user rate limit counts these), gets its
+   * `storageId` once the file is stored and its `buildId` once a publish
+   * attaches it. Only the uploader can attach a file, and only to one build.
+   * A daily cron deletes rows (and files) never attached after 24 hours.
+   */
+  uploads: defineTable({
+    userId: v.id("users"),
+    createdAt: v.number(),
+    storageId: v.optional(v.id("_storage")),
+    buildId: v.optional(v.id("builds")),
+  })
+    .index("by_user", ["userId", "createdAt"])
+    .index("by_storage", ["storageId"])
+    .index("by_build", ["buildId", "createdAt"]),
 
   /**
    * One-time tickets that carry an anonymous visitor's data into the account

@@ -12,7 +12,7 @@
  *
  * Pure functions: unit-tested in placement.test.ts.
  */
-import { screenHeightFromDiagonal, screenWidthFromDiagonal, type Aspect } from "../build/geometry";
+import { maxDisplayWidthIn, screenHeightFromDiagonal, screenWidthFromDiagonal, type Aspect } from "../build/geometry";
 import { parseLayout } from "../catalog/layout";
 
 // ---------------------------------------------------------------------------
@@ -189,7 +189,7 @@ export function placeScreen(
     bottomFt: bottom,
     topFt: top,
     topAngleDeg,
-    tooWide: widthFt > frame.frontWidthFt - 2,
+    tooWide: widthFt * 12 > maxDisplayWidthIn(frame.frontWidthFt * 12) + 1e-9,
     tooTall,
   };
 }
@@ -283,7 +283,11 @@ export type PlacedSpeaker = {
   z: number;
   /** Dolby's angle for it: azimuth for ear-level, elevation for overhead. */
   spec: AngleSpec;
-  /** The angle it actually lands at from the main seat (azimuth or elevation, unsigned). */
+  /**
+   * The angle it actually lands at from the main seat, unsigned: azimuth for
+   * ear-level speakers; for overhead ones, the side-view elevation (see
+   * `place` in placeSpeakers).
+   */
   angleDeg: number;
   /** Ear to speaker, feet. */
   distanceFt: number;
@@ -399,7 +403,12 @@ export function placeSpeakers(
     const dz = z - earH;
     let angleDeg: number;
     if (overhead) {
-      // Elevation in the front-to-back plane over the listener: 90 is straight up.
+      // Side-view elevation: the angle in the front-to-back plane through the
+      // listener, 90 straight up, past 90 behind. That is how Dolby's
+      // guidelines draw and specify top speakers (top middle runs 65-100,
+      // which no true elevation can reach), so the side-to-side offset of a
+      // speaker in line with the fronts is left out on purpose. Its true
+      // elevation, atan2(dz, hypot(dx, dy)), is lower in a wide room.
       angleDeg = deg(Math.atan2(Math.max(dz, 0), -dy));
     } else {
       angleDeg = Math.abs(azimuthOf(main, { x, y }));
@@ -493,7 +502,8 @@ export type SubPlan = {
 
 /**
  * Starting spots by sub count, after Harman's multi-sub research (Welti):
- * one sub in a front corner for the most output, two on the front wall at the
+ * one sub at the middle of the front wall (the null of the odd width modes;
+ * a corner gives more output but boomier bass), two on the front wall at the
  * quarter points, four at the middle of each wall for the most even bass
  * seat to seat. Then fine-tune with the sub crawl.
  */
@@ -504,9 +514,9 @@ export function placeSubs(count: number, frame: RoomFrame): SubPlan {
   if (count <= 0) return { subs: [], advice: "" };
   if (count === 1) {
     return {
-      subs: [{ x: i, y: i, where: "Front left corner" }],
+      subs: [{ x: W / 2, y: i, where: "Front wall, middle" }],
       advice:
-        "A front corner gives the most output. The middle of the front wall often gives smoother bass at the seat; try both.",
+        "The middle of the front wall keeps the odd width modes quiet, so bass is more even across a row. A front corner gives the most output but boomier bass; try both, then run the sub crawl.",
     };
   }
   if (count === 2) {

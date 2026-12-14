@@ -144,11 +144,20 @@ export type ProjectorFit = {
   ust: boolean;
   /** The whole zoom range fits, so any position in it works. */
   fullRange: boolean;
-  /** Where to put the lens: the farthest point in its range the room allows (more zoom headroom, quieter). */
+  /**
+   * Where to put the lens: a quarter of the way into the zoom range from the
+   * short end, capped at what the room allows. Brightness falls 10-20% toward
+   * the long end of a zoom, and this leaves zoom either way to fine-tune.
+   */
   suggestedFt: number;
-  /** Sits ahead of the main seat's head (a ceiling mount over or in front of the seats). */
-  overSeats: boolean;
+  /** The suggested spot relative to the main seat's head (within MOUNT_OVER_SEAT_FT counts as over it). */
+  mount: "ahead" | "over" | "behind";
 };
+
+/** A lens within this distance of the main seat's head is "over the seat". */
+export const MOUNT_OVER_SEAT_FT = 1.5;
+/** How far into the zoom range, from the short end, the suggested spot sits. */
+const ZOOM_POSITION = 0.25;
 
 export function projectorFit(
   projector: { throwRatioMin: number; throwRatioMax: number; ust?: boolean },
@@ -160,7 +169,8 @@ export function projectorFit(
   const range = throwDistanceRange(projector, sizeIn, aspect);
   const available = Math.max(depthFt - BACK_CLEARANCE_FT, 0);
   const fits = range.minFt <= available + 1e-9;
-  const suggestedFt = fits ? Math.min(range.maxFt, available) : range.minFt;
+  const suggestedFt = fits ? Math.min(range.minFt + ZOOM_POSITION * (range.maxFt - range.minFt), available) : range.minFt;
+  const ahead = seatDistanceFt - suggestedFt;
   return {
     minFt: range.minFt,
     maxFt: range.maxFt,
@@ -168,7 +178,7 @@ export function projectorFit(
     ust: projector.ust === true,
     fullRange: range.maxFt <= available + 1e-9,
     suggestedFt,
-    overSeats: suggestedFt < seatDistanceFt,
+    mount: ahead > MOUNT_OVER_SEAT_FT ? "ahead" : ahead >= -MOUNT_OVER_SEAT_FT ? "over" : "behind",
   };
 }
 

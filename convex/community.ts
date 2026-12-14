@@ -30,6 +30,7 @@ import { isValidLayout } from "../lib/catalog/layout";
 import { lineCost } from "../lib/build/cost";
 import { SLOTS, productFitsSlot, type Category } from "../lib/catalog/types";
 import { randomId, requireViewer, viewerId } from "./lib/session";
+import { claimPhoto, deletePhoto } from "./uploads";
 import { vCategory, vRoom, vSlot } from "./schema";
 
 export const STAFF_NAME = "HT Part Picker";
@@ -38,8 +39,12 @@ export const MAX_TITLE = 80;
 export const MIN_TITLE = 3;
 export const MAX_DESCRIPTION = 2000;
 export const MAX_COMMENT = 2000;
-/** Largest photo accepted (the client resizes to well under this). */
-const MAX_PHOTO_BYTES = 8 * 1024 * 1024;
+/**
+ * Accounts younger than this can't vote. Sign-up doesn't verify email yet
+ * (convex/auth.ts), so this keeps freshly made throwaway accounts from
+ * stacking votes on "Top" and staff picks.
+ */
+export const VOTE_MIN_ACCOUNT_AGE_MS = 24 * 60 * 60 * 1000;
 /** Minimum gap between two comments from one person. */
 const COMMENT_COOLDOWN_MS = 5_000;
 const SOUNDBAR_LAYOUT = "soundbar";
@@ -446,16 +451,6 @@ export const publishState = query({
   },
 });
 
-/** A short-lived URL to POST one photo to. Real accounts only. */
-export const generateUploadUrl = mutation({
-  args: {},
-  returns: v.string(),
-  handler: async (ctx) => {
-    await requireAccount(ctx);
-    return await ctx.storage.generateUploadUrl();
-  },
-});
-
 function cleanTitle(title: string): string {
   const t = title.trim().replace(/\s+/g, " ");
   if (t.length < MIN_TITLE) fail("INVALID", "Give the build a title.");
@@ -493,19 +488,15 @@ export const publish = mutation({
     const description = cleanDescription(args.description);
     const photoIds = [...new Set(args.photoIds)];
     if (photoIds.length > MAX_PHOTOS) fail("INVALID", `Add up to ${MAX_PHOTOS} photos.`);
+    // New photos must be the caller's own uploads, not used by another build
+    // (see convex/uploads.ts); photos dropped from the list are deleted.
     const kept = new Set(build.photoIds);
     for (const id of photoIds) {
-      if (kept.has(id)) continue;
-      const meta = await ctx.db.system.get("_storage", id);
-      if (meta === null) fail("INVALID", "A photo didn't finish uploading. Add it again.");
-      if (meta.contentType !== undefined && !meta.contentType.startsWith("image/")) {
-        fail("INVALID", "Photos must be images.");
-      }
-      if (meta.size > MAX_PHOTO_BYTES) fail("INVALID", "A photo is too large. Use one under 8 MB.");
+      if (!kept.has(id)) await claimPhoto(ctx, user._id, build._id, id);
     }
     const keep = new Set(photoIds);
     for (const old of build.photoIds) {
-      if (!keep.has(old)) await ctx.storage.delete(old);
+      if (!keep.has(old)) await deletePhoto(ctx, old);
     }
 
     const publishedAt = build.visibility === "public" && build.publishedAt !== undefined ? build.publishedAt : Date.now();
@@ -563,6 +554,10 @@ export const toggleVote = mutation({
       .query("votes")
       .withIndex("by_build_user", (q) => q.eq("buildId", buildId).eq("userId", user._id))
       .unique();
+    // Taking a vote back is always allowed; casting one needs a day-old account.
+    if (existing === null && Date.now() - user._creationTime < VOTE_MIN_ACCOUNT_AGE_MS) {
+      fail("ACCOUNT_TOO_NEW", "New accounts can vote 24 hours after sign-up.");
+    }
     if (existing !== null) {
       await ctx.db.delete("votes", existing._id);
       const voteCount = Math.max(0, stats.voteCount - 1);

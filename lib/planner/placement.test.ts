@@ -175,10 +175,10 @@ describe("placeSpeakers", () => {
 });
 
 describe("placeSubs", () => {
-  test("one sub goes in a front corner", () => {
+  test("one sub goes at the middle of the front wall", () => {
     const { subs } = placeSubs(1, room);
     expect(subs).toHaveLength(1);
-    expect(subs[0]!.x).toBeLessThan(1);
+    expect(subs[0]!.x).toBeCloseTo(7);
     expect(subs[0]!.y).toBeLessThan(1);
   });
   test("two subs at the front wall quarter points", () => {

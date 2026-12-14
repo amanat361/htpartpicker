@@ -23,6 +23,7 @@ import { lineCost } from "../build/cost";
 import {
   diagonalFromWidth,
   footLamberts,
+  maxDisplayWidthIn,
   screenHeightFromDiagonal,
   screenWidthFromDiagonal,
   throwDistanceRange,
@@ -39,6 +40,7 @@ import {
   SOUNDBAR,
   fitLayoutToRoom,
   layoutCandidates,
+  layoutSize,
   recommendLayout,
   resolveDisplay,
   roomArea,
@@ -97,7 +99,28 @@ export function recommend<P extends GuidedProduct>(catalog: readonly P[], answer
     }
     options.push(toOption(env, plan, displayKind, notes, { ...s, target }));
   }
+  explainLayoutSteps(options);
   return { options, floor: floor !== null && options.some((o) => o.total > o.target * 1.03) ? floor : null };
+}
+
+/**
+ * The three options share a layout where the budget allows. When one steps
+ * down (or up) from the Balanced plan's layout, its card says so, unless a
+ * note already explains the layout.
+ */
+function explainLayoutSteps(options: PlanOption<GuidedProduct>[]): void {
+  const balanced = options.find((o) => o.key === "balanced");
+  if (!balanced) return;
+  for (const o of options) {
+    if (o === balanced || o.layout === balanced.layout) continue;
+    if (o.notes.some((n) => n.includes(layoutName(o.layout)))) continue;
+    const smaller = layoutSize(o.layout) < layoutSize(balanced.layout);
+    o.notes.push(
+      smaller
+        ? `Uses ${layoutName(o.layout)} instead of Balanced's ${layoutName(balanced.layout)} to fit this budget.`
+        : `Uses ${layoutName(o.layout)} instead of Balanced's ${layoutName(balanced.layout)}: the extra budget covers the bigger layout.`,
+    );
+  }
 }
 
 function makeEnv<P extends GuidedProduct>(catalog: readonly P[], answers: GuidedAnswers): Env<P> {
@@ -151,19 +174,35 @@ function planForTarget<P extends GuidedProduct>(
   if (ladder.length === 0) return null;
 
   let best: Plan<P> | null = null;
+  /** The first plan that fits the budget but spends it lopsidedly, kept in case nothing smaller does better. */
+  let lopsided: Plan<P> | null = null;
+  let firstLopsided: string | null = null;
   for (const layout of ladder) {
     const groups = buildGroups(env, layout, displayKind, target);
     if (!groups) continue;
     const plan = search(env, groups, layout, target);
     if (!plan) continue;
     if (best === null || plan.total < best.total) best = plan;
-    // Accept the first layout that fits the budget; otherwise keep stepping down.
+    // Accept the first layout that fits the budget and leaves money for the
+    // speakers; otherwise keep stepping down.
     if (plan.total <= target * 1.03) {
+      // Never trade a speaker layout for a soundbar just for balance.
+      if (lopsided && layout === SOUNDBAR) break;
+      if (isLopsided(env, plan, target)) {
+        lopsided ??= plan;
+        firstLopsided ??= layout;
+        continue;
+      }
       best = plan;
+      lopsided = null;
       break;
     }
   }
+  // Every smaller layout was over budget too: the lopsided plan is still the best on offer.
+  if (lopsided) best = lopsided;
   if (!best) return null;
+  /** The layout asked for fits the budget but would starve the speakers. */
+  const thin = explicit && best.layout !== answers.layout && firstLopsided === answers.layout;
 
   const notes: string[] = [];
   if (explicit && best.layout !== answers.layout) {
@@ -172,13 +211,42 @@ function planForTarget<P extends GuidedProduct>(
     notes.push(
       receiverShort
         ? `The ${env.ownedReceiver!.name} can't run ${answers.layout}, so this plan uses ${layoutName(best.layout)}.`
-        : `${layoutName(answers.layout)} doesn't fit this budget, so this plan uses ${layoutName(best.layout)}.`,
+        : thin
+          ? `${layoutName(answers.layout)} would leave too little for the speakers at this budget, so this plan uses ${layoutName(best.layout)}.`
+          : `${layoutName(answers.layout)} doesn't fit this budget, so this plan uses ${layoutName(best.layout)}.`,
     );
   }
   if (env.ownedReceiver && best.layout === SOUNDBAR) {
     notes.push(`A soundbar setup doesn't use the ${env.ownedReceiver.name}, so it's left out.`);
   }
   return { plan: best, displayKind, notes };
+}
+
+/**
+ * More channels than the budget can feed well: the receiver and amplifier
+ * take over MAX_ELECTRONICS_SHARE of the target, or the speakers average
+ * under MIN_SPEAKER_EACH a speaker. A smaller layout with better speakers
+ * sounds better (9.1.6 on $115 bookshelves and $99 modules, driven by a
+ * $3,570 processor plus an amp, loses to 7.1.4 on real speakers).
+ */
+const MAX_ELECTRONICS_SHARE = 0.4;
+const MIN_SPEAKER_EACH = 100;
+const SPEAKER_SLOTS = new Set<Slot>(["front", "center", "surround", "rear", "height"]);
+
+function isLopsided<P extends GuidedProduct>(env: Env<P>, plan: Plan<P>, target: number): boolean {
+  if (plan.layout === SOUNDBAR || target <= 0) return false;
+  let electronics = 0;
+  let speakers = 0;
+  let count = 0;
+  for (const l of plan.picks.flatMap((p) => p.lines)) {
+    const cost = env.owned.has(l.product._id) ? 0 : (lineCost(l) ?? 0);
+    if (l.slot === "receiver" || l.slot === "amplifier") electronics += cost;
+    if (SPEAKER_SLOTS.has(l.slot)) {
+      speakers += cost;
+      count += l.qty;
+    }
+  }
+  return electronics > target * MAX_ELECTRONICS_SHARE || (count > 0 && speakers / count < MIN_SPEAKER_EACH);
 }
 
 function layoutName(layout: string): string {
@@ -327,7 +395,7 @@ function tvPicks<P extends GuidedProduct>(env: Env<P>) {
     if (size === null) continue;
     const width = num(p, "widthIn") ?? screenWidthFromDiagonal(size);
     // Leave room for the front speakers either side.
-    if (!env.ownedDisplay && width > wallIn - 32) continue;
+    if (!env.ownedDisplay && width > maxDisplayWidthIn(wallIn)) continue;
     const panel = str(p, "panel");
     const oled = panel === "OLED" || panel === "QD-OLED";
     let bonus = sizeScore(width, room.seatDistanceFt) + priceTrust(p);
@@ -368,7 +436,7 @@ function projectorPicks<P extends GuidedProduct>(env: Env<P>) {
       const width = num(s, "widthIn") ?? screenWidthFromDiagonal(diag);
       const height = num(s, "heightIn") ?? screenHeightFromDiagonal(diag);
       // Speakers beside the screen, the bottom edge 18 in off the floor and 4 in under the ceiling.
-      if (width > wallIn - 32 || height > ceilingIn - 22) continue;
+      if (width > maxDisplayWidthIn(wallIn) || height > ceilingIn - 22) continue;
       if (!ust && throwDistanceRange({ throwRatioMin: tMin, throwRatioMax: tMax }, diag).minFt > room.lengthFt - 2) continue;
       const gain = num(s, "gain") ?? 1;
       const fl = footLamberts(lumens * 0.7, diagonalFromWidth(width), "16:9", gain);

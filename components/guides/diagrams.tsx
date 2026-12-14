@@ -274,12 +274,12 @@ function MiniRoom({ title, subs, note }: { title: string; subs: { x: number; y: 
   )
 }
 
-/** Three plans: one sub at a quarter point, two at opposite midpoints, four at all midpoints. */
+/** Three plans: one sub at the front wall midpoint, two at opposite midpoints, four at all midpoints. */
 export function SubPlacement() {
   return (
-    <Figure label="Room plans showing subwoofer positions: one sub at the front wall quarter point, two subs at the front and back wall midpoints, four subs at the midpoint of each wall.">
+    <Figure label="Room plans showing subwoofer positions: one sub at the front wall midpoint, two subs at the front and back wall midpoints, four subs at the midpoint of each wall.">
       <div className="grid grid-cols-3 gap-3 sm:gap-6">
-        <MiniRoom title="One sub" note="Front wall, a quarter in from the side" subs={[{ x: 31, y: 19 }]} />
+        <MiniRoom title="One sub" note="Front wall, middle" subs={[{ x: 56, y: 21 }]} />
         <MiniRoom title="Two subs" note="Front and back wall midpoints" subs={[{ x: 56, y: 21 }, { x: 56, y: 133 }]} />
         <MiniRoom
           title="Four subs"

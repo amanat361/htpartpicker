@@ -44,6 +44,12 @@ export function Panel({
   )
 }
 
+const MOUNT_SPOT: Record<'ahead' | 'over' | 'behind', string> = {
+  ahead: 'in front of the seats',
+  over: 'on the ceiling over the main seat',
+  behind: 'behind the main seat',
+}
+
 const VERDICT: Record<SizeVerdict, { label: string; tone: string }> = {
   'too-small': { label: 'Too small for the seat', tone: 'bg-warn-soft text-warn' },
   'below-smpte': { label: 'Below SMPTE minimum', tone: 'bg-warn-soft text-warn' },
@@ -189,7 +195,7 @@ export function ThrowPanel({
                 {p.ust
                   ? `At ${size} in, place it ${inches(p.minFt)}${p.maxFt - p.minFt > 0.05 ? ` to ${inches(p.maxFt)}` : ''} from the screen, measured from the lens.`
                   : p.fits
-                    ? `At ${size} in the lens goes ${len(p.minFt)} to ${len(p.maxFt)} from the screen. Mount it at ${len(p.suggestedFt)}${p.overSeats ? ', on the ceiling over the seats' : ', behind the main seat'}.`
+                    ? `At ${size} in the lens goes ${len(p.minFt)} to ${len(p.maxFt)} from the screen. Mount it at about ${len(p.suggestedFt)}, ${MOUNT_SPOT[p.mount]}, near the short end where the image is brightest.`
                     : `At ${size} in the lens needs at least ${len(p.minFt)}; the room leaves ${len(t.maxThrowFt)} after ${BACK_CLEARANCE_FT} ft for the projector body. Go down to ${Math.floor(maxDiagonalForThrow((p.minFt * 12) / t.imageWidthIn, t.maxThrowFt, plan.aspect))} in or pick a shorter throw.`}
               </p>
             </div>
@@ -292,7 +298,7 @@ export function SpeakerTable({ plan, units }: { plan: Plan; units: UnitSystem })
   return (
     <div>
       <h2 className="text-base/7 font-semibold text-fg">Speaker placement</h2>
-      <p className="text-sm/6 text-fg-muted">Angles from the main seat. Ceiling speakers show elevation.</p>
+      <p className="text-sm/6 text-fg-muted">Angles from the main seat. Ceiling speakers show elevation seen from the side, as Dolby specifies it.</p>
       <table className="mt-3 w-full text-sm/5">
         <thead>
           <tr className="border-b border-border-strong text-left text-xs/4 text-fg-subtle">

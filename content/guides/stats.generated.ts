@@ -95,7 +95,7 @@ export const GUIDE_STATS: Record<string, { words: number; minutes: number; secti
     ]
   },
   "hdmi-21-and-earc": {
-    "words": 929,
+    "words": 952,
     "minutes": 4,
     "sections": [
       {
@@ -401,7 +401,7 @@ export const GUIDE_STATS: Record<string, { words: number; minutes: number; secti
     ]
   },
   "subwoofer-placement": {
-    "words": 959,
+    "words": 1010,
     "minutes": 4,
     "sections": [
       {

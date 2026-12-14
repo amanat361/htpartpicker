@@ -60,17 +60,30 @@ describe("throw", () => {
     const f = projectorFit({ throwRatioMin: 2.5, throwRatioMax: 3 }, 120, 20, 12);
     expect(f.fits).toBe(false);
   });
-  test("a zoom range longer than the room still fits at its short end", () => {
+  test("a zoom range longer than the room still fits, mounted near its short end", () => {
     const f = projectorFit({ throwRatioMin: 1.35, throwRatioMax: 2.84 }, 120, 20, 12);
     expect(f.fits).toBe(true);
     expect(f.fullRange).toBe(false);
-    expect(f.suggestedFt).toBe(18);
-    expect(f.overSeats).toBe(false);
+    // A quarter into 11.77-24.75 ft: about 15.0 ft, behind a seat at 12 ft.
+    expect(f.suggestedFt).toBeCloseTo(f.minFt + 0.25 * (f.maxFt - f.minFt), 6);
+    expect(f.suggestedFt).toBeCloseTo(15.01, 1);
+    expect(f.mount).toBe("behind");
   });
-  test("a short throw sits over the seats", () => {
+  test("the suggestion is capped at what the room allows", () => {
+    const f = projectorFit({ throwRatioMin: 1.6, throwRatioMax: 2.84 }, 120, 18, 12);
+    expect(f.fits).toBe(true);
+    expect(f.suggestedFt).toBe(16);
+  });
+  test("a short throw sits in front of the seats", () => {
+    // 100 in: 87.2 in wide, 0.8-1.0 throws 5.8-7.3 ft, suggested ~6.2 ft vs a 12 ft seat.
     const f = projectorFit({ throwRatioMin: 0.8, throwRatioMax: 1 }, 100, 20, 12);
     expect(f.fullRange).toBe(true);
-    expect(f.overSeats).toBe(true);
+    expect(f.mount).toBe("ahead");
+  });
+  test("a lens within 1.5 ft of the head is over the main seat", () => {
+    const f = projectorFit({ throwRatioMin: 1.3, throwRatioMax: 1.5 }, 110, 20, 12);
+    // 110 in: 95.9 in wide, 10.4-12.0 ft, suggested ~10.8 ft.
+    expect(f.mount).toBe("over");
   });
 });
 

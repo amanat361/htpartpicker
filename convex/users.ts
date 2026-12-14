@@ -2,6 +2,7 @@ import { ConvexError, v } from "convex/values";
 import { components } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
 import { internalMutation, mutation, query, type MutationCtx } from "./_generated/server";
+import { isReservedName } from "./lib/names";
 import { randomId, requireViewer, viewerId } from "./lib/session";
 
 // ---------------------------------------------------------------------------
@@ -95,7 +96,8 @@ export const ensureProfile = mutation({
     if (user.isAnonymous === true || user.displayName !== undefined) return null;
     const email = await ctx.runQuery(components.authUsername.public.getUsername, { userId: user._id });
     if (email === null) return null;
-    await ctx.db.patch("users", user._id, { displayName: nameFromEmail(email) });
+    const name = nameFromEmail(email);
+    await ctx.db.patch("users", user._id, { displayName: isReservedName(name) ? "Member" : name });
     return null;
   },
 });
@@ -108,6 +110,10 @@ export const setDisplayName = mutation({
     const name = displayName.trim().replace(/\s+/g, " ");
     if (name.length > 40) {
       throw new ConvexError({ code: "INVALID", message: "Keep it under 40 characters." });
+    }
+    // The site's own name is kept for staff picks (convex/community.ts).
+    if (isReservedName(name)) {
+      throw new ConvexError({ code: "INVALID", message: "That name is reserved. Pick another." });
     }
     await ctx.db.patch("users", user._id, { displayName: name.length > 0 ? name : undefined });
     return null;

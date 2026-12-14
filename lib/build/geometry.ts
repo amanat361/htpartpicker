@@ -21,6 +21,18 @@ export const VIEWING_ANGLE = {
   tooBig: 60,
 } as const;
 
+/**
+ * Wall left free on each side of a TV or screen, inches: room for a front
+ * speaker beside the image. The room planner flags a wider display, and the
+ * guided builder never picks one.
+ */
+export const DISPLAY_SIDE_MARGIN_IN = 16;
+
+/** Widest display a front wall takes, inches, keeping DISPLAY_SIDE_MARGIN_IN free each side. */
+export function maxDisplayWidthIn(wallWidthIn: number): number {
+  return wallWidthIn - 2 * DISPLAY_SIDE_MARGIN_IN;
+}
+
 /** Width / height of an aspect ratio ("16:9" -> 1.777). Unknown -> 16:9. */
 export function aspectRatio(aspect: Aspect | number): number {
   if (typeof aspect === "number" && Number.isFinite(aspect) && aspect > 0) return aspect;

@@ -15,6 +15,7 @@ import { DEFAULT_LAYOUT, isValidLayout, parseLayout, speakerSlotQty } from "../l
 import { SLOTS, productFitsSlot, unitsToBuy, type Slot } from "../lib/catalog/types";
 import { toLean, vLeanProduct } from "./products";
 import { randomId, requireViewerId, viewerId } from "./lib/session";
+import { deletePhoto } from "./uploads";
 import { vBuild, vBuildItem, vRoom, vSlot, vVisibility } from "./schema";
 
 const SHARE_ID_LENGTH = 8;
@@ -498,7 +499,7 @@ const deleteBuild = mutation({
       .withIndex("by_build", (q) => q.eq("buildId", id))
       .unique();
     if (stats !== null) await ctx.db.delete("buildStats", stats._id);
-    for (const photo of build.photoIds) await ctx.storage.delete(photo);
+    for (const photo of build.photoIds) await deletePhoto(ctx, photo);
     await ctx.db.delete("builds", id);
     return null;
   },
