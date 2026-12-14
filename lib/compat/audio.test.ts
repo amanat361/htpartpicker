@@ -133,9 +133,18 @@ describe("impedance and power", () => {
     expect(find(ctx, "impedance")!.severity).toBe("ok");
   });
 
-  test("unknown receiver rating skips the check entirely", () => {
+  test("unknown receiver rating turns 4 ohm speakers into a note", () => {
     const avr = f.with_(f.yamahaV6a, { minImpedanceOhms: null });
     const ctx = f.replace(f.replace(f.good512(), "receiver", avr), "front", f.defTechD17, 2);
+    const i = find(ctx, "impedance")!;
+    expect(i.severity).toBe("note");
+    expect(i.title).toBe("Check the receiver can drive 4 ohm speakers");
+    expect(i.productIds).toEqual([avr._id, f.defTechD17._id]);
+  });
+
+  test("unknown receiver rating with 8 ohm speakers raises nothing", () => {
+    const avr = f.with_(f.yamahaV6a, { minImpedanceOhms: null });
+    const ctx = f.replace(f.good512(), "receiver", avr);
     expect(ids(ctx)).not.toContain("impedance");
   });
 

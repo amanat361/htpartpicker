@@ -3,7 +3,7 @@
 import * as Headless from '@headlessui/react'
 import { ArrowDown, ArrowUp, ChevronsUpDown } from 'lucide-react'
 import NextLink from 'next/link'
-import { memo } from 'react'
+import { memo, useEffect, useRef, useState } from 'react'
 import { AddToBuildButton } from '@/components/build/add-to-build'
 import { Checkbox } from '@/components/catalyst/checkbox'
 import { Skeleton } from '@/components/ui/skeleton'
@@ -17,8 +17,35 @@ import { displayPrice, firstDir, priceUnit, type LeanProduct, type SortState } f
 import { ProductImage } from './product-image'
 import type { CompatResult } from './use-compat'
 
-/** Spec columns shown from lg up; the rest wait for xl so the table never squeezes. */
+/** Spec columns shown before the table has been measured (and in the skeleton). */
 const LG_SPEC_COLUMNS = 4
+
+/**
+ * Width the fixed parts of a row need (compare box, compat dot, a readable name, price, Add) and
+ * what one spec column needs on average. The table shows only the spec columns that fit, so the
+ * name never collapses and the page never scrolls sideways.
+ */
+const FIXED_WIDTH = 28 + 24 + 220 + 110 + 96
+const SPEC_WIDTH = 100
+
+function useFittingColumns(total: number) {
+  const ref = useRef<HTMLDivElement>(null)
+  const [count, setCount] = useState(Math.min(total, LG_SPEC_COLUMNS))
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const measure = () => {
+      const w = el.clientWidth
+      if (w === 0) return
+      setCount(Math.max(2, Math.min(total, Math.floor((w - FIXED_WIDTH) / SPEC_WIDTH))))
+    }
+    measure()
+    const ro = new ResizeObserver(measure)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [total])
+  return [ref, count] as const
+}
 
 /** The column that names the variant (TVs and screens list one row per size). */
 const PROMINENT: Partial<Record<Category, string>> = { tv: 'size', screen: 'diag', subwoofer: 'driver' }
@@ -250,20 +277,19 @@ const Row = memo(function Row({
           </span>
         </td>
       )}
-      <td className="relative max-w-0 border-b border-border py-2 pr-3 pl-2 align-middle">
+      <td className="relative w-full max-w-0 border-b border-border py-2 pr-3 pl-2 align-middle">
         <NameCell p={p} />
       </td>
-      {specCols.map((c, i) => (
+      {specCols.map((c) => (
         <td
           key={c.id}
           className={cn(
             'border-b border-border px-3 py-2 align-middle text-sm/5 whitespace-nowrap',
             c.align === 'right' ? 'text-right' : 'text-left',
-            i >= LG_SPEC_COLUMNS && 'hidden xl:table-cell',
             c.id === prominent ? 'font-medium text-fg' : 'text-fg-muted'
           )}
         >
-          <CellValue product={p} column={c} />
+          <CellValue product={p} column={c} className={c.format === 'list' ? 'block max-w-48 truncate' : undefined} />
         </td>
       ))}
       <td className="border-b border-border px-3 py-2 text-right align-middle">
@@ -279,10 +305,12 @@ const Row = memo(function Row({
 })
 
 export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, compareFull, onToggleCompare, slot }: TableProps) {
-  const specCols = COLUMNS[category]
+  const all = COLUMNS[category]
+  const [ref, fit] = useFittingColumns(all.length)
+  const specCols = all.slice(0, fit)
   const showCompat = compat !== null
   return (
-    <div className="max-lg:hidden">
+    <div ref={ref} className="max-lg:hidden">
       <table className="w-full border-separate border-spacing-0 text-left tabular-nums">
         <caption className="sr-only">Parts, sortable by column</caption>
         <thead className="sticky top-14 z-20 bg-bg">
@@ -295,15 +323,9 @@ export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, 
                 <span className="sr-only">Compatibility</span>
               </th>
             )}
-            <SortHeader column={NAME_COLUMN} sort={sort} onSort={onSort} first />
-            {specCols.map((c, i) => (
-              <SortHeader
-                key={c.id}
-                column={c}
-                sort={sort}
-                onSort={onSort}
-                className={cn(i >= LG_SPEC_COLUMNS && 'hidden xl:table-cell')}
-              />
+            <SortHeader column={NAME_COLUMN} sort={sort} onSort={onSort} first className="w-full" />
+            {specCols.map((c) => (
+              <SortHeader key={c.id} column={c} sort={sort} onSort={onSort} />
             ))}
             <SortHeader column={PRICE_COLUMN} sort={sort} onSort={onSort} />
             <th scope="col" className="w-px border-b border-border-strong py-2 pr-2 pl-1">
@@ -406,7 +428,7 @@ export function BrowseList({ category, rows, compat, compareIds, compareFull, on
 const WIDTHS = [62, 48, 70, 55, 66, 44, 58, 72, 50, 64]
 
 export function BrowseTableSkeleton({ category, rows = 10 }: { category: Category; rows?: number }) {
-  const specCols = COLUMNS[category]
+  const specCols = COLUMNS[category].slice(0, LG_SPEC_COLUMNS)
   return (
     <>
       <div className="max-lg:hidden" aria-hidden="true">
@@ -417,13 +439,12 @@ export function BrowseTableSkeleton({ category, rows = 10 }: { category: Categor
               <th className="border-b border-border-strong py-2 pr-3 pl-2 text-left text-xs/5 font-medium text-fg-subtle">
                 {NAME_COLUMN.label}
               </th>
-              {specCols.map((c, i) => (
+              {specCols.map((c) => (
                 <th
                   key={c.id}
                   className={cn(
                     'border-b border-border-strong px-3 py-2 text-xs/5 font-medium whitespace-nowrap text-fg-subtle',
-                    c.align === 'right' ? 'text-right' : 'text-left',
-                    i >= LG_SPEC_COLUMNS && 'hidden xl:table-cell'
+                    c.align === 'right' ? 'text-right' : 'text-left'
                   )}
                 >
                   {c.label}
@@ -450,8 +471,8 @@ export function BrowseTableSkeleton({ category, rows = 10 }: { category: Categor
                     </div>
                   </div>
                 </td>
-                {specCols.map((c, i) => (
-                  <td key={c.id} className={cn('border-b border-border px-3 py-2', i >= LG_SPEC_COLUMNS && 'hidden xl:table-cell')}>
+                {specCols.map((c) => (
+                  <td key={c.id} className="border-b border-border px-3 py-2">
                     <Skeleton className={cn('h-3.5 w-10', c.align === 'right' && 'ml-auto')} />
                   </td>
                 ))}

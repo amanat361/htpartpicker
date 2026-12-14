@@ -175,7 +175,10 @@ export function slotCategories(slot: Slot): Category[] {
 }
 
 export function chooseHref(slot: Slot, category: Category = SLOTS[slot].categories[0]!): string {
-  return `/products/${CATEGORY_BY_KEY[category].slug}?slot=${slot}`
+  const base = `/products/${CATEGORY_BY_KEY[category].slug}?slot=${slot}`
+  // Speaker slots open on the speaker types that fit them (center opens on centers, not towers).
+  const roles = category === 'speaker' ? SLOTS[slot].speakerRoles : undefined
+  return roles?.length ? `${base}&role=${roles.join(',')}` : base
 }
 
 /** "Choose a center speaker", "Choose surrounds". */

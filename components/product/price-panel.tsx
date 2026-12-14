@@ -1,6 +1,5 @@
 import { ExternalLink } from 'lucide-react'
 import { AddToBuildButton } from '@/components/build/add-to-build'
-import { Badge } from '@/components/catalyst/badge'
 import { cn } from '@/lib/ui/cn'
 import { formatDate, formatPrice, pluralize } from '@/lib/ui/format'
 import { asAddableProduct, soldAsOf, type PageProduct } from './types'
@@ -99,11 +98,7 @@ export function PricePanel({ product }: { product: PageProduct }) {
                   className="group flex items-center gap-3 rounded-lg px-2.5 py-2 text-sm/6 transition-colors duration-150 hover:bg-raised sm:px-3.5"
                 >
                   <span className="min-w-0 flex-1 truncate text-fg">{p.retailer}</span>
-                  {i === 0 && prices.length > 1 && (
-                    <Badge color="ok" className="shrink-0">
-                      Lowest
-                    </Badge>
-                  )}
+                  {i === 0 && prices.length > 1 && <span className="sr-only">(lowest price)</span>}
                   <span
                     className={cn(
                       'shrink-0 tabular-nums',

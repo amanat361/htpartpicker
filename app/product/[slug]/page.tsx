@@ -87,7 +87,7 @@ async function ProductView({ params }: Props) {
       <Breadcrumb product={product} />
 
       <div className={PAGE_GRID}>
-        <div className="grid gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-8 lg:col-start-1 lg:row-start-1">
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-8 lg:col-start-1 lg:row-start-1">
           <ProductHero product={product} />
           <ProductIdentity product={product} family={data.family} />
         </div>

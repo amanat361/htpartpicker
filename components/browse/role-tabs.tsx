@@ -40,10 +40,9 @@ export function RoleTabs({
   }
   const present = new Set(allRows.map((r) => String(r.specs.role ?? '')))
   const roles = SPEAKER_ROLES.filter((r) => present.has(r) || selected.includes(r))
-  const current = selected.length === 1 ? selected[0] : selected.length === 0 ? null : 'multi'
 
   const tab = (key: string | null, label: string, count: number) => {
-    const active = current === key
+    const active = key === null ? selected.length === 0 : selected.includes(key)
     return (
       <button
         key={key ?? 'all'}

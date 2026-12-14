@@ -39,7 +39,7 @@ export function MyBuildButton({ className }: { className?: string }) {
       >
         {itemCount}
         {!empty && totalText && (
-          <span className="border-l border-accent-fg/25 pl-1.5 font-medium max-md:hidden">{totalText}</span>
+          <span className="border-l border-accent-fg/25 pl-1.5 font-medium max-md:hidden lg:max-xl:hidden">{totalText}</span>
         )}
       </span>
     </NextLink>

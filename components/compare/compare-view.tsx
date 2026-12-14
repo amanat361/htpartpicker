@@ -146,7 +146,7 @@ function CompareTable({ products }: { products: LeanProduct[] }) {
 
       {/* One horizontal scroller for the table; the page itself never scrolls sideways. */}
       <div className="-mx-4 mt-5 overflow-x-auto overscroll-x-contain px-4 sm:mx-0 sm:px-0">
-        <table className="w-full min-w-max border-separate border-spacing-0 text-left tabular-nums">
+        <table className="w-full min-w-max border-separate border-spacing-0 text-left tabular-nums sm:table-fixed">
           <caption className="sr-only">Specs side by side</caption>
           <colgroup>
             <col className="w-28 sm:w-44" />
@@ -171,7 +171,7 @@ function CompareTable({ products }: { products: LeanProduct[] }) {
                     className="flex aspect-[4/3] w-full flex-col items-center justify-center gap-1.5 rounded-lg border border-dashed border-border-strong text-sm/5 font-medium text-fg-muted transition-colors hover:border-fg-subtle hover:bg-raised hover:text-fg"
                   >
                     <Plus aria-hidden="true" className="size-4" strokeWidth={2} />
-                    Add a {categoryNoun(meta, 1)}
+                    Add {/^([aeiou]|AV\b)/i.test(categoryNoun(meta, 1)) ? 'an' : 'a'} {categoryNoun(meta, 1)}
                   </NextLink>
                 </th>
               )}
@@ -299,19 +299,23 @@ function SpecRow({
 function ProductHead({ product: p, onRemove }: { product: LeanProduct; onRemove: () => void }) {
   const { brand, rest } = splitName(p)
   return (
-    <div className="relative flex flex-col">
+    // inline-size containment: the photo's natural width must not widen the column.
+    <div className="relative flex flex-col [contain:inline-size]">
       <div className="relative">
         <ProductImage src={p.imageUrl} alt={p.name} category={p.category} size="fill" className="aspect-[4/3]" priority />
+        {/* Tooltip wraps its trigger in a relative span, so the corner position lives out here. */}
+        <div className="absolute top-1.5 right-1.5">
         <Tooltip content="Remove from compare" side="bottom" align="end">
           <button
             type="button"
             onClick={onRemove}
             aria-label={`Remove ${p.name} from compare`}
-            className="absolute top-1.5 right-1.5 inline-flex size-7 items-center justify-center rounded-md border border-border-strong bg-panel text-fg-muted shadow-card transition-colors hover:bg-raised hover:text-fg"
+            className="inline-flex size-7 items-center justify-center rounded-md border border-border-strong bg-panel text-fg-muted shadow-card transition-colors hover:bg-raised hover:text-fg"
           >
             <X aria-hidden="true" className="size-3.5" strokeWidth={2} />
           </button>
         </Tooltip>
+        </div>
       </div>
       <NextLink href={productHref(p)} className="mt-2.5 line-clamp-2 text-sm/5 font-medium text-fg hover:underline hover:decoration-fg-subtle hover:underline-offset-2">
         <span className="font-normal text-fg-muted">{brand}</span> {rest}

@@ -187,7 +187,22 @@ export function speakerImpedance(v: BuildView): Issue[] {
   const r = v.receiver;
   if (!r || v.isProcessor) return [];
   const minZ = num(r, "minImpedanceOhms");
-  if (minZ === null) return [];
+  if (minZ === null) {
+    // No rating for the receiver: still flag 4 ohm speakers, the load budget receivers struggle with.
+    const lowLines = v.speakerLines.filter((l) => (num(l.product, "impedanceOhms") ?? Infinity) < 6);
+    if (lowLines.length === 0) return [];
+    const lowProducts = lowLines.map((l) => l.product);
+    const lowZ = Math.min(...lowLines.map((l) => num(l.product, "impedanceOhms")!));
+    return [
+      issue(
+        "impedance",
+        "note",
+        `Check the receiver can drive ${fmt(lowZ)} ohm speakers`,
+        `The ${names(lowProducts)} ${lowProducts.length === 1 ? "is" : "are"} rated ${fmt(lowZ)} ohms nominal, and we have no minimum impedance rating for the ${r.name}. Many receivers are rated for 6 ohms and run hot into 4 ohm loads when pushed, so check its manual before you buy.`,
+        { slots: ["receiver", ...slotsOf(v, ...lowProducts)], products: [r, ...lowProducts], guide: "speaker-impedance" },
+      ),
+    ];
+  }
   const known = v.speakerLines.filter((l) => num(l.product, "impedanceOhms") !== null);
   if (known.length === 0) return [];
   const low = known.filter((l) => num(l.product, "impedanceOhms")! < minZ);

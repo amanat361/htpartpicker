@@ -100,7 +100,7 @@ describe('slotRows', () => {
 
 describe('helpers', () => {
   test('choose links carry the slot', () => {
-    expect(chooseHref('center')).toBe('/products/speakers?slot=center')
+    expect(chooseHref('center')).toBe('/products/speakers?slot=center&role=center,bookshelf')
     expect(chooseHref('display', 'projector')).toBe('/products/projectors?slot=display')
   })
   test('layout descriptions', () => {

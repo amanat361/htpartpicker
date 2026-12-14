@@ -301,8 +301,9 @@ function Toolbar({
       <p className="mr-auto text-sm/5 font-medium text-fg tabular-nums" aria-live="polite">
         {resultLabel}
       </p>
-      <div className="flex w-full items-center gap-2 sm:w-auto">
-        <label className="relative flex h-9 min-w-0 flex-1 items-center rounded-lg border border-border-strong bg-panel shadow-card focus-within:ring-2 focus-within:ring-accent sm:w-60 sm:flex-none">
+      {/* Phones: search gets its own full row so the placeholder and sort label never clip. */}
+      <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto sm:flex-nowrap">
+        <label className="relative flex h-11 min-w-0 flex-1 items-center max-sm:basis-full sm:h-9 rounded-lg border border-border-strong bg-panel shadow-card focus-within:ring-2 focus-within:ring-accent sm:w-60 sm:flex-none">
           <span className="sr-only">Filter {meta.plural.toLowerCase()} by name</span>
           <Search aria-hidden="true" className="ml-2.5 size-4 shrink-0 text-fg-subtle" strokeWidth={1.75} />
           <input
@@ -597,8 +598,8 @@ export function CategoryBrowserSkeleton({ category }: { category: Category }) {
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
             <Skeleton className="mr-auto h-4 w-20" />
-            <div className="flex w-full gap-2 sm:w-auto">
-              <Skeleton className="h-9 flex-1 rounded-lg sm:w-60 sm:flex-none" />
+            <div className="flex w-full flex-wrap gap-2 sm:w-auto sm:flex-nowrap">
+              <Skeleton className="h-11 flex-1 rounded-lg max-sm:basis-full sm:h-9 sm:w-60 sm:flex-none" />
               <Skeleton className="h-9 w-40 rounded-lg lg:hidden xl:block xl:w-48" />
               <Skeleton className="h-9 w-24 rounded-lg lg:hidden" />
             </div>

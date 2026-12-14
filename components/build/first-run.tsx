@@ -66,7 +66,7 @@ export function FirstRun() {
                 <span className={cn('text-base/6 font-semibold tabular-nums', selected ? 'text-accent-ink' : 'text-fg')}>
                   {layoutLabel(l)}
                 </span>
-                <span className="truncate text-xs/5 text-fg-muted">{layoutDescription(l)}</span>
+                <span className="text-xs/5 text-pretty text-fg-muted">{layoutDescription(l)}</span>
               </label>
             )
           })}

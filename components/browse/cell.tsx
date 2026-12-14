@@ -112,7 +112,9 @@ export function CellValue({ product, column, className }: { product: LeanProduct
     }
     case 'int': {
       const v = num(getField(p, column.key))
-      return <Spec value={v === null ? null : formatNumber(v, 0)} unit={column.unit} className={className} />
+      // Years read as 2026, never 2,026.
+      const text = v === null ? null : column.key === 'releaseYear' ? String(Math.round(v)) : formatNumber(v, 0)
+      return <Spec value={text} unit={column.unit} className={className} />
     }
     case 'mono': {
       const v = getField(p, column.key)
