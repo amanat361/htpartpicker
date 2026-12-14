@@ -3,6 +3,7 @@
  * specs and its place in the plan ("Dirac Live room correction",
  * "Matches the KEF Q Meta front stage").
  */
+import { sentenceCase } from "../catalog/categories";
 import { parseLayout } from "../catalog/layout";
 import { bool, list, num, str } from "../compat/context";
 import type { Product } from "../compat/types";
@@ -171,7 +172,7 @@ export function explainLine(line: PlanLine, ctx: ExplainContext): string[] {
       if (material === "CLR/UST ALR") out.push("Ceiling light rejecting, made for ultra short throw");
       else if (material) {
         const gain = num(p, "gain");
-        out.push(`${material}${gain !== null ? `, ${fmt(gain, 2)} gain` : ""}`);
+        out.push(`${sentenceCase(material)}${gain !== null ? `, ${fmt(gain, 2)} gain` : ""}`);
       }
       break;
     }

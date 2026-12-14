@@ -325,14 +325,16 @@ export type RangeFacet = FacetBase & {
 };
 
 /** "Fixed Frame" -> "Fixed frame"; acronyms ("ALR", "CLR/UST") keep their caps. */
+export function sentenceCase(value: string): string {
+  return value
+    .split(" ")
+    .map((w, i) => (i === 0 || /^[A-Z0-9/+-]+$/.test(w) ? w : w.toLowerCase()))
+    .join(" ");
+}
+
 export function sentenceLabels(options: readonly string[]): Record<string, string> {
   const out: Record<string, string> = {};
-  for (const o of options) {
-    out[o] = o
-      .split(" ")
-      .map((w, i) => (i === 0 || /^[A-Z0-9/+-]+$/.test(w) ? w : w.toLowerCase()))
-      .join(" ");
-  }
+  for (const o of options) out[o] = sentenceCase(o);
   return out;
 }
 

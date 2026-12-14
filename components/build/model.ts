@@ -5,7 +5,7 @@
 import type { FunctionReturnType } from 'convex/server'
 import type { api } from '@/convex/_generated/api'
 import type { Doc, Id } from '@/convex/_generated/dataModel'
-import { CATEGORY_BY_KEY } from '@/lib/catalog/categories'
+import { CATEGORY_BY_KEY, sentenceCase } from '@/lib/catalog/categories'
 import { projectorResolution } from '@/lib/catalog/display'
 import { parseLayout, speakerSlotQty } from '@/lib/catalog/layout'
 import { lineCost } from '@/lib/build/cost'
@@ -259,7 +259,7 @@ export function keySpecs(product: Pick<LeanProduct, 'category' | 'specs'>): Spec
       break
     }
     case 'screen':
-      out.push(n(s.diagonalIn, '"'), t(s.aspect), t(s.material))
+      out.push(n(s.diagonalIn, '"'), t(s.aspect), t(typeof s.material === 'string' ? sentenceCase(s.material) : null))
       break
     case 'receiver': {
       const amp = num(s.amplifiedChannels)
