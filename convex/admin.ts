@@ -21,6 +21,7 @@ import {
   computeSearchText,
   type CatalogProduct,
 } from "../lib/catalog/types";
+import { productImageUrl } from "./lib/productImage";
 import { requireAdmin, viewerId } from "./lib/session";
 import { productFields, vCategory, vTier } from "./schema";
 
@@ -111,8 +112,8 @@ export const listProducts = query({
   handler: async (ctx) => {
     await requireAdmin(ctx);
     const rows = await ctx.db.query("products").collect();
-    return rows
-      .map((p) => ({
+    const out = await Promise.all(
+      rows.map(async (p) => ({
         _id: p._id,
         slug: p.slug,
         category: p.category,
@@ -125,10 +126,11 @@ export const listProducts = query({
         bestPrice: p.bestPrice,
         priceCount: p.prices.length,
         priceCheckedAt: p.priceCheckedAt,
-        imageUrl: p.imageUrl,
+        imageUrl: await productImageUrl(ctx, p),
         hidden: p.hidden,
-      }))
-      .sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
+      })),
+    );
+    return out.sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
   },
 });
 

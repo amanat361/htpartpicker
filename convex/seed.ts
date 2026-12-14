@@ -26,7 +26,8 @@ function stableStringify(value: unknown): string {
  * Upsert a batch of products by slug. Each row is re-validated with the
  * catalog zod schema; invalid rows are skipped and reported, never written.
  * Keeps `hidden` and `imageStorageId` of existing rows (admin/image pipeline
- * state), recomputes bestPrice and searchText.
+ * state; the stored image is dropped when the row's imageUrl changes),
+ * recomputes bestPrice and searchText.
  */
 export const importBatch = internalMutation({
   args: { products: v.array(v.object(productFields)) },
@@ -94,7 +95,14 @@ export const importBatch = internalMutation({
         unchanged++;
         continue;
       }
-      await ctx.db.patch("products", existing._id, row);
+      // A new source image makes the stored copy stale: drop it so
+      // scripts/ingest-images.ts picks the product up again.
+      if (existing.imageStorageId !== undefined && existing.imageUrl !== row.imageUrl) {
+        await ctx.storage.delete(existing.imageStorageId);
+        await ctx.db.patch("products", existing._id, { ...row, imageStorageId: undefined });
+      } else {
+        await ctx.db.patch("products", existing._id, row);
+      }
       updated++;
     }
     return { inserted, updated, unchanged, invalid };

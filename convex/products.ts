@@ -2,6 +2,7 @@ import { v } from "convex/values";
 import type { Doc } from "./_generated/dataModel";
 import { query, type QueryCtx } from "./_generated/server";
 import { productFields, vCategory, vTier } from "./schema";
+import { productImageUrl } from "./lib/productImage";
 
 /**
  * A product row for tables, build lists and pickers: everything the browse
@@ -39,14 +40,6 @@ export const vFullProduct = v.object({
   hidden: v.boolean(),
 });
 
-async function imageUrlOf(ctx: QueryCtx, p: Doc<"products">): Promise<string | null> {
-  if (p.imageStorageId !== undefined) {
-    const url = await ctx.storage.getUrl(p.imageStorageId);
-    if (url !== null) return url;
-  }
-  return p.imageUrl;
-}
-
 export async function toLean(ctx: QueryCtx, p: Doc<"products">) {
   let bestRetailer: string | null = null;
   let best = Infinity;
@@ -70,7 +63,7 @@ export async function toLean(ctx: QueryCtx, p: Doc<"products">) {
     bestPrice: p.bestPrice,
     bestRetailer,
     priceCount: p.prices.length,
-    imageUrl: await imageUrlOf(ctx, p),
+    imageUrl: await productImageUrl(ctx, p),
     specs: p.specs,
     hidden: p.hidden,
   };
@@ -91,7 +84,7 @@ async function toFull(ctx: QueryCtx, p: Doc<"products">) {
     prices: [...p.prices].sort((a, b) => a.price - b.price),
     priceCheckedAt: p.priceCheckedAt,
     productUrl: p.productUrl,
-    imageUrl: await imageUrlOf(ctx, p),
+    imageUrl: await productImageUrl(ctx, p),
     summary: p.summary,
     highlights: p.highlights,
     tier: p.tier,

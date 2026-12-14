@@ -32,6 +32,7 @@ import { SLOTS, productFitsSlot, type Category } from "../lib/catalog/types";
 import { randomId, requireViewer, viewerId } from "./lib/session";
 import { claimPhoto, deletePhoto } from "./uploads";
 import { vCategory, vRoom, vSlot } from "./schema";
+import { productImageUrl } from "./lib/productImage";
 
 export const STAFF_NAME = "HT Part Picker";
 export const MAX_PHOTOS = 6;
@@ -207,7 +208,7 @@ async function cardOf(
     if (preview.length >= 4) break;
     const p = productIn(slot);
     if (p === undefined) continue;
-    preview.push({ imageUrl: await imageUrlOf(ctx, p), category: p.category as Category, name: p.name });
+    preview.push({ imageUrl: await productImageUrl(ctx, p), category: p.category as Category, name: p.name });
   }
 
   const coverId = build.photoIds[0];
@@ -231,14 +232,6 @@ async function cardOf(
     photoCount: build.photoIds.length,
     preview,
   };
-}
-
-async function imageUrlOf(ctx: QueryCtx, p: Doc<"products">): Promise<string | null> {
-  if (p.imageStorageId !== undefined) {
-    const url = await ctx.storage.getUrl(p.imageStorageId);
-    if (url !== null) return url;
-  }
-  return p.imageUrl;
 }
 
 /**
