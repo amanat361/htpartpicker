@@ -27,6 +27,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remark-gfm": "^4.0.1",
+    "sharp": "^0.35.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -37,7 +38,6 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "oxlint": "^1.98.0",
-    "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   },
