@@ -320,6 +320,8 @@ export const getPublic = query({
       commentCount: v.number(),
       viewerVoted: v.boolean(),
       viewer: vViewerKind,
+      /** When the viewer's account is old enough to cast a vote (ms); null when not an account. */
+      viewerCanVoteAt: v.union(v.number(), v.null()),
     }),
   ),
   handler: async (ctx, { shareId }) => {
@@ -354,6 +356,7 @@ export const getPublic = query({
       commentCount: stats?.commentCount ?? 0,
       viewerVoted: vote !== null,
       viewer: kind,
+      viewerCanVoteAt: kind === "account" && user !== null ? user._creationTime + VOTE_MIN_ACCOUNT_AGE_MS : null,
     };
   },
 });

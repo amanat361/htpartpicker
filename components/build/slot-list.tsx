@@ -266,6 +266,12 @@ function qtyHint(row: SlotRow, line: BuildLine): string | null {
   return null
 }
 
+/** Read-only quantity under a line total: speakers are counted as speakers, so a $399 pair reads "2 speakers", not "× 2". */
+function readOnlyQty(row: SlotRow, line: BuildLine): string | null {
+  if (line.qty <= 1) return null
+  return SLOTS[row.slot].qtyIsSpeakers ? `${line.qty} speakers` : `× ${line.qty}`
+}
+
 function ProductCell({ line }: { line: BuildLine }) {
   return (
     <div className="flex min-w-0 items-center gap-3">
@@ -344,7 +350,7 @@ function LineRow({ row, line, first, issue, actions }: LineProps) {
       </td>
       <td className="py-3 pr-3 text-right align-middle">
         <Price value={lineCost(line)} style="whole" className="font-semibold text-fg" />
-        {!actions && line.qty > 1 && <span className="block text-xs/4 text-fg-subtle tabular-nums">× {line.qty}</span>}
+        {!actions && readOnlyQty(row, line) && <span className="block text-xs/4 text-fg-subtle tabular-nums">{readOnlyQty(row, line)}</span>}
       </td>
       {actions && (
         <td className="py-3 align-middle">
@@ -378,6 +384,7 @@ function MobileLine({ row, line, first, issue, actions }: LineProps) {
           />
         )}
         <span className="min-w-0 flex-1 truncate text-xs/5 text-fg-subtle">
+          {!actions && readOnlyQty(row, line) && <span>{readOnlyQty(row, line)} · </span>}
           {hint && <span className={cn(hint.startsWith('Layout') && 'text-warn')}>{hint} · </span>}
           <Price value={priceOf(line.product)} style="whole" className="text-fg-muted" />
           {soldAsOf(line.product) === 'pair' ? ' per pair' : ''}

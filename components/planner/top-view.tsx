@@ -47,6 +47,10 @@ export function TopView({ plan, units, displayType }: { plan: Plan; units: UnitS
     return { x: main.x + ((x - main.x) / (d || 1)) * r, y: main.y + ((y - main.y) / (d || 1)) * r }
   }
 
+  // Where the rotated "11' to seat" label sits, so ceiling labels can steer clear of it.
+  const seatDimMidY = (Y(0) + Y(main.y)) / 2
+  const seatDimHalf = (`${len(main.y)} to seat`.length * 6.2) / 2 + 6
+
   return (
     <div ref={ref} className="w-full">
       <svg
@@ -119,7 +123,8 @@ export function TopView({ plan, units, displayType }: { plan: Plan; units: UnitS
           rx={1}
           className={screen.tooWide ? 'fill-err' : 'fill-fg'}
         />
-        <text x={X(cx)} y={Y(0) + 18} textAnchor="middle" className="fill-fg-muted" style={HALO}>
+        {/* Above the display line, clear of the center speaker. */}
+        <text x={X(cx)} y={Y(0) - 6} textAnchor="middle" className="fill-fg-muted" style={HALO}>
           {Math.round(screen.diagonalIn)} in {displayType === 'tv' ? 'TV' : 'screen'}
         </text>
 
@@ -145,12 +150,18 @@ export function TopView({ plan, units, displayType }: { plan: Plan; units: UnitS
         </text>
 
         {/* Subs */}
-        {subs.subs.map((sub, i) => (
-          <g key={`sub-${i}`}>
-            <rect x={X(sub.x) - 8} y={Y(sub.y) - 8} width={16} height={16} rx={3} className="fill-raised stroke-fg-muted" strokeWidth={1.25} />
-            <circle cx={X(sub.x)} cy={Y(sub.y)} r={4} className="fill-none stroke-fg-muted" strokeWidth={1.25} />
-          </g>
-        ))}
+        {subs.subs.map((sub, i) => {
+          // A sub on the same spot as a speaker (front wall middle, under the
+          // center) is drawn just beside it so both stay visible.
+          const clash = earLevel.some((p) => Math.abs(X(p.x) - X(sub.x)) < 18 && Math.abs(Y(p.y) - Y(sub.y)) < 18)
+          const sx = X(sub.x) + (clash ? 24 : 0)
+          return (
+            <g key={`sub-${i}`}>
+              <rect x={sx - 8} y={Y(sub.y) - 8} width={16} height={16} rx={3} className="fill-raised stroke-fg-muted" strokeWidth={1.25} />
+              <circle cx={sx} cy={Y(sub.y)} r={4} className="fill-none stroke-fg-muted" strokeWidth={1.25} />
+            </g>
+          )
+        })}
 
         {/* Ear-level speakers */}
         {earLevel.map((p) => {
@@ -179,6 +190,13 @@ export function TopView({ plan, units, displayType }: { plan: Plan; units: UnitS
         {/* Ceiling speakers */}
         {overhead.map((p) => {
           const right = p.x > main.x + 0.01
+          // The right-hand label carries the elevation, unless it would run off the drawing or into
+          // the seat-distance label (narrow phones; the table below still lists it). It may cross
+          // the dimension line itself: the halo keeps both legible. About 6.2 px per character.
+          const withAngle = `${p.id} ${Math.round(p.angleDeg)}°`
+          const end = X(p.x) + 12 + withAngle.length * 6.2
+          const hitsDimLabel = end > X(W) + 14 && Math.abs(Y(p.y) - seatDimMidY) < seatDimHalf
+          const text = right && end < width - 2 && !hitsDimLabel ? withAngle : p.id
           return (
             <g key={p.id}>
               <circle cx={X(p.x)} cy={Y(p.y)} r={8} className={p.ok ? 'fill-panel stroke-fg-muted' : 'fill-panel stroke-warn'} strokeWidth={1.25} strokeDasharray="2.5 2" />
@@ -190,7 +208,7 @@ export function TopView({ plan, units, displayType }: { plan: Plan; units: UnitS
                 className={p.ok ? 'fill-fg-muted' : 'fill-warn'}
                 style={HALO}
               >
-                {right ? `${p.id} ${Math.round(p.angleDeg)}°` : p.id}
+                {text}
               </text>
             </g>
           )

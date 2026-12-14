@@ -731,7 +731,7 @@
   "brand": "Sony",
   "model": "SS-CS8M2",
   "name": "Sony SS-CS8M2 Center",
-  "family": "sony-ss-cs",
+  "family": "sony-cs-m2",
   "releaseYear": 2024,
   "msrp": 229.99,
   "prices": [
@@ -1488,7 +1488,7 @@
   "brand": "Sony",
   "model": "SS-CSEM2",
   "name": "Sony SS-CSEM2 Atmos Modules",
-  "family": "sony-ss-cs",
+  "family": "sony-cs-m2",
   "releaseYear": 2024,
   "msrp": 279.99,
   "prices": [

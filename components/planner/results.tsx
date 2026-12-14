@@ -112,7 +112,7 @@ export function SizePanel({
         </div>
       </div>
       <dl className="mt-4 grid grid-cols-3 gap-3 text-xs/4">
-        <ScaleStop label="SMPTE minimum" angle={30} sizeIn={size.smpteIn} />
+        <ScaleStop label="SMPTE" angle={30} sizeIn={size.smpteIn} />
         <ScaleStop label="THX" angle={40} sizeIn={size.thxIn} />
         <ScaleStop label="Immersive" angle={50} sizeIn={size.immersiveIn} />
       </dl>

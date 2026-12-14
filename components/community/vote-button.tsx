@@ -25,6 +25,7 @@ export function VoteButton({
   voted,
   count,
   viewer,
+  canVoteAt,
   isOwner,
   className,
 }: {
@@ -33,6 +34,8 @@ export function VoteButton({
   voted: boolean
   count: number
   viewer: 'signed-out' | 'anonymous' | 'account'
+  /** When this account may cast a vote (new accounts wait a day). */
+  canVoteAt?: number | null
   isOwner: boolean
   className?: string
 }) {
@@ -53,6 +56,21 @@ export function VoteButton({
     return (
       <Tooltip content="Votes on your build">
         <span tabIndex={0} aria-label={label} className={cn(base, 'border-border bg-panel text-fg-muted', className)}>
+          <ArrowBigUp aria-hidden="true" className="size-4.5 text-fg-subtle" strokeWidth={1.75} />
+          {count}
+        </span>
+      </Tooltip>
+    )
+  }
+
+  // A day-old account rule: say so up front instead of a button that bounces. A vote already
+  // cast can always be taken back, so that case keeps the button.
+  const waitUntil = viewer === 'account' && !voted && canVoteAt != null && canVoteAt > Date.now() ? canVoteAt : null
+  if (waitUntil !== null) {
+    const when = new Date(waitUntil).toLocaleString('en-US', { weekday: 'long', hour: 'numeric', minute: '2-digit' })
+    return (
+      <Tooltip content={`New accounts can vote a day after sign-up, from ${when}`}>
+        <span tabIndex={0} aria-label={`${label}. You can vote from ${when}`} className={cn(base, 'border-border bg-panel text-fg-muted', className)}>
           <ArrowBigUp aria-hidden="true" className="size-4.5 text-fg-subtle" strokeWidth={1.75} />
           {count}
         </span>

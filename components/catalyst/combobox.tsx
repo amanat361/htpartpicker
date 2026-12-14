@@ -79,7 +79,7 @@ export function Combobox<T>({
             'data-disabled:border-border data-hover:data-disabled:border-border',
           ])}
         />
-        <Headless.ComboboxButton className="group absolute inset-y-0 right-0 flex items-center px-2">
+        <Headless.ComboboxButton aria-label={ariaLabel ? `Show ${ariaLabel} options` : 'Show options'} className="group absolute inset-y-0 right-0 flex items-center px-2">
           <svg
             className="size-5 stroke-fg-subtle group-data-hover:stroke-fg-muted sm:size-4 forced-colors:stroke-[CanvasText]"
             viewBox="0 0 16 16"

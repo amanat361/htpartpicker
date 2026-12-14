@@ -126,6 +126,7 @@ function PublishedView({ view, community }: { view: View; community: Community }
       voted={community.viewerVoted}
       count={community.voteCount}
       viewer={community.viewer}
+      canVoteAt={community.viewerCanVoteAt}
       isOwner={isOwner}
     />
   )
