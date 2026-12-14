@@ -192,13 +192,20 @@ export function speakerImpedance(v: BuildView): Issue[] {
   if (known.length === 0) return [];
   const low = known.filter((l) => num(l.product, "impedanceOhms")! < minZ);
   if (low.length === 0) {
+    const unknown = v.speakerLines.filter((l) => num(l.product, "impedanceOhms") === null).map((l) => l.product);
+    const checked = known.map((l) => l.product);
+    const who = unknown.length === 0 ? "Every speaker is" : `The ${names(checked)} ${checked.length === 1 ? "is" : "are"}`;
+    const gap =
+      unknown.length === 0
+        ? ""
+        : ` We have no impedance rating for the ${names(unknown)}; check ${unknown.length === 1 ? "its" : "their"} spec sheet.`;
     return [
       issue(
         "impedance",
         "ok",
-        "Speaker impedance suits the receiver",
-        `Every speaker is rated ${fmt(minZ)} ohms or higher, within what the ${r.name} is rated to drive.`,
-        { slots: slotsOf(v, ...known.map((l) => l.product)), products: [r], guide: "speaker-impedance" },
+        unknown.length === 0 ? "Speaker impedance suits the receiver" : "Rated speakers suit the receiver",
+        `${who} rated ${fmt(minZ)} ohms or higher, within what the ${r.name} is rated to drive.${gap}`,
+        { slots: slotsOf(v, ...checked), products: [r], guide: "speaker-impedance" },
       ),
     ];
   }
@@ -356,7 +363,8 @@ export function subwoofers(v: BuildView): Issue[] {
     }
   }
 
-  if (!v.soundbarMode && v.layout && v.layout.subs > 0 && (r || v.speakerCount > 0)) {
+  // A receiver with no speakers yet gets one "No speakers" warning, not a sub warning on top.
+  if (!v.soundbarMode && v.layout && v.layout.subs > 0 && v.speakerCount > 0) {
     const L = v.layoutStr;
     if (v.subCount === 0) {
       const front = v.first("front");
@@ -412,8 +420,9 @@ export function layoutGaps(v: BuildView): Issue[] {
       ),
     ];
   }
-  // Only check the layout once the person is building a speaker system.
-  if (!v.receiver && v.speakerCount === 0) return [];
+  // Only check the layout once there are speakers: a receiver alone gets one "No speakers"
+  // warning (missingEssentials), not a gap per position on top.
+  if (v.speakerCount === 0) return [];
   const L = v.layoutStr;
   const { bed, subs, heights } = v.layout;
   const out: Issue[] = [];
@@ -523,14 +532,33 @@ export function missingEssentials(v: BuildView): Issue[] {
   }
   if (!v.receiver && !v.soundbar && v.speakerCount === 0 && v.subCount === 0 && !v.ampLine) {
     out.push(
-      issue("missing-audio", "warning", "No sound system", "Add a receiver and speakers, or a soundbar.", {
-        slots: ["receiver", "soundbar"],
-        products: [],
-        guide: "soundbar-vs-receiver",
-      }),
+      v.soundbarLayout
+        ? issue("missing-audio", "warning", "No soundbar", "Your build is set up for a soundbar. Add one to get sound.", {
+            slots: ["soundbar"],
+            products: [],
+            guide: "soundbar-vs-receiver",
+          })
+        : issue("missing-audio", "warning", "No sound system", "Add a receiver and speakers, or a soundbar.", {
+            slots: ["receiver", "soundbar"],
+            products: [],
+            guide: "soundbar-vs-receiver",
+          }),
     );
   }
-  if (!v.receiver && !v.soundbar && v.speakerCount > 0) {
+  if (!v.receiver && !v.soundbar && v.speakerCount === 0 && v.subCount > 0) {
+    const subs = v.subs.map((l) => l.product);
+    out.push(
+      issue(
+        "missing-sub-driver",
+        "warning",
+        "Subwoofer needs a receiver or soundbar",
+        `Nothing in the build sends a bass signal to the ${names(subs)}. Add ${v.soundbarLayout ? "a soundbar with a subwoofer output" : "a receiver with a sub output, or a soundbar that supports an external sub"}.`,
+        { slots: [v.soundbarLayout ? "soundbar" : "receiver", "subwoofer"], products: subs, guide: "subwoofer-placement" },
+      ),
+    );
+  }
+  // In a soundbar setup, leftover speakers without a soundbar get soundbarRules' single note.
+  if (!v.receiver && !v.soundbar && v.speakerCount > 0 && !v.soundbarLayout) {
     const ps = v.speakerLines.map((l) => l.product);
     out.push(
       issue(
@@ -542,7 +570,7 @@ export function missingEssentials(v: BuildView): Issue[] {
       ),
     );
   }
-  if (v.receiver && v.speakerCount === 0) {
+  if (v.receiver && v.speakerCount === 0 && !v.soundbarLayout) {
     out.push(
       issue(
         "missing-speakers",
@@ -562,8 +590,26 @@ export function missingEssentials(v: BuildView): Issue[] {
 
 export function soundbarRules(v: BuildView): Issue[] {
   const sb = v.soundbar;
-  if (!sb) return [];
   const out: Issue[] = [];
+  if (v.soundbarLayout) {
+    // Parts a soundbar setup doesn't use: a receiver, or speakers with no soundbar to pair with.
+    // (Passive speakers next to a soundbar get the specific error below.)
+    const leftoverSpeakers = sb ? [] : v.speakerLines.map((l) => l.product);
+    if (v.receiver || leftoverSpeakers.length > 0) {
+      const stray = [v.receiver, ...leftoverSpeakers];
+      out.push(
+        issue(
+          "soundbar-layout-parts",
+          "note",
+          "Build is set up for a soundbar",
+          "Your build is set up for a soundbar. Remove the receiver and speakers, or switch to a speaker layout.",
+          { slots: slotsOf(v, ...stray), products: stray, guide: "soundbar-vs-receiver" },
+        ),
+      );
+    }
+  }
+  if (!sb) return out;
+  if (v.receiver && v.soundbarLayout) return out;
   if (v.receiver) {
     out.push(
       issue(

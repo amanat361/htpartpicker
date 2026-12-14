@@ -10,17 +10,15 @@ import { Fragment } from 'react'
 import type { Issue } from '@/lib/compat'
 import { SLOTS, type Category, type Slot } from '@/lib/catalog/types'
 import { Price } from '@/components/ui/price'
+import { lineCost, lineUnits, priceOf } from '@/lib/build/cost'
 import { Tooltip } from '@/components/ui/tooltip'
 import { cn } from '@/lib/ui/cn'
 import {
   chooseHref,
   chooseLabel,
-  linePrice,
   slotCategories,
   slotRows,
   soldAsOf,
-  unitPrice,
-  unitsFor,
   type BuildLine,
   type SlotRow,
 } from './model'
@@ -241,7 +239,7 @@ function AddAnotherRow({ row }: { row: SlotRow }) {
 
 function PriceCell({ line }: { line: BuildLine }) {
   const pair = soldAsOf(line.product) === 'pair'
-  const price = unitPrice(line.product)
+  const price = priceOf(line.product)
   return (
     <span className="inline-flex flex-col items-end">
       <Price value={price} className="text-fg-muted" />
@@ -260,7 +258,7 @@ function Retailer({ line }: { line: BuildLine }) {
 function qtyHint(row: SlotRow, line: BuildLine): string | null {
   const meta = SLOTS[row.slot]
   if (meta.qtyIsSpeakers) {
-    const units = unitsFor(line)
+    const units = lineUnits(line)
     const pair = soldAsOf(line.product) === 'pair'
     if (row.target > 0 && line.qty !== row.target) return `Layout uses ${row.target}`
     return pair ? `${units} ${units === 1 ? 'pair' : 'pairs'}` : null
@@ -344,7 +342,7 @@ function LineRow({ row, line, first, issue, actions }: LineProps) {
         <Retailer line={line} />
       </td>
       <td className="py-3 pr-3 text-right align-middle">
-        <Price value={linePrice(line)} className="font-semibold text-fg" />
+        <Price value={lineCost(line)} className="font-semibold text-fg" />
         {!actions && line.qty > 1 && <span className="block text-xs/4 text-fg-subtle tabular-nums">× {line.qty}</span>}
       </td>
       {actions && (
@@ -363,7 +361,7 @@ function MobileLine({ row, line, first, issue, actions }: LineProps) {
     <li className="py-3">
       <div className="flex items-baseline justify-between gap-3 text-xs/5">
         {first ? <SlotLabel row={row} issue={issue} /> : <span />}
-        <Price value={linePrice(line)} className="text-sm/5 font-semibold text-fg" />
+        <Price value={lineCost(line)} className="text-sm/5 font-semibold text-fg" />
       </div>
       <div className="mt-1.5">
         <ProductCell line={line} />
@@ -374,7 +372,7 @@ function MobileLine({ row, line, first, issue, actions }: LineProps) {
         )}
         <span className="min-w-0 flex-1 truncate text-xs/5 text-fg-subtle">
           {hint && <span className={cn(hint.startsWith('Layout') && 'text-warn')}>{hint} · </span>}
-          <Price value={unitPrice(line.product)} className="text-fg-muted" />
+          <Price value={priceOf(line.product)} className="text-fg-muted" />
           {soldAsOf(line.product) === 'pair' ? ' per pair' : ''}
           {line.product.bestRetailer ? ` at ${line.product.bestRetailer}` : ''}
         </span>

@@ -16,9 +16,11 @@ import { getProduct, getProductPage } from './data'
 type Props = { params: Promise<{ slug: string }> }
 
 function describe(p: FullProduct): string {
-  const price = formatPrice(p.bestPrice, 'whole')
+  // Best retailer price when there is one ("From"), else the MSRP.
+  const retail = p.bestPrice !== null
+  const price = formatPrice(p.bestPrice ?? p.msrp, 'whole')
   const base = p.summary.trim()
-  const tail = price ? ` ${p.prices.length > 0 ? 'From' : 'MSRP'} ${price}.` : ''
+  const tail = price ? ` ${retail ? 'From' : 'MSRP'} ${price}.` : ''
   const max = 158 - tail.length
   const body = base.length > max ? `${base.slice(0, max - 1).replace(/\s+\S*$/, '')}...` : base
   return `${body}${tail}`

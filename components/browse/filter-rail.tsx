@@ -11,6 +11,7 @@ import { formatNumber } from '@/lib/ui/format'
 import {
   booleanCount,
   enumOptions,
+  countMissing,
   rangeBounds,
   type BrowseState,
   type LeanProduct,
@@ -94,7 +95,7 @@ export function FilterRail({ category, facets, allRows, rowsExcept, state, setSt
           {f.kind === 'enum' ? (
             <EnumFilter facet={f} allRows={allRows} rows={rowsExcept(f.id)} state={state} setState={setState} />
           ) : (
-            <RangeSection facet={f as RangeFacet} allRows={allRows} state={state} setState={setState} />
+            <RangeSection facet={f as RangeFacet} allRows={allRows} rows={rowsExcept(f.id)} state={state} setState={setState} />
           )}
         </FacetSection>
       ))}
@@ -243,22 +244,60 @@ function EnumFilter({
 function RangeSection({
   facet,
   allRows,
+  rows,
   state,
   setState,
 }: {
   facet: RangeFacet
   allRows: readonly LeanProduct[]
+  /** Rows under every other filter, to count the ones this range hides for lack of data. */
+  rows: readonly LeanProduct[]
   state: BrowseState
   setState: FilterRailProps['setState']
 }) {
   const bounds = useMemo(() => rangeBounds(allRows, facet), [allRows, facet])
+  const missing = useMemo(() => countMissing(rows, facet), [rows, facet])
   if (bounds.min === null || bounds.max === null) return <p className="text-sm/5 text-fg-subtle">No values yet</p>
+  const value = state.ranges[facet.id]
+  const active = !!value && (value.min !== null || value.max !== null)
+  const included = value?.nulls === true
   return (
-    <RangeFilter
-      facet={facet}
-      bounds={{ min: bounds.min, max: bounds.max }}
-      value={state.ranges[facet.id]}
-      onChange={(next: RangeValue) => setState((s) => ({ ...s, ranges: { ...s.ranges, [facet.id]: next } }))}
-    />
+    <div>
+      <RangeFilter
+        facet={facet}
+        bounds={{ min: bounds.min, max: bounds.max }}
+        value={value}
+        onChange={(next: RangeValue) =>
+          setState((s) => {
+            // Keep the "include without data" choice while the handles move.
+            const nulls = s.ranges[facet.id]?.nulls
+            return { ...s, ranges: { ...s.ranges, [facet.id]: nulls ? { ...next, nulls } : next } }
+          })
+        }
+      />
+      {active && missing > 0 && (
+        <Headless.Field className="mt-3 flex items-center justify-between gap-3">
+          <Headless.Label className="min-w-0 text-xs/5 text-fg-subtle">
+            <span className="text-fg-muted tabular-nums">{formatNumber(missing, 0)}</span> without data{' '}
+            {included ? 'included' : 'hidden'}
+          </Headless.Label>
+          <span className="flex shrink-0 items-center gap-2.5">
+            <span className="text-xs/5 text-fg-subtle">Include</span>
+            <Switch
+              checked={included}
+              onChange={(on) =>
+                setState((s) => {
+                  const cur = s.ranges[facet.id]
+                  if (!cur) return s
+                  const { nulls: _drop, ...rest } = cur
+                  void _drop
+                  return { ...s, ranges: { ...s.ranges, [facet.id]: on ? { ...rest, nulls: true } : rest } }
+                })
+              }
+            />
+          </span>
+        </Headless.Field>
+      )}
+    </div>
   )
 }

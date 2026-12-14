@@ -5,13 +5,13 @@ import {
   joinLines,
   keySpecs,
   layoutDescription,
-  linePrice,
   powerSummary,
   slotRows,
   totalsOf,
   type BuildLine,
   type LeanProduct,
 } from './model'
+import { lineCost } from '@/lib/build/cost'
 
 let n = 0
 function product(category: LeanProduct['category'], specs: Record<string, unknown>, price: number | null = 100): LeanProduct {
@@ -41,20 +41,20 @@ const line = (slot: BuildLine['slot'], qty: number, p: LeanProduct): BuildLine =
 describe('line pricing', () => {
   test('pair-priced speakers cost one price per two speakers', () => {
     const pair = product('speaker', { role: 'bookshelf', soldAs: 'pair' }, 500)
-    expect(linePrice(line('front', 2, pair))).toBe(500)
-    expect(linePrice(line('surround', 3, pair))).toBe(1000)
+    expect(lineCost(line('front', 2, pair))).toBe(500)
+    expect(lineCost(line('surround', 3, pair))).toBe(1000)
   })
   test('single speakers and other parts cost price × qty', () => {
     const single = product('speaker', { role: 'height', soldAs: 'single' }, 150)
-    expect(linePrice(line('height', 4, single))).toBe(600)
+    expect(lineCost(line('height', 4, single))).toBe(600)
     const sub = product('subwoofer', {}, 700)
-    expect(linePrice(line('subwoofer', 2, sub))).toBe(1400)
+    expect(lineCost(line('subwoofer', 2, sub))).toBe(1400)
   })
   test('falls back to msrp, then null', () => {
     const p = product('receiver', {}, null)
-    expect(linePrice(line('receiver', 1, p))).toBe(120)
+    expect(lineCost(line('receiver', 1, p))).toBe(120)
     const none = { ...product('receiver', {}, null), msrp: null }
-    expect(linePrice(line('receiver', 1, none))).toBeNull()
+    expect(lineCost(line('receiver', 1, none))).toBeNull()
   })
   test('totals count lines and unpriced parts', () => {
     const none = { ...product('source', {}, null), msrp: null }

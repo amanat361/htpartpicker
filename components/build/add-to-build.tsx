@@ -191,11 +191,20 @@ export function AddToBuildButton({
   }
 
   async function removeFrom(target: Slot) {
+    // Undo puts back the same quantity (six heights come back as six, not the layout default).
+    const qty = build?.lines.find((l) => l.slot === target && l.product._id === product._id)?.qty
     try {
       await current.remove(target, product._id)
       showBuildToast({
         message: `Removed from ${SLOTS[target].label}`,
-        action: { label: 'Undo', onClick: () => void current.add(target, product._id).catch(() => {}) },
+        action: {
+          label: 'Undo',
+          onClick: () => {
+            void current.add(target, product._id, qty).catch((e: unknown) => {
+              showBuildToast({ message: errorMessage(e), tone: 'err' })
+            })
+          },
+        },
       })
     } catch (e) {
       showBuildToast({ message: errorMessage(e), tone: 'err' })

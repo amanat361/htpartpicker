@@ -29,7 +29,7 @@ import { useEnsureSession } from '@/lib/auth/client'
 import { formatPrice, formatRelative } from '@/lib/ui/format'
 import { cn } from '@/lib/ui/cn'
 import { errorMessage, showBuildToast } from './build-toast'
-import { LAYOUT_OPTIONS, layoutDescription, layoutLabel, type BuildWithLines, type Totals } from './model'
+import { LAYOUT_OPTIONS, layoutDescription, layoutLabel, SOUNDBAR_LAYOUT, type BuildWithLines, type Totals } from './model'
 import { ShareDialog } from './share-dialog'
 
 // ---------------------------------------------------------------------------
@@ -204,13 +204,17 @@ export function BuildHeader({
   const [confirm, setConfirm] = useState<'clear' | 'delete' | null>(null)
   const ensureSession = useEnsureSession()
   const create = useMutation(api.builds.create)
+  const setSoundbar = useMutation(api.buildView.setSoundbarSetup)
   const duplicate = useMutation(api.builds.duplicate)
   const remove = useMutation(api.builds.delete)
 
   async function startNew() {
     try {
       await ensureSession()
-      const { id } = await create({ layout: build.layout === 'soundbar' ? undefined : build.layout })
+      const soundbar = build.layout === SOUNDBAR_LAYOUT
+      const { id } = await create({ layout: soundbar ? undefined : build.layout })
+      // builds.create only takes channel layouts; a soundbar setup carries over in a second step.
+      if (soundbar) await setSoundbar({ id })
       setCurrentBuildId(id)
       showBuildToast({ message: 'Started a new build' })
     } catch (e) {

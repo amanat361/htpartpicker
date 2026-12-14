@@ -34,12 +34,17 @@ export function list(p: Product | undefined, key: string): string[] | null {
 // Build view
 // ---------------------------------------------------------------------------
 
+/** Layout value for a soundbar setup (mirrors convex/buildView.ts). Not a channel layout. */
+export const SOUNDBAR_LAYOUT = "soundbar";
+
 export const SPEAKER_SLOTS = ["front", "center", "surround", "rear", "height"] as const;
 export type SpeakerSlot = (typeof SPEAKER_SLOTS)[number];
 
 export type BuildView = {
   layoutStr: string;
   layout: ParsedLayout | null;
+  /** The build is set up for a soundbar (layout "soundbar"); there is no channel layout. */
+  soundbarLayout: boolean;
   /** Speakers each slot needs for the layout; null when the layout is invalid. */
   need: Record<SpeakerSlot | "subwoofer", number> | null;
   /** Bed + heights, or the speakers in the build when the layout is invalid. */
@@ -58,7 +63,7 @@ export type BuildView = {
   /** Total external amplifier channels (channels x qty). */
   ampChannels: number;
   soundbar?: Product;
-  /** Soundbar does the audio: a soundbar and no receiver. */
+  /** Soundbar does the audio: the soundbar layout, or a soundbar and no receiver. */
   soundbarMode: boolean;
   speakerLines: BuildLine[];
   speakerCount: number;
@@ -74,7 +79,8 @@ export type BuildView = {
 
 export function buildView(ctx: BuildContext): BuildView {
   const lines = ctx.lines.filter((l) => l.qty > 0);
-  const layout = parseLayout(ctx.layout);
+  const soundbarLayout = ctx.layout === SOUNDBAR_LAYOUT;
+  const layout = soundbarLayout ? null : parseLayout(ctx.layout);
   const need = layout ? speakerSlotQty(layout) : null;
   const inSlot = (slot: Slot) => lines.filter((l) => l.slot === slot);
   const qty = (slot: Slot) => inSlot(slot).reduce((s, l) => s + l.qty, 0);
@@ -94,8 +100,9 @@ export function buildView(ctx: BuildContext): BuildView {
   return {
     layoutStr: ctx.layout,
     layout,
+    soundbarLayout,
     need,
-    channelsNeeded: layout ? layout.bed + layout.heights : speakerCount,
+    channelsNeeded: layout ? layout.bed + layout.heights : soundbarLayout ? 0 : speakerCount,
     lines,
     room: ctx.room,
     display,
@@ -108,7 +115,7 @@ export function buildView(ctx: BuildContext): BuildView {
     amps,
     ampChannels: amps.reduce((s, l) => s + (num(l.product, "channels") ?? 0) * l.qty, 0),
     soundbar,
-    soundbarMode: soundbar !== undefined && receiver === undefined,
+    soundbarMode: soundbarLayout || (soundbar !== undefined && receiver === undefined),
     speakerLines,
     speakerCount,
     subs,

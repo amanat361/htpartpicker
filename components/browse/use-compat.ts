@@ -14,15 +14,15 @@ export type CompatResult = { status: CompatStatus; issues: Issue[]; slot: Slot }
  * The slot a browsed product would go into in this build: the same pick "Add to build" makes
  * (an open slot the layout uses first), so the status dot matches what adding it would do.
  */
-export function likelySlot(product: LeanProduct, ctx: BuildContext | null): Slot | null {
-  return pickSlot(product, ctx).slot
+export function likelySlot(product: LeanProduct, ctx: BuildContext | null, preferred?: Slot): Slot | null {
+  return pickSlot(product, ctx, preferred).slot
 }
 
 /**
  * Compatibility of every row with the viewer's current build. `active` is false when there is no
  * build (or it has no parts), and the table then hides the status column and the switch.
  */
-export function useCompat(rows: readonly LeanProduct[] | undefined) {
+export function useCompat(rows: readonly LeanProduct[] | undefined, preferred?: Slot) {
   const { build, isLoading } = useCurrentBuild()
 
   const ctx = useMemo<BuildContext | null>(() => {
@@ -38,7 +38,7 @@ export function useCompat(rows: readonly LeanProduct[] | undefined) {
     const map = new Map<string, CompatResult>()
     if (!ctx || !rows) return map
     for (const p of rows) {
-      const slot = likelySlot(p, ctx)
+      const slot = likelySlot(p, ctx, preferred)
       if (!slot) continue
       try {
         const r = checkCandidate(ctx, p, slot)
@@ -48,7 +48,7 @@ export function useCompat(rows: readonly LeanProduct[] | undefined) {
       }
     }
     return map
-  }, [ctx, rows])
+  }, [ctx, rows, preferred])
 
   const isOk = useCallback((p: LeanProduct) => results.get(p._id)?.status !== 'incompatible', [results])
 

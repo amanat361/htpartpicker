@@ -11,6 +11,7 @@ import { useState } from 'react'
 import { Button } from '@/components/catalyst/button'
 import { useCurrentBuild } from '@/hooks/useCurrentBuild'
 import { DEFAULT_LAYOUT } from '@/lib/catalog/layout'
+import { LIVE_ROUTES } from '@/lib/routes'
 import { cn } from '@/lib/ui/cn'
 import { errorMessage, showBuildToast } from './build-toast'
 import { chooseHref, LAYOUT_OPTIONS, layoutDescription, layoutLabel } from './model'
@@ -91,30 +92,36 @@ export function FirstRun() {
         </Button>
       </div>
 
-      <div className="mt-12 divide-y divide-border border-y border-border">
-        <NextLink
-          href="/guided"
-          className="group flex items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-accent"
-        >
-          <Route aria-hidden="true" className="size-5 shrink-0 text-fg-subtle" strokeWidth={1.75} />
-          <span className="min-w-0 flex-1">
-            <span className="block text-sm/5 font-medium text-fg">Use the guided builder</span>
-            <span className="block text-sm/5 text-fg-muted">Set a budget and a room, get a complete build.</span>
-          </span>
-          <ChevronRight aria-hidden="true" className="size-4 shrink-0 text-fg-subtle group-hover:text-fg-muted" strokeWidth={2} />
-        </NextLink>
-        <NextLink
-          href="/planner"
-          className="group flex items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-accent"
-        >
-          <Ruler aria-hidden="true" className="size-5 shrink-0 text-fg-subtle" strokeWidth={1.75} />
-          <span className="min-w-0 flex-1">
-            <span className="block text-sm/5 font-medium text-fg">Plan my room</span>
-            <span className="block text-sm/5 text-fg-muted">Size the screen and place every speaker first.</span>
-          </span>
-          <ChevronRight aria-hidden="true" className="size-4 shrink-0 text-fg-subtle group-hover:text-fg-muted" strokeWidth={2} />
-        </NextLink>
-      </div>
+      {(LIVE_ROUTES.guided || LIVE_ROUTES.planner) && (
+        <div className="mt-12 divide-y divide-border border-y border-border">
+          {LIVE_ROUTES.guided && (
+            <NextLink
+              href="/guided"
+              className="group flex items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-accent"
+            >
+              <Route aria-hidden="true" className="size-5 shrink-0 text-fg-subtle" strokeWidth={1.75} />
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm/5 font-medium text-fg">Use the guided builder</span>
+                <span className="block text-sm/5 text-fg-muted">Set a budget and a room, get a complete build.</span>
+              </span>
+              <ChevronRight aria-hidden="true" className="size-4 shrink-0 text-fg-subtle group-hover:text-fg-muted" strokeWidth={2} />
+            </NextLink>
+          )}
+          {LIVE_ROUTES.planner && (
+            <NextLink
+              href="/planner"
+              className="group flex items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-accent"
+            >
+              <Ruler aria-hidden="true" className="size-5 shrink-0 text-fg-subtle" strokeWidth={1.75} />
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm/5 font-medium text-fg">Plan my room</span>
+                <span className="block text-sm/5 text-fg-muted">Size the screen and place every speaker first.</span>
+              </span>
+              <ChevronRight aria-hidden="true" className="size-4 shrink-0 text-fg-subtle group-hover:text-fg-muted" strokeWidth={2} />
+            </NextLink>
+          )}
+        </div>
+      )}
     </div>
   )
 }

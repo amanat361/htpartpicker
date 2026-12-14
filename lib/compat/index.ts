@@ -80,9 +80,19 @@ export function evaluateBuild(ctx: BuildContext): Issue[] {
     .map(([x]) => x);
 }
 
-/** Issues about what the build still lacks, never blamed on a candidate. */
-function isCompleteness(i: Issue): boolean {
-  return i.id.startsWith("layout-") || i.id.startsWith("missing-");
+/**
+ * Issues about what the build still lacks, never blamed on a candidate. `layout-extra-*` and
+ * `layout-invalid` are not completeness: extra speakers that stay silent are the candidate's doing.
+ */
+export function isCompleteness(i: Issue): boolean {
+  return (
+    i.id.startsWith("layout-missing-") ||
+    i.id.startsWith("layout-short-") ||
+    i.id === "layout-sub-missing" ||
+    i.id === "layout-sub-short" ||
+    i.id === "layout-complete" ||
+    i.id.startsWith("missing-")
+  );
 }
 
 /** Quantity a product gets when it goes into a slot (mirrors convex/builds.ts). */

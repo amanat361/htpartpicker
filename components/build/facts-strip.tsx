@@ -11,6 +11,7 @@ import type { Doc } from '@/convex/_generated/dataModel'
 import type { BuildSummary } from '@/lib/compat'
 import { formatFeet, formatNumber } from '@/lib/ui/format'
 import { cn } from '@/lib/ui/cn'
+import { LIVE_ROUTES } from '@/lib/routes'
 import { powerSummary, SOUNDBAR_LAYOUT, type BuildLine } from './model'
 
 type Tone = 'ok' | 'warn' | 'err' | 'muted'
@@ -157,7 +158,7 @@ function RoomLine({
       </span>
     </>
   ) : (
-    <span className="text-fg-muted">{editable ? 'Add your room to check screen size and placement' : 'No room set'}</span>
+    <span className="text-fg-muted">{editable && LIVE_ROUTES.planner ? 'Add your room to check screen size and placement' : 'No room set'}</span>
   )
   return (
     <div className={cn('flex items-center gap-3 px-4 py-2.5 text-sm/5', bordered && 'border-t border-border')}>
@@ -168,7 +169,7 @@ function RoomLine({
           ~{formatNumber(Math.round(estimatedPowerW / 10) * 10, 0)} W at the wall
         </span>
       )}
-      {editable && (
+      {editable && LIVE_ROUTES.planner && (
         <NextLink
           href="/planner"
           className="inline-flex shrink-0 items-center gap-0.5 rounded text-sm/5 font-medium text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"

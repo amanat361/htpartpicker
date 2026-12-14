@@ -1,7 +1,7 @@
 'use client'
 
 /** /b/<shareId>: a build anyone with the link can view and clone. */
-import { useMutation, useQuery } from 'convex/react'
+import { useConvexAuth, useMutation, useQuery } from 'convex/react'
 import type { FunctionReturnType } from 'convex/server'
 import { Copy, Link2, Lock, Pencil } from 'lucide-react'
 import { useRouter } from 'next/navigation'
@@ -24,7 +24,10 @@ import { SlotList } from './slot-list'
 import { useCompat } from './use-compat'
 
 export function SharedBuild({ shareId }: { shareId: string }) {
-  const view = useQuery(api.buildView.shared, { shareId })
+  // Wait for auth: run signed out first and the owner of a private build briefly sees it as
+  // deleted, and gets Clone instead of Edit.
+  const { isLoading: authLoading } = useConvexAuth()
+  const view = useQuery(api.buildView.shared, authLoading ? 'skip' : { shareId })
   return (
     <div className="mx-auto w-full max-w-7xl px-4 pt-6 pb-28 sm:px-6 sm:pt-10 md:pb-16 lg:px-8">
       {view === undefined ? (

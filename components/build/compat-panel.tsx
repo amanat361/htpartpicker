@@ -11,6 +11,7 @@ import NextLink from 'next/link'
 import { useId, useState } from 'react'
 import type { Issue, Severity } from '@/lib/compat'
 import { SLOTS } from '@/lib/catalog/types'
+import { guideHref } from '@/lib/routes'
 import { cn } from '@/lib/ui/cn'
 import type { BuildLine } from './model'
 
@@ -150,6 +151,7 @@ export function CompatPanel({
 }
 
 function IssueRow({ issue, names }: { issue: Issue; names: Map<string, string> }) {
+  const guide = guideHref(issue.guide)
   const S = SEVERITY[issue.severity]
   const involved = issue.productIds.map((id) => names.get(id)).filter((n): n is string => !!n)
   const slotLabels = involved.length === 0 ? issue.slots.map((s) => SLOTS[s].label) : []
@@ -159,16 +161,16 @@ function IssueRow({ issue, names }: { issue: Issue; names: Map<string, string> }
       <div className="min-w-0 flex-1">
         <p className="text-sm/5 font-medium text-fg">{issue.title}</p>
         <p className="mt-0.5 text-sm/5 text-pretty text-fg-muted">{issue.detail}</p>
-        {(involved.length > 0 || slotLabels.length > 0 || issue.guide) && (
+        {(involved.length > 0 || slotLabels.length > 0 || guide) && (
           <div className="mt-2 flex flex-wrap items-center gap-1.5">
             {[...involved, ...slotLabels].map((n) => (
               <span key={n} className="inline-flex h-5 max-w-full items-center truncate rounded bg-fg/6 px-1.5 text-xs/5 text-fg-muted">
                 {n}
               </span>
             ))}
-            {issue.guide && (
+            {guide && (
               <NextLink
-                href={`/guides/${issue.guide}`}
+                href={guide}
                 className="ml-0.5 inline-flex items-center gap-1 rounded text-xs/5 font-medium text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 <BookOpen aria-hidden="true" className="size-3.5" strokeWidth={2} />

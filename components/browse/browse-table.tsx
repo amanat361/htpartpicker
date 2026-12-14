@@ -9,6 +9,7 @@ import { Checkbox } from '@/components/catalyst/checkbox'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Tooltip } from '@/components/ui/tooltip'
 import { COLUMNS, NAME_COLUMN, PRICE_COLUMN, type Category, type Column } from '@/lib/catalog'
+import type { Slot } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 import { formatPrice, pluralize } from '@/lib/ui/format'
 import { CellValue } from './cell'
@@ -42,6 +43,8 @@ export type TableProps = {
   compareIds: ReadonlySet<string>
   compareFull: boolean
   onToggleCompare: (p: LeanProduct) => void
+  /** The slot the build page asked for (`?slot=`); pins where Add puts a part. */
+  slot?: Slot
 }
 
 // ---------------------------------------------------------------------------
@@ -222,7 +225,9 @@ const Row = memo(function Row({
   inCompare,
   compareFull,
   onToggleCompare,
+  slot,
 }: {
+  slot: Slot | undefined
   p: LeanProduct
   category: Category
   specCols: readonly Column[]
@@ -266,14 +271,14 @@ const Row = memo(function Row({
       </td>
       <td className="w-px border-b border-border py-2 pr-2 pl-1 text-right align-middle">
         <span className="relative z-10 inline-flex">
-          <AddToBuildButton product={p} size="sm" />
+          <AddToBuildButton product={p} slot={slot} size="sm" />
         </span>
       </td>
     </tr>
   )
 })
 
-export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, compareFull, onToggleCompare }: TableProps) {
+export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, compareFull, onToggleCompare, slot }: TableProps) {
   const specCols = COLUMNS[category]
   const showCompat = compat !== null
   return (
@@ -318,6 +323,7 @@ export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, 
               inCompare={compareIds.has(p._id)}
               compareFull={compareFull}
               onToggleCompare={onToggleCompare}
+              slot={slot}
             />
           ))}
         </tbody>
@@ -330,7 +336,7 @@ export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, 
 // Phone and tablet list
 // ---------------------------------------------------------------------------
 
-export function BrowseList({ category, rows, compat, compareIds, compareFull, onToggleCompare }: TableProps) {
+export function BrowseList({ category, rows, compat, compareIds, compareFull, onToggleCompare, slot }: TableProps) {
   const mobileCols = COLUMNS[category].filter((c) => c.mobile).slice(0, 3)
   const prominent = PROMINENT[category]
   return (
@@ -383,7 +389,7 @@ export function BrowseList({ category, rows, compat, compareIds, compareFull, on
                   />
                   <Headless.Label className="text-[13px]/5 text-fg-muted select-none data-disabled:opacity-50">Compare</Headless.Label>
                 </Headless.Field>
-                <AddToBuildButton product={p} size="sm" />
+                <AddToBuildButton product={p} slot={slot} size="sm" />
               </div>
             </div>
           </li>

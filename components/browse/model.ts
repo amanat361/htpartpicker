@@ -8,6 +8,7 @@
  *   compat=1              only parts compatible with my build
  *   brand=SVS,Klipsch     enum facet: comma separated (values are URI encoded per item)
  *   price=200-900         range facet: "min-max", either side may be empty ("200-", "-900")
+ *   priceNull=1           with a range set, also keep rows that have no value for it
  *   earc=1                boolean facet
  */
 import type { FunctionReturnType } from 'convex/server'
@@ -45,7 +46,13 @@ export function priceUnit(p: Pick<LeanProduct, 'category' | 'specs'>): 'pair' | 
 // Filter state
 // ---------------------------------------------------------------------------
 
-export type RangeValue = { min: number | null; max: number | null }
+/** `nulls`: with a bound set, also keep rows that have no value for the field (off by default). */
+export type RangeValue = { min: number | null; max: number | null; nulls?: boolean }
+
+/** URL key for a range facet's "include rows without data" flag. */
+export function nullKey(facetId: string): string {
+  return `${facetId}Null`
+}
 
 export type SortState = { id: string; dir: 'asc' | 'desc' }
 
@@ -100,7 +107,9 @@ export function parseState(category: Category, params: URLSearchParams): BrowseS
       const i = raw.indexOf('-')
       const min = i === -1 ? parseNum(raw) : parseNum(raw.slice(0, i))
       const max = i === -1 ? null : parseNum(raw.slice(i + 1))
-      if (min !== null || max !== null) state.ranges[f.id] = { min, max }
+      if (min !== null || max !== null) {
+        state.ranges[f.id] = params.get(nullKey(f.id)) === '1' ? { min, max, nulls: true } : { min, max }
+      }
     } else if (raw === '1') {
       state.bools[f.id] = true
     }
@@ -108,9 +117,23 @@ export function parseState(category: Category, params: URLSearchParams): BrowseS
   return state
 }
 
-/** Serialize a browse state to a query string (without "?"), in a stable key order. */
-export function serializeState(category: Category, state: BrowseState): string {
+/** Whether a URL key is one the browse state owns (text, sort, compat or a facet). */
+export function isStateKey(category: Category, key: string): boolean {
+  return RESERVED.has(key) || facetsFor(category).some((f) => f.id === key || (f.kind === 'range' && nullKey(f.id) === key))
+}
+
+/**
+ * Serialize a browse state to a query string (without "?"), in a stable key order. Keys in
+ * `passthrough` that the state doesn't own (such as the build page's `slot` hint) are kept as is,
+ * so changing a filter never drops them.
+ */
+export function serializeState(category: Category, state: BrowseState, passthrough?: URLSearchParams): string {
   const parts: string[] = []
+  if (passthrough) {
+    for (const [k, v] of passthrough) {
+      if (!isStateKey(category, k)) parts.push(`${encodeURIComponent(k)}=${encodeURIComponent(v)}`)
+    }
+  }
   const q = state.q.trim()
   if (q) parts.push(`q=${encodeURIComponent(q)}`)
   for (const f of facetsFor(category)) {
@@ -119,7 +142,10 @@ export function serializeState(category: Category, state: BrowseState): string {
       if (values?.length) parts.push(`${f.id}=${values.map((v) => encodeURIComponent(v).replace(/%2C/gi, '%252C')).join(',')}`)
     } else if (f.kind === 'range') {
       const r = state.ranges[f.id]
-      if (r && (r.min !== null || r.max !== null)) parts.push(`${f.id}=${r.min ?? ''}-${r.max ?? ''}`)
+      if (r && (r.min !== null || r.max !== null)) {
+        parts.push(`${f.id}=${r.min ?? ''}-${r.max ?? ''}`)
+        if (r.nulls) parts.push(`${nullKey(f.id)}=1`)
+      }
     } else if (state.bools[f.id]) {
       parts.push(`${f.id}=1`)
     }
@@ -156,6 +182,13 @@ export function fieldValue(p: LeanProduct, key: string): unknown {
 
 function numberOf(v: unknown): number | null {
   return typeof v === 'number' && Number.isFinite(v) ? v : null
+}
+
+/** Rows with no value for a range facet's field (what an active range hides unless included). */
+export function countMissing(rows: readonly LeanProduct[], facet: RangeFacet): number {
+  let n = 0
+  for (const r of rows) if (numberOf(fieldValue(r, facet.key)) === null) n++
+  return n
 }
 
 /** Bounds of a range facet across rows (null when no row has a value). */
@@ -197,7 +230,8 @@ function facetMatch(p: LeanProduct, facet: Facet, state: BrowseState): boolean {
     const r = state.ranges[facet.id]
     if (!r || (r.min === null && r.max === null)) return true
     const n = numberOf(v)
-    if (n === null) return false
+    // Unknown values can't be placed in the range; the rail says how many this hides.
+    if (n === null) return r.nulls === true
     // Small epsilon: decimal steps (0.05) shouldn't drop a 0.25 row at a 0.25 bound.
     if (r.min !== null && n < r.min - 1e-9) return false
     if (r.max !== null && n > r.max + 1e-9) return false

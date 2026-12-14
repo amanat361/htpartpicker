@@ -158,7 +158,7 @@ export function earc(v: BuildView): Issue[] {
   if (!displayApps && viaDisplay.length === 0) return [];
   const dEarc = bool(d, "earc");
   const devEarc = bool(dev, "earc");
-  const devWord = v.soundbarMode ? "soundbar" : "receiver";
+  const devWord = dev === v.soundbar ? "soundbar" : "receiver";
   const slots = [...slotsOf(v, d, dev)];
   if (dEarc === true && devEarc === true) {
     return [

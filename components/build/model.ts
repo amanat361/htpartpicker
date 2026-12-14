@@ -7,7 +7,8 @@ import type { api } from '@/convex/_generated/api'
 import type { Doc, Id } from '@/convex/_generated/dataModel'
 import { CATEGORY_BY_KEY } from '@/lib/catalog/categories'
 import { parseLayout, speakerSlotQty } from '@/lib/catalog/layout'
-import { SLOTS, unitsToBuy, type Category, type Slot, type SoldAs } from '@/lib/catalog/types'
+import { lineCost } from '@/lib/build/cost'
+import { SLOTS, type Category, type Slot, type SoldAs } from '@/lib/catalog/types'
 
 /** A product row as the build queries return it (convex/products.ts `vLeanProduct`). */
 export type LeanProduct = NonNullable<FunctionReturnType<typeof api.products.getMany>[number]>
@@ -65,24 +66,10 @@ export function joinLines(build: Doc<'builds'>, products: readonly LeanProduct[]
 // Prices
 // ---------------------------------------------------------------------------
 
-export function unitPrice(product: Pick<LeanProduct, 'bestPrice' | 'msrp'>): number | null {
-  return product.bestPrice ?? product.msrp ?? null
-}
-
 export function soldAsOf(product: Pick<LeanProduct, 'category' | 'specs'>): SoldAs | undefined {
   if (product.category !== 'speaker') return undefined
   const s = (product.specs as { soldAs?: unknown }).soldAs
   return s === 'pair' || s === 'single' ? s : undefined
-}
-
-/** Sellable units to buy for a line (a pair-priced speaker covers two speakers). */
-export function unitsFor(line: Pick<BuildLine, 'slot' | 'qty' | 'product'>): number {
-  return SLOTS[line.slot].qtyIsSpeakers ? unitsToBuy(soldAsOf(line.product), line.qty) : line.qty
-}
-
-export function linePrice(line: Pick<BuildLine, 'slot' | 'qty' | 'product'>): number | null {
-  const price = unitPrice(line.product)
-  return price === null ? null : price * unitsFor(line)
 }
 
 export type Totals = { total: number; priced: number; unpriced: number; parts: number }
@@ -93,7 +80,8 @@ export function totalsOf(lines: readonly BuildLine[]): Totals {
   let priced = 0
   let unpriced = 0
   for (const line of lines) {
-    const p = linePrice(line)
+    // One pricing rule for the whole app: the same lineCost summarizeBuild uses.
+    const p = lineCost(line)
     if (p === null) unpriced++
     else {
       total += p

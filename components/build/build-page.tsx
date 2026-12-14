@@ -114,7 +114,7 @@ export function MobileTotals({
 }
 
 /** Mirrors the header, verdict and slot rows so nothing jumps when data lands. */
-function BuildSkeleton() {
+export function BuildSkeleton() {
   const rows = ['display', 'receiver', 'front', 'center', 'surround', 'height', 'subwoofer', 'source'] as const
   return (
     <LoadingRegion label="Loading your build">

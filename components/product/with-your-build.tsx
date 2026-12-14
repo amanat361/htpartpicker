@@ -17,6 +17,7 @@ import {
   type Issue,
   type Severity,
 } from '@/lib/compat'
+import { guideHref, LIVE_ROUTES } from '@/lib/routes'
 import { cn } from '@/lib/ui/cn'
 import { formatPrice } from '@/lib/ui/format'
 import { asAddableProduct, asCompatProduct, speakerRoleOf, type CompatProduct, type PageProduct } from './types'
@@ -54,6 +55,7 @@ function nameOf(product: unknown): string {
 const isProblem = (i: Issue) => i.severity === 'error' || i.severity === 'warning'
 
 function IssueRow({ issue }: { issue: Issue }) {
+  const guide = guideHref(issue.guide)
   const s = SEVERITY[issue.severity]
   const Icon = s.icon
   return (
@@ -65,9 +67,9 @@ function IssueRow({ issue }: { issue: Issue }) {
           {issue.title}
         </p>
         <p className="mt-0.5 text-sm/5 text-pretty text-fg-muted">{issue.detail}</p>
-        {issue.guide && (
+        {guide && (
           <NextLink
-            href={`/guides/${issue.guide}`}
+            href={guide}
             className="mt-1 inline-block rounded-sm text-sm/5 font-medium text-accent-ink hover:underline hover:underline-offset-2"
           >
             Read the guide
@@ -171,10 +173,15 @@ export function WithYourBuild({ product }: { product: PageProduct }) {
           <p className="text-sm/6 text-fg-muted">
             {build
               ? 'Your build is empty. Add this part and we check every part after it against the rest.'
-              : 'Add this part to start a build, and we check every part you add against the rest.'}{' '}
-            <NextLink href="/guided" className="rounded-sm font-medium text-fg underline-offset-2 hover:underline">
-              Or pick a full set with the guided builder.
-            </NextLink>
+              : 'Add this part to start a build, and we check every part you add against the rest.'}
+            {LIVE_ROUTES.guided && (
+              <>
+                {' '}
+                <NextLink href="/guided" className="rounded-sm font-medium text-fg underline-offset-2 hover:underline">
+                  Or pick a full set with the guided builder.
+                </NextLink>
+              </>
+            )}
           </p>
         </div>
       </Panel>

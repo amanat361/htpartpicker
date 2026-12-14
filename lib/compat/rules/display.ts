@@ -28,7 +28,7 @@ const MIN_BOTTOM_EDGE_IN = 18;
 /** Clearance between a screen's top edge and the ceiling, inches. */
 const TOP_CLEARANCE_IN = 4;
 
-type Image = { diagonalIn: number; widthIn: number; heightIn: number; label: string; product: Product };
+type Image = { diagonalIn: number; widthIn: number; heightIn: number; aspect: string; label: string; product: Product };
 
 /** The image the viewer sees: the screen for projectors, the panel for TVs. */
 function imageOf(v: BuildView): Image | null {
@@ -39,6 +39,7 @@ function imageOf(v: BuildView): Image | null {
       diagonalIn: size,
       widthIn: num(v.tv, "widthIn") ?? screenWidthFromDiagonal(size, "16:9"),
       heightIn: num(v.tv, "heightIn") ?? screenHeightFromDiagonal(size, "16:9"),
+      aspect: "16:9",
       label: v.tv.name,
       product: v.tv,
     };
@@ -51,6 +52,7 @@ function imageOf(v: BuildView): Image | null {
       diagonalIn: diag,
       widthIn: num(v.screen, "widthIn") ?? screenWidthFromDiagonal(diag, aspect),
       heightIn: num(v.screen, "heightIn") ?? screenHeightFromDiagonal(diag, aspect),
+      aspect,
       label: `${fmt(diag, 0)}" screen`,
       product: v.screen,
     };
@@ -274,7 +276,9 @@ export function viewingDistance(v: BuildView): Issue[] {
   if (!room || !img || !(room.seatDistanceFt > 0)) return [];
   const d = room.seatDistanceFt;
   const angle = viewingAngleDeg(img.widthIn, d);
-  const rec = recommendedScreenSize(d, "16:9");
+  // Reference sizes as diagonals of this image's own shape: a 2.35:1 screen at THX's 40° is a
+  // smaller diagonal than a 16:9 one of the same width.
+  const rec = recommendedScreenSize(d, img.aspect);
   const slots = v.tv ? (["display"] as const) : (["display", "screen"] as const);
   const products = [v.display, img.product];
   const guide = "screen-size-and-distance" as const;

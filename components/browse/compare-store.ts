@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useSyncExternalStore } from 'react'
-import type { Category } from '@/lib/catalog'
+import { CATEGORY_BY_KEY, type Category } from '@/lib/catalog'
 
 /**
  * Parts picked for comparison, per category (up to 4 each), so a half-built comparison of
@@ -20,6 +20,35 @@ let memory: CompareMap = EMPTY
 let loaded = false
 const listeners = new Set<() => void>()
 
+function isItem(x: unknown): x is CompareItem {
+  if (!x || typeof x !== 'object') return false
+  const o = x as Record<string, unknown>
+  return typeof o.id === 'string' && typeof o.name === 'string' && typeof o.brand === 'string'
+}
+
+/**
+ * Stored JSON is untrusted (stale shape, hand edits): keep per category only an array of
+ * well-formed items, deduped and capped, and drop everything else.
+ */
+export function sanitize(raw: unknown): CompareMap {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return EMPTY
+  const out: CompareMap = {}
+  for (const [cat, value] of Object.entries(raw as Record<string, unknown>)) {
+    if (!(cat in CATEGORY_BY_KEY) || !Array.isArray(value)) continue
+    const seen = new Set<string>()
+    const items: CompareItem[] = []
+    for (const v of value) {
+      if (!isItem(v) || seen.has(v.id)) continue
+      seen.add(v.id)
+      const img = (v as { imageUrl?: unknown }).imageUrl
+      items.push({ id: v.id, name: v.name, brand: v.brand, imageUrl: typeof img === 'string' ? img : null })
+      if (items.length === COMPARE_MAX) break
+    }
+    if (items.length > 0) out[cat as Category] = items
+  }
+  return out
+}
+
 function read(): CompareMap {
   if (loaded) return memory
   loaded = true
@@ -27,7 +56,7 @@ function read(): CompareMap {
     const raw = localStorage.getItem(KEY)
     if (raw) {
       const parsed: unknown = JSON.parse(raw)
-      if (parsed && typeof parsed === 'object') memory = parsed as CompareMap
+      memory = sanitize(parsed)
     }
   } catch {
     // Storage blocked or bad JSON: start empty.

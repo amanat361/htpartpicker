@@ -57,8 +57,8 @@ export function CategoryBrowser({ category }: { category: Category }) {
 function Browser({ category }: { category: Category }) {
   const meta = CATEGORY_BY_KEY[category]
   const allRows = useQuery(api.products.listByCategory, { category })
-  const [state, setState] = useBrowseState(category)
-  const compat = useCompat(allRows)
+  const [state, setState, slot] = useBrowseState(category)
+  const compat = useCompat(allRows, slot)
   const compare = useCompare(category)
   const [sheetOpen, setSheetOpen] = useState(false)
 
@@ -196,6 +196,7 @@ function Browser({ category }: { category: Category }) {
                 compareIds={compareIds}
                 compareFull={compare.isFull}
                 onToggleCompare={toggleCompare}
+                slot={slot}
               />
               <BrowseList
                 category={category}
@@ -206,6 +207,7 @@ function Browser({ category }: { category: Category }) {
                 compareIds={compareIds}
                 compareFull={compare.isFull}
                 onToggleCompare={toggleCompare}
+                slot={slot}
               />
             </div>
           )}
