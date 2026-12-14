@@ -4,6 +4,7 @@ import { ConvexClientProvider } from '@/lib/auth/provider'
 import { SiteFooter } from '@/components/shell/site-footer'
 import { SiteShell } from '@/components/shell/site-shell'
 import { THEME_COLORS, THEME_SCRIPT } from '@/components/shell/theme-script'
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/site'
 import { Providers } from './providers'
 import './globals.css'
 
@@ -18,13 +19,27 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: 'HT Part Picker',
-    template: '%s · HT Part Picker',
+    default: SITE_NAME,
+    template: `%s · ${SITE_NAME}`,
   },
-  description:
-    'Build your home theater like you would build a PC. Pick a display, receiver, speakers and subwoofers, check they work together and find the best price.',
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
   icons: { icon: '/icon.svg' },
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
+    locale: 'en_US',
+    url: '/',
+  },
+  twitter: {
+    card: 'summary',
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
+  },
 }
 
 export const viewport: Viewport = {

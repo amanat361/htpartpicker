@@ -78,6 +78,6 @@ export type BuildSummary = {
   channelsNeeded: number;
   /** Speakers the receiver (plus usable amplifiers) can power; null without a receiver. */
   channelsAvailable: number | null;
-  /** Rough wall draw at loud movie levels, watts. */
+  /** Approximate wall draw at loud movie levels, watts. An estimate: always label it as one in UI. */
   estimatedPowerW?: number;
 };

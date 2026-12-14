@@ -134,15 +134,26 @@ const solid =
   'border-[color-mix(in_oklch,var(--color-accent)_70%,black)] bg-accent text-accent-fg shadow-card hover:bg-accent-hover data-open:bg-accent-hover'
 const inBuildStyle = 'border-border-strong bg-ok-soft text-ok hover:bg-ok/20 data-open:bg-ok/20'
 
+/**
+ * Row variant (tables, compare columns): many per screen, so it stays neutral and the page keeps
+ * one primary. Amber shows only on hover/focus and once the part is in the build ("Added").
+ */
+const rowIdle =
+  'border-border-strong bg-panel text-fg-muted shadow-card hover:border-accent/60 hover:text-accent-ink focus-visible:border-accent/60 focus-visible:text-accent-ink data-open:border-accent/60 data-open:text-accent-ink'
+const rowAdded = 'border-accent/45 bg-accent-soft text-accent-ink hover:border-accent/70 data-open:border-accent/70'
+
 export function AddToBuildButton({
   product,
   slot: slotProp,
   size = 'md',
+  variant = size === 'sm' ? 'row' : 'primary',
   className,
 }: {
   product: AddableProduct
   slot?: Slot
   size?: 'sm' | 'md'
+  /** `primary` is the solid amber action (product page); `row` is the quiet control for lists. */
+  variant?: 'primary' | 'row'
   className?: string
 }) {
   const router = useRouter()
@@ -152,8 +163,12 @@ export function AddToBuildButton({
   const { slot, choices, ambiguous, inBuild, build } = useSlotForProduct(product, preferred)
   const [busy, setBusy] = useState(false)
 
+  const row = variant === 'row'
+  const idle = row ? rowIdle : solid
+  const added = row ? rowAdded : inBuildStyle
+  const addedLabel = row ? 'Added' : 'In build'
   const base = cn(
-    'relative inline-flex shrink-0 items-center justify-center rounded-lg border font-semibold whitespace-nowrap transition-[background-color,scale] duration-150 ease-out active:scale-[0.98]',
+    'relative inline-flex shrink-0 items-center justify-center rounded-lg border font-semibold whitespace-nowrap transition-[background-color,border-color,color,scale] duration-150 ease-out active:scale-[0.98]',
     'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-60',
     '*:data-[slot=icon]:shrink-0',
     sizes[size],
@@ -217,7 +232,13 @@ export function AddToBuildButton({
   if (!ambiguous && !inBuild) {
     return (
       <>
-        <button type="button" disabled={busy} onClick={() => void addTo(slot)} className={cn(base, solid)}>
+        <button
+          type="button"
+          disabled={busy}
+          onClick={() => void addTo(slot)}
+          aria-label={size === 'sm' ? `Add ${product.name} to build` : undefined}
+          className={cn(base, idle)}
+        >
           <Plus data-slot="icon" aria-hidden="true" strokeWidth={2.25} />
           {size === 'sm' ? 'Add' : 'Add to build'}
         </button>
@@ -232,13 +253,17 @@ export function AddToBuildButton({
   return (
     <>
       <Headless.Menu>
-        <Headless.MenuButton disabled={busy} className={cn(base, inBuild ? inBuildStyle : solid)}>
+        <Headless.MenuButton
+          disabled={busy}
+          aria-label={size === 'sm' ? `${inBuild ? 'In build' : 'Add to build'}: ${product.name}` : undefined}
+          className={cn(base, inBuild ? added : idle)}
+        >
           {inBuild ? (
             <Check data-slot="icon" aria-hidden="true" strokeWidth={2.5} />
           ) : (
             <Plus data-slot="icon" aria-hidden="true" strokeWidth={2.25} />
           )}
-          {inBuild ? 'In build' : size === 'sm' ? 'Add' : 'Add to build'}
+          {inBuild ? addedLabel : size === 'sm' ? 'Add' : 'Add to build'}
           <ChevronDown data-slot="icon" aria-hidden="true" strokeWidth={2} className="-mr-0.5 opacity-70" />
         </Headless.MenuButton>
         <DropdownMenu anchor="bottom end" className="min-w-56">

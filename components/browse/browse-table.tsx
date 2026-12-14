@@ -17,33 +17,68 @@ import { displayPrice, firstDir, priceUnit, type LeanProduct, type SortState } f
 import { ProductImage } from './product-image'
 import type { CompatResult } from './use-compat'
 
-/** Spec columns shown before the table has been measured (and in the skeleton). */
-const LG_SPEC_COLUMNS = 4
+/**
+ * Table width before it has been measured (server render, skeleton): the content column at the
+ * max-w-7xl page width with the filter rail. Wider and narrower screens adjust after mount.
+ */
+const ASSUMED_WIDTH = 944
 
 /**
  * Width the fixed parts of a row need (compare box, compat dot, a readable name, price, Add) and
- * what one spec column needs on average. The table shows only the spec columns that fit, so the
- * name never collapses and the page never scrolls sideways.
+ * what each spec column needs, from its format and header. The table shows only the leading spec
+ * columns that fit, so names stay readable (two lines at most) and the page never scrolls sideways.
  */
-const FIXED_WIDTH = 28 + 24 + 220 + 110 + 96
-const SPEC_WIDTH = 100
+const NAME_MIN = 300
+const FIXED_WIDTH = 28 + 24 + NAME_MIN + 110 + 84
 
-function useFittingColumns(total: number) {
+/** Rough rendered width of a spec column: the wider of its header and a typical value, plus padding. */
+export function columnWidth(c: Column): number {
+  const header = c.label.length * 7 + (c.hint ? 4 : 0)
+  const value =
+    c.format === 'freqRange'
+      ? 104
+      : c.format === 'powerRange'
+        ? 76
+        : c.format === 'list'
+          ? 150
+          : c.format === 'bool'
+            ? 32
+            : c.format === 'text'
+              ? 92
+              : c.format === 'mono'
+                ? 64
+                : 56 + (c.unit ? c.unit.length * 6 : 0)
+  return Math.max(header, value) + 24
+}
+
+/** How many leading spec columns fit in `width`, never fewer than 2. */
+export function fittingCount(columns: readonly Column[], width: number): number {
+  let used = FIXED_WIDTH
+  let n = 0
+  for (const c of columns) {
+    used += columnWidth(c)
+    if (used > width) break
+    n++
+  }
+  return Math.max(2, n)
+}
+
+function useFittingColumns(columns: readonly Column[]) {
   const ref = useRef<HTMLDivElement>(null)
-  const [count, setCount] = useState(Math.min(total, LG_SPEC_COLUMNS))
+  const [count, setCount] = useState(() => fittingCount(columns, ASSUMED_WIDTH))
   useEffect(() => {
     const el = ref.current
     if (!el) return
     const measure = () => {
       const w = el.clientWidth
       if (w === 0) return
-      setCount(Math.max(2, Math.min(total, Math.floor((w - FIXED_WIDTH) / SPEC_WIDTH))))
+      setCount(fittingCount(columns, w))
     }
     measure()
     const ro = new ResizeObserver(measure)
     ro.observe(el)
     return () => ro.disconnect()
-  }, [total])
+  }, [columns])
   return [ref, count] as const
 }
 
@@ -213,7 +248,7 @@ function NameCell({ p }: { p: LeanProduct }) {
       <div className="min-w-0">
         <NextLink
           href={productHref(p)}
-          className="block truncate rounded-sm text-sm/5 font-medium text-fg after:absolute after:inset-y-0 after:right-0 after:left-0 hover:underline hover:decoration-fg-subtle hover:underline-offset-2"
+          className="line-clamp-2 rounded-sm text-sm/5 font-medium text-pretty text-fg after:absolute after:inset-y-0 after:right-0 after:left-0 hover:underline hover:decoration-fg-subtle hover:underline-offset-2"
           title={p.name}
         >
           <span className="font-normal text-fg-muted">{brand}</span> {rest}
@@ -306,7 +341,7 @@ const Row = memo(function Row({
 
 export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, compareFull, onToggleCompare, slot }: TableProps) {
   const all = COLUMNS[category]
-  const [ref, fit] = useFittingColumns(all.length)
+  const [ref, fit] = useFittingColumns(all)
   const specCols = all.slice(0, fit)
   const showCompat = compat !== null
   return (
@@ -428,7 +463,7 @@ export function BrowseList({ category, rows, compat, compareIds, compareFull, on
 const WIDTHS = [62, 48, 70, 55, 66, 44, 58, 72, 50, 64]
 
 export function BrowseTableSkeleton({ category, rows = 10 }: { category: Category; rows?: number }) {
-  const specCols = COLUMNS[category].slice(0, LG_SPEC_COLUMNS)
+  const specCols = COLUMNS[category].slice(0, fittingCount(COLUMNS[category], ASSUMED_WIDTH))
   return (
     <>
       <div className="max-lg:hidden" aria-hidden="true">
@@ -481,7 +516,7 @@ export function BrowseTableSkeleton({ category, rows = 10 }: { category: Categor
                   <Skeleton className="mt-1.5 ml-auto h-2.5 w-16" />
                 </td>
                 <td className="border-b border-border py-2 pr-2 pl-1">
-                  <Skeleton className="h-8 w-[6.5rem] rounded-lg" />
+                  <Skeleton className="h-8 w-[4.5rem] rounded-lg" />
                 </td>
               </tr>
             ))}
@@ -500,7 +535,7 @@ export function BrowseTableSkeleton({ category, rows = 10 }: { category: Categor
               <Skeleton className="h-3 w-1/2" />
               <div className="flex justify-between pt-1.5">
                 <Skeleton className="h-4 w-20" />
-                <Skeleton className="h-8 w-[6.5rem] rounded-lg" />
+                <Skeleton className="h-8 w-[4.5rem] rounded-lg" />
               </div>
             </div>
           </li>

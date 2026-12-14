@@ -65,3 +65,26 @@ describe('compare store sanitize', () => {
     expect(sanitize([1, 2])).toEqual({})
   })
 })
+
+describe('slot hint', () => {
+  test('?slot=front judges a center speaker for Front L/R', async () => {
+    const { likelySlot } = await import('./use-compat')
+    const center = { ...row(300), category: 'speaker', specs: { role: 'center' } } as unknown as LeanProduct
+    expect(likelySlot(center, null, 'front')).toBe('front')
+    expect(likelySlot(center, null)).toBe('center')
+    // A hint for another category is ignored.
+    expect(likelySlot(center, null, 'display')).toBe('center')
+  })
+})
+
+describe('table column fitting', () => {
+  test('speaker names keep room at 1440px; wider tables show more specs', async () => {
+    const { fittingCount } = await import('./browse-table')
+    const { COLUMNS } = await import('@/lib/catalog')
+    const at1440 = fittingCount(COLUMNS.speaker, 944)
+    expect(at1440).toBeGreaterThanOrEqual(2)
+    expect(at1440).toBeLessThanOrEqual(4)
+    expect(fittingCount(COLUMNS.speaker, 1600)).toBeGreaterThan(at1440)
+    expect(fittingCount(COLUMNS.speaker, 300)).toBe(2)
+  })
+})

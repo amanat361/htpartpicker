@@ -53,6 +53,10 @@
   --shadow-pop: 0 1px 0 0 oklch(1 0 0 / 0.04) inset, 0 12px 32px -8px oklch(0 0 0 / 0.6), 0 2px 6px oklch(0 0 0 / 0.35);
   --scrim: oklch(0.08 0.005 67 / 0.62);
   --glow: oklch(0.815 0.142 74 / 0.16);
+
+  /* Product photos: most are shot on white, so they sit on a soft off-white tile in both themes */
+  --image-tile: oklch(0.93 0.004 75);
+  --image-tile-icon: oklch(0.62 0.008 70);
 }
 
 [data-theme="light"] {
@@ -93,6 +97,9 @@
   --shadow-pop: 0 12px 32px -8px oklch(0.3 0.02 60 / 0.18), 0 2px 6px oklch(0.3 0.02 60 / 0.08);
   --scrim: oklch(0.25 0.01 60 / 0.28);
   --glow: oklch(0.775 0.15 70 / 0.18);
+
+  --image-tile: oklch(0.985 0.002 80);
+  --image-tile-icon: oklch(0.66 0.008 70);
 }
 
 @theme inline {
@@ -119,6 +126,8 @@
   --color-info: var(--info);
   --color-info-soft: var(--info-soft);
   --color-scrim: var(--scrim);
+  --color-image-tile: var(--image-tile);
+  --color-image-tile-icon: var(--image-tile-icon);
 
   --shadow-card: var(--shadow-card);
   --shadow-pop: var(--shadow-pop);

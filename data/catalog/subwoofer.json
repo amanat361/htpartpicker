@@ -883,7 +883,7 @@
     "highlights": [
       "12-inch driver, 200W continuous / 400W peak amp",
       "Rear-ported, 29-120Hz (+/-3dB)",
-      "Plain wired RCA/LFE input; no wireless"
+      "RCA/LFE line input"
     ],
     "tier": "budget",
     "specs": {
@@ -965,7 +965,7 @@
     "highlights": [
       "12-inch Cerametallic driver, 400W RMS / 800W peak amp",
       "Front slot port, 16.5-138Hz (+/-3dB)",
-      "Takes the WA-2 wireless kit (sold separately)"
+      "Goes wireless with the Klipsch WA-2 kit"
     ],
     "tier": "mid",
     "specs": {
@@ -1011,7 +1011,7 @@
     "highlights": [
       "14-inch Cerametallic driver, 500W RMS / 1,000W peak amp",
       "Front slot port, 16-141Hz (+/-3dB)",
-      "Takes the WA-2 wireless kit (sold separately)"
+      "Goes wireless with the Klipsch WA-2 kit"
     ],
     "tier": "premium",
     "specs": {
@@ -1052,7 +1052,7 @@
     "highlights": [
       "14-inch Cerametallic driver, 500W RMS / 1,000W peak amp",
       "Sealed, 15-180Hz (+/-3dB), about 60 lbs",
-      "Takes the WA-2 wireless kit (sold separately)"
+      "Goes wireless with the Klipsch WA-2 kit"
     ],
     "tier": "premium",
     "specs": {
@@ -1690,7 +1690,7 @@
     "highlights": [
       "8-inch driver, 150W RMS / 300W peak Class D amp",
       "Sealed, 35-175Hz",
-      "RCA line-level input only, no wireless"
+      "RCA line-level input"
     ],
     "tier": "budget",
     "specs": {
@@ -1731,7 +1731,7 @@
     "highlights": [
       "10-inch driver, 100W RMS / 200W peak amp",
       "Dual flared ports, 35-150Hz",
-      "Stereo RCA/LFE input, no app"
+      "Stereo RCA/LFE input"
     ],
     "tier": "budget",
     "specs": {

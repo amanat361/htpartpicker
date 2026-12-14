@@ -122,6 +122,70 @@ export function withCandidate(ctx: BuildContext, candidate: Product, slot: Slot)
   return { ...ctx, lines };
 }
 
+/** What a speaker slot is called in a "Not a ..." verdict. */
+const SLOT_NOUN: Partial<Record<Slot, string>> = {
+  front: "front speaker",
+  center: "center speaker",
+  surround: "surround speaker",
+  rear: "rear surround",
+  height: "height speaker",
+};
+
+const ROLE_NOUN: Record<string, string> = {
+  tower: "a tower",
+  bookshelf: "a bookshelf speaker",
+  center: "a center speaker",
+  surround: "a surround speaker",
+  height: "a height speaker",
+  "in-ceiling": "an in-ceiling speaker",
+  "in-wall": "an in-wall speaker",
+  "atmos-module": "an Atmos module",
+  "satellite-pack": "a satellite pack",
+};
+
+const ROLE_PLURAL: Record<string, string> = {
+  tower: "towers",
+  bookshelf: "bookshelf speakers",
+  center: "center speakers",
+  surround: "surround speakers",
+  height: "height speakers",
+  "in-ceiling": "in-ceiling speakers",
+  "in-wall": "in-wall speakers",
+  "atmos-module": "Atmos modules",
+  "satellite-pack": "satellite packs",
+};
+
+function listOr(items: string[]): string {
+  if (items.length <= 1) return items[0] ?? "";
+  return `${items.slice(0, -1).join(", ")} or ${items[items.length - 1]}`;
+}
+
+/** The verdict for a product that can't go in a slot at all (a center speaker in Front L/R). */
+export function slotMismatch(candidate: Product, slot: Slot): Issue {
+  const meta = SLOTS[slot];
+  const role = str(candidate, "role");
+  const noun = SLOT_NOUN[slot];
+  const sameCategory = (meta.categories as readonly string[]).includes(candidate.category);
+  if (noun && sameCategory) {
+    const accepts = (meta.speakerRoles ?? []).map((r) => ROLE_PLURAL[r] ?? r);
+    const is = role ? (ROLE_NOUN[role] ?? `a ${role} speaker`) : "a speaker with no listed type";
+    return issue(
+      "slot-mismatch",
+      "error",
+      `Not a ${noun}`,
+      `The ${candidate.name} is ${is}. ${meta.label} takes ${listOr(accepts)}.`,
+      { slots: [slot], products: [candidate] },
+    );
+  }
+  return issue(
+    "slot-mismatch",
+    "error",
+    `Doesn't fit ${meta.label}`,
+    `The ${candidate.name} can't go in the ${meta.label.toLowerCase()} slot.`,
+    { slots: [slot], products: [candidate] },
+  );
+}
+
 export function checkCandidate(
   ctx: BuildContext,
   candidate: Product,
@@ -129,15 +193,7 @@ export function checkCandidate(
 ): { status: CandidateStatus; issues: Issue[] } {
   const role = str(candidate, "role");
   if (!productFitsSlot(slot, { category: candidate.category, speakerRole: role })) {
-    return {
-      status: "incompatible",
-      issues: [
-        issue("slot-mismatch", "error", `Doesn't fit ${SLOTS[slot].label}`, `The ${candidate.name} can't go in the ${SLOTS[slot].label.toLowerCase()} slot.`, {
-          slots: [slot],
-          products: [candidate],
-        }),
-      ],
-    };
+    return { status: "incompatible", issues: [slotMismatch(candidate, slot)] };
   }
   const issues = evaluateBuild(withCandidate(ctx, candidate, slot)).filter(
     (i) => i.severity !== "ok" && !isCompleteness(i) && i.productIds.includes(candidate._id),

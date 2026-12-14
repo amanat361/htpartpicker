@@ -344,3 +344,16 @@ export function powerSummary(lines: readonly BuildLine[]): PowerSummary {
     subCount: lines.filter((l) => l.slot === 'subwoofer').reduce((n, l) => n + l.qty, 0),
   }
 }
+
+// ---------------------------------------------------------------------------
+// Names
+// ---------------------------------------------------------------------------
+
+/** Builds.ts caps names at 80 characters. */
+const MAX_BUILD_NAME = 80
+
+/** The name a duplicated or cloned build gets: "Copy of Living room 7.2.4" (never "Copy of Copy of"). */
+export function copyName(name: string): string {
+  const base = name.trim().replace(/\s+/g, ' ').replace(/^(Copy of )+/i, '') || 'Untitled build'
+  return `Copy of ${base}`.slice(0, MAX_BUILD_NAME).trim()
+}

@@ -213,7 +213,7 @@ export function SpecSheet({ product }: { product: FullProduct }) {
     { label: 'Release year', value: product.releaseYear === null ? null : <span className="tabular-nums">{product.releaseYear}</span> },
     {
       label: 'MSRP',
-      value: product.msrp === null ? null : <span className="tabular-nums">{formatPrice(product.msrp)}</span>,
+      value: product.msrp === null ? null : <span className="tabular-nums">{formatPrice(product.msrp, 'whole')}</span>,
     },
   ]
   return (

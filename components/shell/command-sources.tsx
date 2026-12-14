@@ -26,14 +26,24 @@ export const GUIDE_TITLES: Record<GuideSlug, string> = {
   'room-acoustics-basics': 'Room acoustics basics',
 }
 
-const GUIDE_ITEMS: CommandItem[] = GUIDE_SLUGS.map((slug) => ({
-  id: `guide:${slug}`,
-  label: GUIDE_TITLES[slug],
-  group: 'Guides',
-  href: `/guides/${slug}`,
-  icon: BookOpen,
-  keywords: slug.split('-'),
-}))
+const GUIDE_ITEMS: CommandItem[] = [
+  {
+    id: 'guide:start-here',
+    label: 'Plan your first home theater',
+    group: 'Guides',
+    href: '/guides/start-here',
+    icon: BookOpen,
+    keywords: ['start', 'here', 'beginner', 'first', 'plan'],
+  },
+  ...GUIDE_SLUGS.map((slug) => ({
+    id: `guide:${slug}`,
+    label: GUIDE_TITLES[slug],
+    group: 'Guides',
+    href: `/guides/${slug}`,
+    icon: BookOpen,
+    keywords: slug.split('-'),
+  })),
+]
 
 function matches(text: string, q: string): boolean {
   const hay = text.toLowerCase()

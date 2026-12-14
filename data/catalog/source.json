@@ -215,7 +215,7 @@
     "highlights": [
       "Dolby Vision, HDR10+ and Dolby Atmos",
       "Wi-Fi 6E, 16 GB storage",
-      "No Ethernet port (adapter sold separately)"
+      "Ethernet through an optional adapter"
     ],
     "tier": "budget",
     "specs": {
@@ -258,7 +258,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61blUHa9vvL._AC_SL1500_.jpg",
     "summary": "Amazon's cheaper 2026 stick on the new Vega OS. It drops Dolby Vision and Dolby audio decoding, so enthusiasts should look at the 4K Max instead.",
     "highlights": [
-      "HDR10+ and HDR10 only, no Dolby Vision",
+      "HDR10+, HDR10 and HLG",
       "Wi-Fi 6, 8 GB storage, 1 GB RAM",
       "Vega OS, audio via HDMI passthrough"
     ],
@@ -530,7 +530,7 @@
     "imageUrl": "https://shop.panasonic.com/cdn/shop/products/rfkafd3xubn1jnzumf3n.jpg?v=1779298739&width=2048",
     "summary": "A step down from the UB820: HDR10+ and HDR10 but no Dolby Vision. Only sensible if your TV or projector is not Dolby Vision capable.",
     "highlights": [
-      "HDR10+, HDR10 and HLG, no Dolby Vision",
+      "HDR10+, HDR10 and HLG",
       "Twin HDMI, Wi-Fi built in, 4K streaming apps",
       "Hi-res audio file playback"
     ],
@@ -579,7 +579,7 @@
     "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sony-UBP-X700U-4K-Ultra-HD-Blu-ray-Player-Image-01.jpg",
     "summary": "The budget Dolby Vision disc player most reviewers recommend. Sony Japan ended shipments in october 2026, so US stock may run out.",
     "highlights": [
-      "Dolby Vision, HDR10 and HLG, no HDR10+",
+      "Dolby Vision, HDR10 and HLG",
       "Wi-Fi, Ethernet and streaming apps",
       "Plays 4K Blu-ray, Blu-ray, DVD and CD"
     ],
@@ -628,7 +628,7 @@
     "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ubp-x800_cw_jpg.jpg",
     "summary": "Sony's higher-end disc player with Dolby Vision, HDR10 and Hi-Res Audio support. Sony Japan lists it as discontinued, so check US availability before planning around it.",
     "highlights": [
-      "Dolby Vision, HDR10 and HLG, no HDR10+",
+      "Dolby Vision, HDR10 and HLG",
       "Wi-Fi, Ethernet, Bluetooth",
       "Plays 4K Blu-ray, Blu-ray, DVD, CD and SACD"
     ],
@@ -774,7 +774,7 @@
     "imageUrl": "https://cdn.shopify.com/s/files/1/1053/6891/2204/files/Reavon-UBR-X200.jpg",
     "summary": "A heavy steel-chassis universal player with Dolby Vision and HDR10 but no HDR10+. A good alternative to Magnetar for a combined movie and music player.",
     "highlights": [
-      "Dolby Vision and HDR10, no HDR10+",
+      "Dolby Vision and HDR10",
       "Plays UHD Blu-ray, 3D, SACD, DVD and CD",
       "Balanced analog audio outputs"
     ],
@@ -856,12 +856,12 @@
     "highlights": [
       "4K 120 Hz and VRR over HDMI 2.1",
       "4K Blu-ray drive",
-      "HDR10, no Dolby Vision"
+      "HDR10 for games and video"
     ],
     "tier": "premium",
     "specs": {
       "kind": "Console",
-      "maxResolution": "8K",
+      "maxResolution": "4K",
       "maxRefreshHz": 120,
       "needsHdmi21": true,
       "hdr": [
@@ -897,13 +897,13 @@
     "summary": "Sony's faster PS5 with better ray tracing and upscaling. The disc drive is a separate purchase, so it plays 4K Blu-rays only if you add one.",
     "highlights": [
       "4K 120 Hz and VRR over HDMI 2.1",
-      "2 TB storage, disc drive sold separately",
+      "2 TB storage, add-on disc drive",
       "PSSR upscaling, HDR10"
     ],
     "tier": "flagship",
     "specs": {
       "kind": "Console",
-      "maxResolution": "8K",
+      "maxResolution": "4K",
       "maxRefreshHz": 120,
       "needsHdmi21": true,
       "hdr": [
@@ -981,7 +981,7 @@
     "imageUrl": "https://assets.xboxservices.com/assets/24/d0/24d00bc1-5aac-48ad-bed8-398cbebaefa4.jpg?n=XSS_Sharing_200x200.jpg",
     "summary": "The small, disc-less Xbox. Fine as a streamer and for 1440p-class gaming, but it cannot play 4K Blu-rays.",
     "highlights": [
-      "No disc drive",
+      "All-digital, 512 GB storage",
       "Dolby Vision gaming and Dolby Atmos",
       "Up to 120 Hz gaming over HDMI 2.1"
     ],

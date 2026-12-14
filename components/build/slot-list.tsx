@@ -242,7 +242,7 @@ function PriceCell({ line }: { line: BuildLine }) {
   const price = priceOf(line.product)
   return (
     <span className="inline-flex flex-col items-end">
-      <Price value={price} className="text-fg-muted" />
+      <Price value={price} style="whole" className="text-fg-muted" />
       {pair && price !== null && <span className="text-xs/4 text-fg-subtle">per pair</span>}
     </span>
   )
@@ -325,7 +325,8 @@ function LineRow({ row, line, first, issue, actions }: LineProps) {
               <QtyStepper
                 value={line.qty}
                 max={meta.maxQty}
-                label={`${meta.label} quantity`}
+                label={`${line.product.name} quantity, ${meta.label}`}
+                partName={line.product.name}
                 onChange={(q) => actions.setQty(line, q)}
               />
               {hint && <span className={cn('text-xs/4', hint.startsWith('Layout') ? 'text-warn' : 'text-fg-subtle')}>{hint}</span>}
@@ -342,7 +343,7 @@ function LineRow({ row, line, first, issue, actions }: LineProps) {
         <Retailer line={line} />
       </td>
       <td className="py-3 pr-3 text-right align-middle">
-        <Price value={lineCost(line)} className="font-semibold text-fg" />
+        <Price value={lineCost(line)} style="whole" className="font-semibold text-fg" />
         {!actions && line.qty > 1 && <span className="block text-xs/4 text-fg-subtle tabular-nums">× {line.qty}</span>}
       </td>
       {actions && (
@@ -361,18 +362,24 @@ function MobileLine({ row, line, first, issue, actions }: LineProps) {
     <li className="py-3">
       <div className="flex items-baseline justify-between gap-3 text-xs/5">
         {first ? <SlotLabel row={row} issue={issue} /> : <span />}
-        <Price value={lineCost(line)} className="text-sm/5 font-semibold text-fg" />
+        <Price value={lineCost(line)} style="whole" className="text-sm/5 font-semibold text-fg" />
       </div>
       <div className="mt-1.5">
         <ProductCell line={line} />
       </div>
       <div className="mt-2.5 flex items-center gap-3">
         {actions && meta.maxQty > 1 && (
-          <QtyStepper value={line.qty} max={meta.maxQty} label={`${meta.label} quantity`} onChange={(q) => actions.setQty(line, q)} />
+          <QtyStepper
+            value={line.qty}
+            max={meta.maxQty}
+            label={`${line.product.name} quantity, ${meta.label}`}
+            partName={line.product.name}
+            onChange={(q) => actions.setQty(line, q)}
+          />
         )}
         <span className="min-w-0 flex-1 truncate text-xs/5 text-fg-subtle">
           {hint && <span className={cn(hint.startsWith('Layout') && 'text-warn')}>{hint} · </span>}
-          <Price value={priceOf(line.product)} className="text-fg-muted" />
+          <Price value={priceOf(line.product)} style="whole" className="text-fg-muted" />
           {soldAsOf(line.product) === 'pair' ? ' per pair' : ''}
           {line.product.bestRetailer ? ` at ${line.product.bestRetailer}` : ''}
         </span>

@@ -12,6 +12,7 @@ import type { BuildSummary } from '@/lib/compat'
 import { formatFeet, formatNumber } from '@/lib/ui/format'
 import { cn } from '@/lib/ui/cn'
 import { LIVE_ROUTES } from '@/lib/routes'
+import { Tooltip } from '@/components/ui/tooltip'
 import { powerSummary, SOUNDBAR_LAYOUT, type BuildLine } from './model'
 
 type Tone = 'ok' | 'warn' | 'err' | 'muted'
@@ -165,9 +166,14 @@ function RoomLine({
       <Ruler aria-hidden="true" className="size-4 shrink-0 text-fg-subtle" strokeWidth={1.75} />
       <span className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-2">{content}</span>
       {estimatedPowerW !== undefined && (
-        <span className="shrink-0 text-xs/5 text-fg-subtle tabular-nums max-sm:hidden">
-          ~{formatNumber(Math.round(estimatedPowerW / 10) * 10, 0)} W at the wall
-        </span>
+        <Tooltip align="end" content="A rough estimate at loud movie levels, from rated amp power and typical display and source draw. Real draw varies with volume and content.">
+          <span
+            tabIndex={0}
+            className="shrink-0 rounded text-xs/5 text-fg-subtle tabular-nums underline decoration-fg-subtle/50 decoration-dotted underline-offset-[3px] focus-visible:outline-2 focus-visible:outline-accent max-sm:hidden"
+          >
+            Approx. {formatNumber(Math.round(estimatedPowerW / 10) * 10, 0)} W at the wall
+          </span>
+        </Tooltip>
       )}
       {editable && LIVE_ROUTES.planner && (
         <NextLink

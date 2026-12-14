@@ -2,6 +2,7 @@
 
 import * as Headless from '@headlessui/react'
 import { useQuery } from 'convex/react'
+import type { FunctionReturnType } from 'convex/server'
 import { Search, SearchX, SlidersHorizontal, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Button } from '@/components/catalyst/button'
@@ -31,6 +32,7 @@ import {
   clearFilters,
   firstDir,
   loosenSuggestions,
+  parseState,
   sortableColumns,
   sortRows,
   withoutFilter,
@@ -42,22 +44,49 @@ import { RoleTabs } from './role-tabs'
 import { useBrowseState } from './use-browse-state'
 import { useCompat } from './use-compat'
 
+type Rows = FunctionReturnType<typeof api.products.listByCategory>
+type UrlState = ReturnType<typeof useBrowseState>
+
 /**
  * The category workhorse: filter rail, toolbar, sortable table (stacked list on phones), compare
- * tray. Reads the URL, so render it inside <Suspense> with <CategoryBrowserSkeleton> as fallback.
+ * tray. Reads the URL, so render it inside <Suspense> with <CategoryBrowserStatic> as fallback.
+ * `initialRows` (fetched on the server) render until the live query answers, so the server HTML
+ * lists real products and nothing pops in.
  */
-export function CategoryBrowser({ category }: { category: Category }) {
+export function CategoryBrowser({ category, initialRows }: { category: Category; initialRows?: Rows }) {
   return (
     <LoadErrorBoundary>
-      <Browser category={category} />
+      <UrlBrowser category={category} initialRows={initialRows} />
     </LoadErrorBoundary>
   )
 }
 
-function Browser({ category }: { category: Category }) {
+function UrlBrowser({ category, initialRows }: { category: Category; initialRows?: Rows }) {
+  const url = useBrowseState(category)
+  return <Browser category={category} initialRows={initialRows} url={url} />
+}
+
+const noop = () => {}
+
+/**
+ * The browser in its default state (no filters, default sort) from server rows, without reading
+ * the URL. It is the Suspense fallback, so it is what the static shell holds; the URL-aware browser
+ * replaces it as soon as the request's search params are known.
+ */
+export function CategoryBrowserStatic({ category, rows }: { category: Category; rows: Rows }) {
+  const url = useMemo<UrlState>(() => [parseState(category, new URLSearchParams()), noop, undefined], [category])
+  return (
+    <LoadErrorBoundary>
+      <Browser category={category} initialRows={rows} url={url} />
+    </LoadErrorBoundary>
+  )
+}
+
+function Browser({ category, initialRows, url }: { category: Category; initialRows?: Rows; url: UrlState }) {
   const meta = CATEGORY_BY_KEY[category]
-  const allRows = useQuery(api.products.listByCategory, { category })
-  const [state, setState, slot] = useBrowseState(category)
+  const live = useQuery(api.products.listByCategory, { category })
+  const allRows = live ?? initialRows
+  const [state, setState, slot] = url
   const compat = useCompat(allRows, slot)
   const compare = useCompare(category)
   const [sheetOpen, setSheetOpen] = useState(false)
@@ -342,7 +371,7 @@ function Toolbar({
             <Kbd className="mr-2 max-sm:hidden">/</Kbd>
           )}
         </label>
-        <div className="w-40 shrink-0 max-sm:flex-1 lg:hidden xl:block xl:w-48">
+        <div className="w-40 shrink-0 max-sm:flex-1 xl:w-48">
           <Select
             aria-label="Sort"
             value={known ? sortValue : '__custom'}
@@ -600,7 +629,7 @@ export function CategoryBrowserSkeleton({ category }: { category: Category }) {
             <Skeleton className="mr-auto h-4 w-20" />
             <div className="flex w-full flex-wrap gap-2 sm:w-auto sm:flex-nowrap">
               <Skeleton className="h-11 flex-1 rounded-lg max-sm:basis-full sm:h-9 sm:w-60 sm:flex-none" />
-              <Skeleton className="h-9 w-40 rounded-lg lg:hidden xl:block xl:w-48" />
+              <Skeleton className="h-9 w-40 rounded-lg xl:w-48" />
               <Skeleton className="h-9 w-24 rounded-lg lg:hidden" />
             </div>
           </div>

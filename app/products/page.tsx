@@ -3,6 +3,8 @@ import type { Metadata } from 'next'
 import NextLink from 'next/link'
 import { CategoryIcon } from '@/components/shell/category-icon'
 import { CATEGORIES, categoryHref } from '@/components/shell/nav'
+import { formatNumber } from '@/lib/ui/format'
+import { getCategoryCounts } from './data'
 
 export const metadata: Metadata = {
   title: 'Browse parts',
@@ -16,7 +18,10 @@ const GROUPS: { title: string; keys: string[] }[] = [
   { title: 'Sound', keys: ['speaker', 'subwoofer', 'soundbar'] },
 ]
 
-export default function ProductsIndex() {
+export default async function ProductsIndex() {
+  // Cached for hours, so the counts are part of the static page. A failed read drops the counts,
+  // never the page.
+  const counts = await getCategoryCounts().catch(() => ({}) as Awaited<ReturnType<typeof getCategoryCounts>>)
   return (
     <div className="mx-auto max-w-7xl px-4 pt-10 pb-20 sm:px-6 lg:px-8 lg:pt-14">
       <h1 className="text-3xl/9 font-semibold tracking-[-0.025em] text-fg sm:text-4xl/10">Browse parts</h1>
@@ -45,7 +50,14 @@ export default function ProductsIndex() {
                         className="mt-0.5 size-5 shrink-0 text-fg-subtle transition-colors group-hover:text-accent-ink"
                       />
                       <span className="min-w-0 flex-1">
-                        <span className="block text-[15px]/6 font-medium text-fg">{c.plural}</span>
+                        <span className="flex items-baseline justify-between gap-3">
+                          <span className="text-[15px]/6 font-medium text-fg">{c.plural}</span>
+                          {counts[c.key] !== undefined && (
+                            <span className="shrink-0 text-xs/5 text-fg-subtle tabular-nums">
+                              {formatNumber(counts[c.key], 0)} {counts[c.key] === 1 ? 'product' : 'products'}
+                            </span>
+                          )}
+                        </span>
                         <span className="mt-0.5 block text-sm/5 text-pretty text-fg-muted">{c.description}</span>
                       </span>
                       <ChevronRight

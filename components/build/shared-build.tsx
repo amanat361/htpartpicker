@@ -18,7 +18,7 @@ import { MobileTotals } from './build-page'
 import { BuildToastPortal, errorMessage, showBuildToast } from './build-toast'
 import { CompatPanel, verdictOf } from './compat-panel'
 import { FactsStrip } from './facts-strip'
-import { joinLines, layoutLabel, totalsOf } from './model'
+import { copyName, joinLines, layoutLabel, totalsOf } from './model'
 import { copyText, shareUrl } from './share-dialog'
 import { SlotList } from './slot-list'
 import { useCompat } from './use-compat'
@@ -69,7 +69,7 @@ function SharedView({ view }: { view: View }) {
     setCloning(true)
     try {
       await ensureSession()
-      const { id } = await duplicate({ id: build._id })
+      const { id } = await duplicate({ id: build._id, name: copyName(title) })
       setCurrentBuildId(id)
       showBuildToast({ message: 'Cloned to your builds' })
       router.push('/build')

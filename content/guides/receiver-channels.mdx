@@ -1,0 +1,84 @@
+<InShort>
+
+- Count every speaker in the layout except subwoofers. That is the number of amplified channels you need: 5.1.2 needs 7, 7.1.4 needs 11.
+- Processing channels are a separate number. A receiver can decode more channels than it can power; the extra ones go out through pre-outs to an external amp.
+- Subwoofers never use an amplified channel. They connect to sub outputs, and the ".1" stays ".1" whether you run one sub or four.
+- Buy for the layout your room can place well. Two good heights beat four badly placed ones.
+
+</InShort>
+
+Receiver spec sheets mix three numbers that sound alike: amplified channels, processing channels and the layout the box is marketed as. Getting them straight is the difference between a receiver that runs your room and one that needs an extra amplifier on day one.
+
+## Reading a layout name
+
+A layout like **7.1.4** has three parts:
+
+- **7**: speakers at ear level. Front left, center, front right, two side surrounds, two rear surrounds.
+- **1**: the low-frequency effects channel, played by the subwoofer or subwoofers.
+- **4**: overhead or height speakers for Dolby Atmos, DTS:X and Auro-3D.
+
+The total speaker channels are the first and last numbers added together: 7 + 4 = 11. That is what the receiver has to drive.
+
+| Layout | Ear level | Heights | Channels needed |
+| --- | --- | --- | --- |
+| 5.1 | 5 | 0 | 5 |
+| 5.1.2 | 5 | 2 | 7 |
+| 7.1 | 7 | 0 | 7 |
+| 5.1.4 | 5 | 4 | 9 |
+| 7.1.2 | 7 | 2 | 9 |
+| 7.1.4 | 7 | 4 | 11 |
+| 9.1.4 | 9 | 4 | 13 |
+| 7.1.6 | 7 | 6 | 13 |
+| 9.1.6 | 9 | 6 | 15 |
+
+## Where each speaker goes
+
+Dolby publishes placement angles measured from the main seat, with 0 degrees straight ahead at the center of the screen.
+
+<SpeakerAngles />
+
+- **Center**: 0 degrees, at or just below the screen, tweeter aimed at ear height.
+- **Front left and right**: 22 to 30 degrees either side. Closer to 22 for movies, wider for music. With a big projection screen, keeping them near the screen edges matters more than hitting an exact angle.
+- **Side surrounds**: 90 to 110 degrees, beside or slightly behind the seat, 1 to 2 feet above ear height.
+- **Rear surrounds**: 135 to 150 degrees, behind the seat. They need room: with your head against the back wall there is no "behind" to put sound in.
+- **Front wides** (in 9.x layouts): about 60 degrees, filling the gap between fronts and sides. Only worth it in wide rooms.
+
+## Amplified vs processing channels
+
+**Amplified channels** are the power amps built into the receiver. Each one drives one passive speaker.
+
+**Processing channels** are how many discrete outputs the decoder can produce. Many receivers process more than they power. A Denon AVR-X3800H, for example, has 9 amplified channels and 11-channel processing: it runs 5.1.4 or 7.1.2 on its own, and 7.1.4 once you add a two-channel amplifier to its pre-outs for the front left and right.
+
+The table on this site lists both. Use them like this:
+
+- If your layout's channel count is at or below **amplified channels**, the receiver runs it alone.
+- If it's above amplified but at or below **processing channels**, you need [an external amplifier](/guides/external-amplifiers) and the receiver must have pre-outs.
+- If it's above **processing**, the receiver can't decode that layout at all. No amp will fix it.
+
+AV processors take this to the end: zero amplified channels, all processing. They are for systems that already use separate amps.
+
+## How many subs?
+
+Subwoofers connect to **sub outputs**, not amplified channels. Most mid-range receivers have 2 sub outputs, and higher models have 4 that can be set up independently, so room correction can delay and level each sub separately. A receiver with one sub output can still feed two subs through a Y-splitter, but both get the same signal, which limits how well correction can smooth them. [Subwoofer placement](/guides/subwoofer-placement) explains why a second sub is worth planning for.
+
+## Choosing a layout for your room
+
+- **Small room, seat near the back wall**: 5.1.2. Skip rear surrounds; place the side surrounds slightly behind the seat at about 110 degrees.
+- **Typical living room**: 5.1.2 or 5.1.4. Heights add more than rears in most living rooms.
+- **Dedicated room, 2 or more feet behind the main seat**: 7.1.4. This is the layout most mixes are made for at home.
+- **Large room with two or more rows**: 7.1.4 or 9.1.6 so every row has real surround coverage.
+
+If you're not sure, buy a receiver with one step of headroom. A 9-channel receiver running 7.1 today can add two heights later without replacing anything.
+
+## Watch the marketing name
+
+Receivers are often sold as "9.4 channel" or "11.2 channel". That first number is the amplified channel count and the second is sub outputs. It does not tell you the processing limit, which is usually printed separately as something like "up to 7.1.4 processing". Check both numbers in the [receiver table](/products/receivers).
+
+## Find a receiver
+
+- [Receivers with 7 or more amplified channels](/products/receivers?channels=7-) cover 5.1.2 and 7.1.
+- [Receivers with 9 or more amplified channels](/products/receivers?channels=9-) cover 5.1.4 and 7.1.2.
+- [Receivers with 11-channel processing](/products/receivers?processing=11-) can reach 7.1.4, with an amp if needed.
+- [AV processors](/products/receivers?kind=Processor) for separates.
+
+Once your speakers are chosen, the [build page](/build) checks the receiver's channel count against your layout and flags it if you need an amp. The [room planner](/planner) draws the speaker positions for your room at these angles.

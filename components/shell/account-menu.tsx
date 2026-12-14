@@ -2,11 +2,13 @@
 
 import * as Headless from '@headlessui/react'
 import { useAuthActions } from '@convex-dev/auth/react'
-import { CircleUserRound, FolderOpen, LogIn, LogOut, UserPlus } from 'lucide-react'
+import { useQuery } from 'convex/react'
+import { CircleUserRound, FolderOpen, LogIn, LogOut, ShieldCheck, UserPlus } from 'lucide-react'
 import NextLink from 'next/link'
 import { useRouter } from 'next/navigation'
 import { cn } from '@/lib/ui/cn'
 import { Tooltip } from '@/components/ui/tooltip'
+import { api } from '@/convex/_generated/api'
 import { initialsFor, useViewer, type Viewer } from './use-viewer'
 
 const itemClass =
@@ -42,6 +44,7 @@ export function AccountMenu() {
   const viewer = useViewer()
   const signOut = useSignOut()
   const { signedIn, links } = accountLinks(viewer)
+  const isAdmin = useQuery(api.admin.isAdmin, signedIn ? {} : 'skip') === true
   const name = viewer.status === 'user' ? viewer.name : null
   const email = viewer.status === 'user' ? viewer.email : null
 
@@ -96,6 +99,14 @@ export function AccountMenu() {
             </NextLink>
           </Headless.MenuItem>
         ))}
+        {isAdmin && (
+          <Headless.MenuItem>
+            <NextLink href="/admin" className={itemClass}>
+              <ShieldCheck aria-hidden="true" className={iconClass} strokeWidth={1.75} />
+              Catalog admin
+            </NextLink>
+          </Headless.MenuItem>
+        )}
         {signedIn && (
           <Headless.MenuItem>
             <button type="button" onClick={() => void signOut()} className={itemClass}>

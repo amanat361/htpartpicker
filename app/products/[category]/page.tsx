@@ -2,9 +2,10 @@ import type { Metadata } from 'next'
 import NextLink from 'next/link'
 import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
-import { CategoryBrowser, CategoryBrowserSkeleton } from '@/components/browse/category-browser'
+import { CategoryBrowser, CategoryBrowserSkeleton, CategoryBrowserStatic } from '@/components/browse/category-browser'
 import { Skeleton } from '@/components/ui/skeleton'
-import { CATEGORIES, categoryBySlug } from '@/lib/catalog'
+import { CATEGORIES, categoryBySlug, type Category } from '@/lib/catalog'
+import { getCategoryRows } from '../data'
 
 export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ category: c.slug }))
@@ -67,11 +68,25 @@ async function CategoryView({ params }: Pick<PageProps<'/products/[category]'>, 
       <p className="mt-1 max-w-2xl text-sm/6 text-pretty text-fg-muted sm:text-base/7">{meta.description}</p>
 
       <div className="mt-6">
-        {/* The browser reads filters from the URL, so it streams in after the static header. */}
         <Suspense fallback={<CategoryBrowserSkeleton category={meta.key} />}>
-          <CategoryBrowser category={meta.key} />
+          <ServerRows category={meta.key} />
         </Suspense>
       </div>
     </div>
+  )
+}
+
+/**
+ * Rows come from the server (cached), so the HTML lists products. The URL-aware browser reads
+ * filters from search params, so it sits in its own boundary whose fallback is the same browser in
+ * its default state: the static shell holds the unfiltered table, then the filtered one streams in.
+ * A failed server read falls back to the client query and its skeleton.
+ */
+async function ServerRows({ category }: { category: Category }) {
+  const rows = await getCategoryRows(category).catch(() => undefined)
+  return (
+    <Suspense fallback={rows ? <CategoryBrowserStatic category={category} rows={rows} /> : <CategoryBrowserSkeleton category={category} />}>
+      <CategoryBrowser category={category} initialRows={rows} />
+    </Suspense>
   )
 }

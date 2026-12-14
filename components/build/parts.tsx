@@ -27,7 +27,8 @@ export function SpecChips({ product, className }: { product: Pick<LeanProduct, '
     <span className={cn('flex flex-wrap gap-1', className)}>
       {chips.map((c, i) => (
         <span key={i} className="inline-flex h-5 items-center rounded bg-fg/6 px-1.5 text-xs/5 text-fg-muted">
-          <Spec value={c.value} unit={c.unit} />
+          {/* Inch marks hug the number (65"), other units get the thin space (120 Hz). */}
+          <Spec value={c.value} unit={c.unit} unitClassName={c.unit === '"' ? 'ml-0 text-[1em] text-fg-muted' : undefined} />
         </span>
       ))}
     </span>
@@ -40,14 +41,17 @@ export function QtyStepper({
   max,
   onChange,
   label,
+  partName,
   disabled,
 }: {
   value: number
   min?: number
   max: number
   onChange: (next: number) => void
-  /** Accessible name: "Front L/R quantity". */
+  /** Accessible name, naming the part: "Klipsch RP-600M II quantity, Front L/R". */
   label: string
+  /** The part, for the button names ("Fewer Klipsch RP-600M II"). */
+  partName?: string
   disabled?: boolean
 }) {
   const btn =
@@ -71,7 +75,7 @@ export function QtyStepper({
       <button
         type="button"
         className={btn}
-        aria-label="Decrease"
+        aria-label={partName ? `Decrease ${partName} quantity` : 'Decrease quantity'}
         disabled={disabled || value <= min}
         onClick={() => onChange(value - 1)}
       >
@@ -83,7 +87,7 @@ export function QtyStepper({
       <button
         type="button"
         className={btn}
-        aria-label="Increase"
+        aria-label={partName ? `Increase ${partName} quantity` : 'Increase quantity'}
         disabled={disabled || value >= max}
         onClick={() => onChange(value + 1)}
       >

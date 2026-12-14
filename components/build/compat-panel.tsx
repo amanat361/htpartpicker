@@ -34,6 +34,8 @@ export function verdictOf(issues: readonly Issue[]): { severity: Severity; text:
   if (parts.length === 0) {
     return { severity: notes ? 'note' : 'ok', text: notes ? `No problems found, ${plural(notes, 'note', 'notes')}` : 'No problems found' }
   }
+  // Every open item is counted, so the header matches the list it expands to.
+  if (notes) parts.push(plural(notes, 'note', 'notes'))
   return { severity: errors ? 'error' : 'warning', text: parts.join(', ') }
 }
 

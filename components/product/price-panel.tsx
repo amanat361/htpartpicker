@@ -66,7 +66,7 @@ export function PricePanel({ product }: { product: PageProduct }) {
             <span className="text-2xl/9 font-semibold tracking-tight text-fg-muted">No price yet</span>
           ) : (
             <span className="text-3xl/9 font-semibold tracking-tight text-fg tabular-nums">
-              {formatPrice(best)}
+              {formatPrice(best, 'whole')}
             </span>
           )}
           {best !== null && note && <span className="text-sm text-fg-subtle">{note}</span>}
@@ -105,7 +105,8 @@ export function PricePanel({ product }: { product: PageProduct }) {
                       i === 0 ? 'font-semibold text-fg' : 'text-fg-muted'
                     )}
                   >
-                    {formatPrice(p.price)}
+                    {/* The retailer list is the one place with cents: it is what the checkout shows. */}
+                    {formatPrice(p.price, 'cents')}
                   </span>
                   <span className="inline-flex shrink-0 items-center gap-1 text-xs font-medium text-fg-subtle transition-colors group-hover:text-accent-ink">
                     <span className="max-[380px]:sr-only">Go to store</span>

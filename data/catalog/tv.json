@@ -23,7 +23,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 2",
       "Up to 165Hz VRR",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -76,7 +76,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 2",
       "Up to 165Hz VRR",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -129,7 +129,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 2",
       "Up to 165Hz VRR",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -177,7 +177,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "Up to 165Hz VRR",
       "Flush wall-mount design",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -225,7 +225,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "Up to 165Hz VRR",
       "Flush wall-mount design",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -271,9 +271,9 @@
     "summary": "LG's step-down OLED: same four HDMI 2.1 ports as the C6 with a slower 120Hz VRR ceiling and a less bright panel. The value way into OLED.",
     "highlights": [
       "4 HDMI 2.1 ports, all 4K/120",
-      "VRR capped at 120Hz",
+      "VRR up to 120Hz",
       "eARC on HDMI 2",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -319,9 +319,9 @@
     "summary": "LG's step-down OLED: same four HDMI 2.1 ports as the C6 with a slower 120Hz VRR ceiling and a less bright panel. The value way into OLED.",
     "highlights": [
       "4 HDMI 2.1 ports, all 4K/120",
-      "VRR capped at 120Hz",
+      "VRR up to 120Hz",
       "eARC on HDMI 2",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -363,7 +363,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 2",
       "Up to 144Hz VRR",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -405,7 +405,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 2",
       "Up to 144Hz VRR",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -447,7 +447,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "Up to 165Hz VRR",
       "Flush wall-mount design",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -489,7 +489,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "Up to 165Hz VRR",
       "Flush wall-mount design",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -530,8 +530,8 @@
     "highlights": [
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 3",
-      "VRR capped at 120Hz",
-      "No HDR10+ support"
+      "VRR up to 120Hz",
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -572,8 +572,8 @@
     "highlights": [
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 3",
-      "VRR capped at 120Hz",
-      "No HDR10+ support"
+      "VRR up to 120Hz",
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -621,7 +621,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 2",
       "Up to 144Hz VRR",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -669,7 +669,7 @@
       "4 HDMI 2.1 ports, all 4K/120",
       "eARC on HDMI 2",
       "Up to 144Hz VRR",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -711,7 +711,7 @@
       "4 HDMI 2.1 ports",
       "Up to 165Hz",
       "Matte anti-glare screen",
-      "No Dolby Vision (HDR10+ only)"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -753,7 +753,7 @@
       "4 HDMI 2.1 ports",
       "Up to 165Hz",
       "Matte anti-glare screen",
-      "No Dolby Vision (HDR10+ only)"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -795,7 +795,7 @@
       "4 HDMI 2.1 ports",
       "Up to 144Hz",
       "QD-OLED panel",
-      "No Dolby Vision (HDR10+ only)"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -837,7 +837,7 @@
       "4 HDMI 2.1 ports",
       "Up to 144Hz",
       "QD-OLED panel",
-      "No Dolby Vision (HDR10+ only)"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -879,7 +879,7 @@
       "4 HDMI 2.1 ports",
       "Up to 165Hz",
       "Anti-glare screen",
-      "No Dolby Vision (HDR10+ only)"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -921,7 +921,7 @@
       "4 HDMI 2.1 ports",
       "Up to 165Hz",
       "Anti-glare screen",
-      "No Dolby Vision (HDR10+ only)"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -968,7 +968,7 @@
     "highlights": [
       "60Hz panel",
       "Tizen smart platform",
-      "HDR10+ and HLG, no Dolby Vision"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "budget",
     "specs": {
@@ -1019,9 +1019,9 @@
     "summary": "Sony's QD-OLED: the most natural processing and motion in the class. Only two of the four HDMI ports are 2.1, so plan which devices go where.",
     "highlights": [
       "QD-OLED panel",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -1072,9 +1072,9 @@
     "summary": "Sony's QD-OLED: the most natural processing and motion in the class. Only two of the four HDMI ports are 2.1, so plan which devices go where.",
     "highlights": [
       "QD-OLED panel",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -1120,9 +1120,9 @@
     "summary": "Sony's 2024 flagship Mini-LED, still one of the brightest LCD TVs you can buy. Two HDMI 2.1 ports only.",
     "highlights": [
       "Mini-LED, very high brightness",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -1168,9 +1168,9 @@
     "summary": "Sony's 2024 flagship Mini-LED, still one of the brightest LCD TVs you can buy. Two HDMI 2.1 ports only.",
     "highlights": [
       "Mini-LED, very high brightness",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -1210,9 +1210,9 @@
     "summary": "Sony's 2024 flagship Mini-LED, still one of the brightest LCD TVs you can buy. Two HDMI 2.1 ports only.",
     "highlights": [
       "Mini-LED, very high brightness",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -1268,9 +1268,9 @@
     "summary": "Sony's 2026 flagship, using a True RGB backlight (separate red, green and blue LEDs) for wider colour than a normal Mini-LED. Two HDMI 2.1 ports.",
     "highlights": [
       "True RGB backlight",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -1321,9 +1321,9 @@
     "summary": "Sony's 2026 flagship, using a True RGB backlight (separate red, green and blue LEDs) for wider colour than a normal Mini-LED. Two HDMI 2.1 ports.",
     "highlights": [
       "True RGB backlight",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -1379,9 +1379,9 @@
     "summary": "Sony's 2026 step-down True RGB set: RGB backlight colour at a lower price than the Bravia 9 II. Only two HDMI 2.1 ports.",
     "highlights": [
       "True RGB backlight",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -1432,9 +1432,9 @@
     "summary": "Sony's 2026 step-down True RGB set: RGB backlight colour at a lower price than the Bravia 9 II. Only two HDMI 2.1 ports.",
     "highlights": [
       "True RGB backlight",
-      "HDMI 2.1 on ports 3 and 4 only",
+      "Two HDMI 2.1 ports (3 and 4)",
       "eARC on HDMI 3",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -1482,7 +1482,7 @@
       "All 4 HDMI ports are 2.1",
       "120Hz native",
       "Google TV with Gemini",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "budget",
     "specs": {
@@ -1530,7 +1530,7 @@
       "All 4 HDMI ports are 2.1",
       "120Hz native",
       "Google TV with Gemini",
-      "No HDR10+ support"
+      "Dolby Vision, HDR10 and HLG"
     ],
     "tier": "budget",
     "specs": {
@@ -2423,7 +2423,7 @@
       "QD-OLED with Glare Free screen",
       "Up to 165Hz VRR",
       "4 HDMI inputs",
-      "HDR10+ but no Dolby Vision"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -2476,7 +2476,7 @@
       "QD-OLED with Glare Free screen",
       "Up to 165Hz VRR",
       "4 HDMI inputs",
-      "HDR10+ but no Dolby Vision"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "flagship",
     "specs": {
@@ -2524,7 +2524,7 @@
       "OLED HDR+",
       "Up to 165Hz VRR",
       "4 HDMI inputs",
-      "No Dolby Vision"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -2577,7 +2577,7 @@
       "OLED HDR+",
       "Up to 165Hz VRR",
       "4 HDMI inputs",
-      "No Dolby Vision"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -2625,7 +2625,7 @@
       "Mini-LED Neo QLED",
       "Glare Free screen",
       "144Hz VRR",
-      "No Dolby Vision (HDR10+ only)"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -2673,7 +2673,7 @@
       "Mini-LED Neo QLED",
       "Glare Free screen",
       "144Hz VRR",
-      "No Dolby Vision (HDR10+ only)"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "premium",
     "specs": {
@@ -2726,7 +2726,7 @@
       "Quantum Mini LED full array",
       "144Hz Motion Xcelerator",
       "4 HDMI inputs",
-      "No Dolby Vision"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -2774,7 +2774,7 @@
       "Quantum Mini LED full array",
       "144Hz Motion Xcelerator",
       "4 HDMI inputs",
-      "No Dolby Vision"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -2816,7 +2816,7 @@
       "QD Mini LED",
       "120Hz native, 144Hz Motion Xcelerator",
       "4 HDMI inputs",
-      "No Dolby Vision"
+      "HDR10+, HDR10 and HLG"
     ],
     "tier": "mid",
     "specs": {
@@ -2855,7 +2855,7 @@
     "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/01QM9K-Front-hero1.png?v=1787560941",
     "summary": "TCL's 2025 flagship Mini-LED with very high claimed brightness and 144Hz. Out of stock at TCL.com; watch for clearance.",
     "highlights": [
-      "Up to 6,500-nit claimed HDR brightness",
+      "Rated up to 6,500 nits peak HDR brightness",
       "144Hz native panel",
       "Dolby Vision IQ and HDR10+",
       "Bang & Olufsen audio"
@@ -2898,7 +2898,7 @@
     "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/01QM9K-Front-hero1.png?v=1787560941",
     "summary": "The 75-inch size of TCL's 2025 flagship Mini-LED. Out of stock at TCL.com.",
     "highlights": [
-      "Up to 6,500-nit claimed HDR brightness",
+      "Rated up to 6,500 nits peak HDR brightness",
       "144Hz native panel",
       "Dolby Vision IQ and HDR10+",
       "Bang & Olufsen audio"

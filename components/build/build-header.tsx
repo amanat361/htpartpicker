@@ -29,8 +29,9 @@ import { useEnsureSession } from '@/lib/auth/client'
 import { formatPrice, formatRelative } from '@/lib/ui/format'
 import { cn } from '@/lib/ui/cn'
 import { errorMessage, showBuildToast } from './build-toast'
-import { LAYOUT_OPTIONS, layoutDescription, layoutLabel, SOUNDBAR_LAYOUT, type BuildWithLines, type Totals } from './model'
+import { copyName, LAYOUT_OPTIONS, layoutDescription, layoutLabel, SOUNDBAR_LAYOUT, type BuildWithLines, type Totals } from './model'
 import { ShareDialog } from './share-dialog'
+import { PublishBuildButton } from '@/components/community'
 
 // ---------------------------------------------------------------------------
 // Name
@@ -224,7 +225,7 @@ export function BuildHeader({
 
   async function duplicateBuild() {
     try {
-      const { id } = await duplicate({ id: build._id })
+      const { id } = await duplicate({ id: build._id, name: copyName(build.name) })
       setCurrentBuildId(id)
       showBuildToast({ message: 'Duplicated. You’re editing the copy.' })
     } catch (e) {
@@ -284,12 +285,13 @@ export function BuildHeader({
           )}
           <Price value={totals.priced > 0 ? totals.total : null} style="whole" className="text-[2rem]/9 font-semibold tracking-[-0.02em] text-fg" emptyLabel="No prices yet" />
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <BuildSwitcher currentId={build._id} onNew={() => void startNew()} />
           <Button outline onClick={() => setSharing(true)}>
             <Share2 data-slot="icon" />
             Share
           </Button>
+          <PublishBuildButton buildId={build._id} />
           <Dropdown>
             <DropdownButton plain aria-label="More actions" className="px-2!">
               <MoreHorizontal data-slot="icon" />

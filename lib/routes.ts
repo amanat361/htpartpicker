@@ -1,13 +1,13 @@
 /**
- * Pages that exist yet. Phase 4 ships guides, the guided builder and the room planner; until then
- * links to them stay hidden instead of leading to 404s. Flip a flag when its route lands.
+ * Pages that exist. Every flag is on since phase 4 shipped guides, the guided builder and the room
+ * planner; the flags stay so a route can be hidden again without hunting down its links.
  */
 import type { GuideSlug } from "./compat/types";
 
 export const LIVE_ROUTES: Readonly<Record<"guides" | "guided" | "planner", boolean>> = {
-  guides: false,
-  guided: false,
-  planner: false,
+  guides: true,
+  guided: true,
+  planner: true,
 };
 
 /** Link to a guide, or null while guides aren't live. */

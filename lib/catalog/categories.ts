@@ -262,11 +262,12 @@ export const COLUMNS: Record<Category, readonly Column[]> = {
   ],
   speaker: [
     { id: "role", key: "specs.role", label: "Type", format: "text", align: "left", mobile: true },
-    { id: "soldAs", key: "specs.soldAs", label: "Sold as", format: "text", align: "left" },
     { id: "sens", key: "specs.sensitivityDb", label: "Sensitivity", unit: "dB", format: "decimal", decimals: 1, align: "right", hint: "Loudness at 2.83 V / 1 m. Higher needs less power." },
     { id: "imp", key: "specs.impedanceOhms", label: "Impedance", unit: "Ω", format: "int", align: "right" },
     { id: "freq", key: "specs.freqLowHz", label: "Frequency response", format: "freqRange", align: "right", mobile: true },
     { id: "power", key: "specs.powerMaxW", label: "Recommended power", format: "powerRange", align: "right" },
+    // The price cell already says "per pair" or "each", so this one can drop off first.
+    { id: "soldAs", key: "specs.soldAs", label: "Sold as", format: "text", align: "left" },
     { id: "drivers", key: "specs.drivers", label: "Drivers", format: "text", align: "left", sortKey: null },
   ],
   subwoofer: [

@@ -1,4 +1,4 @@
-import { Check, ChevronRight, ExternalLink } from 'lucide-react'
+import { ChevronRight, ExternalLink } from 'lucide-react'
 import NextLink from 'next/link'
 import { ProductImage } from '@/components/browse/product-image'
 import { Badge } from '@/components/catalyst/badge'
@@ -82,7 +82,8 @@ export function ProductIdentity({ product, family }: { product: PageProduct; fam
         <ul className="mt-4 space-y-1.5">
           {product.highlights.map((h) => (
             <li key={h} className="flex gap-2.5 text-sm/6 text-fg-muted">
-              <Check aria-hidden="true" className="mt-1 size-3.5 shrink-0 text-fg-subtle" strokeWidth={2.25} />
+              {/* A neutral bullet: highlights are facts, and a check mark would read as an endorsement. */}
+              <span aria-hidden="true" className="mt-[0.6875rem] size-1 shrink-0 rounded-full bg-fg-subtle" />
               <span className="min-w-0">{h}</span>
             </li>
           ))}

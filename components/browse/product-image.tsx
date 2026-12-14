@@ -20,7 +20,7 @@ const SIZES = {
 const ICON_SIZES = { '2xs': 'size-3.5', xs: 'size-4', sm: 'size-5', md: 'size-7', lg: 'size-9', fill: 'size-10' } as const
 
 /**
- * A product photo in a fixed box: object-contain on a soft panel so white-background and cut-out
+ * A product photo in a fixed box: object-contain on the image tile token so white-background and cut-out
  * shots sit alike. Lazy loads, fades in when ready (no pop), and falls back to the category icon
  * when there is no image or it fails to load. Image hosts are many, so this is a plain <img>.
  */
@@ -51,9 +51,9 @@ export function ProductImage({
     <span
       className={cn(
         'relative isolate flex shrink-0 items-center justify-center overflow-hidden ring-1 ring-border ring-inset',
-        // Product shots are mostly on white, so a photo gets a near-white tile in both themes and
-        // multiplies into it; the icon fallback sits on the regular raised panel.
-        showImage ? 'bg-[color-mix(in_oklch,white_90%,var(--color-raised))]' : 'bg-raised',
+        // Product shots are mostly on white, so a photo gets the --image-tile token (off-white in
+        // both themes) and multiplies into it; the icon fallback sits on the regular raised panel.
+        showImage ? 'bg-image-tile' : 'bg-raised',
         SIZES[size],
         className
       )}
@@ -64,7 +64,7 @@ export function ProductImage({
           className={cn(
             'absolute transition-opacity duration-150',
             ICON_SIZES[size],
-            showImage ? 'text-[color-mix(in_oklch,black_35%,white)]' : 'text-fg-subtle'
+            showImage ? 'text-image-tile-icon' : 'text-fg-subtle'
           )}
         />
       )}

@@ -1,8 +1,9 @@
-import { ArrowRight, CircleCheck, Route, Ruler, TriangleAlert, Users } from 'lucide-react'
+import { ArrowRight, BookOpen, CircleCheck, Route, Ruler, TriangleAlert, Users } from 'lucide-react'
 import NextLink from 'next/link'
 import { Button } from '@/components/catalyst/button'
 import { CategoryIcon } from '@/components/shell/category-icon'
 import { CATEGORIES, categoryHref } from '@/components/shell/nav'
+import { StaffPicks } from '@/components/landing/staff-picks'
 import { Price } from '@/components/ui/price'
 import { fetchQuery } from 'convex/nextjs'
 import { cacheLife, cacheTag } from 'next/cache'
@@ -12,7 +13,7 @@ import type { Slot } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 
 /*
- * Landing page. The example build reads real catalog prices; phase 4 adds featured community builds.
+ * Landing page. The example build reads real catalog prices; staff picks come from published builds.
  */
 
 /** A real 5.1.2 build from the catalog, minus the surrounds (the compat line asks for them). */
@@ -56,7 +57,7 @@ async function getExampleBuild(): Promise<ExampleRow[]> {
   }
 }
 
-const TOOLS = [
+const TOOLS: { title: string; href: string; icon: typeof Ruler; body: string; cta?: string }[] = [
   {
     title: 'Room planner',
     href: '/planner',
@@ -74,6 +75,13 @@ const TOOLS = [
     href: '/builds',
     icon: Users,
     body: 'See what people actually built, upvote the good ones and clone a starting point.',
+  },
+  {
+    title: 'Start here guide',
+    href: '/guides/start-here',
+    icon: BookOpen,
+    body: 'What to buy first, how the room shapes it and where the money matters.',
+    cta: 'Read the guide',
   },
 ]
 
@@ -150,14 +158,16 @@ export default async function Home() {
         </ul>
       </section>
 
+      <StaffPicks />
+
       {/* Tools */}
       <section aria-labelledby="tools-heading" className="border-t border-border">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <h2 id="tools-heading" className="text-2xl/8 font-semibold tracking-tight text-fg">
             Not sure where to start?
           </h2>
-          <div className="mt-8 grid gap-10 md:grid-cols-3 md:gap-8">
-            {TOOLS.map(({ title, href, icon: Icon, body }) => (
+          <div className="mt-8 grid gap-10 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4">
+            {TOOLS.map(({ title, href, icon: Icon, body, cta }) => (
               <div key={href}>
                 <Icon aria-hidden="true" strokeWidth={1.75} className="size-5 text-accent-ink" />
                 <h3 className="mt-3 text-base/6 font-semibold text-fg">{title}</h3>
@@ -166,7 +176,7 @@ export default async function Home() {
                   href={href}
                   className="mt-3 inline-flex items-center gap-1 rounded-md text-sm font-medium text-fg transition-colors hover:text-accent-ink"
                 >
-                  Open {title.toLowerCase()}
+                  {cta ?? `Open ${title.toLowerCase()}`}
                   <ArrowRight aria-hidden="true" className="size-4" />
                 </NextLink>
               </div>

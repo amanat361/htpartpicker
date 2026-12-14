@@ -136,3 +136,22 @@ describe('helpers', () => {
     expect(joinLines(build, [p])).toHaveLength(1)
   })
 })
+
+describe('copy names', () => {
+  test('duplicates and clones read "Copy of <name>"', async () => {
+    const { copyName } = await import('./model')
+    expect(copyName('Living room 7.2.4')).toBe('Copy of Living room 7.2.4')
+    expect(copyName('Copy of Living room')).toBe('Copy of Living room')
+    expect(copyName('x'.repeat(90))).toHaveLength(80)
+  })
+})
+
+describe('compat verdict', () => {
+  test('the header counts notes alongside problems', async () => {
+    const { verdictOf } = await import('./compat-panel')
+    const mk = (severity: 'error' | 'warning' | 'note' | 'ok', id: string) => ({ id, severity, title: id, detail: '', slots: [], productIds: [] })
+    expect(verdictOf([mk('error', 'a'), mk('warning', 'b'), mk('note', 'c')]).text).toBe('1 problem, 1 thing to check, 1 note')
+    expect(verdictOf([mk('error', 'a'), mk('note', 'c'), mk('note', 'd')]).text).toBe('1 problem, 2 notes')
+    expect(verdictOf([mk('note', 'c'), mk('ok', 'd')]).text).toBe('No problems found, 1 note')
+  })
+})

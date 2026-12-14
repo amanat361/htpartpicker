@@ -32,7 +32,7 @@
     "highlights": [
       "9.1.4 Dolby Atmos from one bar",
       "Trueplay room tuning",
-      "HDMI eARC only, no HDMI inputs",
+      "Connects to the TV over HDMI eARC",
       "Expands with Sonos Sub and Era 300 rears"
     ],
     "tier": "premium",
@@ -77,7 +77,7 @@
     "highlights": [
       "7.1.2 Dolby Atmos in a 29.5 inch bar",
       "Trueplay room tuning",
-      "HDMI eARC only, no HDMI inputs",
+      "Connects to the TV over HDMI eARC",
       "Expands with Sonos Sub and rear speakers"
     ],
     "tier": "mid",
@@ -126,7 +126,7 @@
     "summary": "The small-room Sonos bar with Atmos support and an eARC port. It is the cheapest way into the Sonos surround ecosystem with a real TV connection.",
     "highlights": [
       "Dolby Atmos support, 25.6 inch width",
-      "HDMI eARC only, no HDMI inputs",
+      "Connects to the TV over HDMI eARC",
       "Trueplay room tuning",
       "Add Sonos Sub and rear speakers later"
     ],
@@ -175,7 +175,7 @@
     "imageUrl": "https://media.sonos.com/images/znqtjj88/production/66e3cfe30d0b259876278d17a526295d43f044e5-2480x2480.png",
     "summary": "A small stereo bar for bedrooms and desks. It connects by optical only, so it will not work with a TV that has no optical out, and it has no Atmos.",
     "highlights": [
-      "Optical input only, no HDMI",
+      "Connects to the TV over optical",
       "21.9 inch width",
       "Trueplay room tuning",
       "Can be paired with a Sonos Sub"
@@ -352,7 +352,7 @@
     "highlights": [
       "5.1.2 with a wireless sub",
       "1 HDMI input at 4K60 passthrough",
-      "Dolby Atmos, no DTS:X",
+      "Dolby Atmos decoding",
       "Q-Symphony pairing with Samsung TVs"
     ],
     "tier": "mid",
@@ -395,7 +395,7 @@
     "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-qs90h-za/gallery/us-q-series-soundbar-hw-qs90h-hw-qs90h-za-552196840?$720_576_PNG$",
     "summary": "A single wide bar with built-in woofers and no sub to place. Pick it for a clean setup that still has DTS:X and Atmos height.",
     "highlights": [
-      "All-in-one, no separate sub",
+      "All-in-one bar with built-in woofers",
       "DTS:X and Dolby Atmos",
       "1 HDMI input at 4K60 passthrough",
       "49 inch bar"
@@ -488,7 +488,7 @@
       "13 speakers, 7.0.2 layout",
       "Sound Field Optimization room calibration",
       "HDMI 2.1: 4K120, VRR, 1 input plus eARC",
-      "Sony Sub and rear speakers sold separately"
+      "Expands with a Sony sub and rear speakers"
     ],
     "tier": "flagship",
     "specs": {
@@ -533,7 +533,7 @@
       "11 speakers, 5.0.2 layout",
       "Sound Field Optimization room calibration",
       "HDMI 2.1: 4K120, VRR, 1 input plus eARC",
-      "Sony Sub and rear speakers sold separately"
+      "Expands with a Sony sub and rear speakers"
     ],
     "tier": "premium",
     "specs": {
@@ -621,7 +621,7 @@
     "summary": "A basic 3.1 bar and wireless sub for a TV that sounds thin. Atmos and DTS:X are decoded, but there are no up-firing drivers, so height is virtual.",
     "highlights": [
       "3.1 with a wireless sub",
-      "eARC output only, no HDMI input",
+      "Connects to the TV over HDMI eARC",
       "35.5 inch bar",
       "Atmos and DTS:X decoding"
     ],
@@ -667,8 +667,8 @@
     "highlights": [
       "9 speakers with 2 up-firing",
       "ADAPTiQ room calibration",
-      "HDMI eARC only, no HDMI inputs",
-      "Bose bass module and surrounds sold separately"
+      "Connects to the TV over HDMI eARC",
+      "Expands with a Bose bass module and surrounds"
     ],
     "tier": "premium",
     "specs": {
@@ -712,8 +712,8 @@
     "highlights": [
       "Dolby Atmos FlexConnect with M7/M5 speakers",
       "AI Room Calibration",
-      "HDMI eARC output only, no HDMI inputs",
-      "Surrounds and sub sold separately"
+      "Connects to the TV over HDMI eARC",
+      "Expands with LG surrounds and a sub"
     ],
     "tier": "premium",
     "specs": {
@@ -1011,7 +1011,7 @@
       "Dirac Live room correction",
       "5.1.2 with built-in subwoofers",
       "1 HDMI input plus eARC, DTS:X decoding",
-      "Flexus surrounds and sub sold separately"
+      "Expands with Flexus surrounds and a sub"
     ],
     "tier": "premium",
     "specs": {
@@ -1051,7 +1051,7 @@
       "3.1.2 with two built-in 4 inch woofers",
       "HDMI eARC, USB-C, optical, Bluetooth",
       "Subwoofer RCA output",
-      "Flexus surrounds and sub sold separately"
+      "Expands with Flexus surrounds and a sub"
     ],
     "tier": "mid",
     "specs": {

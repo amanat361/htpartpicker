@@ -3,7 +3,7 @@
 import { useCallback, useMemo } from 'react'
 import { useCurrentBuild } from '@/hooks/useCurrentBuild'
 import { checkCandidate, type BuildContext, type Issue } from '@/lib/compat'
-import type { Slot } from '@/lib/catalog'
+import { SLOTS, type Slot } from '@/lib/catalog'
 import { pickSlot } from '@/components/build/add-to-build'
 import type { LeanProduct } from './model'
 
@@ -11,10 +11,13 @@ export type CompatStatus = 'compatible' | 'warning' | 'incompatible'
 export type CompatResult = { status: CompatStatus; issues: Issue[]; slot: Slot }
 
 /**
- * The slot a browsed product would go into in this build: the same pick "Add to build" makes
- * (an open slot the layout uses first), so the status dot matches what adding it would do.
+ * The slot a browsed product is checked against. With a `?slot=` hint (the build page's "Choose
+ * front speakers" link) every row of that category is judged for that slot, so a center speaker
+ * reads "Not a front speaker" instead of passing as a center. Without one it is the same pick
+ * "Add to build" makes (an open slot the layout uses first).
  */
 export function likelySlot(product: LeanProduct, ctx: BuildContext | null, preferred?: Slot): Slot | null {
+  if (preferred && (SLOTS[preferred].categories as readonly string[]).includes(product.category)) return preferred
   return pickSlot(product, ctx, preferred).slot
 }
 
