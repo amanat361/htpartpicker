@@ -26,7 +26,6 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  icons: { icon: '/icon.svg' },
   openGraph: {
     type: 'website',
     siteName: SITE_NAME,
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
     url: '/',
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
   },

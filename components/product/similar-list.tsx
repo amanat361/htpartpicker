@@ -67,7 +67,7 @@ export function SimilarList({ items }: { items: LeanProduct[] }) {
               href={`/product/${p.slug}`}
               className="group flex items-center gap-3 rounded-lg px-2 py-2.5 transition-colors duration-150 hover:bg-raised sm:gap-4 sm:px-3"
             >
-              <ProductImage src={p.imageUrl} alt="" category={p.category} size="sm" />
+              <ProductImage src={p.imageUrl} alt="" category={p.category} specs={p.specs} size="sm" />
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-sm/5 font-medium text-fg">{p.name}</span>
                 {specs && <span className="mt-0.5 block truncate text-xs/5 text-fg-muted tabular-nums">{specs}</span>}

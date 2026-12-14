@@ -52,6 +52,7 @@ export function ProductHero({ product }: { product: PageProduct }) {
         src={product.imageUrl}
         alt={product.name}
         category={product.category}
+        specs={product.specs}
         size="fill"
         priority
         className="sm:p-10"

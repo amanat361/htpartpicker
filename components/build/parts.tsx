@@ -14,10 +14,10 @@ export function ProductThumb({
   product,
   className,
 }: {
-  product: Pick<LeanProduct, 'imageUrl' | 'category' | 'name'>
+  product: Pick<LeanProduct, 'imageUrl' | 'category' | 'name' | 'specs'>
   className?: string
 }) {
-  return <ProductImage src={product.imageUrl} alt="" category={product.category} size="xs" className={className} />
+  return <ProductImage src={product.imageUrl} alt="" category={product.category} specs={product.specs} size="xs" className={className} />
 }
 
 export function SpecChips({ product, className }: { product: Pick<LeanProduct, 'category' | 'specs'>; className?: string }) {

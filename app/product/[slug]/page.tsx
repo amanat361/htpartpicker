@@ -32,12 +32,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (p === null) return { title: 'Part not found', robots: { index: false } }
   const title = `${p.name} specs and prices`
   const description = describe(p)
-  const images = p.imageUrl ? [{ url: p.imageUrl, alt: p.name }] : undefined
+  // The share image is ./opengraph-image.tsx (photo or product art, specs, best price).
   return {
     title,
     description,
-    openGraph: { title, description, type: 'website', images },
-    twitter: { card: images ? 'summary_large_image' : 'summary', title, description, images },
+    openGraph: { title, description, type: 'website' },
+    twitter: { card: 'summary_large_image', title, description },
   }
 }
 

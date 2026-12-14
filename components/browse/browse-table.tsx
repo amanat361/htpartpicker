@@ -244,7 +244,7 @@ function NameCell({ p }: { p: LeanProduct }) {
   const { brand, rest } = splitName(p)
   return (
     <div className="flex min-w-0 items-center gap-3">
-      <ProductImage src={p.imageUrl} alt="" category={p.category} size="xs" />
+      <ProductImage src={p.imageUrl} alt="" category={p.category} specs={p.specs} size="xs" />
       <div className="min-w-0">
         <NextLink
           href={productHref(p)}
@@ -405,7 +405,7 @@ export function BrowseList({ category, rows, compat, compareIds, compareFull, on
         return (
           <li key={p._id} className={cn('relative flex gap-3 py-3', inCompare && 'bg-accent-soft/40')}>
             <div className="relative">
-              <ProductImage src={p.imageUrl} alt="" category={p.category} size="md" />
+              <ProductImage src={p.imageUrl} alt="" category={p.category} specs={p.specs} size="md" />
               {compat && result && (
                 <span className="absolute -top-1 -left-1 z-10 rounded-full bg-bg p-0.5">
                   <CompatDot result={result} />

@@ -302,7 +302,7 @@ function ProductHead({ product: p, onRemove }: { product: LeanProduct; onRemove:
     // inline-size containment: the photo's natural width must not widen the column.
     <div className="relative flex flex-col [contain:inline-size]">
       <div className="relative">
-        <ProductImage src={p.imageUrl} alt={p.name} category={p.category} size="fill" className="aspect-[4/3]" priority />
+        <ProductImage src={p.imageUrl} alt={p.name} category={p.category} specs={p.specs} size="fill" className="aspect-[4/3]" priority />
         {/* Tooltip wraps its trigger in a relative span, so the corner position lives out here. */}
         <div className="absolute top-1.5 right-1.5">
         <Tooltip content="Remove from compare" side="bottom" align="end">
