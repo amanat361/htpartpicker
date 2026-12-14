@@ -20,3 +20,11 @@ test('rate limit and unknown', () => {
   expect(authErrorOf('signin', { error: 'RATE_LIMITED', retryAfterMs: 600_000 }).message).toContain('10 minutes')
   expect(authErrorOf('signin', { error: 'OTHER_ERROR' }).field).toBe('form')
 })
+
+test('sign-up throttle, network and server failures read differently', () => {
+  expect(authErrorOf('signup', { error: 'RATE_LIMITED', retryAfterMs: 120_000 }).message).toBe(
+    'Too many new accounts right now. Wait 2 minutes and try again.'
+  )
+  expect(authErrorOf('signin', { error: 'NETWORK_ERROR' }).message).toContain('Check your connection')
+  expect(authErrorOf('signup', { error: 'OTHER_ERROR' }).message).toBe('Something went wrong on our side. Try again in a moment.')
+})

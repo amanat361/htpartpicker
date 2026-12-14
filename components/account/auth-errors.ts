@@ -44,10 +44,14 @@ export function authErrorOf(
     case 'PASSWORD_TOO_COMMON':
       return { field: pw, message: 'That password is too common. Pick one that is harder to guess.' }
     case 'RATE_LIMITED':
-      return { field: 'form', message: `Too many tries. Wait ${seconds(e.retryAfterMs)} and try again.` }
+      return mode === 'signup'
+        ? { field: 'form', message: `Too many new accounts right now. Wait ${seconds(e.retryAfterMs)} and try again.` }
+        : { field: 'form', message: `Too many tries. Wait ${seconds(e.retryAfterMs)} and try again.` }
     case 'NOT_LOGGED_IN':
       return { field: 'form', message: 'Your session ended. Sign in again, then change your password.' }
-    default:
+    case 'NETWORK_ERROR':
       return { field: 'form', message: "We couldn't reach the server. Check your connection and try again." }
+    default:
+      return { field: 'form', message: 'Something went wrong on our side. Try again in a moment.' }
   }
 }

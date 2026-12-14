@@ -7,6 +7,7 @@
       "dependencies": {
         "@auth/core": "0.37.0",
         "@convex-dev/auth": "2.1.0",
+        "@convex-dev/rate-limiter": "0.3.2",
         "@headlessui/react": "^2.2.10",
         "@mdx-js/loader": "^3.1.1",
         "@mdx-js/react": "^3.1.1",

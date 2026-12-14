@@ -24,6 +24,11 @@
  *    (validated email, password reset by email). Until then there is no
  *    password reset; `changePassword` works for signed-in users.
  *
+ * Abuse limits (see "Throttles" below): failed sign-ins are limited per
+ * account by the password component (5 tries, then 1 a minute). New accounts
+ * are limited per client IP and in total by `createAccountUser`, which runs
+ * inside the sign-up transaction before the password is hashed.
+ *
  * Anonymous -> account carry-over: see `prepareUpgrade` / `claimUpgrade` in
  * convex/users.ts. The user callbacks (createUser/onSignIn) run through the
  * auth component, where `ctx.auth` is not available, so they can't see who
@@ -41,11 +46,13 @@ import {
   type GenericMutationCtx,
   type RegisteredMutation,
 } from "convex/server";
-import { v, type Infer } from "convex/values";
+import { ConvexError, v, type Infer } from "convex/values";
+import { HOUR, RateLimiter } from "@convex-dev/rate-limiter";
 import { setupConvexAuth } from "@convex-dev/auth/server";
 import { setupUsernamePassword } from "@convex-dev/auth/methods/username-password/server";
 import { components, internal } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
+import { internalMutation } from "./_generated/server";
 
 const auth = setupConvexAuth({
   component: components.auth,
@@ -65,8 +72,52 @@ export const { signUpWithUsernamePassword, signInWithUsernamePassword, changePas
     component: components.authPassword,
     usernameComponent: components.authUsername,
   }).attachUserCallbacks({
-    createUser: internal.users.createPasswordUser,
+    createUser: internal.auth.createAccountUser,
   });
+
+// ---------------------------------------------------------------------------
+// Throttles
+// ---------------------------------------------------------------------------
+
+/**
+ * Sign-up limits. Sign-ups from the site reach Convex through the Next.js
+ * proxy (app/auth/signin), so their IP is a Vercel egress address shared by
+ * many visitors: the per-IP bucket is generous for that reason, and mostly
+ * stops scripts that call the deployment directly. The global bucket is the
+ * backstop for a spray from many addresses.
+ */
+const signUpLimits = new RateLimiter(components.rateLimiter, {
+  signUpPerIp: { kind: "token bucket", rate: 30, period: HOUR, capacity: 10 },
+  signUpGlobal: { kind: "token bucket", rate: 300, period: HOUR, capacity: 60 },
+});
+
+/**
+ * The createUser callback of the password method. It runs inside the sign-up
+ * mutation, after the email and password checks and before the password is
+ * hashed, so a throttled sign-up costs no hash and leaves nothing behind (the
+ * throw rolls the whole sign-up back). The client reads the `RATE_LIMITED`
+ * code from the ConvexError (lib/auth/client.ts).
+ */
+export const createAccountUser = internalMutation({
+  args: {
+    method: v.object({ name: v.literal("usernamePassword"), profile: v.object({}) }),
+  },
+  returns: v.id("users"),
+  handler: async (ctx, args): Promise<Id<"users">> => {
+    const { ip } = await ctx.meta.getRequestMetadata();
+    const checks = [
+      ...(ip === null ? [] : [{ name: "signUpPerIp" as const, key: ip }]),
+      { name: "signUpGlobal" as const, key: undefined },
+    ];
+    for (const { name, key } of checks) {
+      const status = await signUpLimits.limit(ctx, name, { key });
+      if (!status.ok) {
+        throw new ConvexError({ code: "RATE_LIMITED", retryAfterMs: status.retryAfter });
+      }
+    }
+    return await ctx.runMutation(internal.users.createPasswordUser, args);
+  },
+});
 
 // ---------------------------------------------------------------------------
 // Anonymous method (see file comment)

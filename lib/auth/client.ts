@@ -8,7 +8,9 @@
  *   the visitor in anonymously through the /auth/signin proxy.
  * - `useAccountAuth()` is the only way the UI signs up or signs in. It checks
  *   the email format, prepares the carry-over ticket while still anonymous
- *   (saved to sessionStorage), then signs in.
+ *   (saved to sessionStorage), then signs in. Signing in over an anonymous
+ *   session runs inside the auth client's `withSignInPending`, so the Convex
+ *   client picks up the new token right away (see `useAccountAuth`).
  * - `<AccountSync />` (mounted once in app/providers.tsx) finishes the
  *   carry-over once the account session is live, retries it on the next load
  *   if the tab reloaded in between, gives new accounts their default display
@@ -22,8 +24,11 @@ import {
 import { ConvexHttpClient } from "convex/browser";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import { ConvexError } from "convex/values";
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useContext, useEffect, useRef } from "react";
 import { api } from "@/convex/_generated/api";
+// Not an entry point of the package; the same module the provider's file-path
+// import (lib/auth/provider.tsx) loads. Pinned to @convex-dev/auth 2.1.0.
+import { AuthClientContext } from "../../node_modules/@convex-dev/auth/dist/react/client.js";
 
 type SlimTokens = { accessToken: string; userId: string };
 type SlimSignIn = { status: "complete"; tokens: SlimTokens };
@@ -185,7 +190,32 @@ export function useEnsureSession() {
 // Sign up / sign in with carry-over
 // ---------------------------------------------------------------------------
 
-type InvalidEmail = { status: "error"; userError: { error: "INVALID_EMAIL" } };
+type ClientError =
+  | { status: "error"; userError: { error: "INVALID_EMAIL" } }
+  | { status: "error"; userError: { error: "RATE_LIMITED"; retryAfterMs: number } }
+  | { status: "error"; userError: { error: "NETWORK_ERROR" } };
+
+type MethodResult = { status: "complete" } | { status: "error"; userError: { error: string; cause?: unknown } };
+
+/**
+ * Turn a thrown call (folded into `OTHER_ERROR` by the method hooks) into an
+ * error the form can explain: the sign-up throttle in convex/auth.ts throws a
+ * `RATE_LIMITED` ConvexError, and a failed fetch means the network.
+ */
+export function explainThrown<R extends MethodResult>(result: R): R | ClientError {
+  if (result.status !== "error" || result.userError.error !== "OTHER_ERROR") return result;
+  const cause = result.userError.cause;
+  if (convexErrorCode(cause) === "RATE_LIMITED") {
+    const data: unknown = (cause as ConvexError<Record<string, never>>).data;
+    const ms = typeof data === "object" && data !== null && "retryAfterMs" in data ? data.retryAfterMs : null;
+    const retryAfterMs = typeof ms === "number" ? ms : 60_000;
+    return { status: "error", userError: { error: "RATE_LIMITED", retryAfterMs } };
+  }
+  if (cause instanceof TypeError || (typeof navigator !== "undefined" && navigator.onLine === false)) {
+    return { status: "error", userError: { error: "NETWORK_ERROR" } };
+  }
+  return result;
+}
 
 /**
  * `signUp(email, password)` and `signIn(email, password)`. The result is the
@@ -196,6 +226,7 @@ type InvalidEmail = { status: "error"; userError: { error: "INVALID_EMAIL" } };
 export function useAccountAuth() {
   const { signUp: rawSignUp, pending: signUpPending } = useSignUpWithUsernamePassword(api.auth);
   const { signIn: rawSignIn, pending: signInPending } = useSignInWithUsernamePassword(api.auth);
+  const authClient = useContext(AuthClientContext);
   const prepareUpgrade = useMutation(api.users.prepareUpgrade);
   const { isAuthenticated } = useConvexAuth();
   const hydrated = useAuthHydrated();
@@ -215,28 +246,44 @@ export function useAccountAuth() {
     }
   }, [hydrated, prepareUpgrade]);
 
+  /**
+   * Run a method call that may replace the session. Over an existing
+   * (anonymous) session the token changes but `isAuthenticated` stays true,
+   * and `ConvexProviderWithAuth` only re-reads the token when its auth state
+   * changes, so the websocket kept the anonymous identity until its next
+   * scheduled refresh (up to ~50s with 60s access tokens): the form sat on
+   * "Creating account…" all that time. `withSignInPending` reports loading
+   * for the call, which makes the provider re-authenticate with the new token
+   * as soon as it lands.
+   */
+  const swapSession = useCallback(
+    async <R,>(run: () => Promise<R>): Promise<R> =>
+      authRef.current && authClient !== undefined ? await authClient.withSignInPending(run) : await run(),
+    [authClient],
+  );
+
   const signUp = useCallback(
-    async (email: string, password: string): Promise<Awaited<ReturnType<typeof rawSignUp>> | InvalidEmail> => {
+    async (email: string, password: string) => {
       const username = email.trim().toLowerCase();
-      if (!isEmail(username)) return { status: "error", userError: { error: "INVALID_EMAIL" } };
+      if (!isEmail(username)) return { status: "error", userError: { error: "INVALID_EMAIL" } } as ClientError;
       const ticket = await prepare();
-      const result = await rawSignUp({ username, password });
+      const result = explainThrown(await swapSession(() => rawSignUp({ username, password })));
       if (result.status !== "complete" && ticket !== null) writeTicket(null);
       return result;
     },
-    [prepare, rawSignUp],
+    [prepare, rawSignUp, swapSession],
   );
 
   const signIn = useCallback(
-    async (email: string, password: string): Promise<Awaited<ReturnType<typeof rawSignIn>> | InvalidEmail> => {
+    async (email: string, password: string) => {
       const username = email.trim().toLowerCase();
-      if (!isEmail(username)) return { status: "error", userError: { error: "INVALID_EMAIL" } };
+      if (!isEmail(username)) return { status: "error", userError: { error: "INVALID_EMAIL" } } as ClientError;
       const ticket = await prepare();
-      const result = await rawSignIn({ username, password });
+      const result = explainThrown(await swapSession(() => rawSignIn({ username, password })));
       if (result.status !== "complete" && ticket !== null) writeTicket(null);
       return result;
     },
-    [prepare, rawSignIn],
+    [prepare, rawSignIn, swapSession],
   );
 
   return { signUp, signIn, pending: signUpPending || signInPending };

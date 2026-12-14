@@ -20,13 +20,16 @@ import { PasswordInput } from './password-input'
 
 type Mode = 'signin' | 'signup'
 
-const COPY: Record<Mode, { title: string; subtitle?: string; submit: string; pending: string }> = {
-  signin: { title: 'Sign in', submit: 'Sign in', pending: 'Signing in' },
+// `pending` while the server checks the details, `finishing` once the session exists and the page
+// waits for it to reach the live connection before moving on.
+const COPY: Record<Mode, { title: string; subtitle?: string; submit: string; pending: string; finishing: string }> = {
+  signin: { title: 'Sign in', submit: 'Sign in', pending: 'Signing in', finishing: 'Opening your account' },
   signup: {
     title: 'Create your account',
     subtitle: 'Keep your builds on every device, publish them and vote.',
     submit: 'Create account',
     pending: 'Creating account',
+    finishing: 'Opening your account',
   },
 }
 
@@ -89,7 +92,8 @@ export function AuthForm({ mode }: { mode: Mode }) {
       if (mode === 'signin' && error.field === 'form' && result.userError.error !== 'RATE_LIMITED') setFailedOnce(true)
       fail(error)
     } catch {
-      fail(authErrorOf(mode, { error: 'OTHER_ERROR' }))
+      const offline = typeof navigator !== 'undefined' && navigator.onLine === false
+      fail(authErrorOf(mode, { error: offline ? 'NETWORK_ERROR' : 'OTHER_ERROR' }))
     } finally {
       setSubmitting(false)
     }
@@ -99,7 +103,11 @@ export function AuthForm({ mode }: { mode: Mode }) {
   const formError = errors.form
   const emailError = errors.email
   const passwordError = errors.password
-  const carried = carry && carry.builds > 0 ? carry : null
+  // Kept while auth reloads mid-submit (the query skips then), so the note doesn't blink out.
+  const [lastCarry, setLastCarry] = useState(carry)
+  if (carry !== undefined && carry !== lastCarry) setLastCarry(carry)
+  const shownCarry = carry ?? (busy ? lastCarry : undefined)
+  const carried = shownCarry && shownCarry.builds > 0 ? shownCarry : null
 
   return (
     <AuthFrame title={copy.title} subtitle={copy.subtitle}>
@@ -181,7 +189,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
         </FieldGroup>
 
         <Button type="submit" className="mt-8 w-full" disabled={busy}>
-          {busy ? `${copy.pending}…` : copy.submit}
+          {done ? `${copy.finishing}…` : submitting ? `${copy.pending}…` : copy.submit}
         </Button>
 
         <p className="mt-6 text-sm/6 text-fg-muted">
