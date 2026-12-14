@@ -16,15 +16,20 @@
  *    (`signUpWithUsernamePassword` / `signInWithUsernamePassword`) where the
  *    username is the email address. The v2 email + password method requires
  *    Resend and a verified sending domain for its validation links, which we
- *    don't have yet. Consequence: emails are not verified.
+ *    don't have yet. Consequence: emails are not verified, and the server
+ *    does not check that the username is an email at all (the method takes
+ *    any 1-100 character string). The format is checked on the client only
+ *    (`isEmail` in lib/auth/client.ts, run by `useAccountAuth`).
  *    TODO(auth): once a sending domain exists, move to `setupEmailPassword`
  *    (validated email, password reset by email). Until then there is no
  *    password reset; `changePassword` works for signed-in users.
  *
  * Anonymous -> account carry-over: see `prepareUpgrade` / `claimUpgrade` in
- * convex/users.ts. The sign-up/sign-in mutations run through the Next.js
- * auth proxy without the caller's anonymous session, so the callbacks here
- * can't see who the anonymous user was; a one-time ticket bridges the two.
+ * convex/users.ts. The user callbacks (createUser/onSignIn) run through the
+ * auth component, where `ctx.auth` is not available, so they can't see who
+ * the anonymous user was; a one-time ticket bridges the two. The UI signs in
+ * only through `useAccountAuth` (lib/auth/client.ts), which runs the ticket
+ * steps.
  *
  * Next.js: list `signInAnonymously`, `signUpWithUsernamePassword` and
  * `signInWithUsernamePassword` in the `signIn` allowlist of
@@ -45,7 +50,10 @@ import type { Id } from "./_generated/dataModel";
 const auth = setupConvexAuth({
   component: components.auth,
   // Anonymous visitors keep their builds as long as they come back at least
-  // once a quarter; a year at most per session.
+  // once a quarter; a year at most per session. After that they get a new
+  // identity and the old builds are unreachable (except by share link), so
+  // the account menu tells anonymous visitors to sign up to keep them. The
+  // cleanup of abandoned anonymous users is a TODO in convex/users.ts.
   sessionMaxLifetimeSeconds: 365 * 24 * 60 * 60,
   refreshInactivityTimeoutSeconds: 90 * 24 * 60 * 60,
 });

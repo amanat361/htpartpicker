@@ -78,9 +78,11 @@ export function AccountMenu() {
             </>
           ) : (
             <>
-              <p className="text-sm font-medium text-fg">Keep your builds</p>
+              <p className="text-sm font-medium text-fg">Sign up to keep your builds</p>
               <p className="mt-0.5 text-xs/[1.1rem] text-fg-subtle">
-                Create an account to save builds across devices, publish and vote.
+                {viewer.status === 'anonymous'
+                  ? 'Builds without an account stay on this browser and are lost after 90 days away. Sign up to keep them, use them on any device, publish and vote.'
+                  : 'Create an account to save builds across devices, publish and vote.'}
               </p>
             </>
           )}

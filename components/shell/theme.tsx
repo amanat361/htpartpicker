@@ -5,7 +5,7 @@ import { Check, Monitor, Moon, Sun, type LucideIcon } from 'lucide-react'
 import { useLayoutEffect, useSyncExternalStore } from 'react'
 import { cn } from '@/lib/ui/cn'
 import { Tooltip } from '@/components/ui/tooltip'
-import { THEME_STORAGE_KEY as STORAGE_KEY } from './theme-script'
+import { THEME_COLORS, THEME_STORAGE_KEY as STORAGE_KEY } from './theme-script'
 
 /**
  * Theme: dark by default (a theater room), light, or follow the system.
@@ -38,6 +38,22 @@ function apply(pref: ThemePreference) {
   const root = document.documentElement
   root.setAttribute('data-theme', theme)
   root.style.colorScheme = theme
+  setThemeColor(THEME_COLORS[theme])
+}
+
+/** Keep the browser bar (<meta name="theme-color">) on the applied theme's background. */
+function setThemeColor(color: string) {
+  let metas = Array.from(document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]'))
+  if (metas.length === 0) {
+    const meta = document.createElement('meta')
+    meta.name = 'theme-color'
+    document.head.appendChild(meta)
+    metas = [meta]
+  }
+  for (const meta of metas) {
+    meta.removeAttribute('media')
+    meta.content = color
+  }
 }
 
 export function setThemePreference(pref: ThemePreference) {

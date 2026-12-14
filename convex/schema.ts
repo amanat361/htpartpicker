@@ -73,8 +73,6 @@ export const buildFields = {
   title: v.optional(v.string()),
   description: v.optional(v.string()),
   photoIds: v.array(v.id("_storage")),
-  voteCount: v.number(),
-  commentCount: v.number(),
   clonedFrom: v.optional(v.id("builds")),
   publishedAt: v.optional(v.number()),
   updatedAt: v.number(),
@@ -116,7 +114,23 @@ export default defineSchema({
 
   builds: defineTable(buildFields)
     .index("by_owner", ["ownerId", "updatedAt"])
-    .index("by_shareId", ["shareId"])
+    .index("by_shareId", ["shareId"]),
+
+  /**
+   * Community counters for a build, one row per build, kept out of `builds`
+   * so a vote or comment doesn't invalidate every subscriber of the build
+   * (which loads all its products) or conflict with the owner's edits.
+   * `visibility` and `publishedAt` mirror the build (written together with
+   * it) so the community lists can be read from this table's indexes alone.
+   */
+  buildStats: defineTable({
+    buildId: v.id("builds"),
+    voteCount: v.number(),
+    commentCount: v.number(),
+    visibility: vVisibility,
+    publishedAt: v.optional(v.number()),
+  })
+    .index("by_build", ["buildId"])
     .index("by_visibility_votes", ["visibility", "voteCount"])
     .index("by_visibility_published", ["visibility", "publishedAt"]),
 

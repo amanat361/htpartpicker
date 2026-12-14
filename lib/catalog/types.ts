@@ -173,6 +173,24 @@ export const REQUIRED_SPEC_KEYS = {
   source: ["kind", "maxResolution"],
 } as const;
 
+/**
+ * Spec keys the compatibility engine reads. They stay nullable (the spec
+ * says unknown is null, and rows are being researched now), but a null here
+ * is a gap the compat rules can only report as "unknown", so `sanityWarnings`
+ * flags each one and the seed report lists them.
+ */
+export const COMPAT_SPEC_KEYS = {
+  tv: ["refreshHz", "hdmiPorts", "hdmi21Ports", "earc", "hdr", "vrr"],
+  projector: ["lumens", "throwRatioMin", "throwRatioMax", "hdmi21", "earc", "hdr"],
+  screen: ["gain", "acousticallyTransparent", "ustCompatible"],
+  receiver: ["processingChannels", "minImpedanceOhms", "subOutputs", "preOuts", "hdmi21Inputs", "earc", "atmos"],
+  amplifier: [],
+  speaker: ["impedanceOhms"],
+  subwoofer: [],
+  soundbar: ["atmos", "earc"],
+  source: ["needsHdmi21", "maxRefreshHz", "hdr", "atmos"],
+} as const satisfies Record<keyof typeof REQUIRED_SPEC_KEYS, readonly string[]>;
+
 export const tvSpecsSchema = specObject(
   {
     sizeIn: pos(),

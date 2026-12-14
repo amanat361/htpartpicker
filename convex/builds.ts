@@ -70,14 +70,19 @@ function checkQty(slot: Slot, qty: number): number {
   return qty;
 }
 
+type SpeakerSlot = "front" | "center" | "surround" | "rear" | "height";
+
+/** Speakers the layout puts in a speaker slot (0 = the layout doesn't use it). */
+function layoutQty(slot: Slot, layout: string): number {
+  const parsed = parseLayout(layout);
+  if (parsed === null || !SLOTS[slot].qtyIsSpeakers) return 0;
+  return Math.min(speakerSlotQty(parsed)[slot as SpeakerSlot], SLOTS[slot].maxQty);
+}
+
 /** Default qty for a product added to a slot, given the build's layout. */
 function defaultQty(slot: Slot, layout: string): number {
-  const parsed = parseLayout(layout);
-  if (parsed !== null && SLOTS[slot].qtyIsSpeakers) {
-    const q = speakerSlotQty(parsed)[slot as "front" | "center" | "surround" | "rear" | "height"];
-    if (q > 0) return Math.min(q, SLOTS[slot].maxQty);
-  }
-  return SLOTS[slot].defaultQty;
+  const q = layoutQty(slot, layout);
+  return q > 0 ? q : SLOTS[slot].defaultQty;
 }
 
 async function loadFittingProduct(ctx: MutationCtx, slot: Slot, productId: Id<"products">) {
@@ -94,11 +99,34 @@ async function touch(ctx: MutationCtx, id: Id<"builds">, patch: Partial<Doc<"bui
   await ctx.db.patch("builds", id, { ...patch, updatedAt: Date.now() });
 }
 
-async function totalOf(ctx: QueryCtx, items: Doc<"builds">["items"]): Promise<number> {
+/** Insert the community counters row for a new build. */
+async function insertStats(ctx: MutationCtx, buildId: Id<"builds">, visibility: Doc<"builds">["visibility"]) {
+  await ctx.db.insert("buildStats", { buildId, voteCount: 0, commentCount: 0, visibility });
+}
+
+/** Mirror a build's visibility/publishedAt onto its buildStats row. */
+async function syncStats(
+  ctx: MutationCtx,
+  buildId: Id<"builds">,
+  patch: { visibility: Doc<"builds">["visibility"]; publishedAt?: number },
+) {
+  const stats = await ctx.db
+    .query("buildStats")
+    .withIndex("by_build", (q) => q.eq("buildId", buildId))
+    .unique();
+  if (stats === null) {
+    await ctx.db.insert("buildStats", { buildId, voteCount: 0, commentCount: 0, ...patch });
+  } else {
+    await ctx.db.patch("buildStats", stats._id, patch);
+  }
+}
+
+/** Sum of best prices, reading products from a preloaded map. */
+function totalOf(items: Doc<"builds">["items"], products: Map<Id<"products">, Doc<"products">>): number {
   let total = 0;
   for (const item of items) {
-    const p = await ctx.db.get("products", item.productId);
-    if (p === null || p.bestPrice === null) continue;
+    const p = products.get(item.productId);
+    if (p === undefined || p.bestPrice === null) continue;
     const soldAs = (p.specs as { soldAs?: "single" | "pair" }).soldAs;
     const units = SLOTS[item.slot].qtyIsSpeakers ? unitsToBuy(soldAs, item.qty) : item.qty;
     total += p.bestPrice * units;
@@ -177,18 +205,22 @@ export const listMine = query({
       .withIndex("by_owner", (q) => q.eq("ownerId", userId))
       .order("desc")
       .take(200);
-    return await Promise.all(
-      builds.map(async (b) => ({
-        _id: b._id,
-        name: b.name,
-        shareId: b.shareId,
-        layout: b.layout,
-        visibility: b.visibility,
-        itemCount: b.items.length,
-        total: await totalOf(ctx, b.items),
-        updatedAt: b.updatedAt,
-      })),
-    );
+    // Read each distinct product once across all builds: per-item reads
+    // (200 builds x 40 items) could pass the per-query read limits.
+    const ids = [...new Set(builds.flatMap((b) => b.items.map((i) => i.productId)))];
+    const products = new Map<Id<"products">, Doc<"products">>();
+    const docs = await Promise.all(ids.map((id) => ctx.db.get("products", id)));
+    for (const p of docs) if (p !== null) products.set(p._id, p);
+    return builds.map((b) => ({
+      _id: b._id,
+      name: b.name,
+      shareId: b.shareId,
+      layout: b.layout,
+      visibility: b.visibility,
+      itemCount: b.items.length,
+      total: totalOf(b.items, products),
+      updatedAt: b.updatedAt,
+    }));
   },
 });
 
@@ -215,10 +247,9 @@ export const create = mutation({
       items: [],
       visibility: "unlisted",
       photoIds: [],
-      voteCount: 0,
-      commentCount: 0,
       updatedAt: Date.now(),
     });
+    await insertStats(ctx, id, "unlisted");
     return { id, shareId };
   },
 });
@@ -242,9 +273,15 @@ export const setLayout = mutation({
     if (!isValidLayout(layout)) fail("INVALID", `Unknown layout ${layout}.`);
     const items = build.items.map((item) => {
       if (!SLOTS[item.slot].qtyIsSpeakers) return item;
-      // Keep custom quantities; only move ones that matched the old default.
-      if (item.qty !== defaultQty(item.slot, build.layout)) return item;
-      return { ...item, qty: defaultQty(item.slot, layout) };
+      const before = layoutQty(item.slot, build.layout);
+      const after = layoutQty(item.slot, layout);
+      // The new layout doesn't use this slot (5.1.4 -> 5.1): leave the qty
+      // alone and let the compat engine flag the mismatch.
+      if (after === 0) return item;
+      // Only move quantities that followed the old layout. When the old
+      // layout didn't use the slot, the qty was chosen by hand: keep it.
+      if (before === 0 || item.qty !== before) return item;
+      return { ...item, qty: after };
     });
     await touch(ctx, id, { layout, items });
     return null;
@@ -393,6 +430,7 @@ export const setVisibility = mutation({
     const build = await ownBuild(ctx, id);
     if (build.visibility === "public") fail("INVALID", "Unpublish the build first.");
     await touch(ctx, id, { visibility });
+    await syncStats(ctx, id, { visibility, publishedAt: build.publishedAt });
     return null;
   },
 });
@@ -431,11 +469,10 @@ export const duplicate = mutation({
       notes: source.ownerId === ownerId ? source.notes : undefined,
       visibility: "unlisted",
       photoIds: [],
-      voteCount: 0,
-      commentCount: 0,
       clonedFrom: source._id,
       updatedAt: Date.now(),
     });
+    await insertStats(ctx, id, "unlisted");
     return { id, shareId };
   },
 });
@@ -456,6 +493,11 @@ const deleteBuild = mutation({
       .withIndex("by_build", (q) => q.eq("buildId", id))
       .collect();
     for (const c of comments) await ctx.db.delete("comments", c._id);
+    const stats = await ctx.db
+      .query("buildStats")
+      .withIndex("by_build", (q) => q.eq("buildId", id))
+      .unique();
+    if (stats !== null) await ctx.db.delete("buildStats", stats._id);
     for (const photo of build.photoIds) await ctx.storage.delete(photo);
     await ctx.db.delete("builds", id);
     return null;

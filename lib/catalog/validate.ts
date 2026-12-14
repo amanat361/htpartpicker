@@ -5,6 +5,7 @@
  */
 import { normalizeRow, type NormalizeNote } from "./normalize";
 import {
+  COMPAT_SPEC_KEYS,
   SPEC_SCHEMAS,
   catalogProductSchema,
   isCategory,
@@ -63,6 +64,11 @@ export function sanityWarnings(p: CatalogProduct): RowIssue[] {
       if (x.price > p.msrp * 1.6) warn(`prices[${i}].price`, `${x.price} is far above msrp ${p.msrp}`);
       if (x.price < p.msrp * 0.25) warn(`prices[${i}].price`, `${x.price} is far below msrp ${p.msrp}`);
     }
+  }
+
+  const specs = p.specs as Record<string, unknown>;
+  for (const key of COMPAT_SPEC_KEYS[p.category] as readonly string[]) {
+    if (specs[key] === null) warn(`specs.${key}`, "null, but compatibility checks need it");
   }
 
   switch (p.category) {

@@ -41,6 +41,12 @@ const vViewer = v.union(
     email: v.union(v.string(), v.null()),
     displayName: v.union(v.string(), v.null()),
     role: v.union(v.literal("admin"), v.null()),
+    /**
+     * An anonymous user whose data already moved into an account (this
+     * session was left open elsewhere). Writes throw MERGED; the client signs
+     * the session out.
+     */
+    merged: v.boolean(),
   }),
 );
 
@@ -63,7 +69,34 @@ export const viewer = query({
       email,
       displayName: user.displayName ?? null,
       role: user.role ?? null,
+      merged: user.mergedInto !== undefined,
     };
+  },
+});
+
+/** "sam.amanat@example.com" -> "sam.amanat" (trimmed to the display name limit). */
+function nameFromEmail(email: string): string {
+  const local = email.split("@")[0]?.trim() ?? "";
+  return (local.length > 0 ? local : email).slice(0, 40);
+}
+
+/**
+ * Give an account its default display name (from the email) if it has none.
+ * Community lists read `users.displayName` per row instead of calling the
+ * username component per row. Idempotent; the client calls it after sign-up
+ * and sign-in (AccountSync in lib/auth/client.ts). The create callback can't
+ * do this: the method's profile is empty and the username is set after it runs.
+ */
+export const ensureProfile = mutation({
+  args: {},
+  returns: v.null(),
+  handler: async (ctx) => {
+    const user = await requireViewer(ctx);
+    if (user.isAnonymous === true || user.displayName !== undefined) return null;
+    const email = await ctx.runQuery(components.authUsername.public.getUsername, { userId: user._id });
+    if (email === null) return null;
+    await ctx.db.patch("users", user._id, { displayName: nameFromEmail(email) });
+    return null;
   },
 });
 
@@ -84,14 +117,26 @@ export const setDisplayName = mutation({
 // ---------------------------------------------------------------------------
 // Anonymous -> account carry-over
 //
-// Flow (client):
-//   1. While still anonymous: `const ticket = await prepareUpgrade()`.
-//      Keep it in memory (or sessionStorage) for the next step.
+// Flow (client, all inside `useAccountAuth` in lib/auth/client.ts, the only
+// way the UI signs up or in):
+//   1. While still anonymous: `const ticket = await prepareUpgrade()`, saved
+//      to sessionStorage.
 //   2. Sign up or sign in (the session switches to the real account).
-//   3. `await claimUpgrade({ ticket })`: re-owns the anonymous user's builds,
-//      votes and comments.
-// prepareUpgrade returns null when the visitor is not anonymous or has
-// nothing to carry over, in which case skip step 3.
+//   3. `claimUpgrade({ ticket })` re-owns the anonymous user's builds, votes
+//      and comments. `AccountSync` runs it once the account session is live,
+//      and again on the next load if the tab reloaded in between.
+// prepareUpgrade returns null when the visitor is not anonymous or owns
+// nothing, in which case there is no step 3.
+//
+// Known gap: a ticket only exists in the tab that made it. Signing up on
+// device B leaves device A's anonymous builds where they are until the
+// visitor signs in on device A (which carries them over then).
+//
+// TODO(cleanup): a daily cron that deletes anonymous users (their builds,
+// votes, comments, buildStats, upgrade tickets and authAnonymous account) with
+// no live session for over a year, plus merged anonymous users and expired
+// tickets. Sessions expire after 90 days without a visit (convex/auth.ts), so
+// such builds can't be reached by anyone but a share link.
 // ---------------------------------------------------------------------------
 
 const TICKET_TTL_MS = 30 * 60 * 1000;
@@ -106,6 +151,20 @@ export const prepareUpgrade = mutation({
     if (user === null || user.isAnonymous !== true || user.mergedInto !== undefined) {
       return null;
     }
+    const owns =
+      (await ctx.db
+        .query("builds")
+        .withIndex("by_owner", (q) => q.eq("ownerId", id))
+        .first()) !== null ||
+      (await ctx.db
+        .query("votes")
+        .withIndex("by_user", (q) => q.eq("userId", id))
+        .first()) !== null ||
+      (await ctx.db
+        .query("comments")
+        .withIndex("by_user", (q) => q.eq("userId", id))
+        .first()) !== null;
+    if (!owns) return null;
     const ticket = randomId(32);
     await ctx.db.insert("upgradeTickets", {
       ticket,
@@ -168,9 +227,12 @@ async function moveUserData(
     if (existing !== null) {
       // Both voted for the same build: keep one vote.
       await ctx.db.delete("votes", vote._id);
-      const build = await ctx.db.get("builds", vote.buildId);
-      if (build !== null) {
-        await ctx.db.patch("builds", build._id, { voteCount: Math.max(0, build.voteCount - 1) });
+      const stats = await ctx.db
+        .query("buildStats")
+        .withIndex("by_build", (q) => q.eq("buildId", vote.buildId))
+        .unique();
+      if (stats !== null) {
+        await ctx.db.patch("buildStats", stats._id, { voteCount: Math.max(0, stats.voteCount - 1) });
       }
     } else {
       await ctx.db.patch("votes", vote._id, { userId: toId });

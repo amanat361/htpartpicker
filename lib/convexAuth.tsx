@@ -1,8 +1,11 @@
 /**
  * Next.js helpers for Convex Auth: the proxy (refreshes the session before
- * each page request), the Server Component token accessor, and the provider
- * that replaces ConvexProvider in the root layout (render it inside
- * <Suspense>, it reads cookies).
+ * each page request) and the Server Component token accessors. They read
+ * cookies, so call them only inside a narrow <Suspense> boundary.
+ *
+ * `ConvexAuthNextjsServerProvider` is deliberately not used in the root
+ * layout: it reads cookies and would make every route dynamic. The layout
+ * renders the client-only ConvexClientProvider (lib/auth/provider.tsx).
  */
 import { setupConvexAuthNextjs } from "@convex-dev/auth/ssr/nextjs";
 import { api } from "@/convex/_generated/api";

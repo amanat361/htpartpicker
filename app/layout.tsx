@@ -1,11 +1,9 @@
 import type { Metadata, Viewport } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
-import { Suspense } from 'react'
-import { ConvexAuthNextjsServerProvider } from '@/lib/convexAuth'
+import { ConvexClientProvider } from '@/lib/auth/provider'
 import { SiteFooter } from '@/components/shell/site-footer'
 import { SiteShell } from '@/components/shell/site-shell'
-import { ShellFallback } from '@/components/shell/shell-fallback'
-import { THEME_SCRIPT } from '@/components/shell/theme-script'
+import { THEME_COLORS, THEME_SCRIPT } from '@/components/shell/theme-script'
 import { Providers } from './providers'
 import './globals.css'
 
@@ -30,10 +28,9 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: '(prefers-color-scheme: dark)', color: '#121110' },
-    { media: '(prefers-color-scheme: light)', color: '#f5f3f0' },
-  ],
+  // The app is dark unless the visitor picks light, so the bar starts dark whatever the OS says.
+  // THEME_SCRIPT and ThemeSync update the meta tag when the light theme is applied.
+  themeColor: THEME_COLORS.dark,
   colorScheme: 'dark light',
 }
 
@@ -49,14 +46,12 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body>
-        {/* The auth provider reads cookies, so with Cache Components it renders inside Suspense. */}
-        <Suspense fallback={<ShellFallback />}>
-          <ConvexAuthNextjsServerProvider>
-            <Providers>
-              <SiteShell footer={<SiteFooter />}>{children}</SiteShell>
-            </Providers>
-          </ConvexAuthNextjsServerProvider>
-        </Suspense>
+        {/* Client-only auth provider: no cookie read here, so routes keep a static shell. */}
+        <ConvexClientProvider>
+          <Providers>
+            <SiteShell footer={<SiteFooter />}>{children}</SiteShell>
+          </Providers>
+        </ConvexClientProvider>
       </body>
     </html>
   )

@@ -2,6 +2,8 @@ import { describe, expect, test } from "bun:test";
 import { parseLayout, speakerSlotQty } from "./layout";
 import { normalizeRow } from "./normalize";
 import {
+  COMPAT_SPEC_KEYS,
+  SPEC_SCHEMAS,
   catalogProductSchema,
   computeBestPrice,
   computeSearchText,
@@ -188,5 +190,14 @@ describe("derived fields and slots", () => {
     expect(l).toEqual({ bed: 7, subs: 2, heights: 4 });
     expect(speakerSlotQty(l!)).toEqual({ front: 2, center: 1, surround: 2, rear: 2, height: 4, subwoofer: 2 });
     expect(parseLayout("5.1.3")).toBeNull();
+  });
+});
+
+describe("COMPAT_SPEC_KEYS", () => {
+  test("every key is a spec field of its category", () => {
+    for (const [category, keys] of Object.entries(COMPAT_SPEC_KEYS)) {
+      const shape = SPEC_SCHEMAS[category as keyof typeof SPEC_SCHEMAS].shape as Record<string, unknown>;
+      for (const key of keys) expect(Object.keys(shape)).toContain(key);
+    }
   });
 });
