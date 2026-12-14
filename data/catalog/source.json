@@ -160,7 +160,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://store.google.com/product/google_tv_streamer",
-    "imageUrl": "https://lh3.googleusercontent.com/TQ3VHKHdvlpjlbE3woohVYFJrVBUgcVrCtHJN2xVFzkXEHNbqEiy1gS7vnxgUwHnRspROwVDgNWPUEWRxfCZC4j4mDaQD7DOACLe=rw-rj-sc0xffffffff",
+    "imageUrl": "https://m.media-amazon.com/images/I/510wm50VDHL._AC_SL1500_.jpg",
     "summary": "Google's replacement for the Chromecast with Google TV. A solid all-round streamer with gigabit Ethernet that doubles as a Matter and Thread smart home hub.",
     "highlights": [
       "Dolby Vision, HDR10+ and Dolby Atmos",
@@ -210,7 +210,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.amazon.com/dp/B0BP9SNVH9",
-    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/amazon-streamer-B0BP9SNVH9.jpg",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DHRB5UDiL._AC_SL1500_.jpg",
     "summary": "The stick that still carries Dolby Vision, HDR10+ and Atmos in Amazon's lineup. List price jumped to $84.99 in august 2026 but it is frequently on sale.",
     "highlights": [
       "Dolby Vision, HDR10+ and Dolby Atmos",
@@ -255,7 +255,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.aboutamazon.com/news/devices/fire-tv-stick-4k-new-remote",
-    "imageUrl": "https://m.media-amazon.com/images/I/61blUHa9vvL._AC_SL1500_.jpg",
+    "imageUrl": null,
     "summary": "Amazon's cheaper 2026 stick on the new Vega OS. It drops Dolby Vision and Dolby audio decoding, so enthusiasts should look at the 4K Max instead.",
     "highlights": [
       "HDR10+, HDR10 and HLG",
@@ -299,7 +299,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.amazon.com/dp/B09BZZ3MM7",
-    "imageUrl": "https://m.media-amazon.com/images/I/61CvilMENWL._AC_SL1500_.jpg",
+    "imageUrl": "https://m.media-amazon.com/images/I/81qpv2v298L._AC_SL1500_.jpg",
     "summary": "The only Fire TV with an Ethernet port and an HDMI input, plus a far-field mic for hands-free Alexa. Its $199.99 list price (since august 2026) is steep next to rivals.",
     "highlights": [
       "Dolby Vision, HDR10+ and Dolby Atmos",
@@ -344,7 +344,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.zidoo.tv/",
-    "imageUrl": "https://direct.electronicsforless.ca/bmz_cache/c/ccdaacad573e92d51fa3e6d4133a4953.image.800x800.54bc81174c5453dee41ae14735ace7d7.jpg",
+    "imageUrl": null,
     "summary": "An enthusiast media player for local libraries: plays Dolby Vision and HDR10+ rips and ISOs from a NAS or an internal SATA drive. Buy it for file playback, not for streaming apps.",
     "highlights": [
       "Dolby Vision, HDR10+ and HDR10 playback",
@@ -935,7 +935,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.xbox.com/en-US/consoles/xbox-series-x",
-    "imageUrl": "https://assets.xboxservices.com/assets/18/30/1830806b-d41d-40ce-a846-792df7d14e1d.jpg?n=Xbox-Series-X_Sharing_200x200_02.jpg",
+    "imageUrl": "https://m.media-amazon.com/images/I/61WV2vIMfFL._SL1500_.jpg",
     "summary": "The most capable game console for a home theater: 4K Blu-ray, Dolby Vision gaming and Dolby Atmos. Its US price rose to $799.99 in august 2026.",
     "highlights": [
       "4K 120 Hz and VRR over HDMI 2.1",
@@ -978,7 +978,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.xbox.com/en-US/consoles/xbox-series-s",
-    "imageUrl": "https://assets.xboxservices.com/assets/24/d0/24d00bc1-5aac-48ad-bed8-398cbebaefa4.jpg?n=XSS_Sharing_200x200.jpg",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hbxViX8PL._SL1500_.jpg",
     "summary": "The small, disc-less Xbox. Fine as a streamer and for 1440p-class gaming, but it cannot play 4K Blu-rays.",
     "highlights": [
       "All-digital, 512 GB storage",
@@ -1021,7 +1021,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.nintendo.com/us/gaming-systems/switch-2/",
-    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1000/f_png/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-package-front-2000x2000",
+    "imageUrl": "https://m.media-amazon.com/images/I/71cXwQTj8tL._SL1500_.jpg",
     "summary": "Nintendo's 2025 hybrid console, now $499.99 in the US. In TV mode it outputs 4K at 60 fps or up to 120 fps at 1080p/1440p, with HDR10 but no surround bitstream formats.",
     "highlights": [
       "4K 60 fps, 120 fps at 1440p and lower in TV mode",
