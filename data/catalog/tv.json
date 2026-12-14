@@ -1,0 +1,3074 @@
+[
+  {
+    "slug": "lg-c6-oled-55",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED55C6PUA",
+    "name": "LG C6 OLED 55\"",
+    "family": "lg-c6-oled",
+    "releaseYear": 2026,
+    "msrp": 1999,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1299.99,
+        "url": "https://www.lg.com/us/tvs/lg-oled55c6pua-oled-4k-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled55c6pua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/4b0e4cf4-7761-4c46-9d3b-5234af16c5a5/TVs_OLED55C6PUA_gallery-02_3000x3000",
+    "summary": "The mainstream pick for most living rooms: bright OLED picture, four full-speed HDMI 2.1 ports and the best gaming feature set at this price.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 2",
+      "Up to 165Hz VRR",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 55,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 48.1,
+      "heightIn": 27.7,
+      "weightLbs": 31.1
+    }
+  },
+  {
+    "slug": "lg-c6-oled-65",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED65C6PUA",
+    "name": "LG C6 OLED 65\"",
+    "family": "lg-c6-oled",
+    "releaseYear": 2026,
+    "msrp": 2699,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1399.99,
+        "url": "https://www.lg.com/us/tvs/lg-oled65c6pua-oled-4k-tv"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1399.99,
+        "url": "https://www.worldwidestereo.com/products/lg-oled65c6pua-65-oled-evo-ai-c6-4k-smart-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled65c6pua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/2d2188e8-c041-4b39-97ef-4c96aee29a28/TVs_OLED65C6PUA_gallery-02_3000x3000",
+    "summary": "The mainstream pick for most living rooms: bright OLED picture, four full-speed HDMI 2.1 ports and the best gaming feature set at this price.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 2",
+      "Up to 165Hz VRR",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 56.7,
+      "heightIn": 32.5,
+      "weightLbs": 36.6
+    }
+  },
+  {
+    "slug": "lg-c6-oled-77",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED77C6HUA",
+    "name": "LG C6 OLED 77\"",
+    "family": "lg-c6-oled",
+    "releaseYear": 2026,
+    "msrp": 3699,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1999.99,
+        "url": "https://www.lg.com/us/tvs/lg-oled77c6hup-oled-4k-tv"
+      },
+      {
+        "retailer": "Abt",
+        "price": 2049.99,
+        "url": "https://www.abt.com/LG-OLED-evo-AI-C6-4K-77-Inch-Smart-TV-OLED77C6HUP/p/240654.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled77c6hua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/e282ff4e-caae-4ddf-8a29-432cd933a957/TV-OLED77C6HUA-Gallery-02_3000x3000",
+    "summary": "The mainstream pick for most living rooms: bright OLED picture, four full-speed HDMI 2.1 ports and the best gaming feature set at this price.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 2",
+      "Up to 165Hz VRR",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 77,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 67.4,
+      "heightIn": 38.7,
+      "weightLbs": 51.8
+    }
+  },
+  {
+    "slug": "lg-g6-oled-65",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED65G6WUA",
+    "name": "LG G6 OLED 65\"",
+    "family": "lg-g6-oled",
+    "releaseYear": 2026,
+    "msrp": 3399,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1999.99,
+        "url": "https://www.lg.com/us/tvs/lg-oled65g6wua-oled-4k-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled65g6wua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/7607d5e2-310a-4ffb-9090-b61525e13ae9/TVs_OLED65G6WUA_gallery-02_3000x3000",
+    "summary": "LG's flagship OLED with the brightest panel in its range and a flush wall-mount design. Pick it over the C6 for bright rooms and wall mounting.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "Up to 165Hz VRR",
+      "Flush wall-mount design",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 56.7,
+      "heightIn": 32.5,
+      "weightLbs": 48.5
+    }
+  },
+  {
+    "slug": "lg-g6-oled-77",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED77G6WUA",
+    "name": "LG G6 OLED 77\"",
+    "family": "lg-g6-oled",
+    "releaseYear": 2026,
+    "msrp": 4499,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3499.99,
+        "url": "https://www.lg.com/us/tvs/lg-oled77g6wua-oled-4k-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled77g6wua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/17bbad56-d426-408f-abef-b981d020a995/TVs_OLED77G6WUA_gallery-02_3000x3000",
+    "summary": "LG's flagship OLED with the brightest panel in its range and a flush wall-mount design. Pick it over the C6 for bright rooms and wall mounting.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "Up to 165Hz VRR",
+      "Flush wall-mount design",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 77,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 67.4,
+      "heightIn": 38.7,
+      "weightLbs": 72.8
+    }
+  },
+  {
+    "slug": "lg-b6-oled-65",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED65B6AUA",
+    "name": "LG B6 OLED 65\"",
+    "family": "lg-b6-oled",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1499.99,
+        "url": "https://www.abt.com/LG-OLED-B6-4K-65-Inch-Smart-TV-OLED65B6GUA/p/240660.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled65b6aua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/40897fa2-cbb1-430a-ab66-f8c39d5626ca/TVs_OLED65B6AUA_gallery-02_3000x3000",
+    "summary": "LG's step-down OLED: same four HDMI 2.1 ports as the C6 with a slower 120Hz VRR ceiling and a less bright panel. The value way into OLED.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "VRR up to 120Hz",
+      "eARC on HDMI 2",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 57,
+      "heightIn": 32.8,
+      "weightLbs": 37.7
+    }
+  },
+  {
+    "slug": "lg-b6-oled-77",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED77B6AUA",
+    "name": "LG B6 OLED 77\"",
+    "family": "lg-b6-oled",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 2299.99,
+        "url": "https://www.abt.com/LG-OLED-B6-4K-77-Inch-Smart-TV-OLED77B6GUA/p/241407.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled77b6aua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/609291f2-e127-484f-b1d1-c8e8fd7151c0/TVs_OLED77B6AUA_gallery-02_3000x3000",
+    "summary": "LG's step-down OLED: same four HDMI 2.1 ports as the C6 with a slower 120Hz VRR ceiling and a less bright panel. The value way into OLED.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "VRR up to 120Hz",
+      "eARC on HDMI 2",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 77,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 67.7,
+      "heightIn": 38.9,
+      "weightLbs": 50.5
+    }
+  },
+  {
+    "slug": "lg-c5-oled-65",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED65C5PUA",
+    "name": "LG C5 OLED 65\"",
+    "family": "lg-c5-oled",
+    "releaseYear": 2025,
+    "msrp": 2699.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled65c5pua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/2f49da02-97d6-4c6c-9d5e-9a3f43789e40/TV_OLED65C5PUA_gallery_02_3000x3000",
+    "summary": "Last year's LG mainstream OLED, now the better deal while stock lasts. Four HDMI 2.1 ports and a bright, accurate picture.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 2",
+      "Up to 144Hz VRR",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 25",
+      "widthIn": 56.7,
+      "heightIn": 32.5,
+      "weightLbs": 36.6
+    }
+  },
+  {
+    "slug": "lg-c5-oled-77",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED77C5PUA",
+    "name": "LG C5 OLED 77\"",
+    "family": "lg-c5-oled",
+    "releaseYear": 2025,
+    "msrp": 3699.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled77c5pua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/de8f6954-3bce-41d4-a1f1-f9af120d6d4a/TV_OLED77C5PUA_gallery_02_3000x3000",
+    "summary": "Last year's LG mainstream OLED, now the better deal while stock lasts. Four HDMI 2.1 ports and a bright, accurate picture.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 2",
+      "Up to 144Hz VRR",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 77,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 25",
+      "widthIn": 67.4,
+      "heightIn": 38.7,
+      "weightLbs": 51.8
+    }
+  },
+  {
+    "slug": "lg-g5-oled-65",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED65G5WUA",
+    "name": "LG G5 OLED 65\"",
+    "family": "lg-g5-oled",
+    "releaseYear": 2025,
+    "msrp": 3399.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled65g5wua-oled-4k-tv-b",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/b0f385dd-b340-4b51-90a7-7e1b4bea5b56/TVs_OLED65G5WUA_gallery_02_3000x3000",
+    "summary": "2025 flagship LG OLED with a brighter panel than the C5 and a flush wall-mount design.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "Up to 165Hz VRR",
+      "Flush wall-mount design",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 25",
+      "widthIn": 56.7,
+      "heightIn": 32.5,
+      "weightLbs": 48.5
+    }
+  },
+  {
+    "slug": "lg-g5-oled-77",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED77G5WUA",
+    "name": "LG G5 OLED 77\"",
+    "family": "lg-g5-oled",
+    "releaseYear": 2025,
+    "msrp": 4499.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled77g5wua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/5a6b2068-d0cf-4b2f-bcb4-b45c8489a869/TVs_OLED77G5WUA_gallery_02_3000x3000",
+    "summary": "2025 flagship LG OLED with a brighter panel than the C5 and a flush wall-mount design.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "Up to 165Hz VRR",
+      "Flush wall-mount design",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 77,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 25",
+      "widthIn": 67.4,
+      "heightIn": 38.7,
+      "weightLbs": 74.1
+    }
+  },
+  {
+    "slug": "lg-b5-oled-65",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED65B5PUA",
+    "name": "LG B5 OLED 65\"",
+    "family": "lg-b5-oled",
+    "releaseYear": 2025,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled65b5pua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/ef177271-893c-4f83-8f91-f470a13af3e5/TVs-OLED65B5PUA-gallery-02_3000x3000",
+    "summary": "2025 entry LG OLED: 120Hz and four HDMI 2.1 ports, but eARC sits on HDMI 3 and the panel is dimmer than the C5.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 3",
+      "VRR up to 120Hz",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 25",
+      "widthIn": 57,
+      "heightIn": 32.8,
+      "weightLbs": 37.7
+    }
+  },
+  {
+    "slug": "lg-b5-oled-77",
+    "category": "tv",
+    "brand": "LG",
+    "model": "OLED77B5PUA",
+    "name": "LG B5 OLED 77\"",
+    "family": "lg-b5-oled",
+    "releaseYear": 2025,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-oled77b5pua-oled-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/51fb9721-603c-4fec-acc1-7615c4aafd54/TV_OLED77B5PUA_gallery_02_3000x3000",
+    "summary": "2025 entry LG OLED: 120Hz and four HDMI 2.1 ports, but eARC sits on HDMI 3 and the panel is dimmer than the C5.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 3",
+      "VRR up to 120Hz",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 77,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 25",
+      "widthIn": 67.7,
+      "heightIn": 38.9,
+      "weightLbs": 50.5
+    }
+  },
+  {
+    "slug": "lg-qned85b-65",
+    "category": "tv",
+    "brand": "LG",
+    "model": "65QNED85BUA",
+    "name": "LG QNED85B Mini-LED 65\"",
+    "family": "lg-qned85b",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 749.99,
+        "url": "https://www.lg.com/us/tvs/lg-65qned85bua-qned-4k-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-65qned85bua-qned-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/0c9c93e3-db5c-4686-95e3-254e63a1516c/TVs_65QNED85BUA_gallery-2_5000x5000",
+    "summary": "LG's Mini-LED QNED: a bright LCD with 120Hz and four HDMI 2.1 ports for people who want big-screen gaming without paying OLED prices.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 2",
+      "Up to 144Hz VRR",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 57.3,
+      "heightIn": 33.1,
+      "weightLbs": 47.4
+    }
+  },
+  {
+    "slug": "lg-qned85b-75",
+    "category": "tv",
+    "brand": "LG",
+    "model": "75QNED85BUA",
+    "name": "LG QNED85B Mini-LED 75\"",
+    "family": "lg-qned85b",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 949.99,
+        "url": "https://www.lg.com/us/tvs/lg-75qned85bua-qned-4k-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/tvs/lg-75qned85bua-qned-4k-tv",
+    "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/a1795372-3aad-465e-abf4-3fa82667482c/TVs_75QNED85BUA_gallery-2_5000x5000",
+    "summary": "LG's Mini-LED QNED: a bright LCD with 120Hz and four HDMI 2.1 ports for people who want big-screen gaming without paying OLED prices.",
+    "highlights": [
+      "4 HDMI 2.1 ports, all 4K/120",
+      "eARC on HDMI 2",
+      "Up to 144Hz VRR",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "webOS 26",
+      "widthIn": 65.6,
+      "heightIn": 38,
+      "weightLbs": 71.7
+    }
+  },
+  {
+    "slug": "samsung-s95f-oled-65",
+    "category": "tv",
+    "brand": "Samsung",
+    "model": "QN65S95FAFXZA",
+    "name": "Samsung S95F OLED 65\"",
+    "family": "samsung-s95f-oled",
+    "releaseYear": 2025,
+    "msrp": 3299.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/tvs/oled-tv/65-class-oled-tv-s95f-sku-qn65s95fafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn65s95fafxza/gallery/us-oled-s95f-qn65s95fafxza-545388077?$720_576_PNG$",
+    "summary": "Samsung's brightest QD-OLED, with an anti-glare screen that holds up in sunlit rooms. No Dolby Vision, as with all Samsung TVs.",
+    "highlights": [
+      "4 HDMI 2.1 ports",
+      "Up to 165Hz",
+      "Matte anti-glare screen",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "QD-OLED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": 2138,
+      "os": "Tizen",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": 41.7
+    }
+  },
+  {
+    "slug": "samsung-s95f-oled-77",
+    "category": "tv",
+    "brand": "Samsung",
+    "model": "QN77S95FAFXZA",
+    "name": "Samsung S95F OLED 77\"",
+    "family": "samsung-s95f-oled",
+    "releaseYear": 2025,
+    "msrp": 4499.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/tvs/oled-tv/77-class-oled-tv-s95f-sku-qn77s95fafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn77s95fafxza/gallery/us-oled-s95f-qn77s95fafxza-545388097?$720_576_PNG$",
+    "summary": "Samsung's brightest QD-OLED, with an anti-glare screen that holds up in sunlit rooms. No Dolby Vision, as with all Samsung TVs.",
+    "highlights": [
+      "4 HDMI 2.1 ports",
+      "Up to 165Hz",
+      "Matte anti-glare screen",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 77,
+      "panel": "QD-OLED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": 62.2
+    }
+  },
+  {
+    "slug": "samsung-s90f-oled-65",
+    "category": "tv",
+    "brand": "Samsung",
+    "model": "QN65S90FAFXZA",
+    "name": "Samsung S90F OLED 65\"",
+    "family": "samsung-s90f-oled",
+    "releaseYear": 2025,
+    "msrp": 2499.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/tvs/oled-tv/65-class-oled-tvs90f-sku-qn65s90fafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn65s90fafxza/gallery/us-oled-tv-qn65s90fafxza-l-perspective-black-545670804?$720_576_PNG$",
+    "summary": "Samsung's mid-range QD-OLED: great colour and four HDMI 2.1 ports at a lower price than the S95F, with a dimmer, glossier screen.",
+    "highlights": [
+      "4 HDMI 2.1 ports",
+      "Up to 144Hz",
+      "QD-OLED panel",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "QD-OLED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": 46.7
+    }
+  },
+  {
+    "slug": "samsung-s90f-oled-77",
+    "category": "tv",
+    "brand": "Samsung",
+    "model": "QN77S90FAFXZA",
+    "name": "Samsung S90F OLED 77\"",
+    "family": "samsung-s90f-oled",
+    "releaseYear": 2025,
+    "msrp": 3499.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/tvs/oled-tv/77-class-oled-tvs90f-sku-qn77s90fafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn77s90fafxza/gallery/us-oled-tv-qn77s90fafxza-l-perspective-black-545665881?$720_576_PNG$",
+    "summary": "Samsung's mid-range QD-OLED: great colour and four HDMI 2.1 ports at a lower price than the S95F, with a dimmer, glossier screen.",
+    "highlights": [
+      "4 HDMI 2.1 ports",
+      "Up to 144Hz",
+      "QD-OLED panel",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 77,
+      "panel": "QD-OLED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": 76.7
+    }
+  },
+  {
+    "slug": "samsung-qn90f-neo-qled-65",
+    "category": "tv",
+    "brand": "Samsung",
+    "model": "QN65QN90FAFXZA",
+    "name": "Samsung QN90F Neo QLED 65\"",
+    "family": "samsung-qn90f-neo-qled",
+    "releaseYear": 2025,
+    "msrp": 2499.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/tvs/neo-qled/65-class-neo-qled-4k-tv-qn90f-sku-qn65qn90fafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn65qn90fafxza/gallery/us-qled-qn90f-qn65qn90fafxza-550561141?$720_576_PNG$",
+    "summary": "Samsung's flagship 4K Mini-LED: very bright, with an anti-glare screen and four full-speed HDMI 2.1 ports. A strong choice for bright rooms.",
+    "highlights": [
+      "4 HDMI 2.1 ports",
+      "Up to 165Hz",
+      "Anti-glare screen",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": 53.4
+    }
+  },
+  {
+    "slug": "samsung-qn90f-neo-qled-75",
+    "category": "tv",
+    "brand": "Samsung",
+    "model": "QN75QN90FAFXZA",
+    "name": "Samsung QN90F Neo QLED 75\"",
+    "family": "samsung-qn90f-neo-qled",
+    "releaseYear": 2025,
+    "msrp": 2999.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/tvs/neo-qled/75-class-neo-qled-4k-tv-qn90f-sku-qn75qn90fafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn75qn90fafxza/gallery/us-qled-qn90f-qn75qn90fafxza-550561144?$720_576_PNG$",
+    "summary": "Samsung's flagship 4K Mini-LED: very bright, with an anti-glare screen and four full-speed HDMI 2.1 ports. A strong choice for bright rooms.",
+    "highlights": [
+      "4 HDMI 2.1 ports",
+      "Up to 165Hz",
+      "Anti-glare screen",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": 75.2
+    }
+  },
+  {
+    "slug": "samsung-u8000f-crystal-uhd-65",
+    "category": "tv",
+    "brand": "Samsung",
+    "model": "UN65U8000FFXZA",
+    "name": "Samsung Crystal UHD U8000F 65\"",
+    "family": "samsung-u8000f-crystal-uhd",
+    "releaseYear": 2025,
+    "msrp": 399.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 327.99,
+        "url": "https://www.abt.com/Samsung-Crystal-UHD-U8000H-65-Inch-4K-Smart-TV-in-Black-UN65U8000HFXZA/p/243863.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/tvs/uhd-4k-tv/65-inch-class-crystal-uhd-u8000f-4k-smart-tv-sku-un65u8000ffxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/un65u8000ffxza/gallery/us-uhd-u8000f-un65u8000ffxza-545908121?$720_576_PNG$",
+    "summary": "Samsung's budget 4K LED: a basic 60Hz panel for bedrooms and secondary rooms. Not a gaming TV.",
+    "highlights": [
+      "60Hz panel",
+      "Tizen smart platform",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "budget",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "LED",
+      "resolution": "4K",
+      "refreshHz": 60,
+      "hdmiPorts": null,
+      "hdmi21Ports": 0,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": null,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": 31.3
+    }
+  },
+  {
+    "slug": "sony-bravia-8-ii-55",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K55XR80M2",
+    "name": "Sony Bravia 8 II QD-OLED 55\"",
+    "family": "sony-bravia-8-ii",
+    "releaseYear": 2025,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1998,
+        "url": "https://www.abt.com/Sony-BRAVIA-8-II-QD-OLED-TV-55-Inch-4K-Smart-with-Google-TV-K55XR80M2/p/221620.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1998,
+        "url": "https://www.audioadvice.com/products/sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-tv-XR80M2-perspective-view.jpg",
+    "summary": "Sony's QD-OLED: the most natural processing and motion in the class. Only two of the four HDMI ports are 2.1, so plan which devices go where.",
+    "highlights": [
+      "QD-OLED panel",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 55,
+      "panel": "QD-OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 48.2,
+      "heightIn": 27.8,
+      "weightLbs": 37.9
+    }
+  },
+  {
+    "slug": "sony-bravia-8-ii-65",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K65XR80M2",
+    "name": "Sony Bravia 8 II QD-OLED 65\"",
+    "family": "sony-bravia-8-ii",
+    "releaseYear": 2025,
+    "msrp": 3299.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 2398,
+        "url": "https://www.abt.com/Sony-BRAVIA-8-II-QD-OLED-TV-65-Inch-4K-Smart-with-Google-TV-K65XR80M2/p/221619.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 2398,
+        "url": "https://www.audioadvice.com/products/sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-tv-XR80M2-perspective-view.jpg",
+    "summary": "Sony's QD-OLED: the most natural processing and motion in the class. Only two of the four HDMI ports are 2.1, so plan which devices go where.",
+    "highlights": [
+      "QD-OLED panel",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "QD-OLED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 56.8,
+      "heightIn": 32.7,
+      "weightLbs": 50.5
+    }
+  },
+  {
+    "slug": "sony-bravia-9-65",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K65XR90",
+    "name": "Sony Bravia 9 65\"",
+    "family": "sony-bravia-9",
+    "releaseYear": 2024,
+    "msrp": 2998,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 2798,
+        "url": "https://www.audioadvice.com/products/sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-65"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Sony's 2024 flagship Mini-LED, still one of the brightest LCD TVs you can buy. Two HDMI 2.1 ports only.",
+    "highlights": [
+      "Mini-LED, very high brightness",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 56.8,
+      "heightIn": 32.9,
+      "weightLbs": 71.4
+    }
+  },
+  {
+    "slug": "sony-bravia-9-75",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K75XR90",
+    "name": "Sony Bravia 9 75\"",
+    "family": "sony-bravia-9",
+    "releaseYear": 2024,
+    "msrp": 3498,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 3398,
+        "url": "https://www.audioadvice.com/products/sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-65"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Sony's 2024 flagship Mini-LED, still one of the brightest LCD TVs you can buy. Two HDMI 2.1 ports only.",
+    "highlights": [
+      "Mini-LED, very high brightness",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 65.6,
+      "heightIn": 37.8,
+      "weightLbs": 93.2
+    }
+  },
+  {
+    "slug": "sony-bravia-9-85",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K85XR90",
+    "name": "Sony Bravia 9 85\"",
+    "family": "sony-bravia-9",
+    "releaseYear": 2024,
+    "msrp": 4798,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Sony's 2024 flagship Mini-LED, still one of the brightest LCD TVs you can buy. Two HDMI 2.1 ports only.",
+    "highlights": [
+      "Mini-LED, very high brightness",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 85,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 74.3,
+      "heightIn": 42.7,
+      "weightLbs": 115.5
+    }
+  },
+  {
+    "slug": "sony-bravia-9-ii-65",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K65XR90M2",
+    "name": "Sony Bravia 9 II 65\"",
+    "family": "sony-bravia-9-ii",
+    "releaseYear": 2026,
+    "msrp": 3599.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 3298,
+        "url": "https://www.abt.com/Sony-BRAVIA-9-II-65-Inch-True-RGB-4K-HDR-Google-TV-with-Gemini-K65XR90M2/p/244299.html"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 3298,
+        "url": "https://www.worldwidestereo.com/products/sony-k65xr90m2-bravia-9-ii-65-inch-4k-true-rgb-tv"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3298,
+        "url": "https://www.audioadvice.com/products/sony-bravia-9-ii-true-rgb-4k-hdr-google-tv-with-gemini"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-tv-K65XR90M2-langled.jpg",
+    "summary": "Sony's 2026 flagship, using a True RGB backlight (separate red, green and blue LEDs) for wider colour than a normal Mini-LED. Two HDMI 2.1 ports.",
+    "highlights": [
+      "True RGB backlight",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Micro RGB",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 56.9,
+      "heightIn": 32.5,
+      "weightLbs": 58.6
+    }
+  },
+  {
+    "slug": "sony-bravia-9-ii-75",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K75XR90M2",
+    "name": "Sony Bravia 9 II 75\"",
+    "family": "sony-bravia-9-ii",
+    "releaseYear": 2026,
+    "msrp": 4599.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 3998,
+        "url": "https://www.abt.com/Sony-BRAVIA-9-II-75-Inch-True-RGB-4K-HDR-Google-TV-with-Gemini-K75XR90M2/p/244298.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3998,
+        "url": "https://www.audioadvice.com/products/sony-bravia-9-ii-true-rgb-4k-hdr-google-tv-with-gemini"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-tv-K65XR90M2-langled.jpg",
+    "summary": "Sony's 2026 flagship, using a True RGB backlight (separate red, green and blue LEDs) for wider colour than a normal Mini-LED. Two HDMI 2.1 ports.",
+    "highlights": [
+      "True RGB backlight",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Micro RGB",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 65.7,
+      "heightIn": 37.5,
+      "weightLbs": 84
+    }
+  },
+  {
+    "slug": "sony-bravia-7-ii-65",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K65XR70M2",
+    "name": "Sony Bravia 7 II 65\"",
+    "family": "sony-bravia-7-ii",
+    "releaseYear": 2026,
+    "msrp": 2599.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1498,
+        "url": "https://www.abt.com/Sony-BRAVIA-7-II-65-Inch-True-RGB-4K-HDR-Google-TV-with-Gemini-K65XR70M2/p/244172.html"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1498,
+        "url": "https://www.worldwidestereo.com/products/sony-k65xr70m2-bravia-7-ii-65-inch-4k-true-rgb-tv"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1498,
+        "url": "https://www.audioadvice.com/products/sony-bravia-7-ii-true-rgb-4k-hdr-google-tv-with-gemini"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-rgb-4k-smart-tv-K55XR70M2-front-angled.jpg",
+    "summary": "Sony's 2026 step-down True RGB set: RGB backlight colour at a lower price than the Bravia 9 II. Only two HDMI 2.1 ports.",
+    "highlights": [
+      "True RGB backlight",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Micro RGB",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 57,
+      "heightIn": 32.6,
+      "weightLbs": 58.6
+    }
+  },
+  {
+    "slug": "sony-bravia-7-ii-75",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K75XR70M2",
+    "name": "Sony Bravia 7 II 75\"",
+    "family": "sony-bravia-7-ii",
+    "releaseYear": 2026,
+    "msrp": 3099.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1998,
+        "url": "https://www.abt.com/Sony-BRAVIA-7-II-75-Inch-True-RGB-4K-HDR-Google-TV-with-Gemini-K75XR70M2/p/244171.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1998,
+        "url": "https://www.audioadvice.com/products/sony-bravia-7-ii-true-rgb-4k-hdr-google-tv-with-gemini"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-rgb-4k-smart-tv-K55XR70M2-front-angled.jpg",
+    "summary": "Sony's 2026 step-down True RGB set: RGB backlight colour at a lower price than the Bravia 9 II. Only two HDMI 2.1 ports.",
+    "highlights": [
+      "True RGB backlight",
+      "Two HDMI 2.1 ports (3 and 4)",
+      "eARC on HDMI 3",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Micro RGB",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 65.8,
+      "heightIn": 37.5,
+      "weightLbs": 80.7
+    }
+  },
+  {
+    "slug": "sony-bravia-3-ii-65",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K65XR30M2",
+    "name": "Sony Bravia 3 II 65\"",
+    "family": "sony-bravia-3-ii",
+    "releaseYear": 2026,
+    "msrp": 899.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 798,
+        "url": "https://www.abt.com/Sony-BRAVIA-3-II-TV-65-Inch-4K-HDR-LED-Google-TV-with-Gemini-K65XR30M2/p/242524.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Sony's entry Bravia: a standard LED with 120Hz and HDMI 2.1 on all four ports, which is rare at this price.",
+    "highlights": [
+      "All 4 HDMI ports are 2.1",
+      "120Hz native",
+      "Google TV with Gemini",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "budget",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "LED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 57,
+      "heightIn": 33.1,
+      "weightLbs": 45.9
+    }
+  },
+  {
+    "slug": "sony-bravia-3-ii-75",
+    "category": "tv",
+    "brand": "Sony",
+    "model": "K75XR30M2",
+    "name": "Sony Bravia 3 II 75\"",
+    "family": "sony-bravia-3-ii",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 998,
+        "url": "https://www.abt.com/Sony-BRAVIA-3-II-TV-75-Inch-4K-HDR-LED-Google-TV-with-Gemini-K75XR30M2/p/242523.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Sony's entry Bravia: a standard LED with 120Hz and HDMI 2.1 on all four ports, which is rare at this price.",
+    "highlights": [
+      "All 4 HDMI ports are 2.1",
+      "120Hz native",
+      "Google TV with Gemini",
+      "Dolby Vision, HDR10 and HLG"
+    ],
+    "tier": "budget",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "LED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 65.8,
+      "heightIn": 38.1,
+      "weightLbs": 68.8
+    }
+  },
+  {
+    "slug": "tcl-qm8l-65",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "65QM8L",
+    "name": "TCL QM8L 65\"",
+    "family": "tcl-qm8l",
+    "releaseYear": 2026,
+    "msrp": 2499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 999.99,
+        "url": "https://us.tcl.com/products/qm8l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv"
+      },
+      {
+        "retailer": "Abt",
+        "price": 997.99,
+        "url": "https://www.abt.com/TCL-QM8L-Series-SQD-Mini-LED-TV-65-Inch-4K-Smart-With-Google-TV-65QM8L/p/242513.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm8l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/65QM8L-CA_UI-Front_1.png?v=1787300847",
+    "summary": "TCL's 2026 high-end Mini-LED: four 144Hz HDMI 2.1 ports and very high claimed brightness at a mid-range price.",
+    "highlights": [
+      "4 HDMI 2.1 ports at 4K/144",
+      "144Hz native panel",
+      "Google TV",
+      "eARC on HDMI 4"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 56.5,
+      "heightIn": 32.4,
+      "weightLbs": 46.5
+    }
+  },
+  {
+    "slug": "tcl-qm8l-75",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "75QM8L",
+    "name": "TCL QM8L 75\"",
+    "family": "tcl-qm8l",
+    "releaseYear": 2026,
+    "msrp": 2999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1399.99,
+        "url": "https://us.tcl.com/products/qm8l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv"
+      },
+      {
+        "retailer": "Abt",
+        "price": 1397.99,
+        "url": "https://www.abt.com/TCL-QM8L-Series-SQD-Mini-LED-TV-75-Inch-4K-Smart-With-Google-TV-75QM8L/p/242514.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm8l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/65QM8L-CA_UI-Front_1.png?v=1787300847",
+    "summary": "TCL's 2026 high-end Mini-LED: four 144Hz HDMI 2.1 ports and very high claimed brightness at a mid-range price.",
+    "highlights": [
+      "4 HDMI 2.1 ports at 4K/144",
+      "144Hz native panel",
+      "Google TV",
+      "eARC on HDMI 4"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "tcl-qm7l-65",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "65QM7L",
+    "name": "TCL QM7L 65\"",
+    "family": "tcl-qm7l",
+    "releaseYear": 2026,
+    "msrp": 1499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 849.99,
+        "url": "https://us.tcl.com/products/qm7l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv"
+      },
+      {
+        "retailer": "Abt",
+        "price": 847.99,
+        "url": "https://www.abt.com/TCL-QM7L-Series-SQD-Mini-QLED-TV-65-Inch-4K-Smart-with-Google-TV-in-Black-65QM7L/p/242509.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm7l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/65QM7L-4_237afaaa-ab77-4483-a057-a2ccb4ab1180.png?v=1787539038",
+    "summary": "TCL's 2026 mid-range Mini-LED. Only two of its four HDMI ports run 4K/144; the other two are limited to 4K/60.",
+    "highlights": [
+      "HDMI 1-2 at 4K/144, HDMI 3-4 at 4K/60",
+      "144Hz native panel",
+      "Google TV",
+      "eARC on HDMI 4"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 56.8,
+      "heightIn": 32.7,
+      "weightLbs": 39.7
+    }
+  },
+  {
+    "slug": "tcl-qm7l-75",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "75QM7L",
+    "name": "TCL QM7L 75\"",
+    "family": "tcl-qm7l",
+    "releaseYear": 2026,
+    "msrp": 1999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1199.99,
+        "url": "https://us.tcl.com/products/qm7l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv"
+      },
+      {
+        "retailer": "Abt",
+        "price": 1197.99,
+        "url": "https://www.abt.com/TCL-QM7L-Series-SQD-Mini-QLED-TV-75-Inch-4K-Smart-with-Google-TV-in-Black-75QM7L/p/242510.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm7l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/65QM7L-4_237afaaa-ab77-4483-a057-a2ccb4ab1180.png?v=1787539038",
+    "summary": "TCL's 2026 mid-range Mini-LED. Only two of its four HDMI ports run 4K/144; the other two are limited to 4K/60.",
+    "highlights": [
+      "HDMI 1-2 at 4K/144, HDMI 3-4 at 4K/60",
+      "144Hz native panel",
+      "Google TV",
+      "eARC on HDMI 4"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 65.6,
+      "heightIn": 37.8,
+      "weightLbs": 54.2
+    }
+  },
+  {
+    "slug": "tcl-qm6k-65",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "65QM6K",
+    "name": "TCL QM6K 65\"",
+    "family": "tcl-qm6k",
+    "releaseYear": 2025,
+    "msrp": 799.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 549.99,
+        "url": "https://us.tcl.com/products/qm6k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm6k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv",
+    "imageUrl": null,
+    "summary": "TCL's budget Mini-LED: bright for the money with a 144Hz panel. A good second-room or first big-screen TV.",
+    "highlights": [
+      "144Hz native panel",
+      "4 HDMI ports, one with eARC",
+      "Google TV"
+    ],
+    "tier": "budget",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "tcl-qm6k-75",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "75QM6K",
+    "name": "TCL QM6K 75\"",
+    "family": "tcl-qm6k",
+    "releaseYear": 2025,
+    "msrp": 999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 799.99,
+        "url": "https://us.tcl.com/products/qm6k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm6k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv",
+    "imageUrl": null,
+    "summary": "TCL's budget Mini-LED: bright for the money with a 144Hz panel. A good second-room or first big-screen TV.",
+    "highlights": [
+      "144Hz native panel",
+      "4 HDMI ports, one with eARC",
+      "Google TV"
+    ],
+    "tier": "budget",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "tcl-qm8k-65",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "65QM8K",
+    "name": "TCL QM8K 65\"",
+    "family": "tcl-qm8k",
+    "releaseYear": 2025,
+    "msrp": 2499.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm8k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/0265QM8K_UI_Front1.png?v=1787560761",
+    "summary": "TCL's 2025 flagship Mini-LED, replaced by the QM8L in 2026. Very bright with 2 HDMI 2.1 ports; look for clearance pricing.",
+    "highlights": [
+      "Two HDMI 2.1 ports, two HDMI 2.0",
+      "144Hz native panel",
+      "Measured about 2,270 nits peak (65\", Tom's Guide)"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": 2268,
+      "os": "Google TV",
+      "widthIn": 56.5,
+      "heightIn": 32.4,
+      "weightLbs": 46.5
+    }
+  },
+  {
+    "slug": "tcl-qm8k-75",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "75QM8K",
+    "name": "TCL QM8K 75\"",
+    "family": "tcl-qm8k",
+    "releaseYear": 2025,
+    "msrp": 2999.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm8k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/0265QM8K_UI_Front1.png?v=1787560761",
+    "summary": "TCL's 2025 flagship Mini-LED, replaced by the QM8L in 2026. Very bright with 2 HDMI 2.1 ports; look for clearance pricing.",
+    "highlights": [
+      "Two HDMI 2.1 ports, two HDMI 2.0",
+      "144Hz native panel",
+      "Measured about 2,270 nits peak (65\", Tom's Guide)"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "tcl-qm7k-65",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "65QM7K",
+    "name": "TCL QM7K 65\"",
+    "family": "tcl-qm7k",
+    "releaseYear": 2025,
+    "msrp": 1499.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm7k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/0255QM7K_UI-Front1.png?v=1787560572",
+    "summary": "TCL's 2025 mid-range Mini-LED, replaced by the QM7L in 2026.",
+    "highlights": [
+      "144Hz native panel",
+      "4 HDMI ports, one with eARC",
+      "Google TV"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 56.8,
+      "heightIn": 32.7,
+      "weightLbs": 39.6
+    }
+  },
+  {
+    "slug": "hisense-u8-65",
+    "category": "tv",
+    "brand": "Hisense",
+    "model": "65U8QG",
+    "name": "Hisense U8 65\"",
+    "family": "hisense-u8",
+    "releaseYear": 2025,
+    "msrp": 1899.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Hisense's 2025 top Mini-LED: 165Hz native panel and Dolby Vision plus HDR10+. Hisense lists three HDMI 2.1 ports.",
+    "highlights": [
+      "165Hz native panel",
+      "3 HDMI 2.1 ports per Hisense",
+      "Dolby Vision and HDR10+",
+      "eARC on HDMI 3"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": null,
+      "hdmi21Ports": 3,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 57,
+      "heightIn": 33,
+      "weightLbs": 53.8
+    }
+  },
+  {
+    "slug": "hisense-u8-75",
+    "category": "tv",
+    "brand": "Hisense",
+    "model": "75U8QG",
+    "name": "Hisense U8 75\"",
+    "family": "hisense-u8",
+    "releaseYear": 2025,
+    "msrp": 2299.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Hisense's 2025 top Mini-LED: 165Hz native panel and Dolby Vision plus HDR10+. Hisense lists three HDMI 2.1 ports.",
+    "highlights": [
+      "165Hz native panel",
+      "3 HDMI 2.1 ports per Hisense",
+      "Dolby Vision and HDR10+",
+      "eARC on HDMI 3"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": null,
+      "hdmi21Ports": 3,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 65.7,
+      "heightIn": 37.9,
+      "weightLbs": 76.1
+    }
+  },
+  {
+    "slug": "hisense-u75-65",
+    "category": "tv",
+    "brand": "Hisense",
+    "model": "65U75QG",
+    "name": "Hisense U75 65\"",
+    "family": "hisense-u75",
+    "releaseYear": 2025,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hisense-usa.com/product-page/televisions-65-class-u7-series-miniled-uled-4k-google-tv-65u75qg",
+    "imageUrl": null,
+    "summary": "Hisense's 2025 mid-range Mini-LED with four HDMI 2.1 ports and a 165Hz panel, a rare combination at this price.",
+    "highlights": [
+      "All 4 HDMI ports are 2.1",
+      "165Hz native panel",
+      "Dolby Vision and HDR10+",
+      "eARC on HDMI 3"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 56.9,
+      "heightIn": 33,
+      "weightLbs": 47
+    }
+  },
+  {
+    "slug": "hisense-u75-75",
+    "category": "tv",
+    "brand": "Hisense",
+    "model": "75U75QG",
+    "name": "Hisense U75 75\"",
+    "family": "hisense-u75",
+    "releaseYear": 2025,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hisense-usa.com/product-page/televisions-75-class-u7-series-miniled-uled-4k-google-tv-75u75qg",
+    "imageUrl": null,
+    "summary": "Hisense's 2025 mid-range Mini-LED with four HDMI 2.1 ports and a 165Hz panel, a rare combination at this price.",
+    "highlights": [
+      "All 4 HDMI ports are 2.1",
+      "165Hz native panel",
+      "Dolby Vision and HDR10+",
+      "eARC on HDMI 3"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 65.7,
+      "heightIn": 37.9,
+      "weightLbs": 63.9
+    }
+  },
+  {
+    "slug": "hisense-u7-65",
+    "category": "tv",
+    "brand": "Hisense",
+    "model": "65U7SG",
+    "name": "Hisense U7 65\"",
+    "family": "hisense-u7",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hisense-usa.com/product-page/televisions-65-class-u7-series-uled-miniled-4k-google-tv-65u7sg",
+    "imageUrl": null,
+    "summary": "Hisense's 2026 mid-range Mini-LED with four HDMI 2.1 ports and a 165Hz panel.",
+    "highlights": [
+      "All 4 HDMI ports are 2.1",
+      "165Hz native panel",
+      "Dolby Vision and HDR10+",
+      "eARC on HDMI 3"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 56.9,
+      "heightIn": 33,
+      "weightLbs": 43.2
+    }
+  },
+  {
+    "slug": "hisense-u7-75",
+    "category": "tv",
+    "brand": "Hisense",
+    "model": "75U7SG",
+    "name": "Hisense U7 75\"",
+    "family": "hisense-u7",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Best Buy",
+        "price": 999.99,
+        "url": "https://www.bestbuy.com/product/hisense-75-class-u7-miniled-qled-uhd-4k-hdr-glare-free-smart-google-tv-with-gemini-2026/J3Z9Z42HH4"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hisense-usa.com/product-page/televisions-75-class-u7-series-uled-miniled-4k-google-tv-75u7sg",
+    "imageUrl": null,
+    "summary": "Hisense's 2026 mid-range Mini-LED with four HDMI 2.1 ports and a 165Hz panel.",
+    "highlights": [
+      "All 4 HDMI ports are 2.1",
+      "165Hz native panel",
+      "Dolby Vision and HDR10+",
+      "eARC on HDMI 3"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 165,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": 65.7,
+      "heightIn": 37.9,
+      "weightLbs": 61.5
+    }
+  },
+  {
+    "slug": "panasonic-z95b-oled-65",
+    "category": "tv",
+    "brand": "Panasonic",
+    "model": "TV-65Z95BP",
+    "name": "Panasonic Z95B OLED 65\"",
+    "family": "panasonic-z95b-oled",
+    "releaseYear": 2025,
+    "msrp": 3399,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Panasonic's flagship OLED with Fire TV, a bright tandem panel and rare support for both Dolby Vision and HDR10+. Only two of the four HDMI ports are 2.1.",
+    "highlights": [
+      "Dolby Vision and HDR10+",
+      "2 of 4 HDMI ports are 2.1",
+      "Up to 144Hz",
+      "Fire TV"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "OLED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Fire TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "roku-pro-series-65",
+    "category": "tv",
+    "brand": "Roku",
+    "model": "65R8C5",
+    "name": "Roku Pro Series 65\"",
+    "family": "roku-pro-series",
+    "releaseYear": 2025,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Macy's (seen Dec 1, 2026 via ShopSavvy)",
+        "price": 599.99,
+        "url": "https://shopsavvy.com/products/roku-65-inch-pro-series-smart-tv"
+      },
+      {
+        "retailer": "Electronic Express (seen Dec 8, 2026 via ShopSavvy)",
+        "price": 699.99,
+        "url": "https://shopsavvy.com/products/roku-65-inch-pro-series-smart-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.roku.com/products/roku-tv/roku-made-tvs/pro-series",
+    "imageUrl": null,
+    "summary": "Roku's own Mini-LED QLED TV with the simple Roku interface and Dolby Vision. HDMI details for the 2025 model are not confirmed here.",
+    "highlights": [
+      "Mini-LED QLED panel",
+      "Roku OS",
+      "Dolby Vision and HDR10+"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 120,
+      "hdmiPorts": null,
+      "hdmi21Ports": null,
+      "earc": null,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": null,
+      "peakBrightnessNits": null,
+      "os": "Roku OS",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "vizio-mini-led-quantum-65",
+    "category": "tv",
+    "brand": "Vizio",
+    "model": "VQM65C-10",
+    "name": "Vizio Mini LED Quantum 65\"",
+    "family": "vizio-mini-led-quantum",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Walmart",
+        "price": 398,
+        "url": "https://www.walmart.com/ip/7771502259"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.vizio.com/en/tv/mini-led/VQM65C-1004",
+    "imageUrl": null,
+    "summary": "Vizio's 2026 budget Mini-LED, aimed at the lowest price rather than gaming. 60Hz panel and no confirmed full-speed HDMI 2.1.",
+    "highlights": [
+      "60Hz panel",
+      "Mini-LED QLED at a budget price"
+    ],
+    "tier": "budget",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 60,
+      "hdmiPorts": null,
+      "hdmi21Ports": 0,
+      "earc": null,
+      "hdr": [],
+      "vrr": null,
+      "peakBrightnessNits": null,
+      "os": "VIZIO OS",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-s95h-oled-65",
+    "model": "QN65S95HAFXZA",
+    "name": "Samsung S95H OLED 65\"",
+    "family": "samsung-s95h-oled",
+    "releaseYear": 2026,
+    "msrp": 3399.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2499.99,
+        "url": "https://www.samsung.com/us/tvs/oled-tv/65-inch-oled-4k-tv-s95h-sku-qn65s95hafxza/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 2497.99,
+        "url": "https://www.abt.com/Samsung-S95H-OLED-65-Inch-4K-Smart-TV-with-Samsung-Vision-AI-QN65S95HAFXZA/p/239235.html"
+      }
+    ],
+    "productUrl": "https://www.samsung.com/us/tvs/oled-tv/65-inch-oled-4k-tv-s95h-sku-qn65s95hafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn65s95hafxza/gallery/us-oled-s95h-qn65s95hafxza-551641808?$720_576_PNG$",
+    "summary": "Samsung's 2026 flagship QD-OLED with a glare-free screen and 165Hz gaming. Best for bright rooms; like all Samsung TVs it skips Dolby Vision.",
+    "highlights": [
+      "QD-OLED with Glare Free screen",
+      "Up to 165Hz VRR",
+      "4 HDMI inputs",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 65,
+      "panel": "QD-OLED",
+      "refreshHz": 165,
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-s95h-oled-77",
+    "model": "QN77S95HAFXZA",
+    "name": "Samsung S95H OLED 77\"",
+    "family": "samsung-s95h-oled",
+    "releaseYear": 2026,
+    "msrp": 4499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3699.99,
+        "url": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s95h-sku-qn77s95hafxza/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 3697.99,
+        "url": "https://www.abt.com/Samsung-S95H-OLED-77-Inch-4K-Smart-TV-with-Samsung-Vision-AI-QN77S95HAFXZA/p/239234.html"
+      }
+    ],
+    "productUrl": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s95h-sku-qn77s95hafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn77s95hafxza/gallery/us-oled-tv-qn77s95hafxza----inch-class-oled-s--h--k-samsung-vision-ai-smart-tv--------silver-551651937?$720_576_PNG$",
+    "summary": "The 77-inch size of Samsung's 2026 flagship QD-OLED: glare-free screen, 165Hz gaming, no Dolby Vision.",
+    "highlights": [
+      "QD-OLED with Glare Free screen",
+      "Up to 165Hz VRR",
+      "4 HDMI inputs",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 77,
+      "panel": "QD-OLED",
+      "refreshHz": 165,
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-s90h-oled-65",
+    "model": "QN65S90HAEXZA",
+    "name": "Samsung S90H OLED 65\"",
+    "family": "samsung-s90h-oled",
+    "releaseYear": 2026,
+    "msrp": 2699.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1597.99,
+        "url": "https://www.abt.com/Samsung-S90H-OLED-65-Inch-4K-Smart-TV-with-Samsung-Vision-AI-QN65S90HAEXZA/p/239239.html"
+      }
+    ],
+    "productUrl": null,
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn65s90haexza/gallery/us-oled-s90h-qn65s90haexza-551642928?$720_576_PNG$",
+    "summary": "Samsung's 2026 mainstream OLED: 165Hz and four HDMI inputs at a lower price than the S95H, with HDR10+ instead of Dolby Vision.",
+    "highlights": [
+      "OLED HDR+",
+      "Up to 165Hz VRR",
+      "4 HDMI inputs",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 65,
+      "panel": "OLED",
+      "refreshHz": 165,
+      "widthIn": 56.9,
+      "heightIn": 32.7,
+      "weightLbs": 42.1
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-s90h-oled-77",
+    "model": "QN77S90HAEXZA",
+    "name": "Samsung S90H OLED 77\"",
+    "family": "samsung-s90h-oled",
+    "releaseYear": 2026,
+    "msrp": 3699.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2499.99,
+        "url": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s90h-sku-qn77s90haexza/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 2497.99,
+        "url": "https://www.abt.com/Samsung-S90H-OLED-77-Inch-4K-Smart-TV-with-Samsung-Vision-AI-QN77S90HAEXZA/p/239238.html"
+      }
+    ],
+    "productUrl": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s90h-sku-qn77s90haexza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn77s90haexza/gallery/us-oled-s90h-qn77s90haexza-551642979?$720_576_PNG$",
+    "summary": "The 77-inch size of Samsung's 2026 mainstream OLED: 165Hz gaming and four HDMI inputs, HDR10+ only.",
+    "highlights": [
+      "OLED HDR+",
+      "Up to 165Hz VRR",
+      "4 HDMI inputs",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 77,
+      "panel": "OLED",
+      "refreshHz": 165,
+      "widthIn": 67.7,
+      "heightIn": 38.9,
+      "weightLbs": 71.4
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-qn90h-neo-qled-65",
+    "model": "QN65QN90HAFXZA",
+    "name": "Samsung QN90H Neo QLED 65\"",
+    "family": "samsung-qn90h-neo-qled",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1197.99,
+        "url": "https://www.abt.com/Samsung-QN90H-Neo-QLED-Mini-LED-65-Inch-Glare-Free-4K-UHD-TV-with-Samsung-Vision-AI-in-Black-QN65QN90HAFXZA/p/253145.html"
+      }
+    ],
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Samsung's Mini-LED Neo QLED with a glare-free screen and 144Hz, for bright rooms. Skips Dolby Vision.",
+    "highlights": [
+      "Mini-LED Neo QLED",
+      "Glare Free screen",
+      "144Hz VRR",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "refreshHz": 144,
+      "widthIn": 56.8,
+      "heightIn": 32.7,
+      "weightLbs": 37.9
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-qn90h-neo-qled-75",
+    "model": "QN75QN90HAFXZA",
+    "name": "Samsung QN90H Neo QLED 75\"",
+    "family": "samsung-qn90h-neo-qled",
+    "releaseYear": 2026,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1497.99,
+        "url": "https://www.abt.com/Samsung-QN90H-Neo-QLED-Mini-LED-75-Inch-Glare-Free-4K-UHD-TV-with-Samsung-Vision-AI-in-Black-QN75QN90HAFXZA/p/253146.html"
+      }
+    ],
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "The 75-inch size of Samsung's glare-free Mini-LED Neo QLED, 144Hz, HDR10+ only.",
+    "highlights": [
+      "Mini-LED Neo QLED",
+      "Glare Free screen",
+      "144Hz VRR",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "premium",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "refreshHz": 144,
+      "widthIn": 65.6,
+      "heightIn": 37.7,
+      "weightLbs": 50.7
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-qn80h-neo-qled-65",
+    "model": "QN65QN80HAFXZA",
+    "name": "Samsung QN80H Neo QLED 65\"",
+    "family": "samsung-qn80h-neo-qled",
+    "releaseYear": 2026,
+    "msrp": 1599.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1099.99,
+        "url": "https://www.samsung.com/us/tvs/neo-qled/65-inch-neo-qled-4k-qn80h-sku-qn65qn80hafxza/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 1097.99,
+        "url": "https://www.abt.com/Samsung-QN80H-Neo-QLED-Mini-LED-4K-UHD-Smart-TV-65-Inch-with-Samsung-Vision-AI-QN65QN80HAFXZA/p/239321.html"
+      }
+    ],
+    "productUrl": "https://www.samsung.com/us/tvs/neo-qled/65-inch-neo-qled-4k-qn80h-sku-qn65qn80hafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn65qn80hafxza/gallery/us-qled-qn80h-qn65qn80hafxza-551478192?$720_576_PNG$",
+    "summary": "Samsung's 2026 value Mini-LED Neo QLED: 144Hz gaming support at a mid-range price. HDR10+ only.",
+    "highlights": [
+      "Quantum Mini LED full array",
+      "144Hz Motion Xcelerator",
+      "4 HDMI inputs",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "refreshHz": 144,
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-qn80h-neo-qled-75",
+    "model": "QN75QN80HAFXZA",
+    "name": "Samsung QN80H Neo QLED 75\"",
+    "family": "samsung-qn80h-neo-qled",
+    "releaseYear": 2026,
+    "msrp": 1999.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1597.99,
+        "url": "https://www.abt.com/Samsung-QN80H-Neo-QLED-Mini-LED-4K-UHD-Smart-TV-75-Inch-with-Samsung-Vision-AI-QN75QN80HAFXZA/p/239320.html"
+      }
+    ],
+    "productUrl": "https://www.samsung.com/us/tvs/neo-qled/75-inch-neo-qled-4k-qn80h-sku-qn75qn80hafxza/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/qn75qn80hafxza/gallery/us-qled-qn80h-qn75qn80hafxza-551478317?$720_576_PNG$",
+    "summary": "The 75-inch size of Samsung's 2026 value Mini-LED Neo QLED, 144Hz, HDR10+ only.",
+    "highlights": [
+      "Quantum Mini LED full array",
+      "144Hz Motion Xcelerator",
+      "4 HDMI inputs",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "refreshHz": 144,
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "Samsung",
+    "slug": "samsung-qn80f-neo-qled-65",
+    "model": "QN65QN80FAFXZA",
+    "name": "Samsung QN80F Neo QLED 65\"",
+    "family": "samsung-qn80f-neo-qled",
+    "releaseYear": 2025,
+    "msrp": null,
+    "prices": [],
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Samsung's 2025 value Mini-LED, now discontinued at Abt and replaced by the QN80H. Look for clearance stock.",
+    "highlights": [
+      "QD Mini LED",
+      "120Hz native, 144Hz Motion Xcelerator",
+      "4 HDMI inputs",
+      "HDR10+, HDR10 and HLG"
+    ],
+    "tier": "mid",
+    "specs": {
+      "resolution": "4K",
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Tizen",
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "refreshHz": 120,
+      "widthIn": 56.9,
+      "heightIn": 32.6,
+      "weightLbs": 50
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "TCL",
+    "family": "tcl-qm9k",
+    "productUrl": "https://us.tcl.com/products/qm9k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv",
+    "slug": "tcl-qm9k-65",
+    "model": "65QM9K",
+    "name": "TCL QM9K 65\"",
+    "releaseYear": 2025,
+    "msrp": 2999.99,
+    "prices": [],
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/02QM9K_UI-Front-New1.png?v=1787560941",
+    "summary": "TCL's 2025 flagship Mini-LED with very high claimed brightness and 144Hz. Out of stock at TCL.com; watch for clearance.",
+    "highlights": [
+      "Rated up to 6,500 nits peak HDR brightness",
+      "144Hz native panel",
+      "Dolby Vision IQ and HDR10+",
+      "Bang & Olufsen audio"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 65,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "category": "tv",
+    "priceCheckedAt": "2026-12-14",
+    "brand": "TCL",
+    "family": "tcl-qm9k",
+    "productUrl": "https://us.tcl.com/products/qm9k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv",
+    "slug": "tcl-qm9k-75",
+    "model": "75QM9K",
+    "name": "TCL QM9K 75\"",
+    "releaseYear": 2025,
+    "msrp": 3499.99,
+    "prices": [],
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/02QM9K_UI-Front-New1.png?v=1787560941",
+    "summary": "The 75-inch size of TCL's 2025 flagship Mini-LED. Out of stock at TCL.com.",
+    "highlights": [
+      "Rated up to 6,500 nits peak HDR brightness",
+      "144Hz native panel",
+      "Dolby Vision IQ and HDR10+",
+      "Bang & Olufsen audio"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": null,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "tcl-qm8l-85",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "85QM8L",
+    "name": "TCL QM8L 85\"",
+    "family": "tcl-qm8l",
+    "releaseYear": 2026,
+    "msrp": 3999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1999.99,
+        "url": "https://us.tcl.com/products/qm8l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv"
+      },
+      {
+        "retailer": "Abt",
+        "price": 1997.99,
+        "url": "https://www.abt.com/TCL-QM8L-Series-SQD-Mini-LED-TV-85-Inch-4K-Smart-With-Google-TV-85QM8L/p/242515.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm8l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/65QM8L-CA_UI-Front_1.png?v=1787300847",
+    "summary": "TCL's 2026 high-end Mini-LED: four 144Hz HDMI 2.1 ports and very high claimed brightness at a mid-range price.",
+    "highlights": [
+      "4 HDMI 2.1 ports at 4K/144",
+      "144Hz native panel",
+      "Google TV",
+      "eARC on HDMI 4"
+    ],
+    "tier": "premium",
+    "specs": {
+      "sizeIn": 85,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 4,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "tcl-qm7l-85",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "85QM7L",
+    "name": "TCL QM7L 85\"",
+    "family": "tcl-qm7l",
+    "releaseYear": 2026,
+    "msrp": 2499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1499.99,
+        "url": "https://us.tcl.com/products/qm7l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm7l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/65QM7L-4_237afaaa-ab77-4483-a057-a2ccb4ab1180.png?v=1787539038",
+    "summary": "TCL's 2026 mid-range Mini-LED. Only two of its four HDMI ports run 4K/144; the other two are limited to 4K/60.",
+    "highlights": [
+      "HDMI 1-2 at 4K/144, HDMI 3-4 at 4K/60",
+      "144Hz native panel",
+      "Google TV",
+      "eARC on HDMI 4"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 85,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "tcl-qm7k-75",
+    "category": "tv",
+    "brand": "TCL",
+    "model": "75QM7K",
+    "name": "TCL QM7K 75\"",
+    "family": "tcl-qm7k",
+    "releaseYear": 2025,
+    "msrp": 1999.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.tcl.com/products/qm7k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0687/7151/2385/files/0255QM7K_UI-Front1.png?v=1787560572",
+    "summary": "TCL's 2025 mid-range Mini-LED, replaced by the QM7L in 2026.",
+    "highlights": [
+      "144Hz native panel",
+      "4 HDMI ports, one with eARC",
+      "Google TV"
+    ],
+    "tier": "mid",
+    "specs": {
+      "sizeIn": 75,
+      "panel": "Mini-LED",
+      "resolution": "4K",
+      "refreshHz": 144,
+      "hdmiPorts": 4,
+      "hdmi21Ports": 2,
+      "earc": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "vrr": true,
+      "peakBrightnessNits": null,
+      "os": "Google TV",
+      "widthIn": null,
+      "heightIn": null,
+      "weightLbs": null
+    }
+  }
+]

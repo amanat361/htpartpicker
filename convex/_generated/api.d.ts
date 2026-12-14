@@ -1,0 +1,91 @@
+/* eslint-disable */
+/**
+ * Generated `api` utility.
+ *
+ * THIS CODE IS AUTOMATICALLY GENERATED.
+ *
+ * To regenerate, run `npx convex dev`.
+ * @module
+ */
+
+import type * as account from "../account.js";
+import type * as admin from "../admin.js";
+import type * as auth from "../auth.js";
+import type * as buildView from "../buildView.js";
+import type * as builds from "../builds.js";
+import type * as catalogStats from "../catalogStats.js";
+import type * as community from "../community.js";
+import type * as crons from "../crons.js";
+import type * as guided from "../guided.js";
+import type * as http from "../http.js";
+import type * as images from "../images.js";
+import type * as lib_names from "../lib/names.js";
+import type * as lib_productImage from "../lib/productImage.js";
+import type * as lib_session from "../lib/session.js";
+import type * as products from "../products.js";
+import type * as seed from "../seed.js";
+import type * as sitemap from "../sitemap.js";
+import type * as uploads from "../uploads.js";
+import type * as users from "../users.js";
+
+import type {
+  ApiFromModules,
+  FilterApi,
+  FunctionReference,
+} from "convex/server";
+
+declare const fullApi: ApiFromModules<{
+  account: typeof account;
+  admin: typeof admin;
+  auth: typeof auth;
+  buildView: typeof buildView;
+  builds: typeof builds;
+  catalogStats: typeof catalogStats;
+  community: typeof community;
+  crons: typeof crons;
+  guided: typeof guided;
+  http: typeof http;
+  images: typeof images;
+  "lib/names": typeof lib_names;
+  "lib/productImage": typeof lib_productImage;
+  "lib/session": typeof lib_session;
+  products: typeof products;
+  seed: typeof seed;
+  sitemap: typeof sitemap;
+  uploads: typeof uploads;
+  users: typeof users;
+}>;
+
+/**
+ * A utility for referencing Convex functions in your app's public API.
+ *
+ * Usage:
+ * ```js
+ * const myFunctionReference = api.myModule.myFunction;
+ * ```
+ */
+export declare const api: FilterApi<
+  typeof fullApi,
+  FunctionReference<any, "public">
+>;
+
+/**
+ * A utility for referencing Convex functions in your app's internal API.
+ *
+ * Usage:
+ * ```js
+ * const myFunctionReference = internal.myModule.myFunction;
+ * ```
+ */
+export declare const internal: FilterApi<
+  typeof fullApi,
+  FunctionReference<any, "internal">
+>;
+
+export declare const components: {
+  auth: import("@convex-dev/auth/_generated/component.js").ComponentApi<"auth">;
+  authPassword: import("@convex-dev/auth/components/password/_generated/component.js").ComponentApi<"authPassword">;
+  authUsername: import("@convex-dev/auth/components/username/_generated/component.js").ComponentApi<"authUsername">;
+  rateLimiter: import("@convex-dev/rate-limiter/_generated/component.js").ComponentApi<"rateLimiter">;
+  authAnonymous: import("../components/authAnonymous/_generated/component.js").ComponentApi<"authAnonymous">;
+};

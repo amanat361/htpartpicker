@@ -1,0 +1,77 @@
+<InShort>
+
+- Impedance is the electrical load a speaker puts on an amplifier, in ohms. Lower means the amp has to deliver more current.
+- 8 ohm speakers work with any receiver. 6 ohm speakers work with almost every receiver. 4 ohm speakers need a receiver rated for 4 ohms, or an external amp, if you play loud in a big room.
+- The receiver's "impedance" setting lowers its internal voltage to protect itself. It also lowers maximum power. Leave it at 8 ohms unless the manual says otherwise for your speakers.
+- Sensitivity matters as much as impedance: every 3 dB of sensitivity is worth doubling the amplifier power.
+
+</InShort>
+
+Every speaker spec sheet lists a nominal impedance, and every receiver lists the lowest impedance it supports. The build page compares the two. Here is what the numbers mean and when a mismatch actually matters.
+
+## What impedance is
+
+A speaker isn't a fixed resistor. Its impedance swings with frequency, often dipping to half its nominal value in the bass and rising sharply at the crossover. The **nominal** rating is a simplified average. A speaker sold as 8 ohms might dip to 5 ohms around 150 Hz; a "6 ohm" speaker might touch 3.5 ohms.
+
+The lower the impedance, the more current the amplifier has to supply for the same voltage. Current is what heats the output transistors and the power supply, and that heat is what makes a receiver shut down or wear out early.
+
+## What receivers are rated for
+
+Every receiver lists the lowest speaker impedance it supports, and the numbers split by brand:
+
+- **4 ohms**: most current Denon, Marantz, Onkyo, Pioneer, Integra and Anthem receivers. On many of them, 4 ohm operation means switching the impedance setting, which lowers maximum power (more on that below).
+- **6 ohms**: most Yamaha and Sony receivers.
+
+Power ratings are usually measured at 8 ohms either way. A 4 ohm rating says the receiver will protect itself and keep working with that load; it doesn't promise the same clean power into it.
+
+The ratings are conservative by design. A receiver rated for 6 ohms isn't damaged by a 4 ohm speaker at normal levels; it may run hot and shut down if you push it hard for long periods.
+
+| Speaker nominal | Receiver rated 6 ohms | Receiver rated 4 ohms |
+| --- | --- | --- |
+| 8 ohms | Fine | Fine |
+| 6 ohms | Fine | Fine |
+| 4 ohms, small room, normal levels | Usually fine, give it ventilation | Fine |
+| 4 ohms, large room or reference levels | Add an external amp | Fine, an amp still adds headroom |
+
+## The impedance switch
+
+Many receivers have a setup menu option for speaker impedance (4 ohm, 6 ohm or 8 ohm). Choosing the lower setting reduces the voltage the amplifier can swing so the current stays within its limits. That keeps it cool, and it also cuts the maximum clean power, often by a third or more.
+
+Leave it at 8 ohms for 8 and 6 ohm speakers. For 4 ohm speakers, follow the receiver's manual: some recommend the 4 ohm setting, others recommend leaving it alone and providing good ventilation.
+
+## Sensitivity: the other half
+
+Sensitivity is how loud a speaker plays with 2.83 volts at 1 meter (that is 1 watt into 8 ohms). It ranges from about 84 dB for small, low-sensitivity speakers to 95 dB or more for horn-loaded ones.
+
+Every 3 dB of sensitivity is the same as doubling amplifier power. An 84 dB speaker needs 8 times the power of a 93 dB speaker to play equally loud.
+
+A quick estimate of the loudest clean level at the seat:
+
+- Start with sensitivity: **87 dB**.
+- Add 10 x log10(watts). 100 watts adds **20 dB**: 107 dB at 1 meter.
+- Subtract 20 x log10(distance in meters). At 12 feet (3.7 m) that is about **11 dB**: 96 dB.
+- Add 3 dB for a pair playing together: about **99 dB**.
+
+Movie reference level calls for 105 dB peaks from each main channel at the seat. That system falls short at 12 feet, and receivers rarely deliver their rated power with all channels busy. A 90 dB speaker on the same receiver would reach about 102 dB. In practice most people listen 10 to 15 dB below reference, but the headroom is what keeps explosions clean.
+
+The build page uses this math to flag low-sensitivity speakers paired with low-power receivers.
+
+## When a combination is a real problem
+
+Low impedance and low sensitivity together are the hard case: a 4 ohm, 85 dB speaker in a large room asks for a lot of current at high volume. That pairing is where receivers run hot, clip or shut down. The fixes, in order:
+
+1. **Set all speakers to "small" with an 80 Hz crossover.** Sending bass to the subwoofer removes most of the current demand from the receiver.
+2. **Ventilate.** Give the receiver at least 4 inches of clear space above it, and don't enclose it in a closed cabinet. A quiet USB fan on a cabinet shelf helps a lot.
+3. **Add an amplifier for the front left and right.** They do the heaviest work. See [adding an external amplifier](/guides/external-amplifiers).
+
+## What the recommended power range means
+
+Speaker makers often list a recommended amplifier range, like "20 to 150 watts". It isn't a hard limit. The low number is the least power that sounds reasonable in a normal room; the high number is roughly what the drivers can handle with music. An underpowered amp driven into clipping is more dangerous to tweeters than a powerful amp used sensibly.
+
+## Find a good match
+
+- [Receivers rated down to 4 ohms](/products/receivers?minImp=-4) for 4 ohm speakers.
+- [Speakers with 90 dB or higher sensitivity](/products/speakers?sens=90-) for large rooms or modest receivers.
+- [Multichannel amplifiers](/products/amplifiers) to take the load off the receiver.
+
+Add your receiver and speakers to [your build](/build) and the compatibility panel checks impedance, sensitivity and power together.

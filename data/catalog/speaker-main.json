@@ -1,0 +1,4262 @@
+[
+ {
+  "slug": "klipsch-reference-r-600f",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "R-600F",
+  "name": "Klipsch Reference R-600F",
+  "family": "klipsch-reference",
+  "releaseYear": 2022,
+  "msrp": 524.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 379.99,
+    "url": "https://www.klipsch.com/products/r-600f-floorstanding-speaker/"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/r-600f-floorstanding-speaker/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/Reference-R-600F-Hero-Grille-Off5.png",
+  "summary": "A horn-loaded tower that plays loud and clean on modest receiver power. A good main speaker for a first real home theater.",
+  "highlights": [
+   "Tractrix horn tweeter for high efficiency",
+   "Two 6.5 inch copper-colored woofers",
+   "Easy 8 ohm load for any receiver"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": null,
+   "freqLowHz": 38,
+   "freqHighHz": 21000,
+   "powerMinW": null,
+   "powerMaxW": 100,
+   "drivers": "2x 6.5\" TCP woofer, 1\" aluminum LTS tweeter on 90x90 Tractrix horn",
+   "widthIn": 9.4,
+   "heightIn": 40,
+   "depthIn": 15.2,
+   "weightLbs": 41,
+   "finishes": [
+    "Black Textured Wood Grain Vinyl"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-r-800f",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "R-800F",
+  "name": "Klipsch Reference R-800F",
+  "family": "klipsch-reference",
+  "releaseYear": 2022,
+  "msrp": 624.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 374.99,
+    "url": "https://www.klipsch.com/products/r-800f-floorstanding-speaker/"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/r-800f-floorstanding-speaker/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/R-800F-Hero-Grilles-Off_2022-11-02-173735_zase.png",
+  "summary": "The bigger Reference tower, with two 8 inch woofers for more bass in large rooms. Very efficient, so even a mid-range receiver can drive it hard.",
+  "highlights": [
+   "Dual 8 inch woofers go lower than the R-600F",
+   "Tractrix horn tweeter",
+   "150W continuous power handling"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": null,
+   "freqLowHz": 34,
+   "freqHighHz": 21000,
+   "powerMinW": null,
+   "powerMaxW": 150,
+   "drivers": "2x 8\" TCP woofer, 1\" aluminum LTS tweeter on 90x90 Tractrix horn",
+   "widthIn": 10.9,
+   "heightIn": 43,
+   "depthIn": 17.5,
+   "weightLbs": 54,
+   "finishes": [
+    "Black Textured Wood Grain Vinyl"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-r-50m",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "R-50M",
+  "name": "Klipsch Reference R-50M",
+  "family": "klipsch-reference",
+  "releaseYear": 2022,
+  "msrp": 424.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 254.99,
+    "url": "https://www.klipsch.com/products/r-50m-bookshelf-speakers/"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/r-50m-bookshelf-speakers/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/R-50M-Carousel-1.png",
+  "summary": "A small horn-loaded bookshelf that doubles as a surround or a front speaker in a small room. Pairs well with R-600F or R-800F towers.",
+  "highlights": [
+   "5.25 inch woofer, Tractrix horn tweeter",
+   "Sold as a pair",
+   "11 lb per speaker"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": null,
+   "freqLowHz": 58,
+   "freqHighHz": 21000,
+   "powerMinW": null,
+   "powerMaxW": 75,
+   "drivers": "1x 5.25\" TCP woofer, 1\" aluminum LTS tweeter on 90x90 Tractrix horn",
+   "widthIn": 7,
+   "heightIn": 13.9,
+   "depthIn": 9,
+   "weightLbs": 11,
+   "finishes": [
+    "Black Textured Wood Grain Vinyl"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-5000f-ii",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-5000F II",
+  "name": "Klipsch Reference Premiere RP-5000F II",
+  "family": "klipsch-reference-premiere-ii",
+  "releaseYear": 2021,
+  "msrp": 599.99,
+  "prices": [
+   {
+    "retailer": "Sweetwater",
+    "price": 419.99,
+    "url": "https://www.sweetwater.com/store/detail/RP5000FIIEb"
+   },
+   {
+    "retailer": "Abt",
+    "price": 599.99,
+    "url": "https://www.abt.com/Klipsch-RP-5000F-II-Reference-Premiere-Ebony-Floorstanding-Speaker-Each-1070015/p/176012.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-5000f-ii-floorstanding-speaker/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/RP-5000F-II-Black-Hero-Grille-Off.png",
+  "summary": "The slim tower in the Reference Premiere II line, with a titanium tweeter and two 5.25 inch woofers. Fits a smaller room better than the 6000 and 8000.",
+  "highlights": [
+   "Titanium LTS tweeter on hybrid Tractrix horn",
+   "Bi-wire or bi-amp binding posts",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 95,
+   "freqLowHz": 40,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 100,
+   "drivers": "2x 5.25\" Cerametallic woofer, 1\" titanium LTS tweeter on hybrid Tractrix horn",
+   "widthIn": 8.15,
+   "heightIn": 36.1,
+   "depthIn": 14.75,
+   "weightLbs": 38.6,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-6000f-ii",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-6000F II",
+  "name": "Klipsch Reference Premiere RP-6000F II",
+  "family": "klipsch-reference-premiere-ii",
+  "releaseYear": 2021,
+  "msrp": 699.99,
+  "prices": [
+   {
+    "retailer": "Sweetwater",
+    "price": 489.99,
+    "url": "https://www.sweetwater.com/store/detail/RP6000FIIEb"
+   },
+   {
+    "retailer": "Abt",
+    "price": 499.99,
+    "url": "https://www.abt.com/Klipsch-RP-6000F-II-Reference-Premiere-Ebony-Floorstanding-Speaker-Each-1070014/p/176013.html"
+   },
+   {
+    "retailer": "World Wide Stereo",
+    "price": 449.0,
+    "url": "https://worldwidestereo.com/products/klipsch-rp-6000f-ii-reference-premiere-floorstanding-speaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-6000f-ii-floorstanding-speaker/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/RP-6000F-II-Black-Hero-Grille-Off.png",
+  "summary": "The mid-size Reference Premiere II tower, a common pick for a serious home theater front stage. Superseded by the RP-6203F but still widely sold.",
+  "highlights": [
+   "Dual 6.5 inch Cerametallic woofers",
+   "Titanium LTS tweeter on hybrid Tractrix horn",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 96,
+   "freqLowHz": 38,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 125,
+   "drivers": "2x 6.5\" Cerametallic woofer, 1\" titanium LTS tweeter on hybrid Tractrix horn",
+   "widthIn": 9.29,
+   "heightIn": 39.6,
+   "depthIn": 17.57,
+   "weightLbs": 49.4,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-8000f-ii",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-8000F II",
+  "name": "Klipsch Reference Premiere RP-8000F II",
+  "family": "klipsch-reference-premiere-ii",
+  "releaseYear": 2021,
+  "msrp": 799.99,
+  "prices": [
+   {
+    "retailer": "Target",
+    "price": 579.99,
+    "url": "https://www.target.com/p/-/A-93355887"
+   },
+   {
+    "retailer": "Abt",
+    "price": 579.99,
+    "url": "https://www.abt.com/Klipsch-RP-8000F-II-Reference-Premiere-Walnut-Floorstanding-Speaker-Each-1070035/p/178853.html"
+   },
+   {
+    "retailer": "Sweetwater",
+    "price": 799.99,
+    "url": "https://www.sweetwater.com/store/detail/RP8000FIIWal"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-8000f-ii-floorstanding-speaker/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/RP-8000F-II-Black-Hero-Grille-Off.png",
+  "summary": "The big Reference Premiere II tower for large rooms and loud listening, with two 8 inch woofers. Superseded by the RP-8203F.",
+  "highlights": [
+   "Dual 8 inch Cerametallic woofers",
+   "98 dB sensitivity",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 98,
+   "freqLowHz": 35,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 150,
+   "drivers": "2x 8\" Cerametallic woofer, 1\" titanium LTS tweeter on hybrid Tractrix horn",
+   "widthIn": 10.84,
+   "heightIn": 43.1,
+   "depthIn": 18.25,
+   "weightLbs": 61.4,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-600m-ii",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-600M II",
+  "name": "Klipsch Reference Premiere RP-600M II",
+  "family": "klipsch-reference-premiere-ii",
+  "releaseYear": 2021,
+  "msrp": 699.99,
+  "prices": [
+   {
+    "retailer": "Sweetwater",
+    "price": 489.99,
+    "url": "https://www.sweetwater.com/store/detail/RP600MIIWal"
+   },
+   {
+    "retailer": "Target",
+    "price": 649.0,
+    "url": "https://www.target.com/p/-/A-86792486"
+   },
+   {
+    "retailer": "Best Buy",
+    "price": 699.99,
+    "url": "https://www.bestbuy.com/product/klipsch-rp-600m-ii-reference-premiere-dual-6-5-400-watt-passive-2-way-bookshelf-speaker-pair-walnut/JX44FCKVSJ"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-600m-ii-bookshelf-speakers/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/RP-600M-II-Black-Pair-Hero-Grille-Off.png",
+  "summary": "A 6.5 inch horn-loaded bookshelf that works as a front speaker or a surround. Loud for its size.",
+  "highlights": [
+   "6.5 inch Cerametallic woofer",
+   "Titanium LTS tweeter on hybrid Tractrix horn",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 94.5,
+   "freqLowHz": 44,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 100,
+   "drivers": "1x 6.5\" Cerametallic woofer, 1\" titanium LTS tweeter on hybrid Tractrix horn",
+   "widthIn": 7.95,
+   "heightIn": 15.75,
+   "depthIn": 13,
+   "weightLbs": 18.1,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-5103m",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-5103M",
+  "name": "Klipsch Reference Premiere RP-5103M",
+  "family": "klipsch-reference-premiere-iii",
+  "releaseYear": 2026,
+  "msrp": 549.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 549.99,
+    "url": "https://www.klipsch.com/products/rp-5103m-horn-loaded-two-way-monitor/"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 549.99,
+    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-5103m-bookshelf-monitors-pair"
+   },
+   {
+    "retailer": "Audio Advisor",
+    "price": 549.99,
+    "url": "https://www.audioadvisor.com/products/klipsch-rp-5103m-reference-premiere-iii-bookshelf-speakers"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-5103m-horn-loaded-two-way-monitor/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5103M-BK-HeroR_Pair2000x2000.png",
+  "summary": "The small bookshelf in the 2026 Reference Premiere III line. Good for fronts in a small room or as surrounds.",
+  "highlights": [
+   "5.25 inch Cerametallic woofer",
+   "New axial Tractrix horn tweeter",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 92,
+   "freqLowHz": 50,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 75,
+   "drivers": "1x 5.25\" Cerametallic woofer, 1\" titanium LTS tweeter on axial Tractrix horn",
+   "widthIn": 6.81,
+   "heightIn": 13.56,
+   "depthIn": 10.65,
+   "weightLbs": 16.98,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-6103m",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-6103M",
+  "name": "Klipsch Reference Premiere RP-6103M",
+  "family": "klipsch-reference-premiere-iii",
+  "releaseYear": 2026,
+  "msrp": 699.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 699.99,
+    "url": "https://www.klipsch.com/products/rp-6103m-horn-loaded-two-way-monitor/"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 699.99,
+    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-6103m-bookshelf-monitors-pair"
+   },
+   {
+    "retailer": "Audio Advisor",
+    "price": 699.99,
+    "url": "https://www.audioadvisor.com/products/klipsch-rp-6103m-reference-premiere-iii-bookshelf-speakers"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-6103m-horn-loaded-two-way-monitor/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP6103M-BK-HeroR_Pair2000x2000.png",
+  "summary": "The 6.5 inch bookshelf in the Reference Premiere III line, replacing the RP-600M II. A strong front or surround for a mid-size room.",
+  "highlights": [
+   "6.5 inch Cerametallic woofer",
+   "Axial Tractrix horn tweeter",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 94.5,
+   "freqLowHz": 44,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 100,
+   "drivers": "1x 6.5\" Cerametallic woofer, 1\" titanium LTS tweeter on axial Tractrix horn",
+   "widthIn": 7.95,
+   "heightIn": 15.75,
+   "depthIn": 13,
+   "weightLbs": 21.06,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-6203f",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-6203F",
+  "name": "Klipsch Reference Premiere RP-6203F",
+  "family": "klipsch-reference-premiere-iii",
+  "releaseYear": 2026,
+  "msrp": 699.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 699.99,
+    "url": "https://www.klipsch.com/products/rp-6203f-horn-loaded-two-way-floorstanding-speaker/"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 699.99,
+    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-6203f-floor-standing-loudspeaker-each"
+   },
+   {
+    "retailer": "Audio Advisor",
+    "price": 699.99,
+    "url": "https://www.audioadvisor.com/products/klipsch-rp-6203f-reference-premiere-iii-floorstanding-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-6203f-horn-loaded-two-way-floorstanding-speaker/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP6203F-BK-HeroR2000x2000.png",
+  "summary": "The mid tower of the 2026 Reference Premiere III line and the successor to the RP-6000F II. Dual 6.5 inch woofers and a new axial horn.",
+  "highlights": [
+   "Dual 6.5 inch Cerametallic woofers",
+   "96 dB sensitive, easy to drive",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 96,
+   "freqLowHz": 38,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 125,
+   "drivers": "2x 6.5\" Cerametallic woofer, 1\" titanium LTS tweeter on axial Tractrix horn",
+   "widthIn": 9.29,
+   "heightIn": 39.6,
+   "depthIn": 17.57,
+   "weightLbs": 54.9,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-8203f",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-8203F",
+  "name": "Klipsch Reference Premiere RP-8203F",
+  "family": "klipsch-reference-premiere-iii",
+  "releaseYear": 2026,
+  "msrp": 799.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 799.99,
+    "url": "https://www.klipsch.com/products/rp-8203f-horn-loaded-two-way-floorstanding-speaker/"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 799.99,
+    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-8203f-floorstanding-loudspeaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-8203f-horn-loaded-two-way-floorstanding-speaker/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP8203F-BK-HeroR2000x2000.png",
+  "summary": "The large tower of the 2026 Reference Premiere III line, replacing the RP-8000F II. Built for big rooms and big dynamics.",
+  "highlights": [
+   "Dual 8 inch Cerametallic woofers",
+   "98 dB sensitivity",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 98,
+   "freqLowHz": 35,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 150,
+   "drivers": "2x 8\" Cerametallic woofer, 1\" titanium LTS tweeter on axial Tractrix horn",
+   "widthIn": 10.84,
+   "heightIn": 43.1,
+   "depthIn": 18.25,
+   "weightLbs": 67.9,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-reference-premiere-rp-8263fa",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-8263FA",
+  "name": "Klipsch Reference Premiere RP-8263FA",
+  "family": "klipsch-reference-premiere-iii",
+  "releaseYear": 2026,
+  "msrp": 1299.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1299.99,
+    "url": "https://www.klipsch.com/products/rp-8263fa-horn-loaded-two-way-dolby-atmos-floorstanding-speaker/"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 1299.99,
+    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-8263fa-dolby-atmos-floorstanding-loudspeaker-each"
+   },
+   {
+    "retailer": "Audio Advisor",
+    "price": 1299.99,
+    "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-iii-floorstanding-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/rp-8263fa-horn-loaded-two-way-dolby-atmos-floorstanding-speaker/",
+  "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP8263FA-BK-HeroR2000x2000.png",
+  "summary": "An RP-8203F-class tower with a built-in Dolby Atmos up-firing module, so one speaker covers the front and the height channel.",
+  "highlights": [
+   "Built-in Dolby Atmos up-firing module",
+   "Dual 8 inch woofers",
+   "Listed as temporarily out of stock on klipsch.com"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 98,
+   "freqLowHz": 35,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 150,
+   "drivers": "2x 8\" Cerametallic woofer, 1\" titanium LTS tweeter on axial Tractrix horn, plus 6.5\" Atmos up-firing woofer and 1\" tweeter",
+   "widthIn": 10.84,
+   "heightIn": 43.11,
+   "depthIn": 20.8,
+   "weightLbs": 85.76,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "svs-prime-tower",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Prime Tower",
+  "name": "SVS Prime Tower",
+  "family": "svs-prime",
+  "releaseYear": 2018,
+  "msrp": 699.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 699.99,
+    "url": "https://www.svsound.com/products/prime-tower"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 599.0,
+    "url": "https://www.audioadvice.com/products/svs-prime-tower-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/prime-tower",
+  "imageUrl": "https://www.svsound.com/cdn/shop/files/translucent_canvased_prime-tower.png",
+  "summary": "A slim 2.5-way tower with a dedicated midrange driver. One of the better towers under $1,500 a pair for movies and music.",
+  "highlights": [
+   "Dedicated 4.5 inch midrange driver",
+   "Dual 6.5 inch woofers",
+   "Rated down to 30 Hz"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 87,
+   "freqLowHz": 30,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 250,
+   "drivers": "2x 6.5\" woofer, 4.5\" midrange, 1\" aluminum dome tweeter",
+   "widthIn": 8,
+   "heightIn": 36.6,
+   "depthIn": 11.6,
+   "weightLbs": 40.1,
+   "finishes": [
+    "Premium Black Ash",
+    "Piano Gloss Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-prime-bookshelf",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Prime Bookshelf",
+  "name": "SVS Prime Bookshelf",
+  "family": "svs-prime",
+  "releaseYear": 2018,
+  "msrp": 349.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 349.99,
+    "url": "https://www.svsound.com/products/prime-bookshelf"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/prime-bookshelf",
+  "imageUrl": "https://www.svsound.com/cdn/shop/files/prime-bookshelf-ba.png",
+  "summary": "A 6.5 inch bookshelf with real bass for its size. Works as a front speaker on stands or as a surround.",
+  "highlights": [
+   "6.5 inch polypropylene woofer",
+   "Rated down to 48 Hz",
+   "SVS prices it per speaker; buy two for a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 87,
+   "freqLowHz": 48,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 150,
+   "drivers": "1x 6.5\" woofer, 1\" aluminum dome tweeter",
+   "widthIn": 8,
+   "heightIn": 13.3,
+   "depthIn": 10.3,
+   "weightLbs": 15.5,
+   "finishes": [
+    "Premium Black Ash",
+    "Piano Gloss Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-prime-pinnacle",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Prime Pinnacle",
+  "name": "SVS Prime Pinnacle",
+  "family": "svs-prime",
+  "releaseYear": 2018,
+  "msrp": 999.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 999.99,
+    "url": "https://www.svsound.com/products/prime-pinnacle"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 999.0,
+    "url": "https://www.audioadvice.com/products/svs-prime-pinnacle-speaker-black-ash"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/prime-pinnacle",
+  "imageUrl": "https://www.svsound.com/cdn/shop/files/prime-pinnacle-BA.png",
+  "summary": "The large Prime tower, with three 6.5 inch woofers and a 5 inch midrange. Fills a big room and goes down to 29 Hz.",
+  "highlights": [
+   "Triple 6.5 inch woofers",
+   "Rated down to 29 Hz",
+   "Handles 20 to 300 W"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 88,
+   "freqLowHz": 29,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 300,
+   "drivers": "3x 6.5\" woofer, 5\" midrange, 1\" aluminum dome tweeter",
+   "widthIn": 8,
+   "heightIn": 41.1,
+   "depthIn": 13.9,
+   "weightLbs": 57.1,
+   "finishes": [
+    "Premium Black Ash",
+    "Piano Gloss Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-ultra-evolution-bookshelf",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Ultra Evolution Bookshelf",
+  "name": "SVS Ultra Evolution Bookshelf",
+  "family": "svs-ultra-evolution",
+  "releaseYear": 2024,
+  "msrp": 599.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 599.99,
+    "url": "https://www.svsound.com/products/ultra-evolution-bookshelf"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/ultra-evolution-bookshelf",
+  "imageUrl": "https://www.svsound.com/cdn/shop/files/ultra-evolution-bookshelf-pair-black_gloss.png",
+  "summary": "A premium bookshelf with a diamond-coated tweeter and a 6.5 inch woofer. A top pick for high-end fronts or a stereo pair.",
+  "highlights": [
+   "Diamond-coated tweeter",
+   "Rated down to 40 Hz",
+   "SVS prices it per speaker"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87,
+   "freqLowHz": 40,
+   "freqHighHz": 40000,
+   "powerMinW": 20,
+   "powerMaxW": 150,
+   "drivers": "1x 6.5\" glass-fiber woofer, 1\" diamond-coated tweeter",
+   "widthIn": 8.66,
+   "heightIn": 15.04,
+   "depthIn": 11.64,
+   "weightLbs": 18.8,
+   "finishes": [
+    "Piano Gloss Black",
+    "Piano Gloss White",
+    "Black Oak Veneer"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-ultra-evolution-tower",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Ultra Evolution Tower",
+  "name": "SVS Ultra Evolution Tower",
+  "family": "svs-ultra-evolution",
+  "releaseYear": 2024,
+  "msrp": 1499.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1499.99,
+    "url": "https://www.svsound.com/products/ultra-evolution-tower"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 1499.0,
+    "url": "https://www.audioadvice.com/products/svs-ultra-evolution-tower-floorstanding-loudspeaker-black-oak-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/ultra-evolution-tower",
+  "imageUrl": "https://www.svsound.com/cdn/shop/files/ultra-evolution-tower-pair-black_gloss.png",
+  "summary": "A slim high-end tower with a force-balanced woofer array. Dips to 6 ohms, so pair it with a receiver that handles low impedance.",
+  "highlights": [
+   "Dual 4.5 inch mids and quad 5.25 inch woofers",
+   "Force-balanced opposed woofer array",
+   "6 ohm nominal load"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87,
+   "freqLowHz": 30,
+   "freqHighHz": 40000,
+   "powerMinW": 20,
+   "powerMaxW": 300,
+   "drivers": "4x 5.25\" woofer, 2x 4.5\" midrange, 1\" diamond-coated tweeter",
+   "widthIn": 8.58,
+   "heightIn": 44.49,
+   "depthIn": 16.69,
+   "weightLbs": 59.5,
+   "finishes": [
+    "Piano Gloss Black",
+    "Piano Gloss White",
+    "Black Oak Veneer"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-ultra-evolution-pinnacle",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Ultra Evolution Pinnacle",
+  "name": "SVS Ultra Evolution Pinnacle",
+  "family": "svs-ultra-evolution",
+  "releaseYear": 2024,
+  "msrp": 2499.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 2499.99,
+    "url": "https://www.svsound.com/products/ultra-evolution-pinnacle"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 2499.0,
+    "url": "https://www.audioadvice.com/products/svs-ultra-evolution-pinnacle-floorstanding-loudspeaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/ultra-evolution-pinnacle",
+  "imageUrl": "https://www.svsound.com/cdn/shop/files/ultra-evolution-pinnacle-pair-black_gloss.png",
+  "summary": "SVS's flagship tower: quad 8 inch woofers and dual 5.25 inch mids, rated to 24 Hz. A high-end front stage that needs real amplifier power.",
+  "highlights": [
+   "Quad 8 inch woofers rated down to 24 Hz",
+   "Dual 5.25 inch midrange drivers",
+   "6 ohm nominal, 20 to 300 W"
+  ],
+  "tier": "flagship",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 88,
+   "freqLowHz": 24,
+   "freqHighHz": 40000,
+   "powerMinW": 20,
+   "powerMaxW": 300,
+   "drivers": "4x 8\" woofer, 2x 5.25\" midrange, 1\" diamond-coated tweeter",
+   "widthIn": 11.81,
+   "heightIn": 50.2,
+   "depthIn": 18.14,
+   "weightLbs": 96.7,
+   "finishes": [
+    "Piano Gloss Black",
+    "Piano Gloss White",
+    "Black Oak Veneer"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-q3-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Q3 Meta",
+  "name": "KEF Q3 Meta",
+  "family": "kef-q-meta",
+  "releaseYear": 2024,
+  "msrp": 899.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 899.99,
+    "url": "https://us.kef.com/products/q3-meta"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 899.99,
+    "url": "https://www.audioadvice.com/products/kef-q3-meta-bookshelf-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/q3-meta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q3-meta_sp4089b0_product__front-side.png?v=1786947831",
+  "summary": "A compact two-way bookshelf with KEF's Uni-Q driver and metamaterial tweeter damping. Needs a receiver that is happy with a 4 ohm load.",
+  "highlights": [
+   "Uni-Q coaxial driver with MAT",
+   "4 ohm nominal (3.2 ohm min)",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 4,
+   "sensitivityDb": 87,
+   "freqLowHz": 49,
+   "freqHighHz": 20000,
+   "powerMinW": 15,
+   "powerMaxW": 150,
+   "drivers": "1x 6.5\" aluminum Uni-Q midbass, 1\" vented aluminum dome tweeter (coaxial)",
+   "widthIn": 8.3,
+   "heightIn": 14.1,
+   "depthIn": 12,
+   "weightLbs": 18.1,
+   "finishes": [
+    "Satin Black",
+    "Satin White",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-q7-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Q7 Meta",
+  "name": "KEF Q7 Meta",
+  "family": "kef-q-meta",
+  "releaseYear": 2024,
+  "msrp": 999.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 999.99,
+    "url": "https://us.kef.com/products/q7-meta"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 999.99,
+    "url": "https://www.audioadvice.com/products/kef-q7-meta-floorstanding-loudspeakers-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/q7-meta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q7-meta_sp4092b0_product__front-side.png?v=1787052074",
+  "summary": "A three-way tower with two 6.5 inch woofers and a Uni-Q mid/tweeter. Dips to 3.2 ohms, so use a receiver rated for 4 ohms.",
+  "highlights": [
+   "Uni-Q driver with metamaterial absorber",
+   "Dual 6.5 inch bass drivers",
+   "Sold each"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 87,
+   "freqLowHz": 46,
+   "freqHighHz": 20000,
+   "powerMinW": 15,
+   "powerMaxW": 200,
+   "drivers": "2x 6.5\" hybrid aluminum woofer, 4\" aluminum Uni-Q midrange, 0.75\" vented aluminum dome tweeter (coaxial)",
+   "widthIn": 12.5,
+   "heightIn": 39.4,
+   "depthIn": 12.4,
+   "weightLbs": 40.6,
+   "finishes": [
+    "Satin Black",
+    "Satin White",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-q11-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Q11 Meta",
+  "name": "KEF Q11 Meta",
+  "family": "kef-q-meta",
+  "releaseYear": 2024,
+  "msrp": 1249.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 999.99,
+    "url": "https://us.kef.com/products/q11-meta"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 999.99,
+    "url": "https://www.audioadvice.com/products/kef-q11-meta-floorstanding-loudspeaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/q11-meta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q11-meta_sp4093b0_product__front-side.png?v=1787104256",
+  "summary": "The largest Q Meta tower: three 6.5 inch woofers behind a Uni-Q driver, with the deepest bass of the Q range. Needs solid amplifier power and a 4 ohm capable receiver.",
+  "highlights": [
+   "Triple 6.5 inch bass drivers",
+   "Uni-Q driver with MAT",
+   "Sold each"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 89,
+   "freqLowHz": 44,
+   "freqHighHz": 20000,
+   "powerMinW": 15,
+   "powerMaxW": 225,
+   "drivers": "3x 6.5\" hybrid aluminum woofer, 4\" aluminum Uni-Q midrange, 0.75\" vented aluminum dome tweeter (coaxial)",
+   "widthIn": 8.3,
+   "heightIn": 41.8,
+   "depthIn": 15,
+   "weightLbs": 49.6,
+   "finishes": [
+    "Satin Black",
+    "Satin White",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-r3-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "R3 Meta",
+  "name": "KEF R3 Meta",
+  "family": "kef-r-meta",
+  "releaseYear": 2023,
+  "msrp": 2499.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 2499.99,
+    "url": "https://us.kef.com/products/r3-meta"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 2499.99,
+    "url": "https://www.audioadvice.com/products/kef-r3-meta-bookshelf-speakers-gloss-black-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/r3-meta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r3-meta_sp4053b1_product__front-side.png?v=1786948132",
+  "summary": "A three-way bookshelf with a Uni-Q midrange/tweeter and a separate 6.5 inch woofer. A very capable high-end front speaker or stereo pair.",
+  "highlights": [
+   "Three-way with 5 inch Uni-Q driver",
+   "4 ohm nominal",
+   "Sold as a pair"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 4,
+   "sensitivityDb": 87,
+   "freqLowHz": 58,
+   "freqHighHz": 28000,
+   "powerMinW": 15,
+   "powerMaxW": 180,
+   "drivers": "1x 6.5\" hybrid aluminum woofer, 5\" Uni-Q aluminum midrange, 1\" vented aluminum dome tweeter (coaxial)",
+   "widthIn": 7.9,
+   "heightIn": 16.6,
+   "depthIn": 13.2,
+   "weightLbs": 27.3,
+   "finishes": [
+    "Black Gloss",
+    "White Gloss",
+    "Walnut",
+    "Indigo Gloss Special Edition"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-r7-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "R7 Meta",
+  "name": "KEF R7 Meta",
+  "family": "kef-r-meta",
+  "releaseYear": 2023,
+  "msrp": 2999.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 2999.99,
+    "url": "https://us.kef.com/products/r7-meta"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 2999.99,
+    "url": "https://www.audioadvice.com/products/kef-r7-meta-tower-speaker-gloss-black-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/r7-meta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r7-meta_sp4055b1_product__front-side.png?v=1786948210",
+  "summary": "A high-end three-way tower with dual 6.5 inch woofers. Smooth and accurate, and needs a receiver with real current for its 4 ohm load.",
+  "highlights": [
+   "Three-way with 5 inch Uni-Q driver",
+   "Dual 6.5 inch woofers",
+   "Sold each"
+  ],
+  "tier": "flagship",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 88,
+   "freqLowHz": 48,
+   "freqHighHz": 28000,
+   "powerMinW": 15,
+   "powerMaxW": 250,
+   "drivers": "2x 6.5\" hybrid aluminum woofer, 5\" Uni-Q aluminum midrange, 1\" vented aluminum dome tweeter (coaxial)",
+   "widthIn": 12.2,
+   "heightIn": 43.7,
+   "depthIn": 15.1,
+   "weightLbs": 64.6,
+   "finishes": [
+    "Black Gloss",
+    "White Gloss",
+    "Walnut",
+    "Titanium Gloss Special Edition"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-r11-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "R11 Meta",
+  "name": "KEF R11 Meta",
+  "family": "kef-r-meta",
+  "releaseYear": 2023,
+  "msrp": 3499.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 3499.99,
+    "url": "https://us.kef.com/products/r11-meta"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 3499.99,
+    "url": "https://www.audioadvice.com/products/kef-r11-meta-tower-speaker-gloss-black-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/r11-meta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r11-meta_sp4056b1_product__front-side.png?v=1786947989",
+  "summary": "KEF's largest R Series tower: four 6.5 inch woofers and a 90 dB sensitivity. A statement front speaker for large rooms.",
+  "highlights": [
+   "Quad 6.5 inch woofers",
+   "90 dB sensitivity, up to 300 W",
+   "Sold each"
+  ],
+  "tier": "flagship",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 90,
+   "freqLowHz": 46,
+   "freqHighHz": 28000,
+   "powerMinW": 15,
+   "powerMaxW": 300,
+   "drivers": "4x 6.5\" hybrid aluminum woofer, 5\" Uni-Q aluminum midrange, 1\" vented aluminum dome tweeter (coaxial)",
+   "widthIn": 12.2,
+   "heightIn": 51,
+   "depthIn": 15.1,
+   "weightLbs": 80.5,
+   "finishes": [
+    "Black Gloss",
+    "White Gloss",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-ls50-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "LS50 Meta",
+  "name": "KEF LS50 Meta",
+  "family": "kef-ls50",
+  "releaseYear": 2021,
+  "msrp": 1599.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1199.99,
+    "url": "https://us.kef.com/products/ls50-meta"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 1199.99,
+    "url": "https://www.audioadvice.com/products/kef-ls50-meta-monitor-bookshelf-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/ls50-meta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/ls50-meta_sp4027j2_product__front-side.png?v=1787143453",
+  "summary": "A small coaxial monitor known for imaging and midrange clarity. Not a bass machine, so most home theaters pair it with a subwoofer.",
+  "highlights": [
+   "Uni-Q coaxial driver with MAT",
+   "Rated 79 Hz to 28 kHz (+/-3 dB)",
+   "8 ohm nominal"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 85,
+   "freqLowHz": 79,
+   "freqHighHz": 28000,
+   "powerMinW": 40,
+   "powerMaxW": 100,
+   "drivers": "1x 5.25\" aluminum Uni-Q midbass, 1\" vented aluminum dome tweeter (coaxial)",
+   "widthIn": 7.9,
+   "heightIn": 11.9,
+   "depthIn": 11,
+   "weightLbs": 17.2,
+   "finishes": [
+    "Carbon Black",
+    "Mineral White",
+    "Moss Green",
+    "Sand Shell"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-monitor-xt60",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Monitor XT60",
+  "name": "Polk Monitor XT60",
+  "family": "polk-monitor-xt",
+  "releaseYear": 2021,
+  "msrp": 229,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 229,
+    "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/monitor-xt60/300146.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 229.0,
+    "url": "https://www.projectorscreen.com/products/polk-monitor-xt60-floor-standing-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/monitor-xt60/300146.html",
+  "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw3551a3db/polk/PDP_Images/Home-Speakers/Floor-Standing/Monitor-XT/Monitor-XT60-Black/Monitor-XT60-Black_Image_front-angle-right-no-grille.png",
+  "summary": "A slim, cheap tower that uses two passive radiators for bass instead of a second woofer. A good first pair of fronts for a small room.",
+  "highlights": [
+   "Two 6.5 inch passive bass radiators",
+   "Rated 38 Hz to 40 kHz",
+   "Sold each; buy two for a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 86,
+   "freqLowHz": 38,
+   "freqHighHz": 40000,
+   "powerMinW": 25,
+   "powerMaxW": 200,
+   "drivers": "1x 6.5\" woofer, 2x 6.5\" passive radiator, 1\" Terylene dome tweeter",
+   "widthIn": 7.5,
+   "heightIn": 36.4,
+   "depthIn": 9.09,
+   "weightLbs": 20,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-monitor-xt20",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Monitor XT20",
+  "name": "Polk Monitor XT20",
+  "family": "polk-monitor-xt",
+  "releaseYear": 2021,
+  "msrp": 279,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 279,
+    "url": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/monitor-xt20/300151.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 279.0,
+    "url": "https://www.projectorscreen.com/products/polk-monitor-xt20-bookshelf-speakers"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/monitor-xt20/300151.html",
+  "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwfdad3edf/polk/PDP_Images/Home-Speakers/Bookshelf/Monitor-XT/Monitor-XT20-Black/Monitor-XT20-Black_Image_pair-angle-right-no-grille.png",
+  "summary": "A small, inexpensive bookshelf with a 6.5 inch woofer. Fine for fronts in a small room or as surrounds.",
+  "highlights": [
+   "6.5 inch woofer, 1 inch Hi-Res tweeter",
+   "Rated 38 Hz to 40 kHz",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 87,
+   "freqLowHz": 38,
+   "freqHighHz": 40000,
+   "powerMinW": 30,
+   "powerMaxW": 200,
+   "drivers": "1x 6.5\" woofer, 1\" Terylene dome tweeter",
+   "widthIn": 7.5,
+   "heightIn": 13,
+   "depthIn": 10.99,
+   "weightLbs": 12,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-signature-elite-es55",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Signature Elite ES55",
+  "name": "Polk Signature Elite ES55",
+  "family": "polk-signature-elite",
+  "releaseYear": 2021,
+  "msrp": 449,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 449,
+    "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es55/300368.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 449.0,
+    "url": "https://www.projectorscreen.com/products/polk-signature-elite-es55-floor-standing-speaker-black"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es55/300368.html",
+  "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwd4a5f779/polk/PDP_Images/Home-Speakers/Floor-Standing/Signature-Elite/Signature-Elite-ES55-White/Signature-Elite-ES55-White_Image_angle-right.png",
+  "summary": "A mid-size two-way tower with Power Port bass venting. A step up in size and bass from the Monitor XT60.",
+  "highlights": [
+   "Dual 6.5 inch woofers with Power Port",
+   "Rated 33 Hz to 40 kHz",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 33,
+   "freqHighHz": 40000,
+   "powerMinW": 40,
+   "powerMaxW": 200,
+   "drivers": "2x 6.5\" mica polypropylene woofer, 1\" Terylene dome tweeter",
+   "widthIn": 8.5,
+   "heightIn": 41.5,
+   "depthIn": 12.5,
+   "weightLbs": 44,
+   "finishes": [
+    "Black",
+    "Brown",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-signature-elite-es20",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Signature Elite ES20",
+  "name": "Polk Signature Elite ES20",
+  "family": "polk-signature-elite",
+  "releaseYear": 2021,
+  "msrp": 399,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 399,
+    "url": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/signature-elite-es20/300364.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 399.0,
+    "url": "https://www.projectorscreen.com/products/polk-signature-elite-es20-bookshelf-speakers-pair-black"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/signature-elite-es20/300364.html",
+  "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw21158630/polk/PDP_Images/Home-Speakers/Bookshelf/Signature-Elite/Signature-Elite-ES20-White/Signature-Elite-ES20-Brown_Image_angle-right.png",
+  "summary": "A compact bookshelf with a 6.5 inch woofer and Power Port venting. Good as fronts in a small system or as surrounds for ES-series towers.",
+  "highlights": [
+   "6.5 inch woofer with Power Port",
+   "Rated 41 Hz to 40 kHz",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 86,
+   "freqLowHz": 41,
+   "freqHighHz": 40000,
+   "powerMinW": 20,
+   "powerMaxW": 125,
+   "drivers": "1x 6.5\" mica polypropylene woofer, 1\" Terylene dome tweeter",
+   "widthIn": 8.5,
+   "heightIn": 14.8,
+   "depthIn": 13.8,
+   "weightLbs": 17,
+   "finishes": [
+    "Black",
+    "Brown",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-signature-elite-es60",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Signature Elite ES60",
+  "name": "Polk Signature Elite ES60",
+  "family": "polk-signature-elite",
+  "releaseYear": 2021,
+  "msrp": 599,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 599,
+    "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es60/300369.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 599.0,
+    "url": "https://www.projectorscreen.com/products/polk-signature-elite-es60-floor-standing-speaker-black"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es60/300369.html",
+  "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw01a372da/polk/PDP_Images/Home-Speakers/Floor-Standing/Signature-Elite/Signature-Elite-ES60-White/Signature-Elite-ES60-White_Image_angle-right.png",
+  "summary": "The largest Signature Elite tower, with three 6.5 inch woofers. Plenty of output for a living room and rated down to 32 Hz.",
+  "highlights": [
+   "Triple 6.5 inch woofers",
+   "90 dB sensitivity",
+   "Handles 50 to 300 W"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 32,
+   "freqHighHz": 40000,
+   "powerMinW": 50,
+   "powerMaxW": 300,
+   "drivers": "3x 6.5\" mica polypropylene woofer, 1\" Terylene dome tweeter",
+   "widthIn": 8.5,
+   "heightIn": 44.5,
+   "depthIn": 15.7,
+   "weightLbs": 52,
+   "finishes": [
+    "Black",
+    "Brown",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-reserve-r700",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Reserve R700",
+  "name": "Polk Reserve R700",
+  "family": "polk-reserve",
+  "releaseYear": 2021,
+  "msrp": 1199,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1199,
+    "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/reserve-r700/300035.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 1199.0,
+    "url": "https://www.projectorscreen.com/products/polk-reserve-r700-floor-standing-speaker-midnight-black"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 1199.0,
+    "url": "https://www.audioadvice.com/products/polk-audio-reserve-r700-premium-stereo-floorstanding-speaker-each-black"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/reserve-r700/300035.html",
+  "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw7b507a67/polk/PDP_Images/Home-Speakers/Floor-Standing/Reserve/Reserve-R700-Black/Reserve-R700-Black_Image_angle-right.png",
+  "summary": "Polk's big Reserve tower: a 6.5 inch midrange, two 8 inch woofers and a ring radiator tweeter. Needs a receiver that can handle a 4 ohm dip.",
+  "highlights": [
+   "Two 8 inch woofers and 6.5 inch mid",
+   "Minimum impedance 3.6 ohms",
+   "Hi-Res and IMAX Enhanced certified"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 88,
+   "freqLowHz": 38,
+   "freqHighHz": 38000,
+   "powerMinW": 50,
+   "powerMaxW": 300,
+   "drivers": "2x 8\" polypropylene woofer, 6.5\" turbine cone midrange, 1\" Pinnacle ring radiator tweeter",
+   "widthIn": 12.6,
+   "heightIn": 45,
+   "depthIn": 16.9,
+   "weightLbs": 79.1,
+   "finishes": [
+    "Black",
+    "Brown"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-reserve-r500",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Reserve R500",
+  "name": "Polk Reserve R500",
+  "family": "polk-reserve",
+  "releaseYear": 2021,
+  "msrp": 699,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 699,
+    "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/reserve-r500/300033.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 699.0,
+    "url": "https://www.projectorscreen.com/products/polk-reserve-r500-floor-standing-speaker-midnight-black"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 699.0,
+    "url": "https://www.audioadvice.com/products/polk-audio-reserve-r500-floorstanding-speaker-each-black"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/reserve-r500/300033.html",
+  "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwbb7d213e/polk/PDP_Images/Home-Speakers/Floor-Standing/Reserve/Reserve-R500-White/Reserv-R500-White_Image_angle-right.png",
+  "summary": "A compact Reserve tower with two 5.25 inch drivers. Fits where the R700 won't and still gets down to about 49 Hz at -3 dB.",
+  "highlights": [
+   "Two 5.25 inch turbine cone drivers",
+   "Minimum impedance 3.9 ohms",
+   "Hi-Res and IMAX Enhanced certified"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87,
+   "freqLowHz": 49,
+   "freqHighHz": 36000,
+   "powerMinW": 25,
+   "powerMaxW": 200,
+   "drivers": "2x 5.25\" turbine cone woofer, 1\" Pinnacle ring radiator tweeter",
+   "widthIn": 10.1,
+   "heightIn": 41.1,
+   "depthIn": 13.7,
+   "weightLbs": 39,
+   "finishes": [
+    "Black",
+    "Walnut",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-reserve-r200",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Reserve R200",
+  "name": "Polk Reserve R200",
+  "family": "polk-reserve",
+  "releaseYear": 2021,
+  "msrp": 799,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 799,
+    "url": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/reserve-r200/300029.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 799.0,
+    "url": "https://www.projectorscreen.com/products/polk-reserve-r200-bookshelf-speakers-pair-midnight-black"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 799.0,
+    "url": "https://www.audioadvice.com/products/polk-audio-reserve-r200-bookshelf-speakers-pair-black"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/reserve-r200/300029.html",
+  "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw6163f403/polk/PDP_Images/Home-Speakers/Bookshelf/Reserve/Reserve-R200-White/Reserve-R200-White_Image_pair-angle-right.png",
+  "summary": "The larger Reserve bookshelf, with a 6.5 inch turbine cone woofer and ring radiator tweeter. A good front or surround next to R500 or R700 towers.",
+  "highlights": [
+   "6.5 inch turbine cone woofer",
+   "Minimum impedance 3.8 ohms",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 86,
+   "freqLowHz": 51,
+   "freqHighHz": 38000,
+   "powerMinW": 30,
+   "powerMaxW": 200,
+   "drivers": "1x 6.5\" turbine cone woofer, 1\" Pinnacle ring radiator tweeter",
+   "widthIn": 7.5,
+   "heightIn": 14.1,
+   "depthIn": 13.9,
+   "weightLbs": 19.1,
+   "finishes": [
+    "Black",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "elac-debut-3-df53",
+  "category": "speaker",
+  "brand": "ELAC",
+  "model": "DF53",
+  "name": "ELAC Debut 3.0 DF53 (F5.3)",
+  "family": "elac-debut-3",
+  "releaseYear": 2022,
+  "msrp": 549,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 549.0,
+    "url": "https://www.audioadvice.com/products/elac-debut-3-0-df53-floorstanding-loudspeaker-each"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 549.0,
+    "url": "https://www.projectorscreen.com/products/elac-debut-3-0-5-25-floor-speaker-black-df53-bk"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://elac.com/df53",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/elac_-_debut_3.0_df53-bk_-_4-24_-3.jpg",
+  "summary": "A slim three-way tower from ELAC's budget Debut 3.0 line. Good bass for the money in a small to mid-size room.",
+  "highlights": [
+   "Three-way design with 5.25 inch mid and dual woofers",
+   "Rated 38 Hz to 38 kHz (-6 dB)",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87.5,
+   "freqLowHz": 38,
+   "freqHighHz": 38000,
+   "powerMinW": 30,
+   "powerMaxW": 150,
+   "drivers": "2x 5.25\" aramid-fiber woofer, 5.25\" aramid-fiber midrange, 1\" aluminum dome tweeter",
+   "widthIn": 6.8,
+   "heightIn": 40.6,
+   "depthIn": 9.7,
+   "weightLbs": 34.6,
+   "finishes": [
+    "Black Ash vinyl",
+    "Satin Black vinyl"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "elac-debut-3-df63",
+  "category": "speaker",
+  "brand": "ELAC",
+  "model": "DF63",
+  "name": "ELAC Debut 3.0 DF63 (F6.3)",
+  "family": "elac-debut-3",
+  "releaseYear": 2022,
+  "msrp": 649,
+  "prices": [
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 649.0,
+    "url": "https://www.projectorscreen.com/products/elac-debut-3-0-6-5-floor-speaker-black-df63-bk"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://elac.com/df63",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/elac_-_debut_3.0_df63-bk_-_4-24_-3.jpg",
+  "summary": "The larger Debut 3.0 tower with 6.5 inch drivers and bass down to 31 Hz at -6 dB. Suits a bigger room.",
+  "highlights": [
+   "Three-way with 6.5 inch mid and dual 6.5 inch woofers",
+   "Rated 31 Hz to 38 kHz (-6 dB)",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87.5,
+   "freqLowHz": 31,
+   "freqHighHz": 38000,
+   "powerMinW": 30,
+   "powerMaxW": 180,
+   "drivers": "2x 6.5\" aramid-fiber woofer, 6.5\" aramid-fiber midrange, 1\" aluminum dome tweeter",
+   "widthIn": 7.7,
+   "heightIn": 43.1,
+   "depthIn": 10.6,
+   "weightLbs": 38.8,
+   "finishes": [
+    "Black Ash vinyl",
+    "Satin Black vinyl"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "elac-debut-3-db53",
+  "category": "speaker",
+  "brand": "ELAC",
+  "model": "DB53",
+  "name": "ELAC Debut 3.0 DB53 (B5.3)",
+  "family": "elac-debut-3",
+  "releaseYear": 2022,
+  "msrp": 399,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 399.0,
+    "url": "https://www.audioadvice.com/products/elac-debut-3-0-db53-bookshelf-speakers-pair"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 399.0,
+    "url": "https://www.projectorscreen.com/products/elac-debut-3-0-5-25-bookshelf-speakers-black-db53-bk-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://elac.com/db53",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/elac_-_debut_3.0_db53-bk_-_4-24_-3.jpg",
+  "summary": "A small, cheap bookshelf with a 5.25 inch woofer. Fine for a small room, or as surrounds for Debut towers.",
+  "highlights": [
+   "5.25 inch aramid-fiber woofer",
+   "Rated 48 Hz to 38 kHz (-6 dB)",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 86.5,
+   "freqLowHz": 48,
+   "freqHighHz": 38000,
+   "powerMinW": 20,
+   "powerMaxW": 120,
+   "drivers": "1x 5.25\" aramid-fiber woofer, 1\" aluminum dome tweeter",
+   "widthIn": 6.8,
+   "heightIn": 12.2,
+   "depthIn": 10.5,
+   "weightLbs": 13.34,
+   "finishes": [
+    "Black Ash vinyl",
+    "Satin Black vinyl"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "elac-debut-3-db63",
+  "category": "speaker",
+  "brand": "ELAC",
+  "model": "DB63",
+  "name": "ELAC Debut 3.0 DB63 (B6.3)",
+  "family": "elac-debut-3",
+  "releaseYear": 2022,
+  "msrp": 499,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 499.0,
+    "url": "https://www.audioadvice.com/products/elac-debut-3-0-db63-bookshelf-speakers-pair"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 499.0,
+    "url": "https://www.projectorscreen.com/products/elac-debut-3-0-6-5-bookshelf-speakers-black-db63-bk-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://elac.com/db63",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/elac_-_debut_3.0_db63-bk_-_4-24_-3.jpg",
+  "summary": "The bigger Debut bookshelf, with a 6.5 inch woofer for more bass and output. A good main speaker for a small stereo or home theater.",
+  "highlights": [
+   "6.5 inch aramid-fiber woofer",
+   "Rated 42 Hz to 38 kHz (-6 dB)",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87,
+   "freqLowHz": 42,
+   "freqHighHz": 38000,
+   "powerMinW": 20,
+   "powerMaxW": 140,
+   "drivers": "1x 6.5\" aramid-fiber woofer, 1\" aluminum dome tweeter",
+   "widthIn": 7.7,
+   "heightIn": 13.3,
+   "depthIn": 11.7,
+   "weightLbs": 17.3,
+   "finishes": [
+    "Black Ash vinyl",
+    "Satin Black vinyl"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "elac-uni-fi-reference-ufr52",
+  "category": "speaker",
+  "brand": "ELAC",
+  "model": "UFR52",
+  "name": "ELAC Uni-Fi Reference UFR52",
+  "family": "elac-uni-fi-reference",
+  "releaseYear": 2022,
+  "msrp": 1299,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 1299.0,
+    "url": "https://www.audioadvice.com/products/elac-uni-fi-reference-ufr52-tower-speaker-black"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 1299.0,
+    "url": "https://www.projectorscreen.com/products/elac-unifi-reference-ufr52-3-way-floorstanding-speaker-satin-white-with-oak-sides"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://elac.com/ufr52",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ufr52-bk_right_no_grill.jpg",
+  "summary": "A three-way tower with a concentric midrange and tweeter, from ELAC's step-up line. A good fit for music-first systems that also do movies.",
+  "highlights": [
+   "Three 5.25 inch aluminum woofers",
+   "4 inch aluminum midrange plus soft dome tweeter",
+   "Sold each"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 86,
+   "freqLowHz": 40,
+   "freqHighHz": 35000,
+   "powerMinW": null,
+   "powerMaxW": 140,
+   "drivers": "3x 5.25\" aluminum woofer, 4\" aluminum midrange, 1\" soft dome tweeter",
+   "widthIn": 9.21,
+   "heightIn": 39.17,
+   "depthIn": 13.31,
+   "weightLbs": 52.36,
+   "finishes": [
+    "Satin White with Oak sides",
+    "Satin Black with Walnut sides"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "elac-uni-fi-reference-ubr62",
+  "category": "speaker",
+  "brand": "ELAC",
+  "model": "UBR62",
+  "name": "ELAC Uni-Fi Reference UBR62",
+  "family": "elac-uni-fi-reference",
+  "releaseYear": 2022,
+  "msrp": 1299,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 1299.0,
+    "url": "https://www.audioadvice.com/products/elac-uni-fi-reference-ubr62-3-way-bookshelf-speaker-black-pair"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 1299.0,
+    "url": "https://www.projectorscreen.com/products/elac-unifi-reference-ubr62-3-way-bookshelf-speakers-satin-black-with-walnut-sides-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://elac.com/ubr62",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ubr62-bk_right_no_grill.jpg",
+  "summary": "A three-way bookshelf with a 6.5 inch woofer and a separate midrange. A strong stereo or front-stage speaker for a mid-size room.",
+  "highlights": [
+   "Three-way with 4 inch midrange",
+   "6.5 inch aluminum woofer",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 85,
+   "freqLowHz": 41,
+   "freqHighHz": 35000,
+   "powerMinW": null,
+   "powerMaxW": 140,
+   "drivers": "1x 6.5\" aluminum woofer, 4\" aluminum midrange, 1\" soft dome tweeter",
+   "widthIn": 8.19,
+   "heightIn": 14.13,
+   "depthIn": 13.15,
+   "weightLbs": 23.54,
+   "finishes": [
+    "Satin White with Oak sides",
+    "Satin Black with Walnut sides"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "bowers-wilkins-603-s3",
+  "category": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "603 S3",
+  "name": "Bowers & Wilkins 603 S3",
+  "family": "bowers-wilkins-600-s3",
+  "releaseYear": 2023,
+  "msrp": 2700,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 2700,
+    "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/603-s3/300659.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/603-s3/300659.html",
+  "imageUrl": "https://www.bowerswilkins.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw266ad0c9/bowers/PDP/603-S3/603-S3-Black/603-S3-Black_Image_1.png",
+  "summary": "The big tower of the 600 S3 line, with a titanium tweeter and a separate midrange. Clear and neutral, and it asks for a receiver that can handle a dip to 3 ohms.",
+  "highlights": [
+   "Three-way with 6 inch FST midrange",
+   "Two 6.5 inch paper bass drivers",
+   "Minimum impedance 3.0 ohms"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 46,
+   "freqHighHz": 28000,
+   "powerMinW": 30,
+   "powerMaxW": 200,
+   "drivers": "2x 6.5\" paper bass, 6\" Continuum FST midrange, 1\" titanium dome tweeter",
+   "widthIn": 10.2,
+   "heightIn": 40.2,
+   "depthIn": 15.8,
+   "weightLbs": 60.6,
+   "finishes": [
+    "Black",
+    "White",
+    "Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "bowers-wilkins-607-s3",
+  "category": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "607 S3",
+  "name": "Bowers & Wilkins 607 S3",
+  "family": "bowers-wilkins-600-s3",
+  "releaseYear": 2023,
+  "msrp": 1000,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1000,
+    "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/607-s3/300661.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 1000.0,
+    "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-607-s3-matte-black-fp43958-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/607-s3/300661.html",
+  "imageUrl": "https://www.bowerswilkins.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw8f26112e/bowers/PDP/607-S3/607-S3-Black/607-S3-Black_Image_1.png",
+  "summary": "A small two-way bookshelf for stereo or a surround role. It is not very sensitive (84 dB), so give it a solid amp.",
+  "highlights": [
+   "5 inch Continuum cone with titanium tweeter",
+   "84 dB sensitivity, 30 to 100 W",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 84,
+   "freqLowHz": 52,
+   "freqHighHz": 28000,
+   "powerMinW": 30,
+   "powerMaxW": 100,
+   "drivers": "1x 5\" Continuum cone bass/midrange, 1\" titanium dome tweeter",
+   "widthIn": 6.5,
+   "heightIn": 11.8,
+   "depthIn": 9.3,
+   "weightLbs": 10.3,
+   "finishes": [
+    "Black",
+    "White",
+    "Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "bowers-wilkins-702-s3",
+  "category": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "702 S3",
+  "name": "Bowers & Wilkins 702 S3",
+  "family": "bowers-wilkins-700-s3",
+  "releaseYear": 2022,
+  "msrp": 7900,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 7900,
+    "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/702-s3/300518.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/702-s3/300518.html",
+  "imageUrl": "https://www.bowerswilkins.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw7efe2edd/bowers/PDP/702-S3/702-S3-Black/702-S3-Black_Image_1.png",
+  "summary": "The flagship 700 S3 tower, with a carbon dome tweeter and three Aerofoil bass drivers. A high-end main speaker for large rooms.",
+  "highlights": [
+   "Carbon dome tweeter on top",
+   "Three 6.5 inch Aerofoil bass drivers",
+   "Handles 30 to 300 W"
+  ],
+  "tier": "flagship",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 46,
+   "freqHighHz": 28000,
+   "powerMinW": 30,
+   "powerMaxW": 300,
+   "drivers": "3x 6.5\" Aerofoil bass, 6\" Continuum FST midrange, 1\" carbon dome tweeter",
+   "widthIn": 11.4,
+   "heightIn": 44.8,
+   "depthIn": 16.1,
+   "weightLbs": 73.8,
+   "finishes": [
+    "Gloss Black",
+    "Satin White",
+    "Mocha"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "bowers-wilkins-705-s3",
+  "category": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "705 S3",
+  "name": "Bowers & Wilkins 705 S3",
+  "family": "bowers-wilkins-700-s3",
+  "releaseYear": 2022,
+  "msrp": 3800,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 3800,
+    "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/705-s3/300522.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 3800.0,
+    "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-705-s3-gloss-black-fp43087-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/705-s3/300522.html",
+  "imageUrl": "https://www.bowerswilkins.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwafd635a0/bowers/PDP/705-S3/705-S3-Black/705-S3-Black_Image_1.png",
+  "summary": "A high-end standmount with the 700 S3 carbon dome tweeter on top. Best on its own stands with a subwoofer for movies.",
+  "highlights": [
+   "Carbon dome tweeter, 6.5 inch Continuum cone",
+   "50 Hz to 28 kHz (+/-3 dB)",
+   "Sold as a pair"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 88,
+   "freqLowHz": 50,
+   "freqHighHz": 28000,
+   "powerMinW": 30,
+   "powerMaxW": 120,
+   "drivers": "1x 6.5\" Continuum cone bass/midrange, 1\" carbon dome tweeter",
+   "widthIn": 7.6,
+   "heightIn": 16.3,
+   "depthIn": 13.3,
+   "weightLbs": 21.1,
+   "finishes": [
+    "Gloss Black",
+    "Satin White",
+    "Mocha"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-theva-n1",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Theva N°1",
+  "name": "Focal Theva N°1",
+  "family": "focal-theva",
+  "releaseYear": 2023,
+  "msrp": 1098,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 998.0,
+    "url": "https://www.audioadvice.com/products/focal-theva-no1-bookshelf-speakers-black-pair"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 1098.0,
+    "url": "https://www.projectorscreen.com/products/focal-theva-deg-1-bookshelf-speakers-black-pair-fthevan1bk"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.focal.com/products/theva-n1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/theva_n1_bhg_couple.jpg",
+  "summary": "Focal's entry bookshelf, with a 6.5 inch Slatefiber cone and a metal-dome tweeter. A clean, detailed speaker for stereo or small front stages.",
+  "highlights": [
+   "Slatefiber 6.5 inch mid/bass",
+   "Minimum impedance 4.6 ohms",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 58,
+   "freqHighHz": 28000,
+   "powerMinW": 25,
+   "powerMaxW": 100,
+   "drivers": "1x 6.5\" Slatefiber mid/bass, 1\" Al/Mg inverted dome tweeter",
+   "widthIn": 8.37,
+   "heightIn": 15.37,
+   "depthIn": 10.25,
+   "weightLbs": 15.43,
+   "finishes": [
+    "Black",
+    "Dark Wood",
+    "Light Wood"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-theva-n2",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Theva N°2",
+  "name": "Focal Theva N°2",
+  "family": "focal-theva",
+  "releaseYear": 2023,
+  "msrp": 999,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 899.0,
+    "url": "https://www.audioadvice.com/products/focal-theva-no2-floorstanding-speaker-black-each"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 999.0,
+    "url": "https://www.projectorscreen.com/products/focal-theva-deg-2-floor-standing-speaker-black-fthevan2bk"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.focal.com/products/theva-n2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/theva_n2_bhg_34_face_d.jpg",
+  "summary": "A slim three-way tower with 5 inch drivers, good for rooms where a full-size tower won't fit. Dips to 2.9 ohms, so pair it with a capable receiver.",
+  "highlights": [
+   "Three-way with two 5 inch bass drivers",
+   "90 dB sensitivity",
+   "Minimum impedance 2.9 ohms"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 53,
+   "freqHighHz": 28000,
+   "powerMinW": 40,
+   "powerMaxW": 200,
+   "drivers": "2x 5\" Slatefiber bass, 5\" Slatefiber midrange, 1\" Al/Mg inverted dome tweeter",
+   "widthIn": 7.5,
+   "heightIn": 36.62,
+   "depthIn": 13.87,
+   "weightLbs": 37.48,
+   "finishes": [
+    "Black",
+    "Dark Wood",
+    "Light Wood"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-theva-n3",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Theva N°3",
+  "name": "Focal Theva N°3",
+  "family": "focal-theva",
+  "releaseYear": 2023,
+  "msrp": 1299,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 1169.0,
+    "url": "https://www.audioadvice.com/products/focal-theva-no3-floorstanding-speaker-black-each"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 1299.0,
+    "url": "https://www.projectorscreen.com/products/focal-theva-deg-3-floor-standing-speaker-black-fthevan3bk"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.focal.com/products/theva-n3",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/theva_n3_bhg_34_face_d.jpg",
+  "summary": "The larger Theva tower with 6.5 inch drivers and more bass than the N°2. Works well as a main speaker in a mid-size room.",
+  "highlights": [
+   "Three-way with two 6.5 inch bass drivers",
+   "91 dB sensitivity",
+   "Minimum impedance 2.9 ohms"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 91,
+   "freqLowHz": 48,
+   "freqHighHz": 28000,
+   "powerMinW": 40,
+   "powerMaxW": 250,
+   "drivers": "2x 6.5\" Slatefiber bass, 6.5\" Slatefiber midrange, 1\" Al/Mg inverted dome tweeter",
+   "widthIn": 8.37,
+   "heightIn": 39,
+   "depthIn": 15.25,
+   "weightLbs": 44,
+   "finishes": [
+    "Black",
+    "Dark Wood",
+    "Light Wood"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-vestia-n1",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Vestia N°1",
+  "name": "Focal Vestia N°1",
+  "family": "focal-vestia",
+  "releaseYear": 2024,
+  "msrp": 1398,
+  "prices": [
+   {
+    "retailer": "Safe and Sound HQ",
+    "price": 1098.0,
+    "url": "https://safeandsoundhq.com/products/focal-vestia-no1-bookshelf-loudspeaker-pair"
+   },
+   {
+    "retailer": "World Wide Stereo",
+    "price": 1398.0,
+    "url": "https://www.worldwidestereo.com/products/focal-vestia-no-1-2-way-bass-reflex-bookshelf-loudspeaker-pair-light-wood"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.focal.com/products/vestia-n1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/90f214c7-eb79-4582-b6e6-08fdc17f66bf.jpg",
+  "summary": "A step-up Focal bookshelf with the M-shaped TAM tweeter. Listed as unavailable at the retailers we checked, so price shown is the list price.",
+  "highlights": [
+   "TAM tweeter with Slatefiber 6.5 inch driver",
+   "Minimum impedance 4.5 ohms",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89.5,
+   "freqLowHz": 56,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 120,
+   "drivers": "1x 6.5\" Slatefiber mid/bass, 1\" Al/Mg M-shaped inverted dome (TAM) tweeter",
+   "widthIn": 8.62,
+   "heightIn": 15.25,
+   "depthIn": 10.25,
+   "weightLbs": 15.4,
+   "finishes": [
+    "Black High Gloss",
+    "Light Wood",
+    "Dark Wood"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-vestia-n2",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Vestia N°2",
+  "name": "Focal Vestia N°2",
+  "family": "focal-vestia",
+  "releaseYear": 2024,
+  "msrp": 1499,
+  "prices": [
+   {
+    "retailer": "Best Buy",
+    "price": 1049.0,
+    "url": "https://www.bestbuy.com/product/focal-vestia-no2-3-way-floorstanding-loudspeaker-finished-in-black-sold-individually-black-gray/JF3HSCFS8F"
+   },
+   {
+    "retailer": "Safe and Sound HQ",
+    "price": 1049.0,
+    "url": "https://www.safeandsoundhq.com/products/focal-vestia-no2-floorstanding-speaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.focal.com/products/vestia-n2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/522b8347-f7f6-4953-9b0e-8415d3c0c1dd.jpg",
+  "summary": "A three-way tower with two 6.5 inch bass drivers and the TAM tweeter. Listed as unavailable at the retailers we checked, so price shown is the list price.",
+  "highlights": [
+   "Two 6.5 inch bass drivers",
+   "91.5 dB sensitivity",
+   "Minimum impedance 3 ohms"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 91.5,
+   "freqLowHz": 47,
+   "freqHighHz": 30000,
+   "powerMinW": 40,
+   "powerMaxW": 250,
+   "drivers": "2x 6.5\" Slatefiber bass, 6.5\" Slatefiber midrange, 1\" Al/Mg M-shaped inverted dome (TAM) tweeter",
+   "widthIn": 10.12,
+   "heightIn": 39.87,
+   "depthIn": 14.62,
+   "weightLbs": 48.5,
+   "finishes": [
+    "Black High Gloss",
+    "Light Wood",
+    "Dark Wood"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-vestia-n3",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Vestia N°3",
+  "name": "Focal Vestia N°3",
+  "family": "focal-vestia",
+  "releaseYear": 2024,
+  "msrp": 1899,
+  "prices": [
+   {
+    "retailer": "Target",
+    "price": 1300.0,
+    "url": "https://www.target.com/p/-/A-1002590051"
+   },
+   {
+    "retailer": "Best Buy",
+    "price": 1226.0,
+    "url": "https://www.bestbuy.com/product/focal-vestia-no3-slender-3-way-floorstanding-loudspeaker-finished-in-black-sold-individually-black-gray/JF3HSPQS8Z"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.focal.com/products/vestia-n3",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/77eacb57-7b78-46c8-8e2c-c09e5af4e65d.jpg",
+  "summary": "The largest Vestia we checked specs for, with three 6.5 inch bass drivers. Listed as unavailable at the retailers we checked, so price shown is the list price.",
+  "highlights": [
+   "Three 6.5 inch bass drivers",
+   "92 dB sensitivity",
+   "Rated 42 Hz to 30 kHz (+/-3 dB)"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 92,
+   "freqLowHz": 42,
+   "freqHighHz": 30000,
+   "powerMinW": 40,
+   "powerMaxW": 300,
+   "drivers": "3x 6.5\" Slatefiber bass, 6.5\" Slatefiber midrange, 1\" Al/Mg M-shaped inverted dome (TAM) tweeter",
+   "widthIn": 10.12,
+   "heightIn": 44.12,
+   "depthIn": 14.75,
+   "weightLbs": 58.4,
+   "finishes": [
+    "Black High Gloss",
+    "Light Wood",
+    "Dark Wood"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "q-acoustics-3030c",
+  "category": "speaker",
+  "brand": "Q Acoustics",
+  "model": "3030c",
+  "name": "Q Acoustics 3030c",
+  "family": "q-acoustics-3000c",
+  "releaseYear": 2025,
+  "msrp": 1059,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 819,
+    "url": "https://www.qacoustics.com/products/3030c-standmount-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.qacoustics.com/products/3030c-standmount-speaker",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0018/1246/3731/files/QAcoustics3030c_frontangle_nogrille_satinblack_1200x_b7b249ef-2cab-487b-85f6-cd043cd831a0.jpg",
+  "summary": "A compact standmount with a 5.5 inch driver. A good small-room front or surround, especially with a subwoofer.",
+  "highlights": [
+   "5.5 inch bass driver, 0.9 inch tweeter",
+   "Minimum impedance 3.9 ohms",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 86.5,
+   "freqLowHz": 48,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 90,
+   "drivers": "1x 5.5\" bass/mid driver, 0.9\" tweeter",
+   "widthIn": 8.1,
+   "heightIn": 12.8,
+   "depthIn": 13,
+   "weightLbs": 16.5,
+   "finishes": [
+    "Black",
+    "White",
+    "Walnut",
+    "Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "q-acoustics-3040c",
+  "category": "speaker",
+  "brand": "Q Acoustics",
+  "model": "3040c",
+  "name": "Q Acoustics 3040c",
+  "family": "q-acoustics-3000c",
+  "releaseYear": 2025,
+  "msrp": 999,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 999,
+    "url": "https://www.qacoustics.com/products/q-acoustics-3040c-floorstanding-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.qacoustics.com/products/q-acoustics-3040c-floorstanding-speakers-pair",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0018/1246/3731/files/q_20acoustics_203040c_pair_satin_20blackv2.jpg",
+  "summary": "A slim, low-priced tower with two 4.75 inch drivers. Fits small rooms and light on power needs.",
+  "highlights": [
+   "Two 4.75 inch bass drivers",
+   "88 dB sensitivity",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 88,
+   "freqLowHz": 43,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 120,
+   "drivers": "2x 4.75\" bass driver, 0.9\" tweeter",
+   "widthIn": 11.2,
+   "heightIn": 37.1,
+   "depthIn": 11.1,
+   "weightLbs": 32.1,
+   "finishes": [
+    "Satin Black",
+    "Satin White",
+    "Claro Walnut",
+    "Pin Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "q-acoustics-3050c",
+  "category": "speaker",
+  "brand": "Q Acoustics",
+  "model": "3050c",
+  "name": "Q Acoustics 3050c",
+  "family": "q-acoustics-3000c",
+  "releaseYear": 2025,
+  "msrp": 1809,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1389,
+    "url": "https://www.qacoustics.com/products/q-acoustics-3050c-floorstanding-speaker-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.qacoustics.com/products/q-acoustics-3050c-floorstanding-speaker-pair",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0018/1246/3731/files/QAcoustics3050c_frontangled_nogrille_satinblack_1200x_01708704-3f2c-441c-be3f-b188ae00576b.jpg",
+  "summary": "The biggest tower in the 3000c line, with two 5.5 inch drivers. Sensitive at 90 dB and easy to drive.",
+  "highlights": [
+   "Two 5.5 inch bass drivers",
+   "90 dB sensitivity",
+   "Sold as a pair"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 90,
+   "freqLowHz": 42,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 150,
+   "drivers": "2x 5.5\" bass driver, 0.9\" tweeter",
+   "widthIn": 12.4,
+   "heightIn": 40.2,
+   "depthIn": 12.4,
+   "weightLbs": 39.4,
+   "finishes": [
+    "Satin Black",
+    "Satin White",
+    "Claro Walnut",
+    "Pin Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "q-acoustics-5020",
+  "category": "speaker",
+  "brand": "Q Acoustics",
+  "model": "5020",
+  "name": "Q Acoustics 5020",
+  "family": "q-acoustics-5000",
+  "releaseYear": 2023,
+  "msrp": 1199,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1199,
+    "url": "https://www.qacoustics.com/products/5020-bookshelf-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.qacoustics.com/products/5020-bookshelf-speaker",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0018/1246/3731/files/61HvCbxmfhL.jpg",
+  "summary": "A small standmount from Q Acoustics' step-up 5000 line with a 5 inch driver. Good for stereo and as a surround.",
+  "highlights": [
+   "5 inch bass driver, 1 inch tweeter",
+   "Minimum impedance 3.3 ohms",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87.9,
+   "freqLowHz": 53,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 100,
+   "drivers": "1x 5\" bass/mid driver, 1\" tweeter",
+   "widthIn": 7.1,
+   "heightIn": 11.2,
+   "depthIn": 11.5,
+   "weightLbs": 15.4,
+   "finishes": [
+    "Rosewood",
+    "Black",
+    "White",
+    "Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "q-acoustics-5040",
+  "category": "speaker",
+  "brand": "Q Acoustics",
+  "model": "5040",
+  "name": "Q Acoustics 5040",
+  "family": "q-acoustics-5000",
+  "releaseYear": 2023,
+  "msrp": 1999,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1999,
+    "url": "https://www.qacoustics.com/products/5040-floorstanding-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.qacoustics.com/products/5040-floorstanding-speaker",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0018/1246/3731/files/51J4g3vjrxL._AC_SL1500.jpg",
+  "summary": "A compact tower with two 5 inch drivers and 91.5 dB sensitivity, so it plays loud on modest power. Dips to 3 ohms.",
+  "highlights": [
+   "Two 5 inch bass drivers",
+   "91.5 dB sensitivity",
+   "Sold as a pair"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 91.5,
+   "freqLowHz": 39,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 150,
+   "drivers": "2x 5\" bass driver, 1\" tweeter",
+   "widthIn": 14.2,
+   "heightIn": 38.1,
+   "depthIn": 11.5,
+   "weightLbs": 39.7,
+   "finishes": [
+    "Black",
+    "White",
+    "Rosewood",
+    "Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "q-acoustics-5050",
+  "category": "speaker",
+  "brand": "Q Acoustics",
+  "model": "5050",
+  "name": "Q Acoustics 5050",
+  "family": "q-acoustics-5000",
+  "releaseYear": 2023,
+  "msrp": 2499,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 2499,
+    "url": "https://www.qacoustics.com/products/5050-floorstanding-speaker-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.qacoustics.com/products/5050-floorstanding-speaker-pair",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0018/1246/3731/files/31CgcPvRheL.jpg",
+  "summary": "The largest 5000 series tower with two 6 inch drivers. Fills a mid-size room and goes down to 37 Hz at -6 dB.",
+  "highlights": [
+   "Two 6 inch bass drivers",
+   "91.8 dB sensitivity",
+   "Sold as a pair"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 91.8,
+   "freqLowHz": 37,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 150,
+   "drivers": "2x 6\" bass driver, 1\" tweeter",
+   "widthIn": 12.6,
+   "heightIn": 43.3,
+   "depthIn": 17.3,
+   "weightLbs": 54.65,
+   "finishes": [
+    "Black",
+    "White",
+    "Rosewood",
+    "Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "jbl-stage-2-280f",
+  "category": "speaker",
+  "brand": "JBL",
+  "model": "Stage 2 280F",
+  "name": "JBL Stage 2 280F",
+  "family": "jbl-stage-2",
+  "releaseYear": 2024,
+  "msrp": 659.95,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 449.95,
+    "url": "https://www.audioadvice.com/products/jbl-stage-2-280f-2-5-way-dual-8-inch-floorstanding-loudspeaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ls_jbl_stage2_280f_front_qtrleft_without_grille_blk_d4.jpg",
+  "summary": "A big, low-priced tower with two 8 inch woofers and a horn waveguide tweeter. Plays loud and deep for the money. Works with the 240H Atmos height module.",
+  "highlights": [
+   "Dual 8 inch woofers",
+   "91 dB sensitivity, 6 ohm nominal",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 91,
+   "freqLowHz": 33,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 225,
+   "drivers": "2x 8\" polycellulose woofer, 1\" anodized aluminum dome tweeter with HDI waveguide",
+   "widthIn": 14.06,
+   "heightIn": 43.8,
+   "depthIn": 16.54,
+   "weightLbs": 55.3,
+   "finishes": [
+    "Espresso",
+    "Latte"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "jbl-stage-2-260f",
+  "category": "speaker",
+  "brand": "JBL",
+  "model": "Stage 2 260F",
+  "name": "JBL Stage 2 260F",
+  "family": "jbl-stage-2",
+  "releaseYear": 2024,
+  "msrp": 549.95,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 379.95,
+    "url": "https://www.audioadvice.com/products/jbl-stage-2-260f-2-5-way-dual-6-5-inch-floorstanding-loudspeaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://global.jbl.com/floor-standing-speakers/260F.html",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ls_jbl_stage2_260f_front_qtrleft_without_grille_2_blk_d3.jpg",
+  "summary": "The smaller Stage 2 tower with two 6.5 inch woofers. Cheap, sensitive and easy to place.",
+  "highlights": [
+   "Dual 6.5 inch woofers",
+   "90 dB sensitivity, 6 ohm nominal",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 90,
+   "freqLowHz": 40,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 225,
+   "drivers": "2x 6.5\" polycellulose woofer, 1\" anodized aluminum dome tweeter with HDI waveguide",
+   "widthIn": 12.2,
+   "heightIn": 40.8,
+   "depthIn": 14.25,
+   "weightLbs": 43,
+   "finishes": [
+    "Espresso",
+    "Latte"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "jbl-stage-2-250b",
+  "category": "speaker",
+  "brand": "JBL",
+  "model": "Stage 2 250B",
+  "name": "JBL Stage 2 250B",
+  "family": "jbl-stage-2",
+  "releaseYear": 2024,
+  "msrp": 439.95,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 299.95,
+    "url": "https://www.audioadvice.com/products/jbl-stage-2-250b-2-way-5-25-inch-bookshelf-loudspeaker-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://global.jbl.com/bookshelf-speakers/250B.html",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ls_jbl_stage2_250b_front_qtrleft_without_grille_2_blk_d3.jpg",
+  "summary": "A budget bookshelf with a 5.25 inch woofer. A simple pick for fronts in a small room or surrounds.",
+  "highlights": [
+   "5.25 inch woofer with HDI waveguide tweeter",
+   "86 dB sensitivity, 6 ohm nominal",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 86,
+   "freqLowHz": 50,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 150,
+   "drivers": "1x 5.25\" polycellulose woofer, 1\" anodized aluminum dome tweeter with HDI waveguide",
+   "widthIn": 7.9,
+   "heightIn": 12.6,
+   "depthIn": 9.5,
+   "weightLbs": 12.4,
+   "finishes": [
+    "Espresso",
+    "Latte"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "jbl-stage-2-240b",
+  "category": "speaker",
+  "brand": "JBL",
+  "model": "Stage 2 240B",
+  "name": "JBL Stage 2 240B",
+  "family": "jbl-stage-2",
+  "releaseYear": 2024,
+  "msrp": 329.95,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 229.95,
+    "url": "https://www.audioadvice.com/products/jbl-stage-2-240b-2-way-4-5-inch-bookshelf-loudspeaker-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://global.jbl.com/bookshelf-speakers/240B.html",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ls_jbl_stage2_240b_front_qtrleft_without_grille_2_blk_d3.jpg",
+  "summary": "The smallest Stage 2 bookshelf, with a 4.5 inch woofer. Best as a surround or for a very small room.",
+  "highlights": [
+   "4.5 inch woofer",
+   "85 dB sensitivity, 6 ohm nominal",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 85,
+   "freqLowHz": 53,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 125,
+   "drivers": "1x 4.5\" polycellulose woofer, 1\" anodized aluminum dome tweeter with HDI waveguide",
+   "widthIn": 6.9,
+   "heightIn": 10.7,
+   "depthIn": 8.5,
+   "weightLbs": 10.1,
+   "finishes": [
+    "Espresso",
+    "Latte"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "wharfedale-diamond-12-1i",
+  "category": "speaker",
+  "brand": "Wharfedale",
+  "model": "Diamond 12.1i",
+  "name": "Wharfedale Diamond 12.1i",
+  "family": "wharfedale-diamond-12i",
+  "releaseYear": 2025,
+  "msrp": 499,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 419.0,
+    "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-1i-2-way-bookshelf-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://wharfedale.co.uk/products/diamond-12-1i",
+  "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/Diamond12.1iStandardBlack_1__I.jpg",
+  "summary": "A cheap, efficient 5 inch bookshelf. Easy to drive and a fair front or surround for a small room.",
+  "highlights": [
+   "5 inch woofer, 1 inch textile dome tweeter",
+   "88 dB sensitivity",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 88,
+   "freqLowHz": 65,
+   "freqHighHz": 20000,
+   "powerMinW": 20,
+   "powerMaxW": 100,
+   "drivers": "1x 5\" PP cone woofer, 1\" textile dome tweeter",
+   "widthIn": 7.1,
+   "heightIn": 12.3,
+   "depthIn": 10.9,
+   "weightLbs": 15.0,
+   "finishes": [
+    "All-black",
+    "Stone Grey",
+    "Classic Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "wharfedale-diamond-12-2i",
+  "category": "speaker",
+  "brand": "Wharfedale",
+  "model": "Diamond 12.2i",
+  "name": "Wharfedale Diamond 12.2i",
+  "family": "wharfedale-diamond-12i",
+  "releaseYear": 2025,
+  "msrp": 649,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 549.0,
+    "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-2i-2-way-bookshelf-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://wharfedale.co.uk/products/diamond-12-2i",
+  "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/Diamond12.2iStandardBlack_1__I.jpg",
+  "summary": "A 6.5 inch bookshelf with more bass than the 12.1i. A solid value front pair for a mid-size room.",
+  "highlights": [
+   "6.5 inch woofer, 1 inch textile dome tweeter",
+   "88 dB sensitivity",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 88,
+   "freqLowHz": 50,
+   "freqHighHz": 20000,
+   "powerMinW": 20,
+   "powerMaxW": 120,
+   "drivers": "1x 6.5\" PP cone woofer, 1\" textile dome tweeter",
+   "widthIn": 7.9,
+   "heightIn": 13.2,
+   "depthIn": 12.3,
+   "weightLbs": 18.1,
+   "finishes": [
+    "All-black",
+    "Stone Grey",
+    "Classic Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "wharfedale-diamond-12-3i",
+  "category": "speaker",
+  "brand": "Wharfedale",
+  "model": "Diamond 12.3i",
+  "name": "Wharfedale Diamond 12.3i",
+  "family": "wharfedale-diamond-12i",
+  "releaseYear": 2025,
+  "msrp": 1198,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 998.0,
+    "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-3i-2-5-way-floorstanding-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://wharfedale.co.uk/products/diamond-12-3i",
+  "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/Diamond12.3iStandardBlack_1__I.jpg",
+  "summary": "A slim, efficient 2.5-way tower with 5 inch drivers. A budget front pair for a small to mid-size room.",
+  "highlights": [
+   "Two 5 inch woofers",
+   "89 dB sensitivity",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 45,
+   "freqHighHz": 20000,
+   "powerMinW": 30,
+   "powerMaxW": 150,
+   "drivers": "2x 5\" PP cone woofer, 1\" textile dome tweeter",
+   "widthIn": 7.1,
+   "heightIn": 38.4,
+   "depthIn": 13.7,
+   "weightLbs": 43.0,
+   "finishes": [
+    "All-black",
+    "Stone Grey",
+    "Classic Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "wharfedale-diamond-12-4i",
+  "category": "speaker",
+  "brand": "Wharfedale",
+  "model": "Diamond 12.4i",
+  "name": "Wharfedale Diamond 12.4i",
+  "family": "wharfedale-diamond-12i",
+  "releaseYear": 2025,
+  "msrp": 1498,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 1198.0,
+    "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-4i-2-5-way-floorstanding-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://wharfedale.co.uk/products/diamond-12-4i",
+  "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/Diamond12.4iStandardBlack_1__I.jpg",
+  "summary": "The largest Diamond tower, with two 6.5 inch woofers and bass to 40 Hz. A value pick for bigger rooms.",
+  "highlights": [
+   "Two 6.5 inch woofers",
+   "89 dB sensitivity",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 40,
+   "freqHighHz": 20000,
+   "powerMinW": 30,
+   "powerMaxW": 200,
+   "drivers": "2x 6.5\" PP cone woofer, 1\" textile dome tweeter",
+   "widthIn": 7.9,
+   "heightIn": 45.3,
+   "depthIn": 14.9,
+   "weightLbs": 49.4,
+   "finishes": [
+    "All-black",
+    "Stone Grey",
+    "Classic Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "wharfedale-evo-5-1",
+  "category": "speaker",
+  "brand": "Wharfedale",
+  "model": "EVO 5.1",
+  "name": "Wharfedale EVO 5.1",
+  "family": "wharfedale-evo-5",
+  "releaseYear": 2025,
+  "msrp": 999,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 999.0,
+    "url": "https://www.audioadvice.com/products/wharfedale-evo-5-1-5-inch-2-way-bookshelf-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://wharfedale.co.uk/products/evo-5-1",
+  "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/EVO5.1StandardBlack1_I.jpg",
+  "summary": "A two-way bookshelf with an AMT tweeter and a Kevlar woofer. Sounds open and quick; rated 4 ohm, so use a receiver that handles it.",
+  "highlights": [
+   "AMT ribbon-style tweeter, 5 inch Kevlar woofer",
+   "4 ohm nominal (8 ohm compatible)",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 4,
+   "sensitivityDb": 87,
+   "freqLowHz": 56,
+   "freqHighHz": 24000,
+   "powerMinW": 25,
+   "powerMaxW": 100,
+   "drivers": "1x 5\" woven Kevlar woofer, 35x70 mm AMT tweeter",
+   "widthIn": 8.7,
+   "heightIn": 13.4,
+   "depthIn": 12.8,
+   "weightLbs": 17.6,
+   "finishes": [
+    "Black",
+    "Grey",
+    "Walnut",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "wharfedale-evo-5-3",
+  "category": "speaker",
+  "brand": "Wharfedale",
+  "model": "EVO 5.3",
+  "name": "Wharfedale EVO 5.3",
+  "family": "wharfedale-evo-5",
+  "releaseYear": 2025,
+  "msrp": 1899,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 1899.0,
+    "url": "https://www.audioadvice.com/products/wharfedale-evo-5-3-dual-5-inch-3-way-floorstanding-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://wharfedale.co.uk/products/evo-5-3",
+  "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/EVO5.3StandardBlack1_I_7f382269-15ea-40d3-ad7c-260043f0cb8a.jpg",
+  "summary": "A three-way tower with a dedicated soft-dome midrange and an AMT tweeter. A strong main speaker for a mid-size room.",
+  "highlights": [
+   "Dedicated 2 inch midrange",
+   "4 ohm nominal (8 ohm compatible)",
+   "Sold as a pair"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 4,
+   "sensitivityDb": 88,
+   "freqLowHz": 46,
+   "freqHighHz": 24000,
+   "powerMinW": 25,
+   "powerMaxW": 150,
+   "drivers": "2x 5\" woven Kevlar woofer, 2\" soft dome midrange, 35x70 mm AMT tweeter",
+   "widthIn": 10.5,
+   "heightIn": 36.7,
+   "depthIn": 12.8,
+   "weightLbs": 47.4,
+   "finishes": [
+    "Black",
+    "Grey",
+    "Walnut",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "wharfedale-evo-5-4",
+  "category": "speaker",
+  "brand": "Wharfedale",
+  "model": "EVO 5.4",
+  "name": "Wharfedale EVO 5.4",
+  "family": "wharfedale-evo-5",
+  "releaseYear": 2025,
+  "msrp": 2199,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 2199.0,
+    "url": "https://www.audioadvice.com/products/wharfedale-evo-5-4-dual-6-inch-3-way-floorstanding-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://wharfedale.co.uk/products/evo-5-4",
+  "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/EVO5.4StandardBlack_R1_facfec27-549c-41d6-bcb6-6ab8b74f8d26.jpg",
+  "summary": "The big Evo 5 tower: two 6.5 inch woofers, a dedicated midrange and an AMT tweeter. For larger rooms and louder levels.",
+  "highlights": [
+   "Two 6.5 inch woofers",
+   "90 dB sensitivity",
+   "4 ohm nominal (8 ohm compatible)"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "pair",
+   "impedanceOhms": 4,
+   "sensitivityDb": 90,
+   "freqLowHz": 42,
+   "freqHighHz": 24000,
+   "powerMinW": 30,
+   "powerMaxW": 200,
+   "drivers": "2x 6.5\" woven Kevlar woofer, 2\" soft dome midrange, 35x70 mm AMT tweeter",
+   "widthIn": 11.9,
+   "heightIn": 40.5,
+   "depthIn": 15.4,
+   "weightLbs": 68.8,
+   "finishes": [
+    "Black",
+    "Grey",
+    "Walnut",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "paradigm-monitor-se-atom",
+  "category": "speaker",
+  "brand": "Paradigm",
+  "model": "Monitor SE Atom",
+  "name": "Paradigm Monitor SE Atom",
+  "family": "paradigm-monitor-se",
+  "releaseYear": 2019,
+  "msrp": 399.98,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 299.99,
+    "url": "https://www.audioadvice.com/products/paradigm-monitor-se-atom-gloss-white"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.paradigm.com/en/monitor-se-atom",
+  "imageUrl": "https://www.paradigm.com/2518-large_default/monitor-se-atom.jpg",
+  "summary": "A small, cheap and efficient bookshelf with a 5.5 inch driver and a metal-dome tweeter. A good surround or small-room front.",
+  "highlights": [
+   "5.5 inch woofer, 1 inch aluminum dome tweeter",
+   "86 dB anechoic, 15 to 100 W",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 86,
+   "freqLowHz": 61,
+   "freqHighHz": 21000,
+   "powerMinW": 15,
+   "powerMaxW": 100,
+   "drivers": "1x 5.5\" polypropylene woofer, 1\" X-PAL aluminum dome tweeter",
+   "widthIn": 7.125,
+   "heightIn": 12.75,
+   "depthIn": 11,
+   "weightLbs": 12,
+   "finishes": [
+    "Matte Black",
+    "Gloss White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "paradigm-monitor-se-3000f",
+  "category": "speaker",
+  "brand": "Paradigm",
+  "model": "Monitor SE 3000F",
+  "name": "Paradigm Monitor SE 3000F",
+  "family": "paradigm-monitor-se",
+  "releaseYear": 2019,
+  "msrp": 429.99,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 322.49,
+    "url": "https://www.audioadvice.com/products/paradigm-monitor-se-3000f-gloss-white"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.paradigm.com/en/monitor-se-3000f",
+  "imageUrl": "https://www.paradigm.com/2498-large_default/monitor-se-3000f.jpg",
+  "summary": "A slim, low-priced tower with three 5.5 inch bass and midrange drivers. Easy to drive and easy to place.",
+  "highlights": [
+   "Three 5.5 inch drivers plus aluminum dome tweeter",
+   "88 dB anechoic",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 88,
+   "freqLowHz": 55,
+   "freqHighHz": 21000,
+   "powerMinW": 15,
+   "powerMaxW": 130,
+   "drivers": "2x 5.5\" polypropylene woofer, 5.5\" polypropylene midrange, 1\" X-PAL aluminum dome tweeter",
+   "widthIn": 9,
+   "heightIn": 39.5,
+   "depthIn": 11.125,
+   "weightLbs": 35,
+   "finishes": [
+    "Matte Black",
+    "Gloss White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "paradigm-monitor-se-6000f",
+  "category": "speaker",
+  "brand": "Paradigm",
+  "model": "Monitor SE 6000F",
+  "name": "Paradigm Monitor SE 6000F",
+  "family": "paradigm-monitor-se",
+  "releaseYear": 2019,
+  "msrp": 599.99,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 449.99,
+    "url": "https://www.audioadvice.com/products/paradigm-monitor-se-6000f-gloss-white"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.paradigm.com/en/monitor-se-6000f",
+  "imageUrl": "https://www.paradigm.com/2485-large_default/monitor-se-6000f.jpg",
+  "summary": "A mid-size Monitor SE tower with four 5.5 inch drivers. Rated down to 53 Hz on axis and 90 dB sensitive (anechoic).",
+  "highlights": [
+   "Four 5.5 inch drivers plus aluminum dome tweeter",
+   "90 dB anechoic",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 53,
+   "freqHighHz": 21000,
+   "powerMinW": 15,
+   "powerMaxW": 130,
+   "drivers": "3x 5.5\" polypropylene woofer, 5.5\" polypropylene midrange, 1\" X-PAL aluminum dome tweeter",
+   "widthIn": 7,
+   "heightIn": 41.25,
+   "depthIn": 14.125,
+   "weightLbs": 44,
+   "finishes": [
+    "Matte Black",
+    "Gloss White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "paradigm-monitor-se-8000f",
+  "category": "speaker",
+  "brand": "Paradigm",
+  "model": "Monitor SE 8000F",
+  "name": "Paradigm Monitor SE 8000F",
+  "family": "paradigm-monitor-se",
+  "releaseYear": 2019,
+  "msrp": 999.99,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 749.99,
+    "url": "https://www.audioadvice.com/products/paradigm-monitor-se-8000f-floorstanding-speaker-each-gloss-white"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.paradigm.com/en/home-theater-stereo/monitor-se-8000f",
+  "imageUrl": "https://www.paradigm.com/2686-large_default/monitor-se-8000f.jpg",
+  "summary": "The largest Monitor SE tower, with three 8 inch woofers. Big bass for the price in a large room.",
+  "highlights": [
+   "Three 8 inch woofers and a 6.5 inch midrange",
+   "92 dB anechoic",
+   "Sold each"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 92,
+   "freqLowHz": 45,
+   "freqHighHz": 21000,
+   "powerMinW": 15,
+   "powerMaxW": 150,
+   "drivers": "3x 8\" polypropylene woofer, 6.5\" polypropylene midrange, 1\" X-PAL aluminum dome tweeter",
+   "widthIn": 11.75,
+   "heightIn": 45.88,
+   "depthIn": 17.69,
+   "weightLbs": 69,
+   "finishes": [
+    "Matte Black",
+    "Gloss White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "paradigm-premier-120b-v2",
+  "category": "speaker",
+  "brand": "Paradigm",
+  "model": "Premier 120B v2",
+  "name": "Paradigm Premier 120B v2",
+  "family": "paradigm-premier-v2",
+  "releaseYear": 2025,
+  "msrp": 399.99,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 339.99,
+    "url": "https://www.audioadvice.com/products/paradigm-premier-120b-v2-bookshelf-speaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.paradigm.com/en/bookshelf/premier-120b-v2",
+  "imageUrl": "https://www.paradigm.com/4176-large_default/premier-120b-v2.jpg",
+  "summary": "A compact ported bookshelf with a ceramic dome tweeter. Paradigm sells it per speaker, so buy two for a pair.",
+  "highlights": [
+   "5.5 inch AL-MAG mid/bass driver",
+   "87 dB anechoic, 15 to 130 W",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 87,
+   "freqLowHz": 62,
+   "freqHighHz": 23000,
+   "powerMinW": 15,
+   "powerMaxW": 130,
+   "drivers": "1x 5.5\" AL-MAG mid/bass, 1\" AL-MAC ceramic dome tweeter",
+   "widthIn": 7,
+   "heightIn": 12,
+   "depthIn": 12.1,
+   "weightLbs": 16.3,
+   "finishes": [
+    "Piano Black",
+    "Black Walnut",
+    "Walnut",
+    "Satin White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "paradigm-premier-220b-v2",
+  "category": "speaker",
+  "brand": "Paradigm",
+  "model": "Premier 220B v2",
+  "name": "Paradigm Premier 220B v2",
+  "family": "paradigm-premier-v2",
+  "releaseYear": 2025,
+  "msrp": 549.99,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 467.49,
+    "url": "https://www.audioadvice.com/products/paradigm-premier-220b-v2-bookshelf-speaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.paradigm.com/en/bookshelf/premier-220b-v2",
+  "imageUrl": "https://www.paradigm.com/4096-large_default/premier-220b-v2.jpg",
+  "summary": "A 6 inch ported bookshelf with more bass and output than the 120B. Sold per speaker.",
+  "highlights": [
+   "6 inch AL-MAG mid/bass driver",
+   "88 dB anechoic, 15 to 130 W",
+   "Sold each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 88,
+   "freqLowHz": 58,
+   "freqHighHz": 23000,
+   "powerMinW": 15,
+   "powerMaxW": 130,
+   "drivers": "1x 6\" AL-MAG mid/bass, 1\" AL-MAC ceramic dome tweeter",
+   "widthIn": 8.3,
+   "heightIn": 14.6,
+   "depthIn": 12.9,
+   "weightLbs": 20.1,
+   "finishes": [
+    "Piano Black",
+    "Black Walnut",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "paradigm-premier-720f-v2",
+  "category": "speaker",
+  "brand": "Paradigm",
+  "model": "Premier 720F v2",
+  "name": "Paradigm Premier 720F v2",
+  "family": "paradigm-premier-v2",
+  "releaseYear": 2025,
+  "msrp": 999.99,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 849.99,
+    "url": "https://www.audioadvice.com/products/paradigm-premier-720f-v2-floorstanding-speaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.paradigm.com/en/floorstanding/premier-720f-v2",
+  "imageUrl": "https://www.paradigm.com/4019-large_default/premier-720f-v2.jpg",
+  "summary": "A three-way tower with Carbon-X bass drivers and a ceramic dome tweeter. Efficient at 89 dB anechoic and rated 15 to 220 W.",
+  "highlights": [
+   "Dual 6 inch Carbon-X bass drivers",
+   "Dedicated 6 inch midrange",
+   "Sold each"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 55,
+   "freqHighHz": 23000,
+   "powerMinW": 15,
+   "powerMaxW": 220,
+   "drivers": "2x 6\" Carbon-X bass, 6\" AL-MAG midrange, 1\" AL-MAC ceramic dome tweeter",
+   "widthIn": 12.5,
+   "heightIn": 39.6,
+   "depthIn": 17,
+   "weightLbs": 57.3,
+   "finishes": [
+    "Piano Black",
+    "Black Walnut",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "paradigm-premier-820f-v2",
+  "category": "speaker",
+  "brand": "Paradigm",
+  "model": "Premier 820F v2",
+  "name": "Paradigm Premier 820F v2",
+  "family": "paradigm-premier-v2",
+  "releaseYear": 2025,
+  "msrp": 1299.99,
+  "prices": [
+   {
+    "retailer": "Audio Advice",
+    "price": 1104.99,
+    "url": "https://www.audioadvice.com/products/paradigm-premier-820f-v2-floorstanding-speaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.paradigm.com/en/floorstanding/premier-820f-v2",
+  "imageUrl": "https://www.paradigm.com/3996-large_default/premier-820f-v2.jpg",
+  "summary": "The big Premier tower with two 7 inch Carbon-X bass drivers and bass rated to 21 Hz (DIN). A serious main speaker for a large room.",
+  "highlights": [
+   "Dual 7 inch Carbon-X bass drivers",
+   "90 dB anechoic, 15 to 250 W",
+   "Sold each"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 52,
+   "freqHighHz": 23000,
+   "powerMinW": 15,
+   "powerMaxW": 250,
+   "drivers": "2x 7\" Carbon-X bass, 6\" AL-MAG midrange, 1\" AL-MAC ceramic dome tweeter",
+   "widthIn": 13.1,
+   "heightIn": 43.4,
+   "depthIn": 18.6,
+   "weightLbs": 65,
+   "finishes": [
+    "Piano Black",
+    "Black Walnut",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "definitive-technology-dymension-dm40",
+  "category": "speaker",
+  "brand": "Definitive Technology",
+  "model": "Dymension DM40",
+  "name": "Definitive Technology Dymension DM40",
+  "family": "definitive-technology-dymension",
+  "releaseYear": 2023,
+  "msrp": 849,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 849,
+    "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm40/300567.html"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 799.0,
+    "url": "https://www.audioadvice.com/products/definitive-technology-dymension-dm40-slim-bipolar-tower-speaker-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm40/300567.html",
+  "imageUrl": "https://www.definitivetechnology.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwb9afcc6c/definitive/PDP_Buy-Stack/Dymension-DM40/Dymension-DM40-Black/Dymension-DM40-Black_Image_studio-angle-facing-right-grille.png",
+  "summary": "A slim bipolar tower that plays sound forward and backward for a wide, spacious image. All passive, so it runs from a normal amp with no power cord.",
+  "highlights": [
+   "Bipolar array with adjustable rear tweeter",
+   "Four 4.5 inch midrange drivers",
+   "4 ohm nominal, 50 to 250 W"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 87,
+   "freqLowHz": 55,
+   "freqHighHz": 23000,
+   "powerMinW": 50,
+   "powerMaxW": 250,
+   "drivers": "4x 4.5\" BDSS midrange/midbass, 2x 1\" aluminum oxide dome tweeters (bipolar)",
+   "widthIn": 10.3,
+   "heightIn": 37.4,
+   "depthIn": 10,
+   "weightLbs": 38.1,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "definitive-technology-dymension-dm60",
+  "category": "speaker",
+  "brand": "Definitive Technology",
+  "model": "Dymension DM60",
+  "name": "Definitive Technology Dymension DM60",
+  "family": "definitive-technology-dymension",
+  "releaseYear": 2023,
+  "msrp": 1299,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1299,
+    "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm60/300568.html"
+   },
+   {
+    "retailer": "Audio Advice",
+    "price": 1199.0,
+    "url": "https://www.audioadvice.com/products/definitive-technology-dymension-dm60-mid-size-bipolar-tower-speaker-with-8-powered-subwoofer-each"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm60/300568.html",
+  "imageUrl": "https://www.definitivetechnology.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw61e917b0/definitive/PDP_Buy-Stack/Dymension-DM60/Dymension-DM60-Black/Dymension-DM60-Black_Image_studio-angle-facing-right-grille.png",
+  "summary": "A bipolar tower with a built-in powered 8 inch subwoofer, so it needs AC power as well as a speaker connection. Adds real bass without a separate sub.",
+  "highlights": [
+   "Built-in 8 inch powered subwoofer",
+   "Bipolar array with adjustable rear tweeter",
+   "4 ohm nominal, 50 to 300 W"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 88,
+   "freqLowHz": 34,
+   "freqHighHz": 23000,
+   "powerMinW": 50,
+   "powerMaxW": 300,
+   "drivers": "4x 4.5\" BDSS midrange/midbass, 2x 1\" aluminum oxide dome tweeters (bipolar), 8\" powered subwoofer, 2x 8\" passive radiators",
+   "widthIn": 11.3,
+   "heightIn": 45.4,
+   "depthIn": 13.7,
+   "weightLbs": 60,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "definitive-technology-dymension-dm70",
+  "category": "speaker",
+  "brand": "Definitive Technology",
+  "model": "Dymension DM70",
+  "name": "Definitive Technology Dymension DM70",
+  "family": "definitive-technology-dymension",
+  "releaseYear": 2023,
+  "msrp": 1699,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1699,
+    "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm70/300569.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 1699.0,
+    "url": "https://www.projectorscreen.com/products/definitive-technology-dymension-dm70-large-bipolar-tower-speaker-with-10-powered-class-d-subwoofer"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm70/300569.html",
+  "imageUrl": "https://www.definitivetechnology.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwf09a7fc5/definitive/PDP_Buy-Stack/Dymension-DM70/Dymension-DM70-Black/Dymension-DM70-Black_Image_studio-angle-facing-right-grille.png",
+  "summary": "A large bipolar tower with a built-in powered 10 inch subwoofer, which needs AC power. Can take the DM90 height module for Atmos.",
+  "highlights": [
+   "Built-in 10 inch powered subwoofer",
+   "Four 5.25 inch midrange drivers",
+   "Compatible with DM90 height module"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 90,
+   "freqLowHz": 30,
+   "freqHighHz": 23000,
+   "powerMinW": 50,
+   "powerMaxW": 300,
+   "drivers": "4x 5.25\" BDSS midrange/midbass, 2x 1\" aluminum oxide dome tweeters (bipolar), 10\" powered subwoofer, 2x 10\" passive radiators",
+   "widthIn": 11.3,
+   "heightIn": 47.4,
+   "depthIn": 16,
+   "weightLbs": 74.1,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "definitive-technology-dymension-dm80",
+  "category": "speaker",
+  "brand": "Definitive Technology",
+  "model": "Dymension DM80",
+  "name": "Definitive Technology Dymension DM80",
+  "family": "definitive-technology-dymension",
+  "releaseYear": 2023,
+  "msrp": 1999,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 1999,
+    "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm80/300570.html"
+   },
+   {
+    "retailer": "ProjectorScreen.com",
+    "price": 1999.0,
+    "url": "https://www.projectorscreen.com/products/definitive-technology-dymension-dm80-flagship-bipolar-tower-speaker-with-integrated-12-powered-subwoofer"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm80/300570.html",
+  "imageUrl": "https://www.definitivetechnology.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw210ccd89/definitive/PDP_Buy-Stack/Dymension-DM80/Dymension-DM80-Black/Dymension-DM80-Black_Image_studio-angle-facing-right-grille.png",
+  "summary": "The flagship Dymension tower with a built-in powered 12 inch subwoofer and bi-amp capability. Needs AC power. Can take the DM90 height module.",
+  "highlights": [
+   "Built-in 12 inch powered subwoofer",
+   "Fully bipolar with bi-amp option",
+   "28 Hz to 23 kHz (-3 dB)"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 90,
+   "freqLowHz": 28,
+   "freqHighHz": 23000,
+   "powerMinW": 50,
+   "powerMaxW": 300,
+   "drivers": "4x 5.25\" BDSS midrange/midbass, 2x 1\" aluminum oxide dome tweeters (bipolar), 12\" powered subwoofer, 2x 12\" passive radiators",
+   "widthIn": 11.3,
+   "heightIn": 49.4,
+   "depthIn": 16,
+   "weightLbs": 83.1,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "sony-ss-cs5m2",
+  "category": "speaker",
+  "brand": "Sony",
+  "model": "SS-CS5M2",
+  "name": "Sony SS-CS5M2",
+  "family": "sony-cs-m2",
+  "releaseYear": 2025,
+  "msrp": 279.99,
+  "prices": [
+   {
+    "retailer": "Best Buy",
+    "price": 229.99,
+    "url": "https://www.bestbuy.com/site/6634688.p"
+   },
+   {
+    "retailer": "World Wide Stereo",
+    "price": 278.0,
+    "url": "https://www.worldwidestereo.com/products/sony-ss-cs5m2-bookshelf-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sony-SS-CS5M2-Bookshelf-Speakers-Pair-Image-01.jpg",
+  "summary": "A budget three-way bookshelf with a super tweeter. Made to pair with Sony receivers and the CS-series center and height speakers. Sony's own spec sheet was not reachable, so several specs are blank.",
+  "highlights": [
+   "Three-way, three-driver design",
+   "5.12 inch woofer plus 0.75 inch super tweeter",
+   "Sold as a pair"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": null,
+   "freqLowHz": 53,
+   "freqHighHz": 50000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "1x 5.12\" reinforced cellular woofer, 0.98\" soft-dome tweeter, 0.75\" super tweeter",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "sony-ss-cs3m2",
+  "category": "speaker",
+  "brand": "Sony",
+  "model": "SS-CS3M2",
+  "name": "Sony SS-CS3M2",
+  "family": "sony-cs-m2",
+  "releaseYear": 2025,
+  "msrp": 299.99,
+  "prices": [
+   {
+    "retailer": "Target",
+    "price": 173.0,
+    "url": "https://www.target.com/p/sony-ss-cs3m2-3-way-floorstanding-single-speaker-system-black/-/A-1005110108"
+   },
+   {
+    "retailer": "Newegg",
+    "price": 298.0,
+    "url": "https://www.newegg.com/p/0S6-001N-002P2"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sony-SS-CS3M2-3-Way-Floorstanding-Speaker-Each-Image-04.jpg",
+  "summary": "A budget three-way tower with two 5.12 inch woofers and a super tweeter. Sony's own spec sheet was not reachable, so most specs are blank.",
+  "highlights": [
+   "Four-driver three-way design",
+   "Two 5.12 inch woofers",
+   "Sold each"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": null,
+   "sensitivityDb": null,
+   "freqLowHz": null,
+   "freqHighHz": null,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "2x 5.12\" reinforced cellular woofer, 0.98\" soft-dome tweeter, 0.75\" super tweeter",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "monolith-audition-t5",
+  "category": "speaker",
+  "brand": "Monolith",
+  "model": "Audition T5",
+  "name": "Monolith Audition T5",
+  "family": "monolith-audition",
+  "releaseYear": 2023,
+  "msrp": 249.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 299.99,
+    "url": "https://www.monoprice.com/Product?p_id=43155"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.monoprice.com/product?p_id=43155",
+  "imageUrl": null,
+  "summary": "A cheap three-way tower with a 5.25 inch midrange and two 5.25 inch woofers. 4 ohm load, so use a receiver that is comfortable at 4 ohms.",
+  "highlights": [
+   "Two 5.25 inch woofers plus 5.25 inch midrange",
+   "86.9 dB sensitivity",
+   "4 ohm nominal"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 86.9,
+   "freqLowHz": 48,
+   "freqHighHz": 20000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "2x 5.25\" woofer, 5.25\" midrange, 20 mm silk dome tweeter",
+   "widthIn": 6.5,
+   "heightIn": 35.4,
+   "depthIn": 9.8,
+   "weightLbs": 23.4,
+   "finishes": [],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "monolith-audition-t4",
+  "category": "speaker",
+  "brand": "Monolith",
+  "model": "Audition T4",
+  "name": "Monolith Audition T4",
+  "family": "monolith-audition",
+  "releaseYear": 2023,
+  "msrp": 199.99,
+  "prices": [
+   {
+    "retailer": "Target",
+    "price": 207.23,
+    "url": "https://www.target.com/p/-/A-91660067"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.monoprice.com/product?p_id=43158",
+  "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_35578d93-a3ab-4b9b-8245-1213e85e0196?wid=800&hei=800&fmt=jpeg",
+  "summary": "The smaller Audition tower with 4 inch drivers, for small rooms and tight budgets. 4 ohm load.",
+  "highlights": [
+   "Two 4 inch woofers plus 4 inch midrange",
+   "85.5 dB sensitivity",
+   "4 ohm nominal"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 85.5,
+   "freqLowHz": 56,
+   "freqHighHz": 20000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "2x 4\" woofer, 4\" midrange, 20 mm cloth dome tweeter",
+   "widthIn": 5.5,
+   "heightIn": 31.5,
+   "depthIn": 7,
+   "weightLbs": 17.86,
+   "finishes": [],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "monolith-audition-b5",
+  "category": "speaker",
+  "brand": "Monolith",
+  "model": "Audition B5",
+  "name": "Monolith Audition B5",
+  "family": "monolith-audition",
+  "releaseYear": 2023,
+  "msrp": 124.99,
+  "prices": [
+   {
+    "retailer": "Target",
+    "price": 154.09,
+    "url": "https://www.target.com/p/-/A-91660064"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.monoprice.com/product?p_id=43156",
+  "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_27e7fd7b-9c33-48aa-9959-a6fd14e64469?wid=800&hei=800&fmt=jpeg",
+  "summary": "A very cheap two-way bookshelf with a 5.25 inch woofer. Fine for surrounds or a small desk or bedroom system. 4 ohm load.",
+  "highlights": [
+   "5.25 inch woofer, 20 mm silk dome tweeter",
+   "84.3 dB sensitivity",
+   "4 ohm nominal"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "bookshelf",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 84.3,
+   "freqLowHz": 61,
+   "freqHighHz": 20000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "1x 5.25\" woofer, 20 mm silk dome tweeter",
+   "widthIn": 6.3,
+   "heightIn": 13.6,
+   "depthIn": 7.1,
+   "weightLbs": 7.3,
+   "finishes": [],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "monolith-encore-t6",
+  "category": "speaker",
+  "brand": "Monolith",
+  "model": "Encore T6",
+  "name": "Monolith Encore T6",
+  "family": "monolith-encore",
+  "releaseYear": 2020,
+  "msrp": 399.99,
+  "prices": [
+   {
+    "retailer": "Walmart",
+    "price": 349.99,
+    "url": "https://www.walmart.com/ip/Monoprice-Monolith-Encore-T6-Home-Theater-Tower-Speaker-Each-Powerful-Woofers-Immersive-Room-Filling-Sound-MDF-Cabinet-with-Internal-Bracing/868493110"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": null,
+  "summary": "A budget three-driver tower with 6.5 inch drivers and a silk dome tweeter in a waveguide. Reviews found it accurate and strong in the bass for the price. Impedance is not stated in the sources found, so it is left blank.",
+  "highlights": [
+   "Three 6.5 inch drivers",
+   "87.8 dB sensitivity",
+   "Rated 37 Hz to 20 kHz"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "tower",
+   "soldAs": "single",
+   "impedanceOhms": null,
+   "sensitivityDb": 87.8,
+   "freqLowHz": 37,
+   "freqHighHz": 20000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "3x 6.5\" long-fiber pulp cone woofer/midrange, 1\" silk dome tweeter",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": 49.2,
+   "finishes": [],
+   "dolbyEnabled": false
+  }
+ }
+]

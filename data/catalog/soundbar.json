@@ -1,0 +1,1325 @@
+[
+  {
+    "slug": "sonos-arc-ultra",
+    "category": "soundbar",
+    "brand": "Sonos",
+    "model": "ARCG2US1",
+    "name": "Sonos Arc Ultra",
+    "family": "sonos-arc",
+    "releaseYear": 2024,
+    "msrp": 1099,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 849,
+        "url": "https://www.sonos.com/en-us/shop/arc-ultra"
+      },
+      {
+        "retailer": "Abt",
+        "price": 849,
+        "url": "https://www.abt.com/SONOS-Arc-Ultra-Premium-Smart-Soundbar-in-Black-ARCG2US1BLK/p/213390.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 849,
+        "url": "https://listenup.com/products/sonos-arc-ultra-premium-smart-soundbar"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.sonos.com/en-us/shop/arc-ultra",
+    "imageUrl": "https://media.sonos.com/images/znqtjj88/production/c6e84e0ad4ee82bcada3148dee547f972f2e2d7f-2880x2880.png",
+    "summary": "Sonos's flagship single bar for people who want Atmos height without running wires. It only takes input over one HDMI eARC port, and the Sonos Sub and Era 300 surrounds can be added later.",
+    "highlights": [
+      "9.1.4 Dolby Atmos from one bar",
+      "Trueplay room tuning",
+      "Connects to the TV over HDMI eARC",
+      "Expands with Sonos Sub and Era 300 rears"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": "9.1.4",
+      "atmos": true,
+      "dtsx": false,
+      "earc": true,
+      "hdmiInputs": 0,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 46.38
+    }
+  },
+  {
+    "slug": "sonos-beam-ultra",
+    "category": "soundbar",
+    "brand": "Sonos",
+    "model": "BMULTUS1BLK",
+    "name": "Sonos Beam Ultra",
+    "family": "sonos-beam",
+    "releaseYear": 2026,
+    "msrp": 699,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 699,
+        "url": "https://www.sonos.com/en-us/shop/beam-ultra"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 699,
+        "url": "https://listenup.com/products/sonos-beam-ultra-compact-dolby-atmos-soundbar"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.sonos.com/en-us/shop/beam-ultra",
+    "imageUrl": "https://media.sonos.com/images/znqtjj88/production/4f60aec671e144e2297a6e452c31479e63946bc1-2000x2000.png",
+    "summary": "A compact Atmos bar for TVs up to about 65 inches that sits between the Beam and the Arc Ultra. Good fit for small rooms that still want height effects and a path to a full Sonos surround system.",
+    "highlights": [
+      "7.1.2 Dolby Atmos in a 29.5 inch bar",
+      "Trueplay room tuning",
+      "Connects to the TV over HDMI eARC",
+      "Expands with Sonos Sub and rear speakers"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "7.1.2",
+      "atmos": true,
+      "dtsx": false,
+      "earc": true,
+      "hdmiInputs": 0,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 29.53
+    }
+  },
+  {
+    "slug": "sonos-beam-gen-2",
+    "category": "soundbar",
+    "brand": "Sonos",
+    "model": "BEAM2US1",
+    "name": "Sonos Beam (Gen 2)",
+    "family": "sonos-beam",
+    "releaseYear": 2021,
+    "msrp": 499,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 399,
+        "url": "https://www.sonos.com/en-us/shop/beam"
+      },
+      {
+        "retailer": "Abt",
+        "price": 399,
+        "url": "https://www.abt.com/SONOS-Beam-Gen-2-Black-Soundbar-Speaker-BEAM2US1BLK/p/167946.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 399,
+        "url": "https://listenup.com/products/beam-gen-2-streaming-powered-soundbar"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.sonos.com/en-us/shop/beam",
+    "imageUrl": "https://media.sonos.com/images/znqtjj88/production/e12ba440b45fc67e970049734783d6fb0b6b20d1-2480x2480.png",
+    "summary": "The small-room Sonos bar with Atmos support and an eARC port. It is the cheapest way into the Sonos surround ecosystem with a real TV connection.",
+    "highlights": [
+      "Dolby Atmos support, 25.6 inch width",
+      "Connects to the TV over HDMI eARC",
+      "Trueplay room tuning",
+      "Add Sonos Sub and rear speakers later"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "5.0.2",
+      "atmos": true,
+      "dtsx": false,
+      "earc": true,
+      "hdmiInputs": 0,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 25.63
+    }
+  },
+  {
+    "slug": "sonos-ray",
+    "category": "soundbar",
+    "brand": "Sonos",
+    "model": "RAYG1US1",
+    "name": "Sonos Ray",
+    "family": "sonos-ray",
+    "releaseYear": 2022,
+    "msrp": 219,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 169,
+        "url": "https://www.sonos.com/en-us/shop/ray"
+      },
+      {
+        "retailer": "Abt",
+        "price": 169,
+        "url": "https://www.abt.com/SONOS-Ray-Black-Soundbar-Speaker-RAYG1US1BLK/p/178850.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 169,
+        "url": "https://listenup.com/products/sonos-ray-stereo-soundbar"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.sonos.com/en-us/shop/ray",
+    "imageUrl": "https://media.sonos.com/images/znqtjj88/production/66e3cfe30d0b259876278d17a526295d43f044e5-2480x2480.png",
+    "summary": "A small stereo bar for bedrooms and desks. It connects by optical only, so it will not work with a TV that has no optical out, and it has no Atmos.",
+    "highlights": [
+      "Connects to the TV over optical",
+      "21.9 inch width",
+      "Trueplay room tuning",
+      "Can be paired with a Sonos Sub"
+    ],
+    "tier": "budget",
+    "specs": {
+      "channels": "2.0",
+      "atmos": false,
+      "dtsx": false,
+      "earc": false,
+      "hdmiInputs": 0,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 21.93
+    }
+  },
+  {
+    "slug": "samsung-hw-q990h",
+    "category": "soundbar",
+    "brand": "Samsung",
+    "model": "HW-Q990H",
+    "name": "Samsung HW-Q990H",
+    "family": "samsung-hw-q990",
+    "releaseYear": 2026,
+    "msrp": 1999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1499.99,
+        "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbars-sku-hw-q990h-za/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 1497.99,
+        "url": "https://www.abt.com/Samsung-Soundbar-Q-Series-11.1.4-Channel-Full-Surround-with-Subwoofer-and-Rear-Speakers-HWQ990HZA/p/239526.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbars-sku-hw-q990h-za/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-q990h-za/gallery/us-q-series-soundbar-hw-q990h-hw-q990h-za-551828346?$720_576_PNG$",
+    "summary": "Samsung's 2026 flagship: a full 11.1.4 system in the box with a sub and wireless rears. Two HDMI inputs pass 4K120, so it can sit between a console and the TV.",
+    "highlights": [
+      "Sub and wireless rear speakers included",
+      "2 HDMI inputs with 4K120 passthrough",
+      "DTS:X and Dolby Atmos",
+      "SpaceFit Sound Pro room tuning"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "channels": "11.1.4",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 2,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": true,
+      "widthIn": 48.5
+    }
+  },
+  {
+    "slug": "samsung-hw-q990f",
+    "category": "soundbar",
+    "brand": "Samsung",
+    "model": "HW-Q990F",
+    "name": "Samsung HW-Q990F",
+    "family": "samsung-hw-q990",
+    "releaseYear": 2025,
+    "msrp": 1999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1599.99,
+        "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-11-1-4-ch-soundbar-rear-speakers-sku-hw-q990f-za/"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/audio-devices/soundbar/q-series-11-1-4-ch-soundbar-rear-speakers-sku-hw-q990f-za/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-q990f-za/gallery/us-q-series-soundbar-hw-q990f-hw-q990f-za-551089702?$720_576_PNG$",
+    "summary": "Last year's flagship, now cheaper than the Q990H for the same 11.1.4 layout and the same two HDMI inputs. The better buy if the small 2026 changes do not matter to you.",
+    "highlights": [
+      "Sub and wireless rear speakers included",
+      "2 HDMI inputs with 4K120 passthrough",
+      "DTS:X and Dolby Atmos",
+      "SpaceFit Sound Pro Plus room tuning"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "channels": "11.1.4",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 2,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": true,
+      "widthIn": 48.5
+    }
+  },
+  {
+    "slug": "samsung-hw-q900h",
+    "category": "soundbar",
+    "brand": "Samsung",
+    "model": "HW-Q900H",
+    "name": "Samsung HW-Q900H",
+    "family": "samsung-hw-q900",
+    "releaseYear": 2026,
+    "msrp": 1499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 999.99,
+        "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-7-1-2-ch-soundbar-subwoofer-sku-hw-q900h-za/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 997.99,
+        "url": "https://www.abt.com/Samsung-Q-Series-7.1.2-Channel-Soundbar-with-Subwoofer-HWQ900HZA/p/239527.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/audio-devices/soundbar/q-series-7-1-2-ch-soundbar-subwoofer-sku-hw-q900h-za/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-q900h-za/gallery/us-q-series-soundbar-hw-q900h-hw-q900h-za-552657622?$720_576_PNG$",
+    "summary": "The step-down from the flagship: same 48.5 inch bar and two HDMI inputs, but no rear speakers in the box. Good if you want to start with the bar and sub and add rears later.",
+    "highlights": [
+      "7.1.2 with a wireless sub",
+      "2 HDMI inputs with 4K120 passthrough",
+      "DTS:X and Dolby Atmos",
+      "Samsung rear speaker kit can be added"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": "7.1.2",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 2,
+      "subIncluded": true,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 48.5
+    }
+  },
+  {
+    "slug": "samsung-hw-q800h",
+    "category": "soundbar",
+    "brand": "Samsung",
+    "model": "HW-Q800H",
+    "name": "Samsung HW-Q800H",
+    "family": "samsung-hw-q800",
+    "releaseYear": 2026,
+    "msrp": 1099.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 699.99,
+        "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-5-1-2-ch-soundbar-subwoofer-sku-hw-q800h-za/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 697.99,
+        "url": "https://www.abt.com/Samsung-Soundbar-Q-Series-5.1.2-Channel-with-Subwoofer-HWQ800HZA/p/239528.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/audio-devices/soundbar/q-series-5-1-2-ch-soundbar-subwoofer-sku-hw-q800h-za/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-q800h-za/gallery/us-q-series-soundbar-hw-q800h-hw-q800h-za-551891608?$720_576_PNG$",
+    "summary": "A mid-priced Atmos bar and sub with a single HDMI input. Samsung's spec sheet lists no DTS:X, which is a change from its 2025 predecessor.",
+    "highlights": [
+      "5.1.2 with a wireless sub",
+      "1 HDMI input at 4K60 passthrough",
+      "Dolby Atmos decoding",
+      "Q-Symphony pairing with Samsung TVs"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "5.1.2",
+      "atmos": true,
+      "dtsx": false,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": true,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 43.71
+    }
+  },
+  {
+    "slug": "samsung-hw-qs90h",
+    "category": "soundbar",
+    "brand": "Samsung",
+    "model": "HW-QS90H",
+    "name": "Samsung HW-QS90H",
+    "family": "samsung-hw-qs90",
+    "releaseYear": 2026,
+    "msrp": 999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 799.99,
+        "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-7-1-2-ch-soundbar-surround-sound-sku-hw-qs90h-za/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 797.99,
+        "url": "https://www.abt.com/Samsung-Q-Series-7.1.2-Channel-All-In-One-Soundbar-HWQS90HZA/p/239529.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/audio-devices/soundbar/q-series-7-1-2-ch-soundbar-surround-sound-sku-hw-qs90h-za/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-qs90h-za/gallery/us-q-series-soundbar-hw-qs90h-hw-qs90h-za-552168149?$720_576_PNG$",
+    "summary": "A single wide bar with built-in woofers and no sub to place. Pick it for a clean setup that still has DTS:X and Atmos height.",
+    "highlights": [
+      "All-in-one bar with built-in woofers",
+      "DTS:X and Dolby Atmos",
+      "1 HDMI input at 4K60 passthrough",
+      "49 inch bar"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "7.1.2",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 49.02
+    }
+  },
+  {
+    "slug": "samsung-hw-q600f",
+    "category": "soundbar",
+    "brand": "Samsung",
+    "model": "HW-Q600F",
+    "name": "Samsung HW-Q600F",
+    "family": "samsung-hw-q600",
+    "releaseYear": 2025,
+    "msrp": 699.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 399.99,
+        "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbar-3-1-2-ch-subwoofer-sku-hw-q600f-za/"
+      },
+      {
+        "retailer": "Abt",
+        "price": 397.99,
+        "url": "https://www.abt.com/Samsung-Q-Series-Soundbar-3.1.2-Channel-with-Subwoofer-HWQ600FZA/p/221672.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbar-3-1-2-ch-subwoofer-sku-hw-q600f-za/",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-q600f-za/gallery/us-q-series-soundbar-hw-q600f-hw-q600f-za-551238644?$720_576_PNG$",
+    "summary": "An entry Atmos bar and sub. A fit for a 50 to 55 inch TV in a small room.",
+    "highlights": [
+      "3.1.2 with a wireless sub",
+      "HDMI eARC and 1 HDMI input",
+      "40.5 inch bar",
+      "Samsung rear speakers can be added"
+    ],
+    "tier": "budget",
+    "specs": {
+      "channels": "3.1.2",
+      "atmos": true,
+      "dtsx": null,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": true,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 40.55
+    }
+  },
+  {
+    "slug": "sony-bravia-theater-bar-9",
+    "category": "soundbar",
+    "brand": "Sony",
+    "model": "HT-A9000",
+    "name": "Sony Bravia Theater Bar 9",
+    "family": "sony-bravia-theater-bar",
+    "releaseYear": 2023,
+    "msrp": 1499.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1498,
+        "url": "https://www.abt.com/Sony-BRAVIA-Theater-Bar-9-with-13-Speakers-Dolby-Atmos-and-DTS-X-HTA9000/p/207337.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1498,
+        "url": "https://listenup.com/products/sony-bravia-theater-bar-9-with-13-speakers-dolby-atmos®-dts-x®"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-soundbar-HTA9000-top-angled.jpg",
+    "summary": "Sony's top bar: a wide 13-speaker bar that is meant to grow with a Sony sub and rear speakers. It has one HDMI input and passes 4K120, 8K and Dolby Vision.",
+    "highlights": [
+      "13 speakers, 7.0.2 layout",
+      "Sound Field Optimization room calibration",
+      "HDMI 2.1: 4K120, VRR, 1 input plus eARC",
+      "Expands with a Sony sub and rear speakers"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "channels": "7.0.2",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 51.25
+    }
+  },
+  {
+    "slug": "sony-bravia-theater-bar-8",
+    "category": "soundbar",
+    "brand": "Sony",
+    "model": "HT-A8000",
+    "name": "Sony Bravia Theater Bar 8",
+    "family": "sony-bravia-theater-bar",
+    "releaseYear": 2023,
+    "msrp": 999.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 998,
+        "url": "https://www.abt.com/Sony-BRAVIA-Theater-Bar-8-with-11-Speakers-Dolby-Atmos-and-DTS-X-HTA8000/p/207336.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 998,
+        "url": "https://listenup.com/products/sony-bravia-theater-bar-8-with-11-speakers-dolby-atmos®-dts-x®"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-soundbar-HTA8000-top-angled.jpg",
+    "summary": "A shorter 43 inch version of the Bar 9 with the same room calibration and HDMI 2.1 features. Fits under a 55 to 65 inch TV and expands with Sony's sub and rears.",
+    "highlights": [
+      "11 speakers, 5.0.2 layout",
+      "Sound Field Optimization room calibration",
+      "HDMI 2.1: 4K120, VRR, 1 input plus eARC",
+      "Expands with a Sony sub and rear speakers"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": "5.0.2",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 43.38
+    }
+  },
+  {
+    "slug": "sony-bravia-theater-bar-7",
+    "category": "soundbar",
+    "brand": "Sony",
+    "model": "HT-A7100",
+    "name": "Sony Bravia Theater Bar 7",
+    "family": "sony-bravia-theater-bar",
+    "releaseYear": 2026,
+    "msrp": 869.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 618,
+        "url": "https://www.abt.com/Sony-BRAVIA-Theater-Bar-7-with-9-Speakers-Dolby-Atmos-and-DTS-X-HTA7100/p/242532.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 618,
+        "url": "https://listenup.com/products/sony-bravia-theater-bar-7"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-soundbar-HT-A7100-top-angled.jpg",
+    "summary": "Sony's 2026 mid-tier bar, 37.5 inches wide, with up-firing and side drivers. It does not include a sub, so budget for the Sub 7 if you want weight.",
+    "highlights": [
+      "9 speakers, 5.0.2 layout",
+      "Sound Field Optimization room calibration",
+      "1 HDMI input plus eARC, 4K120",
+      "Supports dual subs and rears"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "5.0.2",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 37.5
+    }
+  },
+  {
+    "slug": "sony-bravia-theater-bar-5",
+    "category": "soundbar",
+    "brand": "Sony",
+    "model": "HT-B500",
+    "name": "Sony Bravia Theater Bar 5",
+    "family": "sony-bravia-theater-bar",
+    "releaseYear": 2026,
+    "msrp": 349.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 248,
+        "url": "https://www.abt.com/Sony-BRAVIA-Theater-Bar-5-3.1-Channel-with-Subwoofer-Dolby-Atmos-and-DTS-X-HTB500/p/242533.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 248,
+        "url": "https://listenup.com/products/sony-bravia-theater-bar-5-ht-b500"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-soundbar-HT-B500-front-angled.jpg",
+    "summary": "A basic 3.1 bar and wireless sub for a TV that sounds thin. Atmos and DTS:X are decoded, but there are no up-firing drivers, so height is virtual.",
+    "highlights": [
+      "3.1 with a wireless sub",
+      "Connects to the TV over HDMI eARC",
+      "35.5 inch bar",
+      "Atmos and DTS:X decoding"
+    ],
+    "tier": "budget",
+    "specs": {
+      "channels": "3.1",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 0,
+      "subIncluded": true,
+      "rearsIncluded": false,
+      "expandable": false,
+      "roomCorrection": null,
+      "widthIn": 35.5
+    }
+  },
+  {
+    "slug": "bose-smart-ultra-soundbar",
+    "category": "soundbar",
+    "brand": "Bose",
+    "model": "882963-1100",
+    "name": "Bose Smart Ultra Soundbar",
+    "family": "bose-smart-ultra-soundbar",
+    "releaseYear": 2023,
+    "msrp": 999,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 999,
+        "url": "https://www.bose.com/p/home-theater/bose-smart-ultra-soundbar/SUSB-SOUNDBAR.html"
+      },
+      {
+        "retailer": "Abt",
+        "price": 999,
+        "url": "https://www.abt.com/Bose-Black-Smart-Ultra-Soundbar-With-Dolby-Atmos-And-Voice-Control-8829631100/p/198227.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.bose.com/p/home-theater/bose-smart-ultra-soundbar/SUSB-SOUNDBAR.html",
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Bose-Black-Smart-Soundbar-900-863350-1100-Left-Angled-2.jpg",
+    "summary": "Bose's flagship single bar with nine speakers and ADAPTiQ room calibration through a headset. All sources must go through the TV: it has an eARC port and no HDMI inputs.",
+    "highlights": [
+      "9 speakers with 2 up-firing",
+      "ADAPTiQ room calibration",
+      "Connects to the TV over HDMI eARC",
+      "Expands with a Bose bass module and surrounds"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": "5.1.2",
+      "atmos": true,
+      "dtsx": null,
+      "earc": true,
+      "hdmiInputs": 0,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 41.14
+    }
+  },
+  {
+    "slug": "lg-sound-suite-h7",
+    "category": "soundbar",
+    "brand": "LG",
+    "model": "H7",
+    "name": "LG Sound Suite H7",
+    "family": "lg-sound-suite-h7",
+    "releaseYear": 2026,
+    "msrp": 999,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 899.99,
+        "url": "https://www.lg.com/us/soundbars/lg-sound-suite-h7-soundbar"
+      },
+      {
+        "retailer": "Abt",
+        "price": 899.99,
+        "url": "https://www.abt.com/LG-Sound-Suite-H7-Wireless-Soundbar-with-Dolby-Atmos-FlexConnect-H7.AUSALLK/p/237247.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/soundbars/lg-sound-suite-h7-soundbar",
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/LG-H7-237247.jpg",
+    "summary": "LG's first Dolby Atmos FlexConnect bar, built to be paired with LG's M7 and M5 wireless speakers and W7 sub. On its own it is a 47 inch bar with no HDMI inputs and no included sub.",
+    "highlights": [
+      "Dolby Atmos FlexConnect with M7/M5 speakers",
+      "AI Room Calibration",
+      "Connects to the TV over HDMI eARC",
+      "Expands with LG surrounds and a sub"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": "9.1.6",
+      "atmos": true,
+      "dtsx": null,
+      "earc": true,
+      "hdmiInputs": 0,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 47.2
+    }
+  },
+  {
+    "slug": "lg-s95tr",
+    "category": "soundbar",
+    "brand": "LG",
+    "model": "S95TR",
+    "name": "LG S95TR",
+    "family": "lg-s95",
+    "releaseYear": 2024,
+    "msrp": 1599.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1599.99,
+        "url": "https://www.abt.com/LG-Home-Theater-Soundbar-9.1.5-Channel-with-Rear-Speakers-and-WOW-Orchestra-S95TR/p/207275.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/soundbars/lg-s95tr-home-theater-soundbar",
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/lg-soundbar-S95TR-front-angled.jpg",
+    "summary": "LG's top 2024 bar, a 49 inch soundbar with sub and wireless rears in the box. LG.com showed it out of stock on dec 14th, 2026, so check availability before planning around it.",
+    "highlights": [
+      "9.1.5 with sub and wireless rears",
+      "DTS:X and Dolby Atmos",
+      "AI Room Calibration",
+      "WOW Orchestra with LG TVs"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "channels": "9.1.5",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": true,
+      "widthIn": 49.2
+    }
+  },
+  {
+    "slug": "lg-s90tr",
+    "category": "soundbar",
+    "brand": "LG",
+    "model": "S90TR",
+    "name": "LG S90TR",
+    "family": "lg-s90",
+    "releaseYear": 2024,
+    "msrp": 799.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 799.99,
+        "url": "https://www.lg.com/us/soundbars/lg-s90tr-home-theater-soundbar"
+      },
+      {
+        "retailer": "Abt",
+        "price": 799.99,
+        "url": "https://www.abt.com/LG-Home-Theater-Soundbar-7.1.3-Channel-with-Rear-Speakers-and-WOW-Orchestra-S90TR/p/207278.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/soundbars/lg-s90tr-home-theater-soundbar",
+    "imageUrl": "https://m.media-amazon.com/images/I/61PgT1fi+eL._AC_SL1500_.jpg",
+    "summary": "A 49 inch bar with sub and two small wireless rears, built to match an LG OLED. Sits below the S95TR with fewer drivers and lower power.",
+    "highlights": [
+      "7.1.3 with sub and wireless rears",
+      "DTS:X and Dolby Atmos",
+      "AI Room Calibration",
+      "WOW Orchestra with LG TVs"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": "7.1.3",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": true,
+      "widthIn": 49.2
+    }
+  },
+  {
+    "slug": "lg-s90ty",
+    "category": "soundbar",
+    "brand": "LG",
+    "model": "S90TY",
+    "name": "LG S90TY",
+    "family": "lg-s90",
+    "releaseYear": 2025,
+    "msrp": 599.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 599.99,
+        "url": "https://www.lg.com/us/soundbars/lg-s90ty-soundbar"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/soundbars/lg-s90ty-soundbar",
+    "imageUrl": null,
+    "summary": "A bar and sub without rear speakers, with triple up-firing drivers and an eARC port that supports VRR and ALLM. A fit for an LG TV when you do not want rears.",
+    "highlights": [
+      "5.1.3 with a wireless sub",
+      "11 speakers, triple up-firing",
+      "HDMI 2.1 eARC with VRR and ALLM"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "5.1.3",
+      "atmos": true,
+      "dtsx": null,
+      "earc": true,
+      "hdmiInputs": null,
+      "subIncluded": true,
+      "rearsIncluded": false,
+      "expandable": null,
+      "roomCorrection": null,
+      "widthIn": null
+    }
+  },
+  {
+    "slug": "lg-s80tr",
+    "category": "soundbar",
+    "brand": "LG",
+    "model": "S80TR",
+    "name": "LG S80TR",
+    "family": "lg-s80",
+    "releaseYear": 2024,
+    "msrp": 849.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 599.99,
+        "url": "https://www.abt.com/LG-Home-Theater-Soundbar-5.1.3-Channel-with-Rear-Speakers-and-WOW-Orchestra-S80TR/p/207279.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.lg.com/us/soundbars/lg-s80tr-home-theater-soundbar",
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/lg-soundbar-S80TR-front-angled.jpg",
+    "summary": "LG's entry bar with wireless rears in the box, 39 inches wide. LG.com showed it out of stock on dec 14th, 2026.",
+    "highlights": [
+      "5.1.3 with sub and wireless rears",
+      "DTS:X and Dolby Atmos",
+      "AI Room Calibration"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "5.1.3",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": true,
+      "widthIn": 39.3
+    }
+  },
+  {
+    "slug": "vizio-elevate-se",
+    "category": "soundbar",
+    "brand": "Vizio",
+    "model": "SL512X-0806",
+    "name": "Vizio Elevate SE",
+    "family": "vizio-elevate",
+    "releaseYear": 2025,
+    "msrp": 499.99,
+    "prices": [
+      {
+        "retailer": "Sam's Club",
+        "price": 249.91,
+        "url": "https://www.samsclub.com/ip/VIZIO-Elevate-SE-5-1-2-Channel-Soundbar-QuickFit-Compatible/13637758520"
+      },
+      {
+        "retailer": "BrandsMart USA",
+        "price": 399.99,
+        "url": "https://www.brandsmartusa.com/vizio/267549/elevate-se-5-1-2-soundbar.htm"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.vizio.com/en/sound-bar/sb/SL512X-0806",
+    "imageUrl": null,
+    "summary": "A budget 36 inch bar with rotating height speakers, a wireless sub and two included surrounds.",
+    "highlights": [
+      "5.1.2 with sub and 2 surrounds included",
+      "Auto-rotating adaptive height speakers",
+      "1 HDMI input plus eARC",
+      "DTS:X and Dolby Atmos"
+    ],
+    "tier": "budget",
+    "specs": {
+      "channels": "5.1.2",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": null,
+      "roomCorrection": null,
+      "widthIn": 36
+    }
+  },
+  {
+    "slug": "polk-magnifi-max-ax-sr",
+    "category": "soundbar",
+    "brand": "Polk",
+    "model": "300543-01-00-101",
+    "name": "Polk MagniFi Max AX SR",
+    "family": "polk-magnifi-max",
+    "releaseYear": 2023,
+    "msrp": 899,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 899,
+        "url": "https://www.polkaudio.com/en-us/product/sound-bars/magnifi-max-ax-sr/300543.html"
+      },
+      {
+        "retailer": "Abt",
+        "price": 899,
+        "url": "https://www.abt.com/Polk-Audio-MagniFi-Max-AX-SR-7.1.2-Channel-Soundbar-with-Dolby-Atmos-and-DTS-X-in-Black-3005430100101/p/253637.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 899,
+        "url": "https://listenup.com/products/polk-magnifi-max-ax-sr"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.polkaudio.com/en-us/product/sound-bars/magnifi-max-ax-sr/300543.html",
+    "imageUrl": "https://m.media-amazon.com/images/I/41lyQF59hlL._AC_SL1000_.jpg",
+    "summary": "A full package with a 10 inch wireless sub and two wireless surrounds, plus three HDMI inputs, at under $900. Uses Polk's SDA processing to widen the front stage.",
+    "highlights": [
+      "7.1.2 with sub and wireless surrounds",
+      "3 HDMI inputs plus eARC",
+      "DTS:X and Dolby Atmos",
+      "VoiceAdjust dialogue boost"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "7.1.2",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 3,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": null,
+      "widthIn": 45
+    }
+  },
+  {
+    "slug": "klipsch-flexus-core-300",
+    "category": "soundbar",
+    "brand": "Klipsch",
+    "model": "Flexus Core 300",
+    "name": "Klipsch Flexus Core 300",
+    "family": "klipsch-flexus-core",
+    "releaseYear": 2024,
+    "msrp": 1199.99,
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 899.99,
+        "url": "https://listenup.com/products/klipsch-flexus-core-300-5-1-2-channel-dolby-atmos-sound-bar"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.klipsch.com/products/flexus-core-300",
+    "imageUrl": "https://m.media-amazon.com/images/I/61mPmswGcmL._AC_SL1500_.jpg",
+    "summary": "A 54 inch bar with four built-in 4 inch woofers and Dirac Live room correction, the first soundbar to include it. Pair it with Flexus surrounds and a Flexus sub if you want more.",
+    "highlights": [
+      "Dirac Live room correction",
+      "5.1.2 with built-in subwoofers",
+      "1 HDMI input plus eARC, DTS:X decoding",
+      "Expands with Flexus surrounds and a sub"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": "5.1.2",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": true,
+      "widthIn": 54
+    }
+  },
+  {
+    "slug": "klipsch-flexus-core-200",
+    "category": "soundbar",
+    "brand": "Klipsch",
+    "model": "Flexus Core 200",
+    "name": "Klipsch Flexus Core 200",
+    "family": "klipsch-flexus-core",
+    "releaseYear": 2024,
+    "msrp": 574.99,
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 474.99,
+        "url": "https://listenup.com/products/klipsch-flexus-core-200-3-1-2-channel-powered-sound-bar-with-dolby-atmos"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.klipsch.com/products/flexus-core-200",
+    "imageUrl": null,
+    "summary": "A 44 inch bar with built-in subwoofers that works without a separate sub. It has an eARC input only and no HDMI inputs.",
+    "highlights": [
+      "3.1.2 with two built-in 4 inch woofers",
+      "HDMI eARC, USB-C, optical, Bluetooth",
+      "Subwoofer RCA output",
+      "Expands with Flexus surrounds and a sub"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "3.1.2",
+      "atmos": true,
+      "dtsx": null,
+      "earc": true,
+      "hdmiInputs": 0,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": false,
+      "widthIn": 44
+    }
+  },
+  {
+    "slug": "jbl-bar-1300xmk2",
+    "category": "soundbar",
+    "brand": "JBL",
+    "model": "JBLBAR1300XM2BLKAM",
+    "name": "JBL Bar 1300XMK2",
+    "family": "jbl-bar-1300",
+    "releaseYear": 2025,
+    "msrp": 1699.95,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1349.95,
+        "url": "https://www.abt.com/JBL-Bar-1300XMK2-11.1.4-Channel-Soundbar-with-Detachable-Surround-Speakers-Wireless-Subwoofer-JBLBAR1300XM2BLKAM/p/228583.html"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1399.95,
+        "url": "https://www.worldwidestereo.com/products/jbl-bar-1300x-mk2-11-1-4-channel-soundbar-system-with-detachable-surround-speakers"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.jbl.com/BAR-1300XMK2.html",
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/jbl-soundbar-system-JBLBAR1300XM2BLKAM-front-right.jpg",
+    "summary": "JBL's flagship: a 55 inch bar whose end caps detach and become wireless surrounds, plus a 12 inch sub. The US model is sold as the Bar 1300XMK2.",
+    "highlights": [
+      "11.1.4 with 12 inch sub and detachable surrounds",
+      "3 HDMI inputs plus eARC",
+      "True Dolby Atmos and DTS:X",
+      "1570W total output"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "channels": "11.1.4",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 3,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": true,
+      "widthIn": 55.3
+    }
+  },
+  {
+    "slug": "jbl-bar-1000mk2",
+    "category": "soundbar",
+    "brand": "JBL",
+    "model": "JBLBAR1000M2BLKAM",
+    "name": "JBL Bar 1000MK2",
+    "family": "jbl-bar-1000",
+    "releaseYear": 2025,
+    "msrp": 1199.95,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 899.95,
+        "url": "https://www.abt.com/JBL-Bar-1000MK2-7.1.4-Channel-Soundbar-With-Detachable-Surround-Speakers-and-Wireless-Subwoofer-JBLBAR1000M2BLKAM/p/228115.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/jbl-soundbar-JBLBAR1000M2BLKAM-top-angled.jpg",
+    "summary": "A 47 inch bar with detachable wireless surrounds and a 10 inch sub. Three HDMI inputs make it a switcher for a console, streamer and disc player.",
+    "highlights": [
+      "7.1.4 with sub and detachable surrounds",
+      "3 HDMI inputs plus eARC",
+      "True Dolby Atmos and DTS:X",
+      "960W total output"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": "7.1.4",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 3,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": true,
+      "widthIn": 47.4
+    }
+  },
+  {
+    "slug": "jbl-bar-500mk2",
+    "category": "soundbar",
+    "brand": "JBL",
+    "model": "JBLBAR500M2BLKAM",
+    "name": "JBL Bar 500MK2",
+    "family": "jbl-bar-500",
+    "releaseYear": 2025,
+    "msrp": 649.95,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 449.95,
+        "url": "https://www.abt.com/JBL-Bar-500MK2-5.1-Channel-Soundbar-System-with-Dolby-Atmos-JBLBAR500M2BLKAM/p/227511.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/jbl-soundbar-JBLBAR500M2BLKAM-front-right.jpg",
+    "summary": "A 37 inch bar with a wired-free sub, one HDMI input and eARC. A mid-budget upgrade over TV speakers with MultiBeam surround.",
+    "highlights": [
+      "5.1 with wireless sub",
+      "1 HDMI input plus eARC",
+      "Dolby Atmos with MultiBeam 3.0",
+      "750W total output"
+    ],
+    "tier": "budget",
+    "specs": {
+      "channels": "5.1",
+      "atmos": true,
+      "dtsx": null,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": true,
+      "rearsIncluded": false,
+      "expandable": null,
+      "roomCorrection": true,
+      "widthIn": 37
+    }
+  },
+  {
+    "slug": "nakamichi-dragon-11-4-6",
+    "category": "soundbar",
+    "brand": "Nakamichi",
+    "model": "Dragon 11.4.6",
+    "name": "Nakamichi Dragon 11.4.6",
+    "family": "nakamichi-dragon",
+    "releaseYear": 2024,
+    "msrp": 2999.99,
+    "prices": [
+      {
+        "retailer": "Best Buy",
+        "price": 2599,
+        "url": "https://www.bestbuy.com/product/nakamichi-dragon-11-4-6-black/BL3FV2F9HK"
+      },
+      {
+        "retailer": "B&H",
+        "price": 2599,
+        "url": "https://www.bhphotovideo.com/c/replacement_for/1808855-REG/nakamichi_dragon_11_4_6_home_surround.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A very large 58 inch bar with wireless rears and two dual-driver subs, aimed at big rooms. It launched at $2,999.99 and now sells for about $2,600.",
+    "highlights": [
+      "11.4.6 with 2 subs and wireless rears",
+      "3 HDMI 2.1 inputs plus eARC, 4K120",
+      "Dolby Atmos and DTS:X Pro",
+      "58 inch bar"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "channels": "11.4.6",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 3,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": false,
+      "roomCorrection": null,
+      "widthIn": 58.3
+    }
+  },
+  {
+    "slug": "hisense-ax5140q",
+    "category": "soundbar",
+    "brand": "Hisense",
+    "model": "AX5140Q",
+    "name": "Hisense AX5140Q",
+    "family": "hisense-ax5140q",
+    "releaseYear": 2025,
+    "msrp": 399,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 399.99,
+        "url": "https://shop.hisense-usa.com/products/hisense-ax5140q-5-1-4-channel-soundbar-with-wireless-subwoofer-and-rear-speakers-hi-concerto-dolby-atmos-and-dts-x-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://m.media-amazon.com/images/I/614Q-dBmT6L._AC_SL1500_.jpg",
+    "summary": "The newer replacement for the AX5125H: 5.1.4 with wireless sub and wireless rears, selling for about $400.",
+    "highlights": [
+      "5.1.4 with sub and wireless rears",
+      "1 HDMI input, 4K60 passthrough",
+      "Dolby Atmos and DTS:X",
+      "600W total output"
+    ],
+    "tier": "budget",
+    "specs": {
+      "channels": "5.1.4",
+      "atmos": true,
+      "dtsx": true,
+      "earc": null,
+      "hdmiInputs": 1,
+      "subIncluded": true,
+      "rearsIncluded": true,
+      "expandable": null,
+      "roomCorrection": null,
+      "widthIn": 42.9
+    }
+  },
+  {
+    "slug": "denon-home-sound-bar-550",
+    "category": "soundbar",
+    "brand": "Denon",
+    "model": "DENONHOMESB550",
+    "name": "Denon Home Sound Bar 550",
+    "family": "denon-home-sound-bar",
+    "releaseYear": 2021,
+    "msrp": 699,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 699,
+        "url": "https://www.abt.com/Denon-Home-Sound-Bar-550-DENONHOMESB550/p/160006.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 699,
+        "url": "https://listenup.com/products/home-sound-bar-550-3d-surround-sound-from-a-compact-sound-bar"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Denon-Home-Sound-Bar-550-DENONHOMESB550.jpg",
+    "summary": "A compact 26 inch HEOS bar for a bedroom or small living room, built to add Denon Home speakers for sub and rears. Not for a large TV wall.",
+    "highlights": [
+      "HEOS built in",
+      "HDMI 4K in and eARC out",
+      "Dolby Atmos and DTS:X",
+      "Add Denon Home sub and rear speakers"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": "4.0",
+      "atmos": true,
+      "dtsx": true,
+      "earc": true,
+      "hdmiInputs": 1,
+      "subIncluded": false,
+      "rearsIncluded": false,
+      "expandable": true,
+      "roomCorrection": null,
+      "widthIn": 25.95
+    }
+  }
+]

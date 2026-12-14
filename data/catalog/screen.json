@@ -1,0 +1,1279 @@
+[
+  {
+    "slug": "elite-etb100hw3-e12",
+    "category": "screen",
+    "brand": "Elite Screens",
+    "model": "ETB100HW3-E12",
+    "name": "Elite Screens Evanesce Tab-Tension B 100\"",
+    "family": "elite-evanesce-tab-tension-b",
+    "releaseYear": null,
+    "msrp": 1269,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1411.43,
+        "url": "https://www.projectorscreen.com/products/elite-etb100hw3-e12-evanesce-tab-tension-b-100-diag-49x87-2-16-9-cinewhite-1-1-gain"
+      },
+      {
+        "retailer": "Manufacturer",
+        "price": 1269,
+        "url": "https://shop.elitescreens.com/products/elite-screen-evanesce-tab-tension-b"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "In-ceiling motorized screen that drops down flat with tab tension and disappears when not in use. CineWhite fabric, 1.1 gain.",
+    "highlights": [
+      "100 in diagonal, 16:9",
+      "1.1 gain Matte White",
+      "Motorized in-ceiling housing"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 100,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "Matte White",
+      "type": "Motorized",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 87.2,
+      "heightIn": 49
+    }
+  },
+  {
+    "slug": "elite-etb120hw3-e8",
+    "category": "screen",
+    "brand": "Elite Screens",
+    "model": "ETB120HW3-E8",
+    "name": "Elite Screens Evanesce Tab-Tension B 120\"",
+    "family": "elite-evanesce-tab-tension-b",
+    "releaseYear": null,
+    "msrp": 1440,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1592.86,
+        "url": "https://www.projectorscreen.com/products/elite-etb120hw3-e8-evanesce-tab-tension-b-120-diag-58-9x104-6-16-9-cinewhite-1-1-gain"
+      },
+      {
+        "retailer": "Manufacturer",
+        "price": 1440,
+        "url": "https://shop.elitescreens.com/products/elite-screen-evanesce-tab-tension-b"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "The 120 in size of the in-ceiling tab-tension Evanesce B. A plain white 1.1 gain screen for dark rooms.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "1.1 gain Matte White",
+      "Motorized in-ceiling housing"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "Matte White",
+      "type": "Motorized",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 104.6,
+      "heightIn": 58.9
+    }
+  },
+  {
+    "slug": "elite-eb110hw3-e12",
+    "category": "screen",
+    "brand": "Elite Screens",
+    "model": "EB110HW3-E12",
+    "name": "Elite Screens Evanesce B 110\"",
+    "family": "elite-evanesce-b",
+    "releaseYear": null,
+    "msrp": 1201,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1378.57,
+        "url": "https://www.projectorscreen.com/products/elite-eb110hw3-e12-evanesce-b-110-diag-54x96-16-9-maxwhite-fiberglass-fg-1-1-gain"
+      },
+      {
+        "retailer": "Manufacturer",
+        "price": 1201,
+        "url": "https://shop.elitescreens.com/products/elite-screen-evanesce-b"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "In-ceiling motorized screen with MaxWhite fiberglass fabric, 1.1 gain, 16:9.",
+    "highlights": [
+      "110 in diagonal, 16:9",
+      "1.1 gain Matte White",
+      "Motorized in-ceiling housing"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 110,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "Matte White",
+      "type": "Motorized",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 96,
+      "heightIn": 54
+    }
+  },
+  {
+    "slug": "elite-ar138h-clr5",
+    "category": "screen",
+    "brand": "Elite Screens",
+    "model": "AR138H-CLR5",
+    "name": "Elite Screens Aeon StarBright CLR 5 138\"",
+    "family": "elite-aeon-starbright-clr5",
+    "releaseYear": null,
+    "msrp": 2234,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2234,
+        "url": "https://www.projectorscreen.com/products/elite-screens-aeon-ar138h-clr5-138-diag-67-6x120-3-hdtv-16-9-starbright-0-8-gain"
+      },
+      {
+        "retailer": "Manufacturer",
+        "price": 2234,
+        "url": "https://shop.elitescreens.com/products/elite-screens-aeon-starbright-clr-5"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A fixed frame ambient light rejecting screen sold for ultra short throw projectors. Low 0.8 gain keeps hot spots down.",
+    "highlights": [
+      "138 in diagonal, 16:9",
+      "0.8 gain ambient light rejecting material",
+      "Edge-free fixed frame for UST projectors"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 138,
+      "aspect": "16:9",
+      "gain": 0.8,
+      "material": "CLR/UST ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 120.3,
+      "heightIn": 67.6
+    }
+  },
+  {
+    "slug": "elite-ar152h-clr5",
+    "category": "screen",
+    "brand": "Elite Screens",
+    "model": "AR152H-CLR5",
+    "name": "Elite Screens Aeon StarBright CLR 5 152\"",
+    "family": "elite-aeon-starbright-clr5",
+    "releaseYear": null,
+    "msrp": 2940,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2940,
+        "url": "https://www.projectorscreen.com/products/elite-screens-aeon-ar152h-clr5-15-diag-74-5x132-4-hdtv-16-9-starbright-0-8-gain"
+      },
+      {
+        "retailer": "Manufacturer",
+        "price": 2940,
+        "url": "https://shop.elitescreens.com/products/elite-screens-aeon-starbright-clr-5"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "The 152 in size of the Aeon CLR 5 ambient light rejecting UST screen.",
+    "highlights": [
+      "152 in diagonal, 16:9",
+      "0.8 gain ambient light rejecting material",
+      "Edge-free fixed frame for UST projectors"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 152,
+      "aspect": "16:9",
+      "gain": 0.8,
+      "material": "CLR/UST ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 132.4,
+      "heightIn": 74.5
+    }
+  },
+  {
+    "slug": "silver-ticket-str-169100",
+    "category": "screen",
+    "brand": "Silver Ticket",
+    "model": "STR-169100",
+    "name": "Silver Ticket 100\" Fixed Frame Matte White",
+    "family": "silver-ticket-str-169",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 229.98,
+        "url": "https://www.silverticketproducts.com/products/str-169100"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.silverticketproducts.com/products/str-169100",
+    "imageUrl": null,
+    "summary": "A budget 100 in fixed frame screen with a white 1.1 gain material. A reasonable first screen for a dark room.",
+    "highlights": [
+      "100 in diagonal, 16:9",
+      "1.1 gain white vinyl",
+      "Wall-mount fixed frame, 4K and 8K ready"
+    ],
+    "tier": "budget",
+    "specs": {
+      "diagonalIn": 100,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 87.2,
+      "heightIn": 49
+    }
+  },
+  {
+    "slug": "silver-ticket-str-169110",
+    "category": "screen",
+    "brand": "Silver Ticket",
+    "model": "STR-169110",
+    "name": "Silver Ticket 110\" Fixed Frame Matte White",
+    "family": "silver-ticket-str-169",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 259.98,
+        "url": "https://www.silverticketproducts.com/products/str-169110"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.silverticketproducts.com/products/str-169110",
+    "imageUrl": null,
+    "summary": "A budget 110 in fixed frame screen with a white 1.1 gain material. A reasonable first screen for a dark room.",
+    "highlights": [
+      "110 in diagonal, 16:9",
+      "1.1 gain white vinyl",
+      "Wall-mount fixed frame, 4K and 8K ready"
+    ],
+    "tier": "budget",
+    "specs": {
+      "diagonalIn": 110,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 95.9,
+      "heightIn": 53.9
+    }
+  },
+  {
+    "slug": "silver-ticket-str-169120",
+    "category": "screen",
+    "brand": "Silver Ticket",
+    "model": "STR-169120",
+    "name": "Silver Ticket 120\" Fixed Frame Matte White",
+    "family": "silver-ticket-str-169",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 279.98,
+        "url": "https://www.silverticketproducts.com/products/str-169120"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.silverticketproducts.com/products/str-169120",
+    "imageUrl": null,
+    "summary": "A budget 120 in fixed frame screen with a white 1.1 gain material. A reasonable first screen for a dark room.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "1.1 gain white vinyl",
+      "Wall-mount fixed frame, 4K and 8K ready"
+    ],
+    "tier": "budget",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 104.6,
+      "heightIn": 58.8
+    }
+  },
+  {
+    "slug": "silver-ticket-str-169135",
+    "category": "screen",
+    "brand": "Silver Ticket",
+    "model": "STR-169135",
+    "name": "Silver Ticket 135\" Fixed Frame Matte White",
+    "family": "silver-ticket-str-169",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 359.98,
+        "url": "https://www.silverticketproducts.com/products/str-169135"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.silverticketproducts.com/products/str-169135",
+    "imageUrl": null,
+    "summary": "A budget 135 in fixed frame screen with a white 1.1 gain material. A reasonable first screen for a dark room.",
+    "highlights": [
+      "135 in diagonal, 16:9",
+      "1.1 gain white vinyl",
+      "Wall-mount fixed frame, 4K and 8K ready"
+    ],
+    "tier": "budget",
+    "specs": {
+      "diagonalIn": 135,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 117.7,
+      "heightIn": 66.2
+    }
+  },
+  {
+    "slug": "silver-ticket-str-169150",
+    "category": "screen",
+    "brand": "Silver Ticket",
+    "model": "STR-169150",
+    "name": "Silver Ticket 150\" Fixed Frame Matte White",
+    "family": "silver-ticket-str-169",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 469.98,
+        "url": "https://www.silverticketproducts.com/products/str-169150"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.silverticketproducts.com/products/str-169150",
+    "imageUrl": null,
+    "summary": "A budget 150 in fixed frame screen with a white 1.1 gain material. A reasonable first screen for a dark room.",
+    "highlights": [
+      "150 in diagonal, 16:9",
+      "1.1 gain white vinyl",
+      "Wall-mount fixed frame, 4K and 8K ready"
+    ],
+    "tier": "budget",
+    "specs": {
+      "diagonalIn": 150,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 130.7,
+      "heightIn": 73.5
+    }
+  },
+  {
+    "slug": "stewart-wsdq120hst13g4ezx",
+    "category": "screen",
+    "brand": "Stewart Filmscreen",
+    "model": "WSDQ120HST13G4EZX",
+    "name": "Stewart WallScreen Deluxe 120\" StudioTek 130 G4",
+    "family": "stewart-wallscreen-deluxe-studiotek-130",
+    "releaseYear": null,
+    "msrp": 3036.25,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3081.8,
+        "url": "https://www.projectorscreen.com/products/stewart-wallscreen-deluxe-wsdq120hst13g4ezx-fixed-frame-120-58-75x104-5-hdtv-16-9-1-3-gain"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/WallscreenDeluxe-StudioTek130_d95eb714-95fa-44ec-ba16-2d2d3e1c2e12.jpg",
+    "summary": "Stewart's fixed frame WallScreen with StudioTek 130 G4 fabric, rated 1.3 gain. A reference-grade screen for a dark theater.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "1.3 gain StudioTek 130 G4",
+      "Fixed frame"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": 1.3,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 104.5,
+      "heightIn": 58.75
+    }
+  },
+  {
+    "slug": "stewart-wsdq135hst13g4ezx",
+    "category": "screen",
+    "brand": "Stewart Filmscreen",
+    "model": "WSDQ135HST13G4EZX",
+    "name": "Stewart WallScreen Deluxe 135\" StudioTek 130 G4",
+    "family": "stewart-wallscreen-deluxe-studiotek-130",
+    "releaseYear": null,
+    "msrp": 3372.9,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3423.5,
+        "url": "https://www.projectorscreen.com/products/stewart-wallscreen-deluxe-wsdq135hst13g4ezx-fixed-frame-135-66x118-hdtv-16-9-1-3-gain"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/WallscreenDeluxe-StudioTek130_2a8fb0de-79da-4433-8d3c-827a6fb0ffa1.jpg",
+    "summary": "The 135 in size of the WallScreen Deluxe with StudioTek 130 G4, 1.3 gain.",
+    "highlights": [
+      "135 in diagonal, 16:9",
+      "1.3 gain StudioTek 130 G4",
+      "Fixed frame"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 135,
+      "aspect": "16:9",
+      "gain": 1.3,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 118,
+      "heightIn": 66
+    }
+  },
+  {
+    "slug": "stewart-wsdq125sfhg5ezx",
+    "category": "screen",
+    "brand": "Stewart Filmscreen",
+    "model": "WSDQ125SFHG5EZX",
+    "name": "Stewart WallScreen Deluxe 125\" 2.35:1 FireHawk G5",
+    "family": "stewart-wallscreen-deluxe-firehawk-g5",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2995.42,
+        "url": "https://www.projectorscreen.com/products/stewart-wallscreen-deluxe-wsdq125sfhg5ezx-fixed-frame-125-49x115-cinemascope-2-35-1-1-1-gain"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A 2.35:1 scope-format fixed frame screen with FireHawk G5, an ambient-light-tolerant fabric rated 1.1 gain.",
+    "highlights": [
+      "125 in diagonal, 2.35:1",
+      "1.1 gain FireHawk G5",
+      "Fixed frame"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 125,
+      "aspect": "2.35:1",
+      "gain": 1.1,
+      "material": "ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 115,
+      "heightIn": 49
+    }
+  },
+  {
+    "slug": "stewart-wsdq120hfhg5ezux",
+    "category": "screen",
+    "brand": "Stewart Filmscreen",
+    "model": "WSDQ120HFHG5EZUX",
+    "name": "Stewart WallScreen Deluxe 120\" FireHawk G5",
+    "family": "stewart-wallscreen-deluxe-firehawk-g5",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 4128.55,
+        "url": "https://www.projectorscreen.com/products/stewart-wallscreen-deluxe-wsdq120hfhg5ezux-fixed-frame-120-58-75x104-5-hdtv-16-9-1-1-gain-firehawk-g5-ultraperf"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A 16:9 fixed frame screen with FireHawk G5 fabric for rooms that cannot be fully dark. Rated 1.1 gain.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "1.1 gain FireHawk G5",
+      "Fixed frame"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": 1.1,
+      "material": "ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 104.5,
+      "heightIn": 58.75
+    }
+  },
+  {
+    "slug": "screen-innovations-zt120pg",
+    "category": "screen",
+    "brand": "Screen Innovations",
+    "model": "ZT120PG",
+    "name": "Screen Innovations Zero Edge 120\" Pure Gray",
+    "family": "screen-innovations-zero-edge",
+    "releaseYear": null,
+    "msrp": 1989,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1989,
+        "url": "https://www.projectorscreen.com/products/screen-innovations-zero-edge-120-59x105-16-9-pure-gray-85-zt120pg"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A thin-bezel fixed frame screen with backlighting. Pure Gray is a 0.85 gain grey fabric that holds black levels in a dark room.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "Thin bezel with optional backlighting",
+      "0.85 gain"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": 0.85,
+      "material": "Grey",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 105,
+      "heightIn": 59
+    }
+  },
+  {
+    "slug": "screen-innovations-zt180pg",
+    "category": "screen",
+    "brand": "Screen Innovations",
+    "model": "ZT180PG",
+    "name": "Screen Innovations Zero Edge 180\" Pure Gray",
+    "family": "screen-innovations-zero-edge",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2688,
+        "url": "https://www.projectorscreen.com/products/screen-innovations-zero-edge-180-88x157-16-9-pure-gray-85-zt180pg"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "The 180 in size of the Zero Edge in Pure Gray, 0.85 gain, for big dedicated theaters.",
+    "highlights": [
+      "180 in diagonal, 16:9",
+      "Thin bezel with optional backlighting",
+      "0.85 gain"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 180,
+      "aspect": "16:9",
+      "gain": 0.85,
+      "material": "Grey",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 157,
+      "heightIn": 88
+    }
+  },
+  {
+    "slug": "screen-innovations-zt120sl12",
+    "category": "screen",
+    "brand": "Screen Innovations",
+    "model": "ZT120SL12",
+    "name": "Screen Innovations Zero Edge 120\" Slate 1.2",
+    "family": "screen-innovations-zero-edge",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3978,
+        "url": "https://www.projectorscreen.com/products/screen-innovations-zero-edge-120-59x105-16-9-slate-1-2-zt120sl12"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Zero Edge with Slate 1.2, an ambient light rejecting fabric for rooms with some light.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "Thin bezel with optional backlighting",
+      "1.2 gain"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": 1.2,
+      "material": "ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 105,
+      "heightIn": 59
+    }
+  },
+  {
+    "slug": "screen-innovations-zt120st",
+    "category": "screen",
+    "brand": "Screen Innovations",
+    "model": "ZT120ST",
+    "name": "Screen Innovations Zero Edge 120\" Short Throw",
+    "family": "screen-innovations-zero-edge",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 5375,
+        "url": "https://www.projectorscreen.com/products/screen-innovations-zero-edge-120-59x105-16-9-short-throw-zt120st"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Zero Edge with SI's short throw ambient light rejecting fabric, for UST and short throw projectors.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "Thin bezel with optional backlighting",
+      "UST-specific ambient light rejecting material"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "CLR/UST ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 105,
+      "heightIn": 59
+    }
+  },
+  {
+    "slug": "vividstorm-vsdstust92h",
+    "category": "screen",
+    "brand": "Vividstorm",
+    "model": "VSDSTUST92H",
+    "name": "Vividstorm Motorized Floor Rising ALR 92\"",
+    "family": "vividstorm-floor-rising-alr",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1749,
+        "url": "https://www.projectorscreen.com/products/vividstorm-motorized-floor-rising-alr-projector-screen-for-ultra-short-throw-projectors-92-inch-vsdstust92h"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A motorized floor rising ambient light rejecting screen for UST projectors. It stands on the floor with no ceiling install and raises by remote.",
+    "highlights": [
+      "92 in diagonal, 16:9",
+      "Floor-rising: retracts into its case when not in use",
+      "Height adjustable by remote"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 92,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "CLR/UST ALR",
+      "type": "Floor Rising",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 80.2,
+      "heightIn": 45.1
+    }
+  },
+  {
+    "slug": "vividstorm-vsdstust100h",
+    "category": "screen",
+    "brand": "Vividstorm",
+    "model": "VSDSTUST100H",
+    "name": "Vividstorm Motorized Floor Rising ALR 100\"",
+    "family": "vividstorm-floor-rising-alr",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1649,
+        "url": "https://www.projectorscreen.com/products/vividstorm-motorized-floor-rising-alr-projector-screen-for-ultra-short-throw-projectors-100-inch-vsdstust100h"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A motorized floor rising ambient light rejecting screen for UST projectors. It stands on the floor with no ceiling install and raises by remote.",
+    "highlights": [
+      "100 in diagonal, 16:9",
+      "Floor-rising: retracts into its case when not in use",
+      "Height adjustable by remote"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 100,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "CLR/UST ALR",
+      "type": "Floor Rising",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 87.2,
+      "heightIn": 49
+    }
+  },
+  {
+    "slug": "vividstorm-vsdstust110h",
+    "category": "screen",
+    "brand": "Vividstorm",
+    "model": "VSDSTUST110H",
+    "name": "Vividstorm Motorized Floor Rising ALR 110\"",
+    "family": "vividstorm-floor-rising-alr",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1799,
+        "url": "https://www.projectorscreen.com/products/vividstorm-motorized-floor-rising-alr-projector-screen-for-ultra-short-throw-projectors-110-inch-vsdstust110h"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A motorized floor rising ambient light rejecting screen for UST projectors. It stands on the floor with no ceiling install and raises by remote.",
+    "highlights": [
+      "110 in diagonal, 16:9",
+      "Floor-rising: retracts into its case when not in use",
+      "Height adjustable by remote"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 110,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "CLR/UST ALR",
+      "type": "Floor Rising",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 95.9,
+      "heightIn": 53.9
+    }
+  },
+  {
+    "slug": "vividstorm-vsdstust120h",
+    "category": "screen",
+    "brand": "Vividstorm",
+    "model": "VSDSTUST120H",
+    "name": "Vividstorm Motorized Floor Rising ALR 120\"",
+    "family": "vividstorm-floor-rising-alr",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2049,
+        "url": "https://www.projectorscreen.com/products/vividstorm-motorized-floor-rising-alr-projector-screen-for-ultra-short-throw-projectors-120-inch-vsdstust120h"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A motorized floor rising ambient light rejecting screen for UST projectors. It stands on the floor with no ceiling install and raises by remote.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "Floor-rising: retracts into its case when not in use",
+      "Height adjustable by remote"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "CLR/UST ALR",
+      "type": "Floor Rising",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 104.6,
+      "heightIn": 58.8
+    }
+  },
+  {
+    "slug": "spectra-phoenix-100",
+    "category": "screen",
+    "brand": "Spectra",
+    "model": "Phoenix 100",
+    "name": "Spectra Projection Phoenix 100\"",
+    "family": "spectra-phoenix",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1649,
+        "url": "https://www.projectorscreen.com/products/spectra-projection-phoenix-100-motorized-floor-rising-alr-screen-for-ultra-short-throw-projectors-ust-ambient-light-rejecting"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/spectra-phoenix-1_a1b53d56-db51-4cdc-afb8-39efb6eef40b.jpg",
+    "summary": "A motorized floor rising ambient light rejecting screen for UST projectors.",
+    "highlights": [
+      "100 in diagonal, 16:9",
+      "Made for ultra short throw projectors"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 100,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "CLR/UST ALR",
+      "type": "Floor Rising",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 87.2,
+      "heightIn": 49
+    }
+  },
+  {
+    "slug": "spectra-phoenix-120",
+    "category": "screen",
+    "brand": "Spectra",
+    "model": "Phoenix 120",
+    "name": "Spectra Projection Phoenix 120\"",
+    "family": "spectra-phoenix",
+    "releaseYear": null,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2049,
+        "url": "https://www.projectorscreen.com/products/spectra-projection-phoenix-120-motorized-floor-rising-alr-screen-for-ultra-short-throw-projectors-ust-ambient-light-rejecting"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/spectra-phoenix-1_86c8b083-e2f3-46ba-b4bf-9ec2d8768a46.jpg",
+    "summary": "The 120 in size of the Phoenix motorized floor rising UST screen.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "Made for ultra short throw projectors"
+    ],
+    "tier": "premium",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "CLR/UST ALR",
+      "type": "Floor Rising",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 104.6,
+      "heightIn": 58.8
+    }
+  },
+  {
+    "slug": "spectra-helios-100",
+    "category": "screen",
+    "brand": "Spectra",
+    "model": "Helios 100",
+    "name": "Spectra Projection Helios 100\"",
+    "family": "spectra-helios",
+    "releaseYear": null,
+    "msrp": 1099,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 759,
+        "url": "https://www.projectorscreen.com/products/spectra-projection-helios-100-fresnel-alr-projector-screen-for-ultra-short-throw-projectors"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A fixed frame Fresnel ambient light rejecting screen for UST projectors, rated 1.35 gain.",
+    "highlights": [
+      "100 in diagonal, 16:9",
+      "Made for ultra short throw projectors",
+      "1.35 gain"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 100,
+      "aspect": "16:9",
+      "gain": 1.35,
+      "material": "CLR/UST ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 87.2,
+      "heightIn": 49
+    }
+  },
+  {
+    "slug": "spectra-helios-120",
+    "category": "screen",
+    "brand": "Spectra",
+    "model": "Helios 120",
+    "name": "Spectra Projection Helios 120\"",
+    "family": "spectra-helios",
+    "releaseYear": null,
+    "msrp": 2199,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1424,
+        "url": "https://www.projectorscreen.com/products/spectra-projection-helios-120-fresnel-alr-projector-screen-for-ultra-short-throw-projectors"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "The 120 in size of the Helios Fresnel UST screen, 1.35 gain.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "Made for ultra short throw projectors",
+      "1.35 gain"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": 1.35,
+      "material": "CLR/UST ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 104.6,
+      "heightIn": 58.8
+    }
+  },
+  {
+    "slug": "spectra-vantage-100",
+    "category": "screen",
+    "brand": "Spectra",
+    "model": "Vantage 100",
+    "name": "Spectra Projection Vantage 100\"",
+    "family": "spectra-vantage",
+    "releaseYear": null,
+    "msrp": 1499,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1139,
+        "url": "https://www.projectorscreen.com/products/spectra-projection-vantage-100-ust-alr-clr-projector-screen-for-ultra-short-throw-projectors"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/spectra-vantage-1_0e5d4fe1-0c40-4646-a182-c7167806344b.jpg",
+    "summary": "A fixed frame UST ambient light rejecting screen with 0.5 gain to avoid hot spots.",
+    "highlights": [
+      "100 in diagonal, 16:9",
+      "Made for ultra short throw projectors",
+      "0.5 gain"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 100,
+      "aspect": "16:9",
+      "gain": 0.5,
+      "material": "CLR/UST ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 87.2,
+      "heightIn": 49
+    }
+  },
+  {
+    "slug": "spectra-vantage-120",
+    "category": "screen",
+    "brand": "Spectra",
+    "model": "Vantage 120",
+    "name": "Spectra Projection Vantage 120\"",
+    "family": "spectra-vantage",
+    "releaseYear": null,
+    "msrp": 2499,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1804,
+        "url": "https://www.projectorscreen.com/products/spectra-projection-vantage-120-ust-alr-clr-projector-screen-for-ultra-short-throw-projectors"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/spectra-vantage-1_c59f7eb0-ef18-4f2d-8cae-1c26ae0d4f5e.jpg",
+    "summary": "The 120 in size of the Vantage UST screen, 0.5 gain.",
+    "highlights": [
+      "120 in diagonal, 16:9",
+      "Made for ultra short throw projectors",
+      "0.5 gain"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 120,
+      "aspect": "16:9",
+      "gain": 0.5,
+      "material": "CLR/UST ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": true,
+      "widthIn": 104.6,
+      "heightIn": 58.8
+    }
+  },
+  {
+    "slug": "akia-edge-free-cinewhite-uhd-b-100",
+    "category": "screen",
+    "brand": "Akia",
+    "model": "Edge Free CineWhite UHD-B 100\"",
+    "name": "Akia Edge Free CineWhite UHD-B 100\"",
+    "family": "akia-edge-free-cinewhite",
+    "releaseYear": null,
+    "msrp": 199,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 199,
+        "url": "https://akiascreens.com/products/edge-free-fixed-frame-projector-screen"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://akiascreens.com/products/edge-free-fixed-frame-projector-screen",
+    "imageUrl": null,
+    "summary": "A low-cost tensioned fixed frame screen in matte white, in three 16:9 sizes. Good value for a dark room.",
+    "highlights": [
+      "100 in diagonal, 16:9",
+      "Tensioned matte white fabric",
+      "4K and 8K ready"
+    ],
+    "tier": "budget",
+    "specs": {
+      "diagonalIn": 100,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 87.2,
+      "heightIn": 49
+    }
+  },
+  {
+    "slug": "akia-edge-free-cinewhite-uhd-b-125",
+    "category": "screen",
+    "brand": "Akia",
+    "model": "Edge Free CineWhite UHD-B 125\"",
+    "name": "Akia Edge Free CineWhite UHD-B 125\"",
+    "family": "akia-edge-free-cinewhite",
+    "releaseYear": null,
+    "msrp": 299,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 299,
+        "url": "https://akiascreens.com/products/edge-free-fixed-frame-projector-screen"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://akiascreens.com/products/edge-free-fixed-frame-projector-screen",
+    "imageUrl": null,
+    "summary": "A low-cost tensioned fixed frame screen in matte white, in three 16:9 sizes. Good value for a dark room.",
+    "highlights": [
+      "125 in diagonal, 16:9",
+      "Tensioned matte white fabric",
+      "4K and 8K ready"
+    ],
+    "tier": "budget",
+    "specs": {
+      "diagonalIn": 125,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 108.9,
+      "heightIn": 61.3
+    }
+  },
+  {
+    "slug": "akia-edge-free-cinewhite-uhd-b-145",
+    "category": "screen",
+    "brand": "Akia",
+    "model": "Edge Free CineWhite UHD-B 145\"",
+    "name": "Akia Edge Free CineWhite UHD-B 145\"",
+    "family": "akia-edge-free-cinewhite",
+    "releaseYear": null,
+    "msrp": 449,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 449,
+        "url": "https://akiascreens.com/products/edge-free-fixed-frame-projector-screen"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://akiascreens.com/products/edge-free-fixed-frame-projector-screen",
+    "imageUrl": null,
+    "summary": "A low-cost tensioned fixed frame screen in matte white, in three 16:9 sizes. Good value for a dark room.",
+    "highlights": [
+      "145 in diagonal, 16:9",
+      "Tensioned matte white fabric",
+      "4K and 8K ready"
+    ],
+    "tier": "budget",
+    "specs": {
+      "diagonalIn": 145,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "Matte White",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 126.4,
+      "heightIn": 71.1
+    }
+  },
+  {
+    "slug": "akia-edge-free-cinegrey-3d-103",
+    "category": "screen",
+    "brand": "Akia",
+    "model": "Edge Free CineGrey 3D 103\"",
+    "name": "Akia Edge Free CineGrey 3D 103\"",
+    "family": "akia-edge-free-cinegrey-3d",
+    "releaseYear": null,
+    "msrp": 509,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 509,
+        "url": "https://akiascreens.com/products/edge-free-cinegrey-3d-ambient-light-rejecting-fixed-frame"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://akiascreens.com/products/edge-free-cinegrey-3d-ambient-light-rejecting-fixed-frame",
+    "imageUrl": null,
+    "summary": "A grey ambient light rejecting fixed frame screen for standard throw projectors. It does not work with UST or short throw projectors.",
+    "highlights": [
+      "103 in diagonal, 16:9",
+      "Absorbs up to 65% of ambient light",
+      "Made for standard and short-throw projectors"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 103,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 89.8,
+      "heightIn": 50.5
+    }
+  },
+  {
+    "slug": "akia-edge-free-cinegrey-3d-123",
+    "category": "screen",
+    "brand": "Akia",
+    "model": "Edge Free CineGrey 3D 123\"",
+    "name": "Akia Edge Free CineGrey 3D 123\"",
+    "family": "akia-edge-free-cinegrey-3d",
+    "releaseYear": null,
+    "msrp": 629,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 629,
+        "url": "https://akiascreens.com/products/edge-free-cinegrey-3d-ambient-light-rejecting-fixed-frame"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://akiascreens.com/products/edge-free-cinegrey-3d-ambient-light-rejecting-fixed-frame",
+    "imageUrl": null,
+    "summary": "A grey ambient light rejecting fixed frame screen for standard throw projectors. It does not work with UST or short throw projectors.",
+    "highlights": [
+      "123 in diagonal, 16:9",
+      "Absorbs up to 65% of ambient light",
+      "Made for standard and short-throw projectors"
+    ],
+    "tier": "mid",
+    "specs": {
+      "diagonalIn": 123,
+      "aspect": "16:9",
+      "gain": null,
+      "material": "ALR",
+      "type": "Fixed Frame",
+      "acousticallyTransparent": false,
+      "ustCompatible": false,
+      "widthIn": 107.2,
+      "heightIn": 60.3
+    }
+  }
+]

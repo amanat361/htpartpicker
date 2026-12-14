@@ -1,0 +1,2456 @@
+[
+  {
+    "slug": "denon-avr-s980h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-S980H",
+    "name": "Denon AVR-S980H 7.2",
+    "family": "denon-avr-s",
+    "releaseYear": 2026,
+    "msrp": 949,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 799,
+        "url": "https://www.denon.com/en-us/product/av-receivers/avr-s980h/301130.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 949,
+        "url": "https://www.audioadvisor.com/products/denon-avr-s980h-full-8k-reciver-7-2-channel-with-heos"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-s980h/301130.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw6f41a381/denon/PDP_images/AVReceivers/AVR-S980H/PDP_AVRS980H_BuyStack_03.png",
+    "summary": "Denon's 2026 entry 7.2 receiver, replacing the S970H. A fine first Atmos receiver for a living room, with Audyssey MultEQ and HEOS but no Dirac upgrade path stated.",
+    "highlights": [
+      "90 W x 7 amplified channels",
+      "6 HDMI inputs, 3 with 8K/4K120",
+      "Audyssey MultEQ room correction",
+      "HEOS multiroom streaming"
+    ],
+    "tier": "budget",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 90,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Audyssey MultEQ",
+      "subOutputs": 2,
+      "preOuts": false,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.6,
+      "depthIn": 13.0,
+      "weightLbs": 21.0
+    }
+  },
+  {
+    "slug": "denon-avr-x1800h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-X1800H",
+    "name": "Denon AVR-X1800H 7.2",
+    "family": "denon-avr-x",
+    "releaseYear": 2023,
+    "msrp": 849,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 849,
+        "url": "https://www.denon.com/en-us/product/av-receivers/avr-x1800h/300773.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 849,
+        "url": "https://www.audioadvisor.com/products/denon-avr-x1800h-7-2-channel-8k-av-receiver-w-hdmi"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-x1800h/300773.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw0789f309/denon/PDP_images/AVReceivers/AVR-X1800H-NA/Buystack_AVR-X1800H_Image_StudioR_NA.png",
+    "summary": "The cheapest receiver in Denon's X line, with Audyssey MultEQ XT and 8K HDMI on three inputs. Power is modest at 80 W, so it suits small and mid-size rooms.",
+    "highlights": [
+      "80 W x 7 channels",
+      "6 HDMI in (3 with 8K/4K120), 1 out",
+      "Audyssey MultEQ XT",
+      "Zone 2 speaker output"
+    ],
+    "tier": "budget",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 80,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 1,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Audyssey MultEQ XT",
+      "subOutputs": 2,
+      "preOuts": false,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 5.9,
+      "depthIn": 13.3,
+      "weightLbs": 19.0
+    }
+  },
+  {
+    "slug": "denon-avr-x2800h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-X2800H",
+    "name": "Denon AVR-X2800H 7.2",
+    "family": "denon-avr-x",
+    "releaseYear": 2023,
+    "msrp": 1299,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 899,
+        "url": "https://www.denon.com/en-us/product/av-receivers/avr-x2800h/300610.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 1299,
+        "url": "https://www.audioadvisor.com/products/denon-avr-x2800h-7-2-channel-8k-av-receiver-w-hdmi"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-x2800h/300610.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw9ea8e785/denon/PDP_images/AVReceivers/AVR-X2800H/AVR-X2800H_Bustack_1.png",
+    "summary": "Previous-generation mid X-series 7.2 receiver. Good value if you do not need the Dirac option of the 2026 X2900H.",
+    "highlights": [
+      "95 W x 7 channels",
+      "6 HDMI in (3 with 8K/4K120), 2 out",
+      "Audyssey MultEQ XT",
+      "HEOS, AirPlay 2, Roon tested"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 95,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Audyssey MultEQ XT",
+      "subOutputs": 2,
+      "preOuts": false,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.6,
+      "depthIn": 13.0,
+      "weightLbs": 21.0
+    }
+  },
+  {
+    "slug": "denon-avr-x2900h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-X2900H",
+    "name": "Denon AVR-X2900H 7.2",
+    "family": "denon-avr-x",
+    "releaseYear": 2026,
+    "msrp": 1349,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1149,
+        "url": "https://www.denon.com/en-us/product/x-series-av-receivers/avr-x2900h/301131.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 1349,
+        "url": "https://www.audioadvisor.com/products/denon-avr-x2900h-8k-7-2-channel-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/x-series-av-receivers/avr-x2900h/301131.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwfe6dd77f/denon/PDP_images/AVReceivers/AVR-X2900H/x2900h-NA-1.png",
+    "summary": "The 2026 replacement for the X2800H. Same 95 W and 7.2 layout, but now ready for a Dirac Live upgrade alongside the built-in Audyssey.",
+    "highlights": [
+      "95 W x 7 channels",
+      "Dirac Live upgrade supported",
+      "6 HDMI in, 3 with 8K",
+      "2 sub outputs, 2.2 front pre-outs"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 95,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Audyssey MultEQ + Dirac Live (optional upgrade)",
+      "subOutputs": 2,
+      "preOuts": false,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.6,
+      "depthIn": 13.0,
+      "weightLbs": 21.4
+    }
+  },
+  {
+    "slug": "denon-avr-x3800h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-X3800H",
+    "name": "Denon AVR-X3800H 9.4",
+    "family": "denon-avr-x",
+    "releaseYear": 2023,
+    "msrp": 1799,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1399,
+        "url": "https://www.denon.com/en-us/product/av-receivers/avr-x3800h/300609.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-x3800h/300609.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw2fb1443b/denon/PDP_images/AVReceivers/AVR-X3800H/AVR-X3800H_BuyStack_1_NA.png",
+    "summary": "Long-running enthusiast pick with 9 amplified channels and 11.4 processing, all six HDMI inputs 8K-capable. Replaced by the X3900H.",
+    "highlights": [
+      "105 W x 9 channels",
+      "All 6 HDMI inputs 8K/4K120",
+      "Audyssey MultEQ XT32, Dirac upgrade",
+      "4 independent sub outputs, 11.4 pre-outs"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": 11,
+      "wattsPerChannel": 105,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 6,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.6,
+      "depthIn": 14.9,
+      "weightLbs": 27.6
+    }
+  },
+  {
+    "slug": "denon-avr-x3900h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-X3900H",
+    "name": "Denon AVR-X3900H 9.4",
+    "family": "denon-avr-x",
+    "releaseYear": 2026,
+    "msrp": 1849,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1599,
+        "url": "https://www.denon.com/en-us/product/x-series-av-receivers/avr-x3900h/301129.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 1849,
+        "url": "https://www.audioadvisor.com/products/denon-avr-x3900h-8k-9-4-channel-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/x-series-av-receivers/avr-x3900h/301129.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwfed3e17a/denon/PDP_images/AVReceivers/AVR-X3900H/x3900h-NA-1.png",
+    "summary": "The 2026 successor to the X3800H with the same 105 W, 9.4 amp layout and 4 subwoofer outputs. Adds Dirac Live, Bass Control and ART as optional upgrades.",
+    "highlights": [
+      "105 W x 9 channels, 11.4 processing",
+      "Dirac Live, Bass Control, ART upgrades",
+      "Auro-3D and IMAX Enhanced",
+      "4 independent sub outputs"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": 11,
+      "wattsPerChannel": 105,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 6,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.6,
+      "depthIn": 14.9,
+      "weightLbs": 27.6
+    }
+  },
+  {
+    "slug": "denon-avr-x4800h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-X4800H",
+    "name": "Denon AVR-X4800H 9.4",
+    "family": "denon-avr-x",
+    "releaseYear": 2023,
+    "msrp": 2499,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2799,
+        "url": "https://www.denon.com/en-us/product/av-receivers/avr-x4800h/300608.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-x4800h/300608.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw5735647c/denon/PDP_images/AVReceivers/AVR-X4800H/AVR-X4800H_scene-angle-us.png",
+    "summary": "Step-up X-series model with 125 W channels and seven HDMI inputs. Strong for larger rooms with demanding speakers, with full pre-outs to add outboard amps.",
+    "highlights": [
+      "125 W x 9 channels",
+      "7 HDMI in, all 8K-capable",
+      "Audyssey MultEQ XT32, Dirac upgrade",
+      "11.4 pre-outs, 3 zones"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": 11,
+      "wattsPerChannel": 125,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.6,
+      "depthIn": 14.9,
+      "weightLbs": 29.1
+    }
+  },
+  {
+    "slug": "denon-avr-x6800h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-X6800H",
+    "name": "Denon AVR-X6800H 11.4",
+    "family": "denon-avr-x",
+    "releaseYear": 2022,
+    "msrp": 3799,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3799,
+        "url": "https://www.denon.com/en-us/product/av-receivers/avr-x6800h/300794.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 3799,
+        "url": "https://www.audioadvisor.com/products/denon-avr-x6800h-11-4-channel-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-x6800h/300794.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwddaa26d5/denon/PDP_images/AVReceivers/AVR-X6800H/AVR-X6800H_ImageR_NA.png",
+    "summary": "Denon's 11-amp flagship X-series model for 7.2.4 and 9.2.2 systems without outboard amps. Heavy build, 140 W per channel and 13.4 pre-outs.",
+    "highlights": [
+      "140 W x 11 channels",
+      "7 HDMI in, all 8K",
+      "13.4 pre-outs, 4 sub outputs",
+      "Audyssey MultEQ XT32, Dirac upgrade"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 11,
+      "processingChannels": 13,
+      "wattsPerChannel": 140,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": null,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.6,
+      "depthIn": 14.9,
+      "weightLbs": 34.4
+    }
+  },
+  {
+    "slug": "denon-avr-a1h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-A1H",
+    "name": "Denon AVR-A1H 15.4",
+    "family": "denon-avr-a",
+    "releaseYear": 2023,
+    "msrp": 7199,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 7199,
+        "url": "https://www.denon.com/en-us/product/av-receivers/avr-a1h/300585.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-a1h/300585.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw02b3ab23/denon/PDP_images/AVReceivers/AVR-A1H/Denon_AVR-A1H_ImageUpdate.2.png",
+    "summary": "Denon's flagship: 15 amplified channels at 150 W in a 70 lb chassis. For dedicated rooms with big Atmos layouts that still want one box.",
+    "highlights": [
+      "150 W x 15 channels",
+      "15.4 processing, 17.4 pre-outs",
+      "7 HDMI in, all 8K",
+      "3 zones, 4 sub outputs"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 15,
+      "processingChannels": 15,
+      "wattsPerChannel": 150,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 7.7,
+      "depthIn": 19.4,
+      "weightLbs": 70.5
+    }
+  },
+  {
+    "slug": "denon-avr-a10h",
+    "category": "receiver",
+    "brand": "Denon",
+    "model": "AVR-A10H",
+    "name": "Denon AVR-A10H 13.4",
+    "family": "denon-avr-a",
+    "releaseYear": 2025,
+    "msrp": 5199,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 5199,
+        "url": "https://www.denon.com/en-us/product/av-receivers/avr-a10h/300996.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-a10h/300996.html",
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwf653e95a/denon/PDP_images/AVReceivers/AVR-A10H/A10H_AVR_Buystack4.png",
+    "summary": "A lighter, cheaper step down from the A1H: 13 amps at 150 W, with 15.4 pre-outs so it can drive a bigger system with extra amps.",
+    "highlights": [
+      "150 W x 13 channels",
+      "15.4 pre-outs, 4 sub outputs",
+      "7 HDMI in, all 8K",
+      "Audyssey MultEQ XT32"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 13,
+      "processingChannels": 15,
+      "wattsPerChannel": 150,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": null,
+      "dtsx": null,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Audyssey MultEQ XT32",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": null,
+      "streaming": [],
+      "widthIn": 17.1,
+      "heightIn": 7.7,
+      "depthIn": 18.6,
+      "weightLbs": 52.0
+    }
+  },
+  {
+    "slug": "marantz-cinema-70s-series-2",
+    "category": "receiver",
+    "brand": "Marantz",
+    "model": "CINEMA 70s Series 2",
+    "name": "Marantz Cinema 70s Series 2",
+    "family": "marantz-cinema-70s",
+    "releaseYear": 2026,
+    "msrp": 1500,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1500,
+        "url": "https://www.marantz.com/en-us/product/av-receivers/cinema-70s-s2/301134.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 1500,
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-70-series-2-a-v-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.marantz.com/en-us/product/av-receivers/cinema-70s-s2/301134.html",
+    "imageUrl": "https://www.marantz.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwb472e1e9/marantz/PDP_Rich-Content/CINEMA-70S-S2/CINEMA-70s-SERIES-2-bk-front-na.png",
+    "summary": "Slimline 7.2 receiver, only 4.3 inches tall, for racks and shelves where a normal AVR will not fit. Power is a modest 50 W per channel.",
+    "highlights": [
+      "Slim 4.3 in chassis",
+      "50 W x 7 channels",
+      "6 HDMI in, 3 with 8K/4K120",
+      "Audyssey MultEQ XT, Dirac upgrade"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 50,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 1,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": false,
+      "imaxEnhanced": false,
+      "roomCorrection": "Audyssey MultEQ XT + Dirac Live (optional upgrade)",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.4,
+      "heightIn": 4.3,
+      "depthIn": 14.7,
+      "weightLbs": 19.2
+    }
+  },
+  {
+    "slug": "marantz-cinema-60-series-2",
+    "category": "receiver",
+    "brand": "Marantz",
+    "model": "CINEMA 60 Series 2",
+    "name": "Marantz Cinema 60 Series 2",
+    "family": "marantz-cinema-60",
+    "releaseYear": 2026,
+    "msrp": 2000,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2000,
+        "url": "https://www.marantz.com/en-us/product/av-receivers/cinema-60-s2/301133.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 2000,
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-60-series-2-a-v-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.marantz.com/en-us/product/av-receivers/cinema-60-s2/301133.html",
+    "imageUrl": "https://www.marantz.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw182b68be/marantz/PDP_Rich-Content/CINEMA-60-S2/CINEMA-60-SERIES-2-bk-front-na.png",
+    "summary": "Full-height 7.2 receiver with 100 W channels and full pre-outs. A step above the 70s for sound quality and power.",
+    "highlights": [
+      "100 W x 7 channels",
+      "7.2 pre-outs",
+      "6 HDMI in, 3 with 8K/4K120",
+      "Dirac Live paid upgrade"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 100,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": false,
+      "imaxEnhanced": false,
+      "roomCorrection": "Audyssey MultEQ XT + Dirac Live (optional upgrade)",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.4,
+      "heightIn": 6.5,
+      "depthIn": 13.5,
+      "weightLbs": 24.0
+    }
+  },
+  {
+    "slug": "marantz-cinema-50-series-2",
+    "category": "receiver",
+    "brand": "Marantz",
+    "model": "CINEMA 50 Series 2",
+    "name": "Marantz Cinema 50 Series 2",
+    "family": "marantz-cinema-50",
+    "releaseYear": 2026,
+    "msrp": 3000,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3000,
+        "url": "https://www.marantz.com/en-us/product/av-receivers/cinema-50-s2/301132.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 3000,
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-50-series-2-a-v-receiver-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.marantz.com/en-us/product/av-receivers/cinema-50-s2/301132.html",
+    "imageUrl": "https://www.marantz.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwb007e1b5/marantz/PDP_Rich-Content/CINEMA-50-S2/CINEMA-50-SERIES-2-bk-front-na.png",
+    "summary": "9.4 receiver with 110 W channels, 11.4 pre-outs, and all six HDMI inputs 8K-capable. The mid-range of Marantz's Cinema line.",
+    "highlights": [
+      "110 W x 9 channels",
+      "11.4 pre-outs, 4 sub outputs",
+      "All 6 HDMI inputs 8K/4K120",
+      "Audyssey MultEQ XT32, Dirac upgrade"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": 11,
+      "wattsPerChannel": 110,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 6,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect",
+        "Roon Ready"
+      ],
+      "widthIn": 17.4,
+      "heightIn": 6.5,
+      "depthIn": 15.5,
+      "weightLbs": 29.8
+    }
+  },
+  {
+    "slug": "marantz-cinema-40",
+    "category": "receiver",
+    "brand": "Marantz",
+    "model": "CINEMA 40",
+    "name": "Marantz Cinema 40",
+    "family": "marantz-cinema-40",
+    "releaseYear": 2024,
+    "msrp": 3800,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3800,
+        "url": "https://www.marantz.com/en-us/product/av-receivers/cinema-40/300615.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 3800,
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-40-a-v-receiver-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.marantz.com/en-us/product/av-receivers/cinema-40/300615.html",
+    "imageUrl": "https://www.marantz.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwf0a018a1/marantz/PDP_Images/CINEMA40/CINEMA40-Black/CINEMA40-Black_Image_studio-front-on.png",
+    "summary": "Marantz's 9.4 reference receiver with 125 W channels and seven 8K HDMI inputs. Aimed at buyers who put sound quality ahead of spec-sheet extras.",
+    "highlights": [
+      "125 W x 9 channels",
+      "7 HDMI in, all 8K/4K120",
+      "Audyssey MultEQ XT32, Dirac upgrade",
+      "11.4 pre-outs, 3 zones"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": 11,
+      "wattsPerChannel": 125,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.3,
+      "heightIn": 7.3,
+      "depthIn": 15.8,
+      "weightLbs": 33.3
+    }
+  },
+  {
+    "slug": "marantz-cinema-30",
+    "category": "receiver",
+    "brand": "Marantz",
+    "model": "CINEMA 30",
+    "name": "Marantz Cinema 30",
+    "family": "marantz-cinema-30",
+    "releaseYear": 2024,
+    "msrp": 4500,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 4800,
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-30-a-v-receiver-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MACIN30_BLK_01_2024__17782.1730919350.1280.1280_7aa89a3d-98ec-40e1-bc39-490a5be3df8d.jpg?v=1778150602",
+    "summary": "The top of Marantz's Cinema receivers: 11 built-in amp channels at 140 W and 13.4 processing, with Audyssey XT32 and Dirac Live both on offer.",
+    "highlights": [
+      "11 amplified channels, 140 W rated",
+      "13.4 channel processing",
+      "7 HDMI inputs, 8K",
+      "Audyssey XT32 and Dirac Live options"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 11,
+      "processingChannels": 13,
+      "wattsPerChannel": 140,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": null,
+      "hdmi21Inputs": 7,
+      "earc": null,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": null,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live",
+      "subOutputs": null,
+      "preOuts": true,
+      "zone2": null,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "marantz-av-10",
+    "category": "receiver",
+    "brand": "Marantz",
+    "model": "AV 10",
+    "name": "Marantz AV 10",
+    "family": "marantz-av-10",
+    "releaseYear": 2023,
+    "msrp": 7000,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 8000,
+        "url": "https://www.audioadvisor.com/products/marantz-av-10-home-theater-preamplifier-processor"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MAAV10_02-Large__47963.1725666715.1280.1280.jpg?v=1778113348",
+    "summary": "Reference 15.4 processor with balanced XLR and RCA outputs on every channel and a phono input. Pair with the AMP 10 or other power amps.",
+    "highlights": [
+      "15.4 processing, 17.4 pre-outs (XLR and RCA)",
+      "7 HDMI in, 3 out, 8K/4K120",
+      "Audyssey MultEQ XT32, Dirac upgrade",
+      "4 independent subwoofer outputs"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Processor",
+      "amplifiedChannels": 0,
+      "processingChannels": 15,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": null,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.4,
+      "heightIn": 7.4,
+      "depthIn": 19.8,
+      "weightLbs": 37.0
+    }
+  },
+  {
+    "slug": "marantz-av-20",
+    "category": "receiver",
+    "brand": "Marantz",
+    "model": "AV 20",
+    "name": "Marantz AV 20",
+    "family": "marantz-av-20",
+    "releaseYear": 2025,
+    "msrp": 6000,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 6000,
+        "url": "https://www.audioadvisor.com/products/marantz-av-20-home-theater-preamplifier-processor"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MAAV20_01_angle_2025__62948.1750770572.1280.1280_27df8f9c-e5ce-42a6-9ebb-2f374a0058a8.jpg?v=1778162788",
+    "summary": "The AV 10's preamp design with 13.4 processing channels instead of 15.4, for a smaller price and a shallower chassis.",
+    "highlights": [
+      "13.4 processing, 15.4 pre-outs (XLR and RCA)",
+      "7 HDMI in, 3 out, 8K/4K120",
+      "Audyssey MultEQ XT32, Dirac ready",
+      "MM phono input"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Processor",
+      "amplifiedChannels": 0,
+      "processingChannels": 13,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": null,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.4,
+      "heightIn": 7.5,
+      "depthIn": 18.0,
+      "weightLbs": 33.1
+    }
+  },
+  {
+    "slug": "marantz-av-30",
+    "category": "receiver",
+    "brand": "Marantz",
+    "model": "AV 30",
+    "name": "Marantz AV 30",
+    "family": "marantz-av-30",
+    "releaseYear": 2026,
+    "msrp": 4000,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 4000,
+        "url": "https://www.audioadvisor.com/products/marantz-av-30-8k-reference-grade-11-4-channel-home-theater-preamplifier-processor"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MAAV30_03_front_2026__13640.1769437358.1280.1280_b6ffb514-c915-4694-b258-395324afbf59.jpg?v=1778165852",
+    "summary": "The entry to Marantz separates: an 11.4 processor with XLR and RCA outputs on every channel and Roon Ready streaming.",
+    "highlights": [
+      "11.4 processing, XLR and RCA outputs",
+      "7 HDMI in, 3 out, 8K/4K120",
+      "Audyssey MultEQ XT32, Dirac upgrade",
+      "4 subwoofer outputs, MM phono"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Processor",
+      "amplifiedChannels": 0,
+      "processingChannels": 11,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Audyssey MultEQ XT32 + Dirac Live (optional upgrade)",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": null,
+      "streaming": [
+        "HEOS",
+        "AirPlay 2",
+        "Roon Ready"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": 24.5
+    }
+  },
+  {
+    "slug": "yamaha-rx-v4a",
+    "category": "receiver",
+    "brand": "Yamaha",
+    "model": "RX-V4A",
+    "name": "Yamaha RX-V4A 5.2",
+    "family": "yamaha-rx-v",
+    "releaseYear": 2021,
+    "msrp": 439.95,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 649.95,
+        "url": "https://www.audioadvice.com/products/yamaha-rx-v4a-5-2-channel-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-v4a/index.html",
+    "imageUrl": "https://m.media-amazon.com/images/I/51HFd4gjkzL._AC_SL1200_.jpg",
+    "summary": "Yamaha's entry 5.2 receiver with HDMI 2.1 passthrough. Fine for a TV-and-soundbar-upgrade 5.1 setup; there is no true Atmos decoding or phono input.",
+    "highlights": [
+      "80 W x 5 channels",
+      "4 HDMI in, 1 out",
+      "8K60/4K120 passthrough",
+      "YPAO room correction"
+    ],
+    "tier": "budget",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 5,
+      "processingChannels": 5,
+      "wattsPerChannel": 80,
+      "minImpedanceOhms": 6,
+      "hdmiInputs": 4,
+      "hdmiOutputs": 1,
+      "hdmi21Inputs": null,
+      "earc": true,
+      "eightK": true,
+      "atmos": null,
+      "dtsx": null,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "YPAO",
+      "subOutputs": 2,
+      "preOuts": false,
+      "zone2": false,
+      "streaming": [
+        "MusicCast",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.75,
+      "depthIn": 14.9,
+      "weightLbs": 19.4
+    }
+  },
+  {
+    "slug": "yamaha-rx-v6a",
+    "category": "receiver",
+    "brand": "Yamaha",
+    "model": "RX-V6A",
+    "name": "Yamaha RX-V6A 7.2",
+    "family": "yamaha-rx-v",
+    "releaseYear": 2021,
+    "msrp": 599.95,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 849.95,
+        "url": "https://www.audioadvice.com/products/yamaha-rx-v6a-7-2-channel-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-v6a/index.html",
+    "imageUrl": "https://m.media-amazon.com/images/I/715CgIDSyBL._AC_SL1500_.jpg",
+    "summary": "A 7.2 receiver with Atmos, DTS:X and Yamaha's Cinema DSP 3D. Stronger on music modes than on room-correction depth.",
+    "highlights": [
+      "100 W x 7 channels",
+      "7 HDMI in, 1 out",
+      "Dolby Atmos and DTS:X",
+      "MusicCast and AirPlay 2"
+    ],
+    "tier": "budget",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 100,
+      "minImpedanceOhms": 6,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 1,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "YPAO-R.S.C. (multipoint)",
+      "subOutputs": 2,
+      "preOuts": false,
+      "zone2": true,
+      "streaming": [
+        "MusicCast",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.75,
+      "depthIn": 14.9,
+      "weightLbs": 21.6
+    }
+  },
+  {
+    "slug": "yamaha-rx-a2a",
+    "category": "receiver",
+    "brand": "Yamaha",
+    "model": "RX-A2A",
+    "name": "Yamaha RX-A2A 7.2",
+    "family": "yamaha-rx-a",
+    "releaseYear": 2021,
+    "msrp": 1099.95,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 1199.95,
+        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a2a-7-2-channel-a-v-receiver"
+      },
+      {
+        "retailer": "Abt",
+        "price": 1199.95,
+        "url": "https://www.abt.com/Yamaha-AVENTAGE-7.2-Channel-Black-4K-Network-AV-Receiver-RXA2ABL/p/155598.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-a2a/index.html",
+    "imageUrl": "https://m.media-amazon.com/images/I/51092O2khfL._AC_SL1200_.jpg",
+    "summary": "Entry Aventage: 100 W, 7.2 and a phono input, with a sturdier build than the V series but still only one HDMI output.",
+    "highlights": [
+      "100 W x 7 channels",
+      "7 HDMI in, 1 out",
+      "Phono input",
+      "Zone 2 pre-out"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 100,
+      "minImpedanceOhms": 6,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 1,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": false,
+      "imaxEnhanced": null,
+      "roomCorrection": "YPAO-R.S.C. (multipoint)",
+      "subOutputs": 2,
+      "preOuts": false,
+      "zone2": true,
+      "streaming": [
+        "MusicCast",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.75,
+      "depthIn": 14.6,
+      "weightLbs": 22.5
+    }
+  },
+  {
+    "slug": "yamaha-rx-a4a",
+    "category": "receiver",
+    "brand": "Yamaha",
+    "model": "RX-A4A",
+    "name": "Yamaha RX-A4A 7.2",
+    "family": "yamaha-rx-a",
+    "releaseYear": 2021,
+    "msrp": 1299.95,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 1599.95,
+        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a4a-7-2-channel-a-v-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-a4a/index.html",
+    "imageUrl": "https://m.media-amazon.com/images/I/51iZ06qg60S._AC_SL1200_.jpg",
+    "summary": "Mid Aventage with 110 W, three HDMI outputs and full 7.2 pre-outs. A good base to add outboard amps for height channels.",
+    "highlights": [
+      "110 W x 7 channels",
+      "7 HDMI in, 3 out (HDMI 2.1)",
+      "7.2 pre-outs",
+      "Zone 2 and 3 line outputs"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 110,
+      "minImpedanceOhms": 6,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": false,
+      "imaxEnhanced": null,
+      "roomCorrection": "YPAO-R.S.C. (multipoint, 3D)",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "MusicCast",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 7.5,
+      "depthIn": 17.4,
+      "weightLbs": 35.7
+    }
+  },
+  {
+    "slug": "yamaha-rx-a6a",
+    "category": "receiver",
+    "brand": "Yamaha",
+    "model": "RX-A6A",
+    "name": "Yamaha RX-A6A 9.2",
+    "family": "yamaha-rx-a",
+    "releaseYear": 2021,
+    "msrp": 2199.95,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 2999.95,
+        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a6a-9-2-channel-a-v-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-a6a/index.html",
+    "imageUrl": "https://m.media-amazon.com/images/I/51926wd45sS._AC_SL1200_.jpg",
+    "summary": "Nine amplified channels at 150 W, XLR outputs and Auro-3D. Aimed at 5.2.4 and 7.2.2 systems without extra amps.",
+    "highlights": [
+      "150 W x 9 channels",
+      "7 HDMI in, 3 out (HDMI 2.1)",
+      "11.2 pre-outs, balanced XLR",
+      "Auro-3D"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": 11,
+      "wattsPerChannel": 150,
+      "minImpedanceOhms": 6,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": null,
+      "roomCorrection": "YPAO-R.S.C. (multipoint, 3D)",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "MusicCast",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 7.5,
+      "depthIn": 17.4,
+      "weightLbs": 41.2
+    }
+  },
+  {
+    "slug": "yamaha-rx-a8a",
+    "category": "receiver",
+    "brand": "Yamaha",
+    "model": "RX-A8A",
+    "name": "Yamaha RX-A8A 11.2",
+    "family": "yamaha-rx-a",
+    "releaseYear": 2021,
+    "msrp": 2999.95,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 3499.95,
+        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a8a-11-2-channel-a-v-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-a8a/index.html",
+    "imageUrl": "https://m.media-amazon.com/images/I/51nwueL0-bS._AC_SL1200_.jpg",
+    "summary": "Yamaha's flagship receiver: 11 amplified channels, dual ESS DACs and balanced outputs for a 7.2.4 system in one box.",
+    "highlights": [
+      "150 W x 11 channels",
+      "7 HDMI in, 3 out (HDMI 2.1)",
+      "11.2 pre-outs, balanced XLR",
+      "Dual ESS ES9026PRO DACs"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 11,
+      "processingChannels": 11,
+      "wattsPerChannel": 150,
+      "minImpedanceOhms": 6,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": null,
+      "roomCorrection": "YPAO-R.S.C. (multipoint, 3D)",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "MusicCast",
+        "AirPlay 2"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 7.5,
+      "depthIn": 18.75,
+      "weightLbs": 47.2
+    }
+  },
+  {
+    "slug": "onkyo-tx-nr6100",
+    "category": "receiver",
+    "brand": "Onkyo",
+    "model": "TX-NR6100",
+    "name": "Onkyo TX-NR6100 7.2",
+    "family": "onkyo-tx-nr",
+    "releaseYear": 2022,
+    "msrp": 899.99,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 699.99,
+        "url": "https://www.audioadvice.com/products/onkyo-tx-nr6100-7-2-channel-thx-certified-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://onkyo.com/receivers/tx-nr6100",
+    "imageUrl": "https://onkyo.imgix.net/product-images/Onkyo-TX-NR6100-Front-Panel.jpg",
+    "summary": "Onkyo's 7.2 THX Certified Select receiver, with Chromecast, AirPlay 2 and Works with Sonos. Sound is rated 100 W with strong current for 4-ohm loads.",
+    "highlights": [
+      "100 W x 7 channels",
+      "6 HDMI in, 2 out",
+      "THX Certified Select",
+      "AccuEQ with AccuReflex"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": 100,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "AccuEQ",
+      "subOutputs": 2,
+      "preOuts": false,
+      "zone2": true,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 6.8,
+      "depthIn": 14.9,
+      "weightLbs": 21.6
+    }
+  },
+  {
+    "slug": "onkyo-tx-rz30",
+    "category": "receiver",
+    "brand": "Onkyo",
+    "model": "TX-RZ30",
+    "name": "Onkyo TX-RZ30 9.2",
+    "family": "onkyo-tx-rz",
+    "releaseYear": 2024,
+    "msrp": 1199,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 1099.99,
+        "url": "https://www.audioadvice.com/products/onkyo-tx-rz30-9-2-channel-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://onkyo.com/receivers/av-receivers/tx-rz30",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ONKYO-TX-RZ30-Hero-MDC_2000x2000_18178f42-f81a-4e8a-80ac-048135e0a23e.jpg?v=1732030215",
+    "summary": "9.2 receiver with the full Dirac Live license included, THX Certified and IMAX Enhanced. Rated power into 8 ohms is not given on the spec sheet.",
+    "highlights": [
+      "9 amplified channels",
+      "Dirac Live Full Bandwidth included",
+      "6 HDMI in, 2 out, 8K",
+      "9.2 pre-outs"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": 9,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": null,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": true,
+      "roomCorrection": "Dirac Live Full Bandwidth",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 7.0,
+      "depthIn": 15.1,
+      "weightLbs": 25.4
+    }
+  },
+  {
+    "slug": "onkyo-tx-rz50",
+    "category": "receiver",
+    "brand": "Onkyo",
+    "model": "TX-RZ50",
+    "name": "Onkyo TX-RZ50 9.2",
+    "family": "onkyo-tx-rz",
+    "releaseYear": 2022,
+    "msrp": 1599,
+    "prices": [
+      {
+        "retailer": "Audiolab",
+        "price": 1399.99,
+        "url": "https://audiolab.com/collections/onkyo-a-v-receivers/products/onkyo-tx-rz50-9-2-channel-thx-certified-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://onkyo.com/receivers/av-receivers/tx-rz50",
+    "imageUrl": "https://onkyo.imgix.net/product-images/Onkyo-TX-RZ50-Front-Closed.jpg",
+    "summary": "THX Certified Select 9.2 receiver with 120 W channels, seven HDMI inputs and full pre-outs, aimed at 7.2.2 and 5.2.4 systems.",
+    "highlights": [
+      "120 W x 9 channels",
+      "7 HDMI in, 2 out",
+      "11.2 pre-outs",
+      "Dirac Live support, THX Certified"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": 11,
+      "wattsPerChannel": 120,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 3,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": true,
+      "roomCorrection": "Dirac Live / AccuEQ",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 7.9,
+      "depthIn": 15.7,
+      "weightLbs": 30.9
+    }
+  },
+  {
+    "slug": "onkyo-tx-rz70",
+    "category": "receiver",
+    "brand": "Onkyo",
+    "model": "TX-RZ70",
+    "name": "Onkyo TX-RZ70 11.2",
+    "family": "onkyo-tx-rz",
+    "releaseYear": 2023,
+    "msrp": 2799,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 2299.99,
+        "url": "https://www.abt.com/Onkyo-11.2-Channel-THX-A-V-Receiver-TXRZ70/p/195628.html"
+      },
+      {
+        "retailer": "Audiolab",
+        "price": 2299.99,
+        "url": "https://audiolab.com/collections/2000-4000/products/onkyo-tx-rz70-11-2-channel-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://onkyo.com/receivers/av-receivers/tx-rz70",
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/onkyo-receiver-TXRZ70-front.jpg",
+    "summary": "Onkyo's flagship: 11 amplified channels at a rated 140 W, with Dirac Live included and optional Auro-3D.",
+    "highlights": [
+      "140 W x 11 channels",
+      "7 HDMI in, 3 out",
+      "13 pre-outs, Zone 2 and 3",
+      "Dirac Live included, THX Certified"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 11,
+      "processingChannels": 11,
+      "wattsPerChannel": 140,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": null,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": true,
+      "roomCorrection": "Dirac Live",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "pioneer-elite-vsx-lx305",
+    "category": "receiver",
+    "brand": "Pioneer",
+    "model": "VSX-LX305",
+    "name": "Pioneer Elite VSX-LX305 9.2",
+    "family": "pioneer-elite-vsx-lx",
+    "releaseYear": 2022,
+    "msrp": 1199,
+    "prices": [
+      {
+        "retailer": "Best Buy",
+        "price": 749,
+        "url": "https://www.bestbuy.com/product/pioneer-elite-vsx-lx305-9-2-channel-network-av-receiver-black/J3ZZ3VR39Y"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/layer_1_148.jpg?v=1718144176",
+    "summary": "A 9.2 receiver with 8K passthrough and Works with Sonos support. Power is 100 W across nine channels.",
+    "highlights": [
+      "100 W x 9 channels",
+      "8K/60 HDMI passthrough",
+      "Works with Sonos"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": null,
+      "wattsPerChannel": 100,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": null,
+      "hdmiOutputs": null,
+      "hdmi21Inputs": null,
+      "earc": null,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": null,
+      "subOutputs": null,
+      "preOuts": null,
+      "zone2": null,
+      "streaming": [
+        "AirPlay 2"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "pioneer-elite-vsx-lx805",
+    "category": "receiver",
+    "brand": "Pioneer",
+    "model": "VSX-LX805",
+    "name": "Pioneer Elite VSX-LX805 11.2",
+    "family": "pioneer-elite-vsx-lx",
+    "releaseYear": 2022,
+    "msrp": 2999,
+    "prices": [
+      {
+        "retailer": "Best Buy",
+        "price": 1699,
+        "url": "https://www.bestbuy.com/site/pioneer-elite-vsx-lx805-11-4-channel-av-receiver-black/6562899.p"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6562/6562899_sd.jpg",
+    "summary": "Pioneer's flagship, now on closeout at a big discount. Eleven amplified channels at about 150 W with a full Dirac Live license and a phono input.",
+    "highlights": [
+      "11 amplified channels, about 150 W",
+      "Full-bandwidth Dirac Live license",
+      "8K and 4K120 HDMI 2.1",
+      "Phono input"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 11,
+      "processingChannels": null,
+      "wattsPerChannel": 150,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": null,
+      "hdmiOutputs": null,
+      "hdmi21Inputs": null,
+      "earc": null,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Dirac Live (full bandwidth)",
+      "subOutputs": null,
+      "preOuts": null,
+      "zone2": null,
+      "streaming": [],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "integra-drx-3-4",
+    "category": "receiver",
+    "brand": "Integra",
+    "model": "DRX-3.4",
+    "name": "Integra DRX-3.4 9.2",
+    "family": "integra-drx",
+    "releaseYear": 2023,
+    "msrp": 1599.99,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 1599.95,
+        "url": "https://www.audioadvice.com/products/integra-drx-3-4-9-2-channel-network-home-theater-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/drx-3.4_fr_20200714-1-scaled.jpg?v=1718144034",
+    "summary": "Integra's 9.2 custom-install receiver, built on the same platform as Onkyo's RZ line. Sold through dealers and integrators rather than big-box stores.",
+    "highlights": [
+      "100 W x 9 channels",
+      "6 HDMI in, 3 with 8K60/4K120",
+      "Dirac Live ready"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 9,
+      "processingChannels": null,
+      "wattsPerChannel": 100,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 6,
+      "hdmiOutputs": null,
+      "hdmi21Inputs": 3,
+      "earc": null,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Dirac Live (upgrade or ready)",
+      "subOutputs": null,
+      "preOuts": null,
+      "zone2": null,
+      "streaming": [],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "integra-drx-8-4",
+    "category": "receiver",
+    "brand": "Integra",
+    "model": "DRX-8.4",
+    "name": "Integra DRX-8.4 11.4",
+    "family": "integra-drx",
+    "releaseYear": 2021,
+    "msrp": 3200,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 3349.95,
+        "url": "https://www.audioadvice.com/products/integra-drx-8-2-11-4-channel-thx-certified-a-v-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/g164drx84-f.jpg?v=1718145006",
+    "summary": "11-channel custom-install flagship rated 150 W with Dirac Live Premium included. Seven HDMI in, three out, with six inputs at 40 Gbps.",
+    "highlights": [
+      "150 W x 11 channels",
+      "7 HDMI in, 3 out, eARC",
+      "Dirac Live Premium included",
+      "6 inputs at 40 Gbps"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 11,
+      "processingChannels": null,
+      "wattsPerChannel": 150,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 6,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Dirac Live Premium",
+      "subOutputs": null,
+      "preOuts": null,
+      "zone2": null,
+      "streaming": [],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "sony-str-an1000",
+    "category": "receiver",
+    "brand": "Sony",
+    "model": "STR-AN1000",
+    "name": "Sony STR-AN1000 7.2",
+    "family": "sony-str-an",
+    "releaseYear": 2023,
+    "msrp": 999,
+    "prices": [
+      {
+        "retailer": "Best Buy",
+        "price": 849.99,
+        "url": "https://www.bestbuy.com/site/sony-str-an1000-7-2-channel-dolby-atmos-dolby-vision-8k-hdr-network-a-v-receiver-black/6533290.p"
+      },
+      {
+        "retailer": "Abt",
+        "price": 948,
+        "url": "https://www.abt.com/Sony-7.2-Channel-8K-AV-Receiver-STRAN1000/p/189649.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Sony-7p2-8K-AV-Receiver-STRAN1000.jpg",
+    "summary": "Sony's ES-line 7.2 receiver, with Atmos, DTS:X and IMAX Enhanced and two 8K HDMI inputs. The only Sony AVR still sold in the US; the TA-AN1000 is a Europe-only twin.",
+    "highlights": [
+      "7.2 channels, 120 W at 6 ohms rating",
+      "6 HDMI in (2 with 8K), 2 out",
+      "Dolby Atmos, DTS:X, IMAX Enhanced"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 7,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": 6,
+      "hdmiInputs": 6,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 2,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": true,
+      "roomCorrection": null,
+      "subOutputs": null,
+      "preOuts": null,
+      "zone2": null,
+      "streaming": [],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "anthem-mrx-540-8k",
+    "category": "receiver",
+    "brand": "Anthem",
+    "model": "MRX 540 8K",
+    "name": "Anthem MRX 540 8K",
+    "family": "anthem-mrx-8k",
+    "releaseYear": 2021,
+    "msrp": 1899.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1899.99,
+        "url": "https://anthemav.com/mrx-540-8k"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://anthemav.com/mrx-540-8k",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-1jr7uauyna/images/stencil/original/products/117/621/MRX-540-8K-Front__89725.1763665057.png",
+    "summary": "Anthem's 5-amp-channel receiver with ARC Genesis room correction. Built for a 5.2.2 or 7.2 system with extra amps added later.",
+    "highlights": [
+      "100 W x 5 channels",
+      "7 HDMI in, 2 out, HDMI 2.1",
+      "ARC Genesis room correction",
+      "Pre-outs for outboard amps"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 5,
+      "processingChannels": 7,
+      "wattsPerChannel": 100,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": true,
+      "roomCorrection": "ARC Genesis",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": null,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "anthem-mrx-740-8k",
+    "category": "receiver",
+    "brand": "Anthem",
+    "model": "MRX 740 8K",
+    "name": "Anthem MRX 740 8K",
+    "family": "anthem-mrx-8k",
+    "releaseYear": 2021,
+    "msrp": 3099.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2634.99,
+        "url": "https://anthemav.com/mrx-740-8k"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://anthemav.com/mrx-740-8k",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-1jr7uauyna/images/stencil/original/products/116/623/MRX-740-8K-Front__62554.1763665334.png",
+    "summary": "7-channel Anthem receiver rated a conservative 140 W, with 11.2 processing and room correction handled by ARC Genesis.",
+    "highlights": [
+      "140 W x 7 channels",
+      "11.2 processing",
+      "7 HDMI in, HDMI 2.1",
+      "ARC Genesis room correction"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 11,
+      "wattsPerChannel": 140,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": true,
+      "roomCorrection": "ARC Genesis",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "anthem-mrx-1140-8k",
+    "category": "receiver",
+    "brand": "Anthem",
+    "model": "MRX 1140 8K",
+    "name": "Anthem MRX 1140 8K",
+    "family": "anthem-mrx-8k",
+    "releaseYear": 2021,
+    "msrp": 4199.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3569.99,
+        "url": "https://anthemav.com/mrx-1140-8k"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://anthemav.com/mrx-1140-8k",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-1jr7uauyna/images/stencil/original/products/115/625/MRX-1140-8K-Front__35276.1763665387.png",
+    "summary": "11-amp-channel receiver with 15.2 processing for 7.2.4 and bigger systems. The five main channels are rated 140 W, the rest 60 W.",
+    "highlights": [
+      "11 amplified channels (5 x 140 W, 6 x 60 W)",
+      "15.2 processing",
+      "7 HDMI in, HDMI 2.1",
+      "ARC Genesis room correction"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 11,
+      "processingChannels": 15,
+      "wattsPerChannel": 140,
+      "minImpedanceOhms": 4,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": true,
+      "roomCorrection": "ARC Genesis",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "anthem-avm-70-8k",
+    "category": "receiver",
+    "brand": "Anthem",
+    "model": "AVM 70 8K",
+    "name": "Anthem AVM 70 8K",
+    "family": "anthem-avm-8k",
+    "releaseYear": 2021,
+    "msrp": 3999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3399.99,
+        "url": "https://anthemav.com/avm-70-8k"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://anthemav.com/avm-70-8k",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-1jr7uauyna/images/stencil/original/products/120/615/AVM-70-8K-Front__11384.1763664799.png",
+    "summary": "15.2 processor for separates builds, with ARC Genesis calibration and a phono input.",
+    "highlights": [
+      "15.2 processing",
+      "7 HDMI in, 2 out, HDMI 2.1",
+      "ARC Genesis room correction",
+      "MM phono input"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Processor",
+      "amplifiedChannels": 0,
+      "processingChannels": 15,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": true,
+      "roomCorrection": "ARC Genesis",
+      "subOutputs": 2,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": 22.1
+    }
+  },
+  {
+    "slug": "anthem-avm-90",
+    "category": "receiver",
+    "brand": "Anthem",
+    "model": "AVM 90",
+    "name": "Anthem AVM 90 8K",
+    "family": "anthem-avm-8k",
+    "releaseYear": 2021,
+    "msrp": 7499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 6374.99,
+        "url": "https://anthemav.com/avm-90"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://anthemav.com/avm-90",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-1jr7uauyna/images/stencil/original/products/119/618/AVM-90-Front__49543.1763664861.png",
+    "summary": "Anthem's flagship 15.4 processor with four independent subwoofer outputs and a high-end 32-bit AKM DAC.",
+    "highlights": [
+      "15.4 processing, 4 sub outputs",
+      "7 HDMI 8K inputs, 3 outputs with eARC",
+      "ARC Genesis room correction",
+      "MM phono input"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Processor",
+      "amplifiedChannels": 0,
+      "processingChannels": 15,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": true,
+      "roomCorrection": "ARC Genesis",
+      "subOutputs": 4,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [
+        "AirPlay 2",
+        "Chromecast",
+        "Spotify Connect"
+      ],
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": 22.1
+    }
+  },
+  {
+    "slug": "arcam-avr11",
+    "category": "receiver",
+    "brand": "Arcam",
+    "model": "AVR11",
+    "name": "Arcam AVR11 7.2",
+    "family": "arcam-avr",
+    "releaseYear": 2022,
+    "msrp": 3050,
+    "prices": [
+      {
+        "retailer": "Audiolab",
+        "price": 3050,
+        "url": "https://audiolab.com/collections/all/products/arcam-avr11-hdmi-2-1-class-ab-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6504/6504708_sd.jpg",
+    "summary": "Entry Arcam with 7 channels of Class AB power and Dirac Live included. 8K/60 and 4K/120 pass through all seven HDMI inputs.",
+    "highlights": [
+      "85 W x 7 channels",
+      "7 HDMI in, 2 out",
+      "Dirac Live included"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 12,
+      "wattsPerChannel": 85,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Dirac Live",
+      "subOutputs": null,
+      "preOuts": null,
+      "zone2": null,
+      "streaming": [],
+      "widthIn": 17.0,
+      "heightIn": 6.7,
+      "depthIn": 16.7,
+      "weightLbs": 36.4
+    }
+  },
+  {
+    "slug": "arcam-avr21",
+    "category": "receiver",
+    "brand": "Arcam",
+    "model": "AVR21",
+    "name": "Arcam AVR21 7.2",
+    "family": "arcam-avr",
+    "releaseYear": 2022,
+    "msrp": 4700,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 4700,
+        "url": "https://www.audioadvice.com/products/arcam-avr21-av-receiver"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/arcam-avr21-front-top.jpg?v=1718144200",
+    "summary": "Middle Arcam, 110 W across seven channels with up to 16 channels of decoding via the pre-outs.",
+    "highlights": [
+      "110 W x 7 channels",
+      "7 HDMI in, 3 out",
+      "Dirac Live included",
+      "16-channel decoding"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 16,
+      "wattsPerChannel": 110,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Dirac Live",
+      "subOutputs": null,
+      "preOuts": null,
+      "zone2": null,
+      "streaming": [],
+      "widthIn": 17.0,
+      "heightIn": 6.7,
+      "depthIn": 16.7,
+      "weightLbs": 36.4
+    }
+  },
+  {
+    "slug": "arcam-avr31",
+    "category": "receiver",
+    "brand": "Arcam",
+    "model": "AVR31",
+    "name": "Arcam AVR31 7.2",
+    "family": "arcam-avr",
+    "releaseYear": 2022,
+    "msrp": 6900,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6504/6504706_sd.jpg",
+    "summary": "Arcam's Class G flagship AVR rated 120 W with high current delivery and Dirac Live included.",
+    "highlights": [
+      "120 W x 7 channels, Class G",
+      "7 HDMI in, 3 out",
+      "Dirac Live included",
+      "16-channel decoding"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "AVR",
+      "amplifiedChannels": 7,
+      "processingChannels": 16,
+      "wattsPerChannel": 120,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 7,
+      "hdmiOutputs": 3,
+      "hdmi21Inputs": 7,
+      "earc": true,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Dirac Live",
+      "subOutputs": null,
+      "preOuts": null,
+      "zone2": null,
+      "streaming": [],
+      "widthIn": 17.0,
+      "heightIn": 6.7,
+      "depthIn": 16.7,
+      "weightLbs": 39.9
+    }
+  },
+  {
+    "slug": "emotiva-rmc-1l-plus",
+    "category": "receiver",
+    "brand": "Emotiva",
+    "model": "RMC-1L+",
+    "name": "Emotiva RMC-1L+ 16-Channel Processor",
+    "family": "emotiva-rmc",
+    "releaseYear": 2023,
+    "msrp": 4499,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2804.15,
+        "url": "https://emotiva.com/products/rmc-1l-16-channel-dolby-atmos-dts-x-cinema-processor"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://emotiva.com/products/rmc-1l-16-channel-dolby-atmos-dts-x-cinema-processor",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2572/6926/files/RMC1L_FRONT_web.png?v=1750708135",
+    "summary": "A 16-channel processor with all balanced XLR outputs and full Dirac Live on every channel. Sold direct; the page shows a deep sale price against a $4,499 list.",
+    "highlights": [
+      "16 channels, balanced XLR outputs",
+      "8 HDMI 2.1 in, 2 out, 8K",
+      "Dirac Live on all 16 channels",
+      "Dolby Atmos and DTS:X Pro"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Processor",
+      "amplifiedChannels": 0,
+      "processingChannels": 16,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 8,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 8,
+      "earc": null,
+      "eightK": true,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": null,
+      "imaxEnhanced": null,
+      "roomCorrection": "Dirac Live",
+      "subOutputs": null,
+      "preOuts": true,
+      "zone2": true,
+      "streaming": [],
+      "widthIn": 17.0,
+      "heightIn": 7.0,
+      "depthIn": 15.5,
+      "weightLbs": 30.0
+    }
+  },
+  {
+    "slug": "monolith-htp-1",
+    "category": "receiver",
+    "brand": "Monolith",
+    "model": "HTP-1",
+    "name": "Monolith HTP-1 16-Channel Processor",
+    "family": "monolith-htp",
+    "releaseYear": 2019,
+    "msrp": 3999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3999.99,
+        "url": "https://www.monoprice.com/Product?p_id=37887"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.monoprice.com/Product?p_id=37887",
+    "imageUrl": null,
+    "summary": "A 16-channel processor with Dirac Live and Auro-3D at a lower price than most. HDMI is only 2.0b (4K60), so it is not for 4K120 gaming through the processor.",
+    "highlights": [
+      "16 channels, balanced XLR outputs",
+      "8 HDMI 2.0b in, 2 out",
+      "Dirac Live, Auro-3D",
+      "Roon endpoint"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Processor",
+      "amplifiedChannels": 0,
+      "processingChannels": 16,
+      "wattsPerChannel": null,
+      "minImpedanceOhms": null,
+      "hdmiInputs": 8,
+      "hdmiOutputs": 2,
+      "hdmi21Inputs": 0,
+      "earc": true,
+      "eightK": false,
+      "atmos": true,
+      "dtsx": true,
+      "auro3d": true,
+      "imaxEnhanced": null,
+      "roomCorrection": "Dirac Live",
+      "subOutputs": null,
+      "preOuts": true,
+      "zone2": null,
+      "streaming": [
+        "Roon Ready"
+      ],
+      "widthIn": 17.1,
+      "heightIn": 5.7,
+      "depthIn": 12.0,
+      "weightLbs": 16.0
+    }
+  }
+]

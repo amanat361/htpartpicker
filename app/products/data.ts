@@ -1,0 +1,27 @@
+/**
+ * Server data for /products and /products/[category]. Catalog rows change when prices are
+ * re-checked (a few times a day at most), so reads go through `use cache` and land in the static
+ * shell: the HTML lists real products before any client JS runs. Tag `products` to revalidate after
+ * a catalog write (the same tag the product pages use).
+ */
+import { fetchQuery } from 'convex/nextjs'
+import { cacheLife, cacheTag } from 'next/cache'
+import { api } from '@/convex/_generated/api'
+import type { Category } from '@/lib/catalog'
+
+/** Every visible product in a category, cheapest first: the browse table's first render. */
+export async function getCategoryRows(category: Category) {
+  'use cache'
+  cacheLife('hours')
+  cacheTag('products', `category:${category}`)
+  return await fetchQuery(api.products.listByCategory, { category })
+}
+
+/** Visible products per category key, for the /products index. */
+export async function getCategoryCounts(): Promise<Partial<Record<Category, number>>> {
+  'use cache'
+  cacheLife('hours')
+  cacheTag('products')
+  const rows = await fetchQuery(api.catalogStats.categoryCounts, {})
+  return Object.fromEntries(rows.map((r) => [r.category, r.count]))
+}

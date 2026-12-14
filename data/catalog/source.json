@@ -1,0 +1,1048 @@
+[
+  {
+    "slug": "apple-tv-4k-4th-gen-128gb",
+    "category": "source",
+    "brand": "Apple",
+    "model": "Apple TV 4K (4th generation)",
+    "name": "Apple TV 4K (4th gen, 128GB)",
+    "family": "apple-tv-4k",
+    "releaseYear": 2026,
+    "msrp": 299,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 299,
+        "url": "https://www.apple.com/shop/buy-tv/apple-tv-4k"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.apple.com/apple-tv-4k/",
+    "imageUrl": "https://www.apple.com/v/apple-tv-4k/ap/images/meta/apple-tv-4k__033vsvrb1ua6_og.png?202611121609",
+    "summary": "Apple's 2026 streamer replaces the 3rd-gen box and is sold in a single 128GB Wi-Fi + Ethernet configuration. The pick for people deep in the Apple ecosystem who want the cleanest Dolby Vision and Atmos output.",
+    "highlights": [
+      "A19 chip, Wi-Fi 7 and gigabit Ethernet",
+      "Dolby Vision, HDR10+ and Dolby Atmos",
+      "HDMI 2.1 port with Quick Media Switching, 4K up to 60 fps"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": false,
+      "ethernet": true,
+      "os": "tvOS",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "nvidia-shield-tv-pro",
+    "category": "source",
+    "brand": "Nvidia",
+    "model": "SHIELD TV Pro",
+    "name": "Nvidia Shield TV Pro",
+    "family": "nvidia-shield-tv",
+    "releaseYear": 2019,
+    "msrp": 299.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 299.99,
+        "url": "https://www.abt.com/NVIDIA-SHIELD-Android-TV-Pro-4K-HDR-Streaming-Media-Player-945128972500101/p/140361.html"
+      },
+      {
+        "retailer": "Amazon",
+        "price": 299,
+        "url": "https://www.amazon.com/dp/B07YP9FBMM"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.nvidia.com/en-us/shield/shield-tv-pro/",
+    "imageUrl": "https://www.nvidia.com/content/dam/en-zz/Solutions/SHIELD/specs/shield-tv-pro/nvidia-shield-tv-pro-og-image-1200x630.jpg",
+    "summary": "Still the streamer enthusiasts reach for when they want Dolby Vision, lossless audio passthrough and a media server box in one. Its Tegra X1+ is old but AI upscaling and Plex hosting keep it relevant.",
+    "highlights": [
+      "Dolby Vision and HDR10, Dolby Atmos and DTS:X passthrough",
+      "3 GB RAM, 2 USB 3.0 ports, gigabit Ethernet",
+      "AI upscaling to 4K, Android TV 11"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": "Android TV 11",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "roku-ultra-4850r",
+    "category": "source",
+    "brand": "Roku",
+    "model": "4850R",
+    "name": "Roku Ultra (2024)",
+    "family": "roku-ultra",
+    "releaseYear": 2024,
+    "msrp": 99.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 99.99,
+        "url": "https://www.abt.com/Roku-Ultra-4K-Streaming-Device-2024-4850R/p/213248.html"
+      },
+      {
+        "retailer": "Amazon",
+        "price": 84.99,
+        "url": "https://www.amazon.com/dp/B0DF44RTTP"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.roku.com/products/roku-ultra",
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/roku-streaming-device-4850R-front.jpg",
+    "summary": "Roku's top box and the easiest streamer to live with, now with Dolby Vision. A good fit for anyone who wants a simple interface, Ethernet and a backlit rechargeable remote.",
+    "highlights": [
+      "Dolby Vision, HDR10+ and Dolby Atmos",
+      "Wi-Fi 6, 10/100 Ethernet, USB 3.0",
+      "Voice Remote Pro with remote finder"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": false,
+      "ethernet": true,
+      "os": "Roku OS",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "google-tv-streamer-4k",
+    "category": "source",
+    "brand": "Google",
+    "model": "Google TV Streamer (4K)",
+    "name": "Google TV Streamer (4K)",
+    "family": "google-tv-streamer",
+    "releaseYear": 2024,
+    "msrp": 149.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 149.99,
+        "url": "https://store.google.com/product/google_tv_streamer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://store.google.com/product/google_tv_streamer",
+    "imageUrl": "https://m.media-amazon.com/images/I/510wm50VDHL._AC_SL1500_.jpg",
+    "summary": "Google's replacement for the Chromecast with Google TV. A solid all-round streamer with gigabit Ethernet that doubles as a Matter and Thread smart home hub.",
+    "highlights": [
+      "Dolby Vision, HDR10+ and Dolby Atmos",
+      "4 GB RAM, 32 GB storage, gigabit Ethernet",
+      "HDMI 2.1 port, Matter and Thread border router"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": false,
+      "ethernet": true,
+      "os": "Google TV",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "amazon-fire-tv-stick-4k-max-2nd-gen",
+    "category": "source",
+    "brand": "Amazon",
+    "model": "Fire TV Stick 4K Max (2nd Gen)",
+    "name": "Amazon Fire TV Stick 4K Max (2nd gen)",
+    "family": "amazon-fire-tv-stick-4k",
+    "releaseYear": 2023,
+    "msrp": 84.99,
+    "prices": [
+      {
+        "retailer": "Amazon",
+        "price": 49.99,
+        "url": "https://www.amazon.com/dp/B0BP9SNVH9"
+      },
+      {
+        "retailer": "Abt",
+        "price": 49.99,
+        "url": "https://www.abt.com/Amazon-Fire-TV-Stick-4K-Max-Streaming-Device-B0BP9SNVH9/p/239206.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.amazon.com/dp/B0BP9SNVH9",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DHRB5UDiL._AC_SL1500_.jpg",
+    "summary": "The stick that still carries Dolby Vision, HDR10+ and Atmos in Amazon's lineup. List price jumped to $84.99 in august 2026 but it is frequently on sale.",
+    "highlights": [
+      "Dolby Vision, HDR10+ and Dolby Atmos",
+      "Wi-Fi 6E, 16 GB storage",
+      "Ethernet through an optional adapter"
+    ],
+    "tier": "budget",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": false,
+      "ethernet": false,
+      "os": "Fire OS",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "amazon-fire-tv-stick-4k-3rd-gen",
+    "category": "source",
+    "brand": "Amazon",
+    "model": "Fire TV Stick 4K (3rd Gen)",
+    "name": "Amazon Fire TV Stick 4K (3rd gen, 2026)",
+    "family": "amazon-fire-tv-stick-4k",
+    "releaseYear": 2026,
+    "msrp": 59.99,
+    "prices": [
+      {
+        "retailer": "Amazon",
+        "price": 24.99,
+        "url": "https://www.amazon.com/dp/B0G4XRP464"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.aboutamazon.com/news/devices/fire-tv-stick-4k-new-remote",
+    "imageUrl": null,
+    "summary": "Amazon's cheaper 2026 stick on the new Vega OS. It drops Dolby Vision and Dolby audio decoding, so enthusiasts should look at the 4K Max instead.",
+    "highlights": [
+      "HDR10+, HDR10 and HLG",
+      "Wi-Fi 6, 8 GB storage, 1 GB RAM",
+      "Vega OS, audio via HDMI passthrough"
+    ],
+    "tier": "budget",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": false,
+      "dtsx": false,
+      "ethernet": false,
+      "os": "Vega OS",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "amazon-fire-tv-cube-3rd-gen",
+    "category": "source",
+    "brand": "Amazon",
+    "model": "Fire TV Cube (3rd Gen)",
+    "name": "Amazon Fire TV Cube (3rd gen)",
+    "family": "amazon-fire-tv-cube",
+    "releaseYear": 2022,
+    "msrp": 199.99,
+    "prices": [
+      {
+        "retailer": "Amazon",
+        "price": 99.99,
+        "url": "https://www.amazon.com/dp/B09BZZ3MM7"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.amazon.com/dp/B09BZZ3MM7",
+    "imageUrl": "https://m.media-amazon.com/images/I/81qpv2v298L._AC_SL1500_.jpg",
+    "summary": "The only Fire TV with an Ethernet port and an HDMI input, plus a far-field mic for hands-free Alexa. Its $199.99 list price (since august 2026) is steep next to rivals.",
+    "highlights": [
+      "Dolby Vision, HDR10+ and Dolby Atmos",
+      "Wi-Fi 6E, 10/100 Ethernet, HDMI input",
+      "16 GB storage, 2 GB RAM"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": false,
+      "ethernet": true,
+      "os": "Fire OS",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "zidoo-z9x-pro",
+    "category": "source",
+    "brand": "Zidoo",
+    "model": "Z9X Pro",
+    "name": "Zidoo Z9X Pro",
+    "family": "zidoo-z9x",
+    "releaseYear": 2022,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Newegg",
+        "price": 449.99,
+        "url": "https://www.newegg.com/p/3C6-068Z-00002"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.zidoo.tv/",
+    "imageUrl": null,
+    "summary": "An enthusiast media player for local libraries: plays Dolby Vision and HDR10+ rips and ISOs from a NAS or an internal SATA drive. Buy it for file playback, not for streaming apps.",
+    "highlights": [
+      "Dolby Vision, HDR10+ and HDR10 playback",
+      "Gigabit Ethernet, internal SATA bay and USB",
+      "Android 11 with the Zidoo player app"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": "Android 11",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "ugoos-am6b-plus",
+    "category": "source",
+    "brand": "Ugoos",
+    "model": "AM6B Plus",
+    "name": "Ugoos AM6B Plus",
+    "family": "ugoos-am6",
+    "releaseYear": 2021,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Amazon",
+        "price": 259.9,
+        "url": "https://www.amazon.com/dp/B0BRP49RCB"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.ugoos.com/",
+    "imageUrl": "https://m.media-amazon.com/images/I/51+iNCfXwOL._AC_SL1000_.jpg",
+    "summary": "A fan-cooled Android box with Amlogic's Dolby-licensed S922X-J chip, popular for Kodi and CoreELEC library playback. A tinkerer's box, not a plug-and-play streamer.",
+    "highlights": [
+      "Dolby Vision, HDR10 and HDR10+",
+      "Wi-Fi 6, gigabit Ethernet, 4 GB RAM and 32 GB storage",
+      "HDMI 2.1 output, 4K up to 60 fps"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": "Android",
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "panasonic-dp-ub820",
+    "category": "source",
+    "brand": "Panasonic",
+    "model": "DP-UB820-K",
+    "name": "Panasonic DP-UB820",
+    "family": "panasonic-4k-blu-ray",
+    "releaseYear": 2019,
+    "msrp": 649.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 649.99,
+        "url": "https://shop.panasonic.com/products/streaming-4k-blu-ray-player-dolby-vision-hd-audio"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://shop.panasonic.com/products/streaming-4k-blu-ray-player-dolby-vision-hd-audio",
+    "imageUrl": "https://shop.panasonic.com/cdn/shop/products/gtjp7efwbu6iqyj8np9a.jpg?v=1779298738&width=2048",
+    "summary": "The long-time favorite for people who want Dolby Vision and HDR10+ from discs and good HDR tone mapping on projectors. Price has climbed to $649.99 from about $500 at launch.",
+    "highlights": [
+      "Dolby Vision, HDR10+, HDR10 and HLG",
+      "Twin HDMI outputs to split video and audio",
+      "Wi-Fi built in, plays hi-res audio files"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "panasonic-dp-ub9000",
+    "category": "source",
+    "brand": "Panasonic",
+    "model": "DP-UB9000",
+    "name": "Panasonic DP-UB9000",
+    "family": "panasonic-4k-blu-ray",
+    "releaseYear": 2021,
+    "msrp": 1299.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1299.99,
+        "url": "https://shop.panasonic.com/products/reference-4k-blu-ray-player-dolby-vision-hd-audio-dp-ub9000p1k"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1299.99,
+        "url": "https://listenup.com/products/panasonic-dp-ub9000p1k-4k-ultra-hd-blu-ray-player"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://shop.panasonic.com/products/reference-4k-blu-ray-player-dolby-vision-hd-audio-dp-ub9000p1k",
+    "imageUrl": "https://shop.panasonic.com/cdn/shop/products/vgl4lnqxiqvduwvedzwy.jpg?v=1779298736&width=2048",
+    "summary": "Panasonic's reference disc player, with the best HDR processing of any consumer player. Worth it for a dedicated room with a good projector or OLED and a stereo system that uses the balanced outputs.",
+    "highlights": [
+      "Dolby Vision, HDR10+, HDR10 and HLG",
+      "XLR and RCA analog outputs, ESS 32-bit DAC",
+      "Twin HDMI, rigid aluminum chassis"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "panasonic-dp-ub420",
+    "category": "source",
+    "brand": "Panasonic",
+    "model": "DP-UB420-K",
+    "name": "Panasonic DP-UB420",
+    "family": "panasonic-4k-blu-ray",
+    "releaseYear": 2021,
+    "msrp": 369.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 369.99,
+        "url": "https://shop.panasonic.com/products/streaming-4k-blu-ray-player-hi-res-audio"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://shop.panasonic.com/products/streaming-4k-blu-ray-player-hi-res-audio",
+    "imageUrl": "https://shop.panasonic.com/cdn/shop/products/rfkafd3xubn1jnzumf3n.jpg?v=1779298739&width=2048",
+    "summary": "A step down from the UB820: HDR10+ and HDR10 but no Dolby Vision. Only sensible if your TV or projector is not Dolby Vision capable.",
+    "highlights": [
+      "HDR10+, HDR10 and HLG",
+      "Twin HDMI, Wi-Fi built in, 4K streaming apps",
+      "Hi-res audio file playback"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "sony-ubp-x700",
+    "category": "source",
+    "brand": "Sony",
+    "model": "UBP-X700",
+    "name": "Sony UBP-X700",
+    "family": "sony-4k-blu-ray",
+    "releaseYear": 2018,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 328,
+        "url": "https://listenup.com/products/sony-ubp-x700-4k-ultra-hd-blu-ray%E2%84%A2-player"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 328,
+        "url": "https://worldwidestereo.com/products/sony-ubp-x700u-4k-ultra-hd-blu-ray-player"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://electronics.sony.com/tv-video/blu-ray-players/p/ubpx700u",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sony-UBP-X700U-4K-Ultra-HD-Blu-ray-Player-Image-01.jpg",
+    "summary": "The budget Dolby Vision disc player most reviewers recommend. Sony Japan ended shipments in october 2026, so US stock may run out.",
+    "highlights": [
+      "Dolby Vision, HDR10 and HLG",
+      "Wi-Fi, Ethernet and streaming apps",
+      "Plays 4K Blu-ray, Blu-ray, DVD and CD"
+    ],
+    "tier": "budget",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "sony-ubp-x800m2",
+    "category": "source",
+    "brand": "Sony",
+    "model": "UBP-X800M2",
+    "name": "Sony UBP-X800M2",
+    "family": "sony-4k-blu-ray",
+    "releaseYear": 2019,
+    "msrp": 299.99,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 328,
+        "url": "https://www.audioadvice.com/products/sony-ubp-x800m2-4k-uhd-blu-ray-disc-player"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 328,
+        "url": "https://listenup.com/products/ubp-x800m2-4k-ultra-hd-blu-ray-player"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://electronics.sony.com/tv-video/blu-ray-players/p/ubpx800m2",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ubp-x800_cw_jpg.jpg",
+    "summary": "Sony's higher-end disc player with Dolby Vision, HDR10 and Hi-Res Audio support. Sony Japan lists it as discontinued, so check US availability before planning around it.",
+    "highlights": [
+      "Dolby Vision, HDR10 and HLG",
+      "Wi-Fi, Ethernet, Bluetooth",
+      "Plays 4K Blu-ray, Blu-ray, DVD, CD and SACD"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "magnetar-udp800-mkii",
+    "category": "source",
+    "brand": "Magnetar",
+    "model": "UDP800 MKII",
+    "name": "Magnetar UDP800 MKII",
+    "family": "magnetar-udp800",
+    "releaseYear": 2025,
+    "msrp": 1899.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1899.99,
+        "url": "https://www.magnetaraudio.com/products/magnetar-udp800-mkii-copy"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1899,
+        "url": "https://www.audioadvice.com/products/magnetar-udp800-mkii-4k-uhd-universal-media-player"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1899.99,
+        "url": "https://worldwidestereo.com/products/magnetar-audio-udp800mkii-4k-universal-blu-ray-media-player"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://magnetar-audio.com/udp800-mkii/",
+    "imageUrl": "https://www.worldwidestereo.com/cdn/shop/files/MagnetarAudio-UDP800MKII-4K-Universal-Blu-Ray-Media-Player-Image-01_1946x.jpg?v=1794417056",
+    "summary": "A universal disc player (UHD Blu-ray, 3D, SACD, DVD-Audio) with Dolby Vision, HDR10+ and balanced XLR audio. For people who want one box for movies and high-end music.",
+    "highlights": [
+      "Dolby Vision, HDR10+ and HDR10",
+      "Balanced XLR and RCA analog outputs",
+      "Plays UHD and 3D Blu-ray, SACD, DVD-Audio"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "magnetar-udp900-mkii",
+    "category": "source",
+    "brand": "Magnetar",
+    "model": "UDP900 MKII",
+    "name": "Magnetar UDP900 MKII",
+    "family": "magnetar-udp900",
+    "releaseYear": 2025,
+    "msrp": 3399.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3399.99,
+        "url": "https://www.magnetaraudio.com/products/magnetar-udp-900-mkii"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3399,
+        "url": "https://www.audioadvice.com/products/magnetar-udp900-mkii-4k-blu-ray-ultra-hd-player"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 3399.99,
+        "url": "https://worldwidestereo.com/products/magnetar-audio-udp900mkii-4k-7-2-channel-universal-blu-ray-media-player"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://magnetar-audio.com/udp900-mkii/",
+    "imageUrl": "https://www.worldwidestereo.com/cdn/shop/files/MagnetarAudio-UDP900MKII-4K-7-2-Channel-Universal-Blu-Ray-Media-Player-Image-01_1946x.jpg?v=1794417056",
+    "summary": "Magnetar's flagship universal player with dual power supplies, ESS Pro DACs and a 7.2-channel analog output. Priced for audiophile systems; a Panasonic UB820 gives most of the picture for a fraction of the cost.",
+    "highlights": [
+      "Dolby Vision, HDR10+ and HDR10",
+      "ESS9038PRO DAC, XLR and 7.1-channel RCA outputs",
+      "Plays UHD and 3D Blu-ray, SACD, DVD-Audio"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "reavon-ubr-x200",
+    "category": "source",
+    "brand": "Reavon",
+    "model": "UBR-X200",
+    "name": "Reavon UBR-X200",
+    "family": "reavon-ubr",
+    "releaseYear": 2021,
+    "msrp": 1699,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.reavon.com/",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/1053/6891/2204/files/Reavon-UBR-X200.jpg",
+    "summary": "A heavy steel-chassis universal player with Dolby Vision and HDR10 but no HDR10+. A good alternative to Magnetar for a combined movie and music player.",
+    "highlights": [
+      "Dolby Vision and HDR10",
+      "Plays UHD Blu-ray, 3D, SACD, DVD and CD",
+      "Balanced analog audio outputs"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "reavon-ubr-x110",
+    "category": "source",
+    "brand": "Reavon",
+    "model": "UBR-X110",
+    "name": "Reavon UBR-X110",
+    "family": "reavon-ubr",
+    "releaseYear": 2022,
+    "msrp": 999,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.reavon.com/",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/1053/6891/2204/files/Reavon-UBR-X110.jpg",
+    "summary": "The step between Reavon's entry and flagship players: steel build, dual HDMI outputs, DVD-Audio and SACD support. Plays almost every disc format.",
+    "highlights": [
+      "Dolby Vision and HDR10",
+      "Dual HDMI outputs, SDR/HDR preset mode",
+      "Plays SACD, DVD-Audio, UHD and 3D Blu-ray"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "sony-playstation-5-slim-disc",
+    "category": "source",
+    "brand": "Sony",
+    "model": "CFI-2000",
+    "name": "PlayStation 5 Slim (Disc)",
+    "family": "sony-playstation-5",
+    "releaseYear": 2023,
+    "msrp": 649.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 649,
+        "url": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.playstation.com/en-us/ps5/",
+    "imageUrl": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-product-thumbnail-01-en-14sep21?$facebook$",
+    "summary": "The console to buy if you want a 4K Blu-ray drive and 4K120 gaming in one box. It has no Dolby Vision and does not pass through Dolby Atmos from discs, so it is a game console first.",
+    "highlights": [
+      "4K 120 Hz and VRR over HDMI 2.1",
+      "4K Blu-ray drive",
+      "HDR10 for games and video"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Console",
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "needsHdmi21": true,
+      "hdr": [
+        "HDR10"
+      ],
+      "atmos": false,
+      "dtsx": false,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "sony-playstation-5-pro",
+    "category": "source",
+    "brand": "Sony",
+    "model": "CFI-7000",
+    "name": "PlayStation 5 Pro",
+    "family": "sony-playstation-5",
+    "releaseYear": 2024,
+    "msrp": 899.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 899,
+        "url": "https://direct.playstation.com/en-us/buy-consoles/playstation5-pro-console"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.playstation.com/en-us/ps5/ps5-pro/",
+    "imageUrl": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-pro-dualsense-image-block-01-en-16aug24?$facebook$",
+    "summary": "Sony's faster PS5 with better ray tracing and upscaling. The disc drive is a separate purchase, so it plays 4K Blu-rays only if you add one.",
+    "highlights": [
+      "4K 120 Hz and VRR over HDMI 2.1",
+      "2 TB storage, add-on disc drive",
+      "PSSR upscaling, HDR10"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Console",
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "needsHdmi21": true,
+      "hdr": [
+        "HDR10"
+      ],
+      "atmos": false,
+      "dtsx": false,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "microsoft-xbox-series-x",
+    "category": "source",
+    "brand": "Microsoft",
+    "model": "Xbox Series X",
+    "name": "Xbox Series X (1TB, disc)",
+    "family": "microsoft-xbox-series",
+    "releaseYear": 2020,
+    "msrp": 799.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 799.99,
+        "url": "https://www.microsoft.com/en-us/d/xbox-series-x/8wj714n3rbtl"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.xbox.com/en-US/consoles/xbox-series-x",
+    "imageUrl": "https://m.media-amazon.com/images/I/61WV2vIMfFL._SL1500_.jpg",
+    "summary": "The most capable game console for a home theater: 4K Blu-ray, Dolby Vision gaming and Dolby Atmos. Its US price rose to $799.99 in august 2026.",
+    "highlights": [
+      "4K 120 Hz and VRR over HDMI 2.1",
+      "4K Blu-ray drive, Dolby Vision, Dolby Atmos",
+      "Doubles as a streaming box"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Console",
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "needsHdmi21": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "microsoft-xbox-series-s-512gb",
+    "category": "source",
+    "brand": "Microsoft",
+    "model": "Xbox Series S",
+    "name": "Xbox Series S (512GB)",
+    "family": "microsoft-xbox-series",
+    "releaseYear": 2020,
+    "msrp": 499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 499.99,
+        "url": "https://www.microsoft.com/en-us/d/xbox-series-s/942j774tp9jn"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.xbox.com/en-US/consoles/xbox-series-s",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hbxViX8PL._SL1500_.jpg",
+    "summary": "The small, disc-less Xbox. Fine as a streamer and for 1440p-class gaming, but it cannot play 4K Blu-rays.",
+    "highlights": [
+      "All-digital, 512 GB storage",
+      "Dolby Vision gaming and Dolby Atmos",
+      "Up to 120 Hz gaming over HDMI 2.1"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Console",
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "needsHdmi21": true,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10"
+      ],
+      "atmos": true,
+      "dtsx": true,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  },
+  {
+    "slug": "nintendo-switch-2",
+    "category": "source",
+    "brand": "Nintendo",
+    "model": "Switch 2",
+    "name": "Nintendo Switch 2",
+    "family": "nintendo-switch-2",
+    "releaseYear": 2025,
+    "msrp": 499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 499.99,
+        "url": "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.nintendo.com/us/gaming-systems/switch-2/",
+    "imageUrl": "https://m.media-amazon.com/images/I/71cXwQTj8tL._SL1500_.jpg",
+    "summary": "Nintendo's 2025 hybrid console, now $499.99 in the US. In TV mode it outputs 4K at 60 fps or up to 120 fps at 1080p/1440p, with HDR10 but no surround bitstream formats.",
+    "highlights": [
+      "4K 60 fps, 120 fps at 1440p and lower in TV mode",
+      "HDR10, 5.1 PCM audio",
+      "Wired LAN port on the dock"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Console",
+      "maxResolution": "4K",
+      "maxRefreshHz": 120,
+      "needsHdmi21": false,
+      "hdr": [
+        "HDR10"
+      ],
+      "atmos": false,
+      "dtsx": false,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": false,
+      "multiRegion": false
+    }
+  }
+]
