@@ -1,15 +1,16 @@
 'use client'
 
 /**
- * STUB, filled by phase 3.
- *
- * The header's "My build" button reads the current build through this hook. Phase 3 replaces the
- * body with the real source (hooks/useCurrentBuild.ts) and keeps the return shape:
+ * The header's "My build" button reads the current build through this hook:
  * - itemCount: parts in the build, counting each speaker pair or sub as one line item
- * - total: sum of best prices in USD, or null while unknown
- * - href: where the button goes (the current build, or /build for a new one)
+ * - total: sum of best prices in USD (msrp when unpriced), or null while unknown
+ * - href: where the button goes (always /build, which shows the current build)
  * - isLoading: true until the first value arrives, so the button can hold its size
  */
+import { useMemo } from 'react'
+import { totalsOf } from '@/components/build/model'
+import { useCurrentBuild } from '@/hooks/useCurrentBuild'
+
 export type BuildSummary = {
   itemCount: number
   total: number | null
@@ -18,5 +19,10 @@ export type BuildSummary = {
 }
 
 export function useBuildSummary(): BuildSummary {
-  return { itemCount: 0, total: null, href: '/build', isLoading: false }
+  const { build, isLoading } = useCurrentBuild()
+  return useMemo(() => {
+    if (!build) return { itemCount: 0, total: null, href: '/build', isLoading }
+    const t = totalsOf(build.lines)
+    return { itemCount: t.parts, total: t.priced > 0 ? t.total : null, href: '/build', isLoading: false }
+  }, [build, isLoading])
 }

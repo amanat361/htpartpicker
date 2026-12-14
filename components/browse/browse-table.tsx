@@ -1,0 +1,484 @@
+'use client'
+
+import * as Headless from '@headlessui/react'
+import { ArrowDown, ArrowUp, ChevronsUpDown } from 'lucide-react'
+import NextLink from 'next/link'
+import { memo } from 'react'
+import { AddToBuildButton } from '@/components/build/add-to-build'
+import { Checkbox } from '@/components/catalyst/checkbox'
+import { Skeleton } from '@/components/ui/skeleton'
+import { Tooltip } from '@/components/ui/tooltip'
+import { COLUMNS, NAME_COLUMN, PRICE_COLUMN, type Category, type Column } from '@/lib/catalog'
+import { cn } from '@/lib/ui/cn'
+import { formatPrice, pluralize } from '@/lib/ui/format'
+import { CellValue } from './cell'
+import { displayPrice, firstDir, priceUnit, type LeanProduct, type SortState } from './model'
+import { ProductImage } from './product-image'
+import type { CompatResult } from './use-compat'
+
+/** Spec columns shown from lg up; the rest wait for xl so the table never squeezes. */
+const LG_SPEC_COLUMNS = 4
+
+/** The column that names the variant (TVs and screens list one row per size). */
+const PROMINENT: Partial<Record<Category, string>> = { tv: 'size', screen: 'diag', subwoofer: 'driver' }
+
+export function productHref(p: Pick<LeanProduct, 'slug'>): string {
+  return `/product/${p.slug}`
+}
+
+/** "Klipsch" muted, then the name without the brand repeated. */
+export function splitName(p: Pick<LeanProduct, 'brand' | 'name'>): { brand: string; rest: string } {
+  const name = p.name.trim()
+  if (name.toLowerCase().startsWith(`${p.brand.toLowerCase()} `)) return { brand: p.brand, rest: name.slice(p.brand.length + 1) }
+  return { brand: p.brand, rest: name }
+}
+
+export type TableProps = {
+  category: Category
+  rows: readonly LeanProduct[]
+  sort: SortState | null
+  onSort: (next: SortState | null) => void
+  compat: Map<string, CompatResult> | null
+  compareIds: ReadonlySet<string>
+  compareFull: boolean
+  onToggleCompare: (p: LeanProduct) => void
+}
+
+// ---------------------------------------------------------------------------
+// Desktop table
+// ---------------------------------------------------------------------------
+
+function SortHeader({
+  column,
+  sort,
+  onSort,
+  first = false,
+  className,
+}: {
+  column: Column
+  sort: SortState | null
+  onSort: TableProps['onSort']
+  /** The name column: tighter left padding next to the checkbox. */
+  first?: boolean
+  className?: string
+}) {
+  const sortable = column.sortKey !== null
+  const active = sort?.id === column.id
+  const right = column.align === 'right'
+  const ariaSort = active ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'
+
+  const click = () => {
+    if (!active) return onSort({ id: column.id, dir: firstDir(column) })
+    // Third click returns to the default order.
+    if (sort.dir === firstDir(column)) return onSort({ id: column.id, dir: sort.dir === 'asc' ? 'desc' : 'asc' })
+    onSort(null)
+  }
+
+  const label = (
+    <span className={cn('flex items-center gap-1', right && 'flex-row-reverse')}>
+      <span className={cn(column.hint && 'underline decoration-fg-subtle/50 decoration-dotted underline-offset-[3px]')}>
+        {column.label}
+      </span>
+      {sortable &&
+        (active ? (
+          sort.dir === 'asc' ? (
+            <ArrowUp aria-hidden="true" className="size-3.5 text-accent-ink" strokeWidth={2} />
+          ) : (
+            <ArrowDown aria-hidden="true" className="size-3.5 text-accent-ink" strokeWidth={2} />
+          )
+        ) : (
+          <ChevronsUpDown aria-hidden="true" className="size-3.5 opacity-0 transition-opacity group-hover:opacity-100" strokeWidth={2} />
+        ))}
+    </span>
+  )
+
+  const button = sortable ? (
+    <button
+      type="button"
+      onClick={click}
+      className={cn(
+        'group -mx-1 inline-flex rounded px-1 py-0.5 whitespace-nowrap transition-colors hover:text-fg',
+        active && 'text-fg'
+      )}
+    >
+      {label}
+    </button>
+  ) : (
+    <span className="inline-flex px-0 py-0.5 whitespace-nowrap">{label}</span>
+  )
+
+  return (
+    <th
+      scope="col"
+      aria-sort={sortable ? ariaSort : undefined}
+      className={cn('border-b border-border-strong py-2 text-xs/5 font-medium text-fg-subtle', first ? 'pr-3 pl-2' : 'px-3', right ? 'text-right' : 'text-left', className)}
+    >
+      {column.hint ? (
+        <Tooltip content={column.hint} side="bottom" align={right ? 'end' : 'start'}>
+          {button}
+        </Tooltip>
+      ) : (
+        button
+      )}
+    </th>
+  )
+}
+
+function CompatDot({ result }: { result: CompatResult | undefined }) {
+  if (!result) return <span className="block size-2" />
+  const tone =
+    result.status === 'compatible' ? 'bg-ok' : result.status === 'warning' ? 'bg-warn' : 'bg-err'
+  const top = result.issues.find((i) => i.severity === 'error' || i.severity === 'warning')
+  const text =
+    result.status === 'compatible'
+      ? 'Works with your build'
+      : top
+        ? top.title
+        : result.status === 'warning'
+          ? 'Works, with a warning'
+          : 'Conflicts with your build'
+  return (
+    <Tooltip content={text} side="top" align="start">
+      <span tabIndex={0} className="flex size-5 items-center justify-center rounded-full">
+        <span className={cn('size-2 rounded-full', tone)} />
+        <span className="sr-only">{text}</span>
+      </span>
+    </Tooltip>
+  )
+}
+
+function PriceCell({ p, align = 'right' }: { p: LeanProduct; align?: 'right' | 'left' }) {
+  const price = displayPrice(p)
+  const unit = priceUnit(p)
+  const sub =
+    p.priceCount > 1
+      ? pluralize(p.priceCount, 'retailer')
+      : p.priceCount === 1
+        ? p.bestRetailer
+        : price !== null
+          ? 'MSRP'
+          : null
+  return (
+    <div className={cn('flex flex-col', align === 'right' ? 'items-end' : 'items-start')}>
+      <span className="text-sm/5 font-medium whitespace-nowrap text-fg tabular-nums">
+        {price === null ? (
+          <span className="font-normal text-fg-subtle">No price</span>
+        ) : (
+          <>
+            {formatPrice(price, 'whole')}
+            {unit && <span className="ml-1 text-xs font-normal text-fg-subtle">{unit === 'pair' ? 'per pair' : 'each'}</span>}
+          </>
+        )}
+      </span>
+      {sub && <span className="text-xs/4 whitespace-nowrap text-fg-subtle">{sub}</span>}
+    </div>
+  )
+}
+
+function NameCell({ p }: { p: LeanProduct }) {
+  const { brand, rest } = splitName(p)
+  return (
+    <div className="flex min-w-0 items-center gap-3">
+      <ProductImage src={p.imageUrl} alt="" category={p.category} size="xs" />
+      <div className="min-w-0">
+        <NextLink
+          href={productHref(p)}
+          className="block truncate rounded-sm text-sm/5 font-medium text-fg after:absolute after:inset-y-0 after:right-0 after:left-0 hover:underline hover:decoration-fg-subtle hover:underline-offset-2"
+          title={p.name}
+        >
+          <span className="font-normal text-fg-muted">{brand}</span> {rest}
+        </NextLink>
+        <span className="block truncate font-mono text-[11px]/4 text-fg-subtle">{p.model}</span>
+      </div>
+    </div>
+  )
+}
+
+function CompareBox({ p, checked, disabled, onToggle }: { p: LeanProduct; checked: boolean; disabled: boolean; onToggle: () => void }) {
+  const box = (
+    <Checkbox
+      checked={checked}
+      disabled={disabled}
+      onChange={onToggle}
+      aria-label={checked ? `Remove ${p.name} from compare` : `Compare ${p.name}`}
+      className="relative z-10"
+    />
+  )
+  return disabled ? (
+    <Tooltip content="Compare holds 4 parts" side="top" align="start">
+      <span className="inline-flex">{box}</span>
+    </Tooltip>
+  ) : (
+    box
+  )
+}
+
+const Row = memo(function Row({
+  p,
+  category,
+  specCols,
+  compat,
+  showCompat,
+  inCompare,
+  compareFull,
+  onToggleCompare,
+}: {
+  p: LeanProduct
+  category: Category
+  specCols: readonly Column[]
+  compat: CompatResult | undefined
+  showCompat: boolean
+  inCompare: boolean
+  compareFull: boolean
+  onToggleCompare: (p: LeanProduct) => void
+}) {
+  const prominent = PROMINENT[category]
+  return (
+    <tr className={cn('transition-colors duration-150', inCompare ? 'bg-accent-soft/40 hover:bg-accent-soft/60' : 'hover:bg-raised')}>
+      <td className="w-9 border-b border-border py-2 pr-1 pl-2 align-middle">
+        <CompareBox p={p} checked={inCompare} disabled={!inCompare && compareFull} onToggle={() => onToggleCompare(p)} />
+      </td>
+      {showCompat && (
+        <td className="w-6 border-b border-border px-0 py-2 align-middle">
+          <span className="relative z-10 inline-flex">
+            <CompatDot result={compat} />
+          </span>
+        </td>
+      )}
+      <td className="relative max-w-0 border-b border-border py-2 pr-3 pl-2 align-middle">
+        <NameCell p={p} />
+      </td>
+      {specCols.map((c, i) => (
+        <td
+          key={c.id}
+          className={cn(
+            'border-b border-border px-3 py-2 align-middle text-sm/5 whitespace-nowrap',
+            c.align === 'right' ? 'text-right' : 'text-left',
+            i >= LG_SPEC_COLUMNS && 'hidden xl:table-cell',
+            c.id === prominent ? 'font-medium text-fg' : 'text-fg-muted'
+          )}
+        >
+          <CellValue product={p} column={c} />
+        </td>
+      ))}
+      <td className="border-b border-border px-3 py-2 text-right align-middle">
+        <PriceCell p={p} />
+      </td>
+      <td className="w-px border-b border-border py-2 pr-2 pl-1 text-right align-middle">
+        <span className="relative z-10 inline-flex">
+          <AddToBuildButton product={p} size="sm" />
+        </span>
+      </td>
+    </tr>
+  )
+})
+
+export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, compareFull, onToggleCompare }: TableProps) {
+  const specCols = COLUMNS[category]
+  const showCompat = compat !== null
+  return (
+    <div className="max-lg:hidden">
+      <table className="w-full border-separate border-spacing-0 text-left tabular-nums">
+        <caption className="sr-only">Parts, sortable by column</caption>
+        <thead className="sticky top-14 z-20 bg-bg">
+          <tr>
+            <th scope="col" className="w-9 border-b border-border-strong py-2 pr-1 pl-2">
+              <span className="sr-only">Compare</span>
+            </th>
+            {showCompat && (
+              <th scope="col" className="w-6 border-b border-border-strong px-0 py-2">
+                <span className="sr-only">Compatibility</span>
+              </th>
+            )}
+            <SortHeader column={NAME_COLUMN} sort={sort} onSort={onSort} first />
+            {specCols.map((c, i) => (
+              <SortHeader
+                key={c.id}
+                column={c}
+                sort={sort}
+                onSort={onSort}
+                className={cn(i >= LG_SPEC_COLUMNS && 'hidden xl:table-cell')}
+              />
+            ))}
+            <SortHeader column={PRICE_COLUMN} sort={sort} onSort={onSort} />
+            <th scope="col" className="w-px border-b border-border-strong py-2 pr-2 pl-1">
+              <span className="sr-only">Add to build</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((p) => (
+            <Row
+              key={p._id}
+              p={p}
+              category={category}
+              specCols={specCols}
+              compat={compat?.get(p._id)}
+              showCompat={showCompat}
+              inCompare={compareIds.has(p._id)}
+              compareFull={compareFull}
+              onToggleCompare={onToggleCompare}
+            />
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
+// ---------------------------------------------------------------------------
+// Phone and tablet list
+// ---------------------------------------------------------------------------
+
+export function BrowseList({ category, rows, compat, compareIds, compareFull, onToggleCompare }: TableProps) {
+  const mobileCols = COLUMNS[category].filter((c) => c.mobile).slice(0, 3)
+  const prominent = PROMINENT[category]
+  return (
+    <ul className="divide-y divide-border border-y border-border lg:hidden">
+      {rows.map((p) => {
+        const { brand, rest } = splitName(p)
+        const inCompare = compareIds.has(p._id)
+        const result = compat?.get(p._id)
+        return (
+          <li key={p._id} className={cn('relative flex gap-3 py-3', inCompare && 'bg-accent-soft/40')}>
+            <div className="relative">
+              <ProductImage src={p.imageUrl} alt="" category={p.category} size="md" />
+              {compat && result && (
+                <span className="absolute -top-1 -left-1 z-10 rounded-full bg-bg p-0.5">
+                  <CompatDot result={result} />
+                </span>
+              )}
+            </div>
+            <div className="flex min-w-0 flex-1 flex-col">
+              <div className="flex items-start gap-3">
+                <div className="min-w-0 flex-1">
+                  <NextLink
+                    href={productHref(p)}
+                    className="line-clamp-2 text-[15px]/5 font-medium text-fg after:absolute after:inset-0"
+                  >
+                    <span className="font-normal text-fg-muted">{brand}</span> {rest}
+                  </NextLink>
+                </div>
+                <div className="shrink-0 pt-px">
+                  <PriceCell p={p} />
+                </div>
+              </div>
+              <dl className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-[13px]/5 text-fg-muted">
+                {mobileCols.map((c) => (
+                  <div key={c.id} className="flex min-w-0 items-baseline gap-1">
+                    <dt className="sr-only">{c.label}</dt>
+                    <dd className={cn('truncate', c.id === prominent && 'font-medium text-fg')}>
+                      <CellValue product={p} column={c} />
+                      {c.format === 'bool' && <span className="ml-1">{c.label}</span>}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+              <div className="relative z-10 mt-2 flex items-center justify-between gap-3">
+                <Headless.Field className="flex items-center gap-2">
+                  <Checkbox
+                    checked={inCompare}
+                    disabled={!inCompare && compareFull}
+                    onChange={() => onToggleCompare(p)}
+                  />
+                  <Headless.Label className="text-[13px]/5 text-fg-muted select-none data-disabled:opacity-50">Compare</Headless.Label>
+                </Headless.Field>
+                <AddToBuildButton product={p} size="sm" />
+              </div>
+            </div>
+          </li>
+        )
+      })}
+    </ul>
+  )
+}
+
+// ---------------------------------------------------------------------------
+// Skeletons (same structure as the real thing)
+// ---------------------------------------------------------------------------
+
+const WIDTHS = [62, 48, 70, 55, 66, 44, 58, 72, 50, 64]
+
+export function BrowseTableSkeleton({ category, rows = 10 }: { category: Category; rows?: number }) {
+  const specCols = COLUMNS[category]
+  return (
+    <>
+      <div className="max-lg:hidden" aria-hidden="true">
+        <table className="w-full border-separate border-spacing-0">
+          <thead>
+            <tr>
+              <th className="w-9 border-b border-border-strong py-2 pr-1 pl-2" />
+              <th className="border-b border-border-strong py-2 pr-3 pl-2 text-left text-xs/5 font-medium text-fg-subtle">
+                {NAME_COLUMN.label}
+              </th>
+              {specCols.map((c, i) => (
+                <th
+                  key={c.id}
+                  className={cn(
+                    'border-b border-border-strong px-3 py-2 text-xs/5 font-medium whitespace-nowrap text-fg-subtle',
+                    c.align === 'right' ? 'text-right' : 'text-left',
+                    i >= LG_SPEC_COLUMNS && 'hidden xl:table-cell'
+                  )}
+                >
+                  {c.label}
+                </th>
+              ))}
+              <th className="border-b border-border-strong px-3 py-2 text-right text-xs/5 font-medium text-fg-subtle">
+                {PRICE_COLUMN.label}
+              </th>
+              <th className="w-px border-b border-border-strong py-2 pr-2 pl-1" />
+            </tr>
+          </thead>
+          <tbody>
+            {Array.from({ length: rows }, (_, r) => (
+              <tr key={r}>
+                <td className="border-b border-border py-2 pr-1 pl-2">
+                  <Skeleton className="size-4 rounded-[0.3125rem]" />
+                </td>
+                <td className="border-b border-border py-2 pr-3 pl-2">
+                  <div className="flex items-center gap-3">
+                    <Skeleton className="size-10 shrink-0 rounded-md" />
+                    <div className="w-full space-y-1.5">
+                      <Skeleton className="h-3.5" style={{ width: `${WIDTHS[r % WIDTHS.length]}%` }} />
+                      <Skeleton className="h-2.5 w-20" />
+                    </div>
+                  </div>
+                </td>
+                {specCols.map((c, i) => (
+                  <td key={c.id} className={cn('border-b border-border px-3 py-2', i >= LG_SPEC_COLUMNS && 'hidden xl:table-cell')}>
+                    <Skeleton className={cn('h-3.5 w-10', c.align === 'right' && 'ml-auto')} />
+                  </td>
+                ))}
+                <td className="border-b border-border px-3 py-2">
+                  <Skeleton className="ml-auto h-3.5 w-14" />
+                  <Skeleton className="mt-1.5 ml-auto h-2.5 w-16" />
+                </td>
+                <td className="border-b border-border py-2 pr-2 pl-1">
+                  <Skeleton className="h-8 w-[6.5rem] rounded-lg" />
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <ul className="divide-y divide-border border-y border-border lg:hidden" aria-hidden="true">
+        {Array.from({ length: Math.min(rows, 6) }, (_, r) => (
+          <li key={r} className="flex gap-3 py-3">
+            <Skeleton className="size-20 shrink-0 rounded-lg" />
+            <div className="flex-1 space-y-2">
+              <div className="flex justify-between gap-3">
+                <Skeleton className="h-4" style={{ width: `${WIDTHS[r]}%` }} />
+                <Skeleton className="h-4 w-14" />
+              </div>
+              <Skeleton className="h-3 w-1/2" />
+              <div className="flex justify-between pt-1.5">
+                <Skeleton className="h-4 w-20" />
+                <Skeleton className="h-8 w-[6.5rem] rounded-lg" />
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </>
+  )
+}

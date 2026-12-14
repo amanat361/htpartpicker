@@ -1,0 +1,612 @@
+'use client'
+
+import * as Headless from '@headlessui/react'
+import { useQuery } from 'convex/react'
+import { Search, SearchX, SlidersHorizontal, X } from 'lucide-react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { Button } from '@/components/catalyst/button'
+import { Select } from '@/components/catalyst/select'
+import { EmptyState } from '@/components/ui/empty-state'
+import { Kbd } from '@/components/ui/kbd'
+import { Skeleton } from '@/components/ui/skeleton'
+import { api } from '@/convex/_generated/api'
+import {
+  CATEGORY_BY_KEY,
+  columnsFor,
+  facetsFor,
+  type Category,
+  type Facet,
+} from '@/lib/catalog'
+import { formatNumber, formatPrice } from '@/lib/ui/format'
+import { BrowseList, BrowseTable, BrowseTableSkeleton } from './browse-table'
+import { optionLabel } from './cell'
+import { useCompare } from './compare-store'
+import { CompareTray } from './compare-tray'
+import { LoadErrorBoundary } from './error-boundary'
+import { FilterRail } from './filter-rail'
+import {
+  activeFilterCount,
+  applyFilters,
+  categoryNoun,
+  clearFilters,
+  firstDir,
+  loosenSuggestions,
+  sortableColumns,
+  sortRows,
+  withoutFilter,
+  type BrowseState,
+  type LeanProduct,
+  type SortState,
+} from './model'
+import { RoleTabs } from './role-tabs'
+import { useBrowseState } from './use-browse-state'
+import { useCompat } from './use-compat'
+
+/**
+ * The category workhorse: filter rail, toolbar, sortable table (stacked list on phones), compare
+ * tray. Reads the URL, so render it inside <Suspense> with <CategoryBrowserSkeleton> as fallback.
+ */
+export function CategoryBrowser({ category }: { category: Category }) {
+  return (
+    <LoadErrorBoundary>
+      <Browser category={category} />
+    </LoadErrorBoundary>
+  )
+}
+
+function Browser({ category }: { category: Category }) {
+  const meta = CATEGORY_BY_KEY[category]
+  const allRows = useQuery(api.products.listByCategory, { category })
+  const [state, setState] = useBrowseState(category)
+  const compat = useCompat(allRows)
+  const compare = useCompare(category)
+  const [sheetOpen, setSheetOpen] = useState(false)
+
+  const facets = useMemo(() => facetsFor(category), [category])
+  const isSpeaker = category === 'speaker'
+  const compatOn = state.compat && compat.active
+  const extra = compatOn ? compat.isOk : undefined
+
+  const filtered = useMemo(
+    () => (allRows ? applyFilters(allRows, category, state, { extra }) : undefined),
+    [allRows, category, state, extra]
+  )
+  const sorted = useMemo(() => (filtered ? sortRows(filtered, category, state.sort) : undefined), [filtered, category, state.sort])
+
+  // Rows under every filter but one facet, memoized per facet for this state.
+  const rowsExcept = useMemo(() => {
+    const cache = new Map<string, LeanProduct[]>()
+    return (facetId: string) => {
+      if (!allRows) return []
+      let hit = cache.get(facetId)
+      if (!hit) {
+        hit = applyFilters(allRows, category, state, { skipFacet: facetId, extra })
+        cache.set(facetId, hit)
+      }
+      return hit
+    }
+  }, [allRows, category, state, extra])
+
+  const compatCount = useMemo(
+    () => (allRows && compat.active ? applyFilters(allRows, category, state, { extra: compat.isOk }).length : 0),
+    [allRows, category, state, compat.active, compat.isOk]
+  )
+
+  const compareIds = useMemo(() => new Set(compare.items.map((i) => i.id)), [compare.items])
+  const toggle = compare.toggle
+  const toggleCompare = useCallback(
+    (p: LeanProduct) => {
+      toggle({ id: p._id, name: p.name, brand: p.brand, imageUrl: p.imageUrl })
+    },
+    [toggle]
+  )
+
+  const update = useCallback((fn: (prev: BrowseState) => BrowseState) => setState(fn), [setState])
+  const onSort = useCallback((sort: SortState | null) => setState((s) => ({ ...s, sort })), [setState])
+  const activeCount = activeFilterCount({ ...state, compat: compatOn })
+
+  if (allRows === undefined || sorted === undefined) {
+    return <BrowserSkeleton category={category} />
+  }
+
+  if (allRows.length === 0) {
+    return (
+      <EmptyState
+        icon={SearchX}
+        title={`No ${categoryNoun(meta, 2)} yet`}
+        description="This part of the catalog is still being filled in. Check back soon."
+      />
+    )
+  }
+
+  const rail = (
+    <FilterRail
+      category={category}
+      facets={facets}
+      allRows={allRows}
+      rowsExcept={rowsExcept}
+      state={state}
+      setState={update}
+      hidden={isSpeaker ? ['role'] : []}
+      compat={compat.active ? { enabled: state.compat, count: compatCount, buildName: compat.buildName } : undefined}
+    />
+  )
+
+  const resultLabel = `${formatNumber(sorted.length, 0)} ${categoryNoun(meta, sorted.length)}`
+
+  return (
+    <div>
+      {isSpeaker && (
+        <div className="mb-5">
+          <RoleTabs
+            rows={rowsExcept('role')}
+            allRows={allRows}
+            selected={state.enums.role ?? []}
+            onSelect={(role) => setState((s) => ({ ...s, enums: { ...s.enums, role: role ? [role] : [] } }))}
+          />
+        </div>
+      )}
+
+      <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-8">
+        <aside aria-label="Filters" className="max-lg:hidden">
+          <div className="sticky top-[4.5rem] -mr-3 max-h-[calc(100dvh-5.5rem)] overflow-y-auto overscroll-contain pr-3 pb-8">
+            <div className="flex h-9 items-center justify-between">
+              <h2 className="text-sm/5 font-semibold text-fg">Filters</h2>
+              {activeCount > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setState(clearFilters)}
+                  className="rounded px-1 text-xs/5 font-medium text-fg-muted transition-colors hover:text-fg"
+                >
+                  Clear all
+                </button>
+              )}
+            </div>
+            <div className="mt-2 border-t border-border pt-3">{rail}</div>
+          </div>
+        </aside>
+
+        <div className="min-w-0">
+          <Toolbar
+            category={category}
+            state={state}
+            setState={setState}
+            resultLabel={resultLabel}
+            activeCount={activeCount}
+            onOpenFilters={() => setSheetOpen(true)}
+          />
+          <ActiveChips category={category} facets={facets} state={state} compatOn={compatOn} setState={setState} />
+
+          {sorted.length === 0 ? (
+            <NoResults
+              category={category}
+              allRows={allRows}
+              state={state}
+              compatOk={compat.active ? compat.isOk : null}
+              setState={setState}
+            />
+          ) : (
+            <div className="mt-3">
+              <BrowseTable
+                category={category}
+                rows={sorted}
+                sort={state.sort}
+                onSort={onSort}
+                compat={compat.active ? compat.results : null}
+                compareIds={compareIds}
+                compareFull={compare.isFull}
+                onToggleCompare={toggleCompare}
+              />
+              <BrowseList
+                category={category}
+                rows={sorted}
+                sort={state.sort}
+                onSort={onSort}
+                compat={compat.active ? compat.results : null}
+                compareIds={compareIds}
+                compareFull={compare.isFull}
+                onToggleCompare={toggleCompare}
+              />
+            </div>
+          )}
+          <CompareTray category={category} />
+        </div>
+      </div>
+
+      <FilterSheet
+        open={sheetOpen}
+        onClose={() => setSheetOpen(false)}
+        resultLabel={resultLabel}
+        canClear={activeCount > 0}
+        onClear={() => setState(clearFilters)}
+      >
+        {rail}
+      </FilterSheet>
+    </div>
+  )
+}
+
+// ---------------------------------------------------------------------------
+// Toolbar: count, text filter, sort, filters button (phones)
+// ---------------------------------------------------------------------------
+
+function sortOptions(category: Category) {
+  const out: { value: string; label: string }[] = [
+    { value: '', label: 'Price, low to high' },
+    { value: '-price', label: 'Price, high to low' },
+    { value: 'name', label: 'Name, A to Z' },
+  ]
+  for (const c of sortableColumns(category)) {
+    if (c.id === 'price' || c.id === 'name') continue
+    const dir = firstDir(c)
+    const numeric = c.format !== 'text' && c.format !== 'mono'
+    const label = numeric
+      ? `${c.label}, ${dir === 'desc' ? 'high to low' : 'low to high'}`
+      : `${c.label}, A to Z`
+    out.push({ value: `${dir === 'desc' ? '-' : ''}${c.id}`, label })
+  }
+  return out
+}
+
+function Toolbar({
+  category,
+  state,
+  setState,
+  resultLabel,
+  activeCount,
+  onOpenFilters,
+}: {
+  category: Category
+  state: BrowseState
+  setState: (fn: (prev: BrowseState) => BrowseState) => void
+  resultLabel: string
+  activeCount: number
+  onOpenFilters: () => void
+}) {
+  const meta = CATEGORY_BY_KEY[category]
+  const [text, setText] = useState(state.q)
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const sent = useRef(state.q)
+
+  // Follow outside changes (Clear all, back) without clobbering typing.
+  useEffect(() => {
+    if (state.q !== sent.current) {
+      sent.current = state.q
+      setText(state.q)
+    }
+  }, [state.q])
+  useEffect(() => () => {
+    if (timer.current) clearTimeout(timer.current)
+  }, [])
+
+  const push = (value: string, delay: number) => {
+    if (timer.current) clearTimeout(timer.current)
+    const go = () => {
+      sent.current = value
+      setState((s) => ({ ...s, q: value }))
+    }
+    if (delay === 0) go()
+    else timer.current = setTimeout(go, delay)
+  }
+
+  const options = useMemo(() => sortOptions(category), [category])
+  const sortValue = state.sort ? `${state.sort.dir === 'desc' ? '-' : ''}${state.sort.id}` : ''
+  const known = options.some((o) => o.value === sortValue)
+  const col = state.sort ? columnsFor(category).find((c) => c.id === state.sort?.id) : undefined
+
+  return (
+    <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+      <p className="mr-auto text-sm/5 font-medium text-fg tabular-nums" aria-live="polite">
+        {resultLabel}
+      </p>
+      <div className="flex w-full items-center gap-2 sm:w-auto">
+        <label className="relative flex h-9 min-w-0 flex-1 items-center rounded-lg border border-border-strong bg-panel shadow-card focus-within:ring-2 focus-within:ring-accent sm:w-60 sm:flex-none">
+          <span className="sr-only">Filter {meta.plural.toLowerCase()} by name</span>
+          <Search aria-hidden="true" className="ml-2.5 size-4 shrink-0 text-fg-subtle" strokeWidth={1.75} />
+          <input
+            type="search"
+            data-search-target
+            value={text}
+            onChange={(e) => {
+              setText(e.target.value)
+              push(e.target.value, 200)
+            }}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape' && text) {
+                e.preventDefault()
+                setText('')
+                push('', 0)
+              }
+            }}
+            placeholder="Filter by name or model"
+            autoComplete="off"
+            spellCheck={false}
+            className="h-full w-full min-w-0 bg-transparent px-2 text-sm text-fg outline-none placeholder:text-fg-subtle [&::-webkit-search-cancel-button]:hidden"
+          />
+          {text ? (
+            <button
+              type="button"
+              aria-label="Clear text filter"
+              onClick={() => {
+                setText('')
+                push('', 0)
+              }}
+              className="mr-1.5 inline-flex size-6 shrink-0 items-center justify-center rounded-md text-fg-subtle hover:bg-raised hover:text-fg"
+            >
+              <X aria-hidden="true" className="size-3.5" strokeWidth={2} />
+            </button>
+          ) : (
+            <Kbd className="mr-2 max-sm:hidden">/</Kbd>
+          )}
+        </label>
+        <div className="w-40 shrink-0 max-sm:flex-1 lg:hidden xl:block xl:w-48">
+          <Select
+            aria-label="Sort"
+            value={known ? sortValue : '__custom'}
+            onChange={(e) => {
+              const v = e.target.value
+              if (v === '__custom') return
+              setState((s) => ({
+                ...s,
+                sort: v === '' ? null : { id: v.replace(/^-/, ''), dir: v.startsWith('-') ? 'desc' : 'asc' },
+              }))
+            }}
+          >
+            {!known && col && state.sort && (
+              <option value="__custom">
+                {col.label}, {state.sort.dir === 'desc' ? 'high to low' : 'low to high'}
+              </option>
+            )}
+            {options.map((o) => (
+              <option key={o.value} value={o.value}>
+                {o.label}
+              </option>
+            ))}
+          </Select>
+        </div>
+        <Button outline onClick={onOpenFilters} className="shrink-0 lg:hidden">
+          <SlidersHorizontal data-slot="icon" aria-hidden="true" />
+          Filters
+          {activeCount > 0 && (
+            <span className="-mr-1 inline-flex h-5 min-w-5 items-center justify-center rounded-md bg-accent px-1 text-xs font-semibold text-accent-fg tabular-nums">
+              {activeCount}
+            </span>
+          )}
+        </Button>
+      </div>
+    </div>
+  )
+}
+
+// ---------------------------------------------------------------------------
+// Active filter chips
+// ---------------------------------------------------------------------------
+
+function rangeText(facet: Facet & { kind: 'range' }, min: number | null, max: number | null): string {
+  const f = (n: number) =>
+    facet.format === 'price' ? (formatPrice(n, 'whole') ?? '') : `${facet.format === 'decimal' ? n.toFixed(facet.decimals ?? 1) : formatNumber(n, 0)}${facet.unit ? ` ${facet.unit}` : ''}`
+  if (min !== null && max !== null) return `${f(min)} to ${f(max)}`
+  if (min !== null) return `${f(min)} or more`
+  return `up to ${f(max as number)}`
+}
+
+function ActiveChips({
+  category,
+  facets,
+  state,
+  compatOn,
+  setState,
+}: {
+  category: Category
+  facets: Facet[]
+  state: BrowseState
+  compatOn: boolean
+  setState: (fn: (prev: BrowseState) => BrowseState) => void
+}) {
+  const chips: { key: string; label: string; remove: () => void }[] = []
+  if (state.q.trim()) chips.push({ key: 'q', label: `“${state.q.trim()}”`, remove: () => setState((s) => ({ ...s, q: '' })) })
+  if (compatOn) chips.push({ key: 'compat', label: 'Compatible with my build', remove: () => setState((s) => ({ ...s, compat: false })) })
+  for (const f of facets) {
+    if (f.kind === 'enum') {
+      // Speaker role lives in the tabs.
+      if (category === 'speaker' && f.id === 'role') continue
+      for (const v of state.enums[f.id] ?? []) {
+        chips.push({
+          key: `${f.id}:${v}`,
+          label: f.id === 'brand' ? v : `${f.label}: ${optionLabel(category, f.key, v) ?? v}`,
+          remove: () => setState((s) => ({ ...s, enums: { ...s.enums, [f.id]: (s.enums[f.id] ?? []).filter((x) => x !== v) } })),
+        })
+      }
+    } else if (f.kind === 'range') {
+      const r = state.ranges[f.id]
+      if (r && (r.min !== null || r.max !== null)) {
+        chips.push({ key: f.id, label: `${f.label} ${rangeText(f, r.min, r.max)}`, remove: () => setState((s) => withoutFilter(s, f.id)) })
+      }
+    } else if (state.bools[f.id]) {
+      chips.push({ key: f.id, label: f.checkboxLabel, remove: () => setState((s) => withoutFilter(s, f.id)) })
+    }
+  }
+  if (chips.length === 0) return null
+  return (
+    <div className="mt-3 flex flex-wrap items-center gap-1.5">
+      {chips.map((c) => (
+        <button
+          key={c.key}
+          type="button"
+          onClick={c.remove}
+          aria-label={`Remove filter ${c.label}`}
+          className="group inline-flex h-7 max-w-full items-center gap-1 rounded-md bg-fg/7 pr-1.5 pl-2 text-xs/5 font-medium text-fg-muted transition-colors hover:bg-fg/12 hover:text-fg"
+        >
+          <span className="truncate">{c.label}</span>
+          <X aria-hidden="true" className="size-3 shrink-0 text-fg-subtle group-hover:text-fg" strokeWidth={2} />
+        </button>
+      ))}
+      {chips.length > 1 && (
+        <button
+          type="button"
+          onClick={() => setState(clearFilters)}
+          className="ml-1 rounded px-1 text-xs/5 font-medium text-fg-muted transition-colors hover:text-fg"
+        >
+          Clear all
+        </button>
+      )}
+    </div>
+  )
+}
+
+// ---------------------------------------------------------------------------
+// No results: name the filter to loosen
+// ---------------------------------------------------------------------------
+
+function NoResults({
+  category,
+  allRows,
+  state,
+  compatOk,
+  setState,
+}: {
+  category: Category
+  allRows: readonly LeanProduct[]
+  state: BrowseState
+  compatOk: ((p: LeanProduct) => boolean) | null
+  setState: (fn: (prev: BrowseState) => BrowseState) => void
+}) {
+  const meta = CATEGORY_BY_KEY[category]
+  const tips = useMemo(() => loosenSuggestions(allRows, category, state, compatOk), [allRows, category, state, compatOk])
+  const top = tips[0]
+  return (
+    <EmptyState
+      icon={SearchX}
+      className="border-t border-border"
+      title={`No ${categoryNoun(meta, 2)} match these filters`}
+      description={
+        top
+          ? `Remove ${top.id === 'q' ? 'the text filter' : `the ${top.label.toLowerCase()} filter`} to see ${formatNumber(top.count, 0)} ${categoryNoun(meta, top.count)}.`
+          : 'Loosen a filter or clear them all.'
+      }
+      action={
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          {top && (
+            <Button outline onClick={() => setState((s) => withoutFilter(s, top.id))}>
+              Remove {top.id === 'q' ? 'text filter' : top.label.toLowerCase()}
+            </Button>
+          )}
+          <Button plain onClick={() => setState(clearFilters)}>
+            Clear all filters
+          </Button>
+        </div>
+      }
+    />
+  )
+}
+
+// ---------------------------------------------------------------------------
+// Phone filter sheet
+// ---------------------------------------------------------------------------
+
+function FilterSheet({
+  open,
+  onClose,
+  resultLabel,
+  canClear,
+  onClear,
+  children,
+}: {
+  open: boolean
+  onClose: () => void
+  resultLabel: string
+  canClear: boolean
+  onClear: () => void
+  children: React.ReactNode
+}) {
+  return (
+    <Headless.Dialog open={open} onClose={onClose} className="relative z-50 lg:hidden">
+      <Headless.DialogBackdrop
+        transition
+        className="fixed inset-0 bg-scrim transition duration-200 ease-out data-closed:opacity-0 data-leave:duration-150"
+      />
+      <Headless.DialogPanel
+        transition
+        className="fixed inset-x-0 bottom-0 flex max-h-[88dvh] flex-col rounded-t-2xl bg-panel shadow-pop ring-1 ring-border-strong transition duration-220 ease-out data-closed:translate-y-full data-leave:duration-180 data-leave:ease-in sm:inset-x-auto sm:inset-y-0 sm:right-0 sm:max-h-none sm:w-[24rem] sm:rounded-none sm:data-closed:translate-x-full sm:data-closed:translate-y-0"
+      >
+        <div className="flex h-14 shrink-0 items-center justify-between border-b border-border pr-2 pl-4">
+          <Headless.DialogTitle className="text-base/6 font-semibold text-fg">Filters</Headless.DialogTitle>
+          <div className="flex items-center gap-1">
+            {canClear && (
+              <Button plain onClick={onClear}>
+                Clear all
+              </Button>
+            )}
+            <Headless.CloseButton
+              aria-label="Close filters"
+              className="inline-flex size-10 items-center justify-center rounded-lg text-fg-muted hover:bg-raised hover:text-fg focus-visible:outline-2 focus-visible:outline-accent"
+            >
+              <X aria-hidden="true" className="size-5" strokeWidth={1.75} />
+            </Headless.CloseButton>
+          </div>
+        </div>
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pt-3 pb-4">{children}</div>
+        <div className="shrink-0 border-t border-border p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+          <Button onClick={onClose} className="w-full">
+            Show {resultLabel}
+          </Button>
+        </div>
+      </Headless.DialogPanel>
+    </Headless.Dialog>
+  )
+}
+
+// ---------------------------------------------------------------------------
+// Skeleton (Suspense fallback and first load)
+// ---------------------------------------------------------------------------
+
+function BrowserSkeleton({ category }: { category: Category }) {
+  return <CategoryBrowserSkeleton category={category} />
+}
+
+/** Mirrors the loaded layout: rail sections, toolbar, table rows. */
+export function CategoryBrowserSkeleton({ category }: { category: Category }) {
+  return (
+    <div role="status" aria-busy="true" aria-live="polite">
+      <span className="sr-only">Loading {CATEGORY_BY_KEY[category].plural.toLowerCase()}</span>
+      {category === 'speaker' && (
+        <div className="mb-5 flex gap-4 border-b border-border pt-1.5 pb-3" aria-hidden="true">
+          {[28, 56, 70, 50, 62, 48, 70].map((w, i) => (
+            <Skeleton key={i} className="h-4 shrink-0" style={{ width: w }} />
+          ))}
+        </div>
+      )}
+      <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-8" aria-hidden="true">
+        <div className="max-lg:hidden">
+          <div className="flex h-9 items-center">
+            <Skeleton className="h-4 w-14" />
+          </div>
+          <div className="mt-2 divide-y divide-border border-t border-border">
+            {[0, 1, 2, 3, 4].map((s) => (
+              <div key={s} className="space-y-2.5 py-4">
+                <Skeleton className="h-3.5 w-24" />
+                <Skeleton className="h-3 w-full" />
+                <Skeleton className="h-3 w-4/5" />
+                {s % 2 === 0 && <Skeleton className="h-3 w-3/5" />}
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="min-w-0">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <Skeleton className="mr-auto h-4 w-20" />
+            <div className="flex w-full gap-2 sm:w-auto">
+              <Skeleton className="h-9 flex-1 rounded-lg sm:w-60 sm:flex-none" />
+              <Skeleton className="h-9 w-40 rounded-lg lg:hidden xl:block xl:w-48" />
+              <Skeleton className="h-9 w-24 rounded-lg lg:hidden" />
+            </div>
+          </div>
+          <div className="mt-3">
+            <BrowseTableSkeleton category={category} />
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
+

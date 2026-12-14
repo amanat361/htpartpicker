@@ -1,10 +1,12 @@
 'use client'
 
 import { BookOpen, Hammer, House, Layers, type LucideIcon } from 'lucide-react'
-import { useMemo } from 'react'
+import { Suspense, useMemo } from 'react'
 import { CommandPaletteProvider, type CommandItem, type CommandSource } from '@/components/ui/command-palette'
 import { CATEGORY_ICONS } from './category-icon'
+import { CommandSources } from './command-sources'
 import { CATEGORIES, NAV_LINKS, categoryHref } from './nav'
+import { HeaderFallback } from './shell-fallback'
 import { SiteHeader } from './site-header'
 
 const PAGE_ICONS: Record<string, LucideIcon> = { '/': House, '/build': Hammer, '/compare': Layers, '/guides': BookOpen }
@@ -28,8 +30,8 @@ function staticCommands(): CommandItem[] {
 
 /**
  * The app chrome every page sits in: sticky header, command palette, main and footer slot.
- * `searchSources` feeds the palette (phase 3 passes product/build/guide search); pages can also
- * register a source with `useCommandSource`.
+ * The palette searches parts, the viewer's builds and guides (CommandSources); `searchSources`
+ * and `useCommandSource` add more.
  */
 export function SiteShell({
   children,
@@ -43,6 +45,7 @@ export function SiteShell({
   const items = useMemo(staticCommands, [])
   return (
     <CommandPaletteProvider items={items} sources={searchSources}>
+      <CommandSources />
       <a
         href="#main"
         className="sr-only z-50 rounded-md bg-accent px-3 py-2 text-sm font-semibold text-accent-fg focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
@@ -50,7 +53,10 @@ export function SiteShell({
         Skip to content
       </a>
       <div className="flex min-h-dvh flex-col">
-        <SiteHeader />
+        {/* The header reads the pathname: on dynamic routes that streams in after the static shell. */}
+        <Suspense fallback={<HeaderFallback />}>
+          <SiteHeader />
+        </Suspense>
         <main id="main" className="flex-1">
           {children}
         </main>

@@ -1,0 +1,267 @@
+'use client'
+
+/**
+ * "Add to build" for tables, product pages and pickers.
+ *
+ * - Picks the slot from the product (a TV goes in Display, a tower in Front L/R).
+ *   When a product fits more than one slot (a bookshelf speaker: front, center,
+ *   surrounds, rears) a small menu asks, open slots first.
+ * - Already in the current build: shows "In build" with a check; its menu
+ *   views the build or removes the part.
+ * - After adding: a toast says where it went, with "View build" (or "Undo"
+ *   when it replaced another part).
+ */
+import * as Headless from '@headlessui/react'
+import { Check, ChevronDown, Plus } from 'lucide-react'
+import { useRouter } from 'next/navigation'
+import { useEffect, useMemo, useState } from 'react'
+import { DropdownDescription, DropdownDivider, DropdownHeading, DropdownItem, DropdownLabel, DropdownMenu, DropdownSection } from '@/components/catalyst/dropdown'
+import type { Id } from '@/convex/_generated/dataModel'
+import { useCurrentBuild } from '@/hooks/useCurrentBuild'
+import { parseLayout, speakerSlotQty, DEFAULT_LAYOUT } from '@/lib/catalog/layout'
+import { isSlot, SLOTS, slotsForProduct, type Slot } from '@/lib/catalog/types'
+import { cn } from '@/lib/ui/cn'
+import { BuildToastPortal, errorMessage, showBuildToast } from './build-toast'
+import { SOUNDBAR_LAYOUT, type BuildWithLines } from './model'
+
+/** What the button needs from a product row (lean or full rows both fit). */
+export type AddableProduct = {
+  _id: Id<'products'>
+  category: string
+  name: string
+  specs: Record<string, unknown>
+}
+
+export type SlotChoice = {
+  slot: Slot
+  label: string
+  /** What's there now in a single slot, which adding replaces. */
+  replaces: string | null
+  /** The layout uses this slot and it is empty. */
+  open: boolean
+  /** The current build has this product in this slot. */
+  inBuild: boolean
+}
+
+function roleOf(product: AddableProduct): string | null {
+  const r = product.specs.role
+  return typeof r === 'string' ? r : null
+}
+
+/** Whether the build's layout uses a slot. */
+function layoutUses(layout: string, slot: Slot): boolean {
+  if (layout === SOUNDBAR_LAYOUT) return ['display', 'screen', 'soundbar', 'subwoofer', 'source'].includes(slot)
+  if (slot === 'soundbar') return false
+  const p = parseLayout(layout)
+  if (!p) return true
+  const q = speakerSlotQty(p)
+  if (slot in q) return q[slot as keyof typeof q] > 0 || slot === 'subwoofer'
+  return true
+}
+
+export type SlotPick = { slot: Slot | null; choices: SlotChoice[]; ambiguous: boolean; inBuild: boolean }
+
+/**
+ * The slots a product can go in for a build, best first: open slots the
+ * layout uses, then filled ones, then slots the layout skips. Pure, so tables
+ * can run it per row (the browse compatibility column uses it, so the slot it
+ * checks is the slot "Add to build" picks).
+ */
+export function pickSlot(
+  product: AddableProduct,
+  build: { layout: string; lines: readonly { slot: Slot; product: { _id: string; name: string } }[] } | null | undefined,
+  preferred?: Slot
+): SlotPick {
+  const fits = slotsForProduct({ category: product.category, speakerRole: roleOf(product) })
+  const layout = build?.layout ?? DEFAULT_LAYOUT
+  const lines = build?.lines ?? []
+  const choices: SlotChoice[] = fits.map((slot) => {
+    const here = lines.filter((l) => l.slot === slot)
+    const inBuild = here.some((l) => l.product._id === product._id)
+    const meta = SLOTS[slot]
+    return {
+      slot,
+      label: meta.label,
+      replaces: !meta.multi && here[0] && !inBuild ? here[0].product.name : null,
+      open: here.length === 0 && layoutUses(layout, slot),
+      inBuild,
+    }
+  })
+  const rank = (c: SlotChoice) => (c.open ? 0 : layoutUses(layout, c.slot) ? 1 : 2)
+  const ordered = [...choices].sort((a, b) => rank(a) - rank(b))
+  const pinned = preferred !== undefined && fits.includes(preferred)
+  return {
+    slot: pinned ? preferred : (ordered[0]?.slot ?? null),
+    choices: ordered,
+    ambiguous: !pinned && fits.length > 1,
+    inBuild: choices.some((c) => c.inBuild),
+  }
+}
+
+/** `pickSlot` for the viewer's current build. */
+export function useSlotForProduct(
+  product: AddableProduct,
+  preferred?: Slot
+): SlotPick & { build: BuildWithLines | null | undefined } {
+  const { build } = useCurrentBuild()
+  return useMemo(() => ({ ...pickSlot(product, build, preferred), build }), [build, product, preferred])
+}
+
+/**
+ * The `?slot=` the build list's "Choose a ..." links put on the browse URL.
+ * Read after mount from window.location (no useSearchParams, so the browse
+ * page's static shell needs no Suspense boundary for it).
+ */
+function useUrlSlot(): Slot | undefined {
+  const [slot, setSlot] = useState<Slot | undefined>(undefined)
+  useEffect(() => {
+    try {
+      const s = new URLSearchParams(window.location.search).get('slot')
+      if (s && isSlot(s)) setSlot(s)
+    } catch {
+      // No URL to read: pick the slot from the product.
+    }
+  }, [])
+  return slot
+}
+
+const sizes = {
+  sm: 'h-8 gap-1.5 px-2.5 text-[0.8125rem]/5 *:data-[slot=icon]:size-3.5',
+  md: 'h-10 gap-2 px-3.5 text-sm/6 *:data-[slot=icon]:size-4',
+}
+
+const solid =
+  'border-[color-mix(in_oklch,var(--color-accent)_70%,black)] bg-accent text-accent-fg shadow-card hover:bg-accent-hover data-open:bg-accent-hover'
+const inBuildStyle = 'border-border-strong bg-ok-soft text-ok hover:bg-ok/20 data-open:bg-ok/20'
+
+export function AddToBuildButton({
+  product,
+  slot: slotProp,
+  size = 'md',
+  className,
+}: {
+  product: AddableProduct
+  slot?: Slot
+  size?: 'sm' | 'md'
+  className?: string
+}) {
+  const router = useRouter()
+  const urlSlot = useUrlSlot()
+  const preferred = slotProp ?? urlSlot
+  const current = useCurrentBuild()
+  const { slot, choices, ambiguous, inBuild, build } = useSlotForProduct(product, preferred)
+  const [busy, setBusy] = useState(false)
+
+  const base = cn(
+    'relative inline-flex shrink-0 items-center justify-center rounded-lg border font-semibold whitespace-nowrap transition-[background-color,scale] duration-150 ease-out active:scale-[0.98]',
+    'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-60',
+    '*:data-[slot=icon]:shrink-0',
+    sizes[size],
+    className
+  )
+
+  async function addTo(target: Slot) {
+    if (busy) return
+    const meta = SLOTS[target]
+    const previous = !meta.multi ? build?.lines.find((l) => l.slot === target) : undefined
+    setBusy(true)
+    try {
+      await current.add(target, product._id)
+      if (previous && previous.product._id !== product._id) {
+        const old = previous
+        showBuildToast({
+          message: `Replaced ${old.product.name} in ${meta.label}`,
+          action: {
+            label: 'Undo',
+            onClick: () => {
+              void current.add(target, old.product._id, old.qty).catch((e: unknown) => {
+                showBuildToast({ message: errorMessage(e), tone: 'err' })
+              })
+            },
+          },
+        })
+      } else {
+        showBuildToast({ message: `Added to ${meta.label}`, action: { label: 'View build', href: '/build' } })
+      }
+    } catch (e) {
+      showBuildToast({ message: errorMessage(e, 'Couldn’t add that part. Try again.'), tone: 'err' })
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  async function removeFrom(target: Slot) {
+    try {
+      await current.remove(target, product._id)
+      showBuildToast({
+        message: `Removed from ${SLOTS[target].label}`,
+        action: { label: 'Undo', onClick: () => void current.add(target, product._id).catch(() => {}) },
+      })
+    } catch (e) {
+      showBuildToast({ message: errorMessage(e), tone: 'err' })
+    }
+  }
+
+  if (slot === null) return null
+
+  // Simple case: one slot and not in the build yet.
+  if (!ambiguous && !inBuild) {
+    return (
+      <>
+        <button type="button" disabled={busy} onClick={() => void addTo(slot)} className={cn(base, solid)}>
+          <Plus data-slot="icon" aria-hidden="true" strokeWidth={2.25} />
+          {size === 'sm' ? 'Add' : 'Add to build'}
+        </button>
+        <BuildToastPortal />
+      </>
+    )
+  }
+
+  const inSlots = choices.filter((c) => c.inBuild)
+  const other = choices.filter((c) => !c.inBuild)
+
+  return (
+    <>
+      <Headless.Menu>
+        <Headless.MenuButton disabled={busy} className={cn(base, inBuild ? inBuildStyle : solid)}>
+          {inBuild ? (
+            <Check data-slot="icon" aria-hidden="true" strokeWidth={2.5} />
+          ) : (
+            <Plus data-slot="icon" aria-hidden="true" strokeWidth={2.25} />
+          )}
+          {inBuild ? 'In build' : size === 'sm' ? 'Add' : 'Add to build'}
+          <ChevronDown data-slot="icon" aria-hidden="true" strokeWidth={2} className="-mr-0.5 opacity-70" />
+        </Headless.MenuButton>
+        <DropdownMenu anchor="bottom end" className="min-w-56">
+          {inSlots.length > 0 && (
+            <DropdownSection>
+              <DropdownItem onClick={() => router.push('/build')}>
+                <DropdownLabel>View build</DropdownLabel>
+              </DropdownItem>
+              {inSlots.map((c) => (
+                <DropdownItem key={`rm-${c.slot}`} onClick={() => void removeFrom(c.slot)}>
+                  <DropdownLabel>Remove from {c.label}</DropdownLabel>
+                </DropdownItem>
+              ))}
+            </DropdownSection>
+          )}
+          {inSlots.length > 0 && other.length > 0 && <DropdownDivider />}
+          {other.length > 0 && (
+            <DropdownSection>
+              <DropdownHeading>{inBuild ? 'Also add to' : 'Add to'}</DropdownHeading>
+              {other.map((c) => (
+                <DropdownItem key={c.slot} onClick={() => void addTo(c.slot)}>
+                  <DropdownLabel>{c.label}</DropdownLabel>
+                  <DropdownDescription>
+                    {c.replaces ? `Replaces ${c.replaces}` : c.open ? 'Empty' : SLOTS[c.slot].multi ? 'Adds another' : 'Not in this layout'}
+                  </DropdownDescription>
+                </DropdownItem>
+              ))}
+            </DropdownSection>
+          )}
+        </DropdownMenu>
+      </Headless.Menu>
+      <BuildToastPortal />
+    </>
+  )
+}

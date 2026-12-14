@@ -4,19 +4,57 @@ import { Button } from '@/components/catalyst/button'
 import { CategoryIcon } from '@/components/shell/category-icon'
 import { CATEGORIES, categoryHref } from '@/components/shell/nav'
 import { Price } from '@/components/ui/price'
+import { fetchQuery } from 'convex/nextjs'
+import { cacheLife, cacheTag } from 'next/cache'
+import { api } from '@/convex/_generated/api'
+import { lineCost } from '@/lib/build'
+import type { Slot } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 
 /*
- * Temporary landing page for the rebuild. Phase 4 adds featured community builds.
+ * Landing page. The example build reads real catalog prices; phase 4 adds featured community builds.
  */
 
-const EXAMPLE_BUILD: { slot: string; name: string; qty?: string; price: number }[] = [
-  { slot: 'Display', name: 'LG C5 OLED 65"', price: 1797 },
-  { slot: 'Receiver', name: 'Denon AVR-X3800H', price: 1699 },
-  { slot: 'Front L/R', name: 'Klipsch RP-600M II', qty: 'Pair', price: 649 },
-  { slot: 'Center', name: 'Klipsch RP-504C II', price: 499 },
-  { slot: 'Subwoofer', name: 'SVS SB-1000 Pro', price: 699 },
+/** A real 5.1.2 build from the catalog, minus the surrounds (the compat line asks for them). */
+const EXAMPLE_PARTS: { slot: Slot; label: string; slug: string; qty: number }[] = [
+  { slot: 'display', label: 'Display', slug: 'lg-c5-oled-65', qty: 1 },
+  { slot: 'receiver', label: 'Receiver', slug: 'denon-avr-x3800h', qty: 1 },
+  { slot: 'front', label: 'Front L/R', slug: 'klipsch-reference-premiere-rp-600m-ii', qty: 2 },
+  { slot: 'center', label: 'Center', slug: 'klipsch-rp-5203c', qty: 1 },
+  { slot: 'height', label: 'Heights', slug: 'klipsch-rp-500sa-ii', qty: 2 },
+  { slot: 'subwoofer', label: 'Subwoofer', slug: 'svs-sb-1000-pro', qty: 1 },
 ]
+
+type ExampleRow = { label: string; slug: string; name: string; qty: string | null; cost: number | null }
+
+/**
+ * The example build's rows with today's catalog prices. Cached like the product pages; a part that
+ * is missing from the catalog drops out, and an unreachable catalog leaves the figure without rows.
+ */
+async function getExampleBuild(): Promise<ExampleRow[]> {
+  'use cache'
+  cacheLife('hours')
+  cacheTag('products')
+  try {
+    const products = await Promise.all(EXAMPLE_PARTS.map((p) => fetchQuery(api.products.getBySlug, { slug: p.slug })))
+    return EXAMPLE_PARTS.flatMap((part, i) => {
+      const product = products[i]
+      if (!product) return []
+      const pair = product.category === 'speaker' && product.specs.soldAs === 'pair'
+      return [
+        {
+          label: part.label,
+          slug: part.slug,
+          name: product.name,
+          qty: pair ? (part.qty === 2 ? 'Pair' : `${Math.ceil(part.qty / 2)} pairs`) : part.qty > 1 ? `${part.qty}` : null,
+          cost: lineCost({ slot: part.slot, qty: part.qty, product }),
+        },
+      ]
+    })
+  } catch {
+    return []
+  }
+}
 
 const TOOLS = [
   {
@@ -39,8 +77,8 @@ const TOOLS = [
   },
 ]
 
-export default function Home() {
-  const exampleTotal = EXAMPLE_BUILD.reduce((sum, row) => sum + row.price, 0)
+export default async function Home() {
+  const example = await getExampleBuild()
 
   return (
     <>
@@ -69,7 +107,7 @@ export default function Home() {
             </div>
           </div>
 
-          <ExampleBuild total={exampleTotal} />
+          {example.length > 0 && <ExampleBuild rows={example} />}
         </div>
       </section>
 
@@ -141,7 +179,9 @@ export default function Home() {
 }
 
 /** A miniature of the build list, so the pitch shows the product instead of describing it. */
-function ExampleBuild({ total }: { total: number }) {
+function ExampleBuild({ rows }: { rows: ExampleRow[] }) {
+  const priced = rows.filter((r) => r.cost !== null)
+  const total = priced.reduce((sum, r) => sum + (r.cost ?? 0), 0)
   return (
     <figure
       aria-label="Example build"
@@ -153,33 +193,38 @@ function ExampleBuild({ total }: { total: number }) {
           <p className="text-xs text-fg-subtle">Example build</p>
         </div>
         <div className="text-right">
-          <Price value={total} style="whole" className="text-lg font-semibold tracking-tight text-fg" />
-          <p className="text-xs text-fg-subtle">7 parts</p>
+          {priced.length > 0 && (
+            <Price value={total} style="whole" className="text-lg font-semibold tracking-tight text-fg" />
+          )}
+          <p className="text-xs text-fg-subtle tabular-nums">
+            {rows.length} {rows.length === 1 ? 'part' : 'parts'}
+          </p>
         </div>
       </div>
 
       <dl className="px-2 py-1.5">
-        {EXAMPLE_BUILD.map((row) => (
+        {rows.map((row) => (
           <div
-            key={row.slot}
+            key={row.slug}
             className="grid grid-cols-[5.5rem_1fr_auto] items-baseline gap-3 rounded-lg px-3 py-2 sm:grid-cols-[6.5rem_1fr_auto]"
           >
-            <dt className="text-xs/5 text-fg-subtle">{row.slot}</dt>
+            <dt className="text-xs/5 text-fg-subtle">{row.label}</dt>
             <dd className="min-w-0 truncate text-sm/5 text-fg">
-              {row.name}
+              <NextLink href={`/product/${row.slug}`} className="rounded-sm transition-colors hover:text-accent-ink">
+                {row.name}
+              </NextLink>
               {row.qty && <span className="ml-1.5 text-xs text-fg-subtle">{row.qty}</span>}
             </dd>
             <dd className="text-sm/5 text-fg-muted">
-              <Price value={row.price} style="whole" />
+              <Price value={row.cost} style="whole" />
             </dd>
           </div>
         ))}
-        <div className="px-3 pt-1 pb-1.5 text-xs text-fg-subtle">Surrounds and a streamer not shown</div>
       </dl>
 
       <div className="space-y-1.5 border-t border-border px-5 py-3.5">
-        <CompatLine tone="ok" text="Receiver powers all 7 speakers" />
-        <CompatLine tone="warn" text="Pick height speakers to finish the 5.1.2 layout" />
+        <CompatLine tone="ok" text="Receiver powers all 7 channels of 5.1.2" />
+        <CompatLine tone="warn" text="Pick surround speakers to finish the 5.1.2 layout" />
       </div>
     </figure>
   )
