@@ -62,7 +62,9 @@ export function Tooltip({
 
   useEffect(() => clear, [])
 
-  if (!isValidElement(children)) return children
+  // Children handed over from a server component can arrive as a lazy reference during SSR and
+  // a real element on the client. Keep the same wrapper either way so hydration matches.
+  if (!isValidElement(children)) return <span className="relative inline-flex">{children}</span>
 
   const trigger = cloneElement(children, {
     'aria-describedby': open ? id : undefined,

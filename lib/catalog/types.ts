@@ -485,7 +485,20 @@ export function computeSearchText(p: {
 }): string {
   const parts = [p.brand, p.model, p.name];
   if (p.family) parts.push(p.family.replace(/-/g, " "));
-  return parts.join(" ").replace(/\s+/g, " ").trim().toLowerCase();
+  const text = parts.join(" ").replace(/\s+/g, " ").trim().toLowerCase();
+  // Full-text search matches whole words, so "3800" would miss "avr-x3800h". Add the model's
+  // pieces and its number runs as words of their own.
+  const words = new Set(text.split(" "));
+  const extra: string[] = [];
+  for (const piece of p.model.toLowerCase().split(/[^a-z0-9]+/)) {
+    for (const t of [piece, ...(piece.match(/\d{2,}/g) ?? [])]) {
+      if (t && !words.has(t)) {
+        words.add(t);
+        extra.push(t);
+      }
+    }
+  }
+  return extra.length > 0 ? `${text} ${extra.join(" ")}` : text;
 }
 
 // ---------------------------------------------------------------------------

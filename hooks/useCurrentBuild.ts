@@ -114,7 +114,7 @@ export type CurrentBuild = {
   build: BuildWithLines | null | undefined
   isLoading: boolean
   /** The build's id, creating the build (and an anonymous session) when there is none. */
-  ensureBuild(layout?: string): Promise<Id<'builds'>>
+  ensureBuild(layout?: string, name?: string): Promise<Id<'builds'>>
   add(slot: Slot, productId: Id<'products'>, qty?: number): Promise<void>
   remove(slot: Slot, productId: Id<'products'>): Promise<void>
   setQty(slot: Slot, productId: Id<'products'>, qty: number): Promise<void>
@@ -183,7 +183,7 @@ export function useCurrentBuild(): CurrentBuild {
   const buildId = build?._id ?? null
 
   const ensureBuild = useCallback(
-    async (layout?: string): Promise<Id<'builds'>> => {
+    async (layout?: string, name?: string): Promise<Id<'builds'>> => {
       if (buildId !== null) return buildId
       if (creating === null) {
         creating = (async () => {
@@ -196,7 +196,8 @@ export function useCurrentBuild(): CurrentBuild {
             return existing.build._id
           }
           const numeric = layout && layout !== SOUNDBAR_LAYOUT ? layout : DEFAULT_LAYOUT
-          const { id } = await create({ layout: numeric })
+          const label = name ?? (layout === SOUNDBAR_LAYOUT ? 'Soundbar build' : undefined)
+          const { id } = await create({ layout: numeric, ...(label ? { name: label } : {}) })
           if (layout === SOUNDBAR_LAYOUT) await soundbar({ id })
           setCurrentBuildId(id)
           return id

@@ -6,6 +6,7 @@ import { GuidePager, RelatedParts } from '@/components/guides/guide-parts'
 import { guideComponents } from '@/components/guides/mdx'
 import { MobileToc, TableOfContents } from '@/components/guides/toc'
 import { Skeleton, SkeletonText } from '@/components/ui/skeleton'
+import { formatDate } from '@/lib/ui/format'
 import { ALL_GUIDE_SLUGS, GUIDE_BODIES, GUIDE_TOPICS, getGuide, guideNeighbors } from '@/content/guides'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -36,7 +37,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 const WRAP = 'mx-auto max-w-6xl px-4 pt-6 pb-20 sm:px-6 lg:px-8 lg:pt-8'
 const GRID = 'lg:grid lg:grid-cols-[minmax(0,42rem)_13rem] lg:justify-between lg:gap-12'
 
-const dateFormat = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
 
 /**
  * /guides/[slug]. Every guide is prerendered from generateStaticParams; params are read inside
@@ -89,7 +89,7 @@ async function GuideView({ params }: Props) {
             <span>{guide.minutes} min read</span>
             <span aria-hidden="true">·</span>
             <span>
-              Updated <time dateTime={guide.updated}>{dateFormat.format(new Date(guide.updated))}</time>
+              Updated <time dateTime={guide.updated}>{formatDate(guide.updated)}</time>
             </span>
           </p>
 

@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react'
 import { Spec } from '@/components/ui/spec'
-import { facetsFor, getField, isCategory, type Column } from '@/lib/catalog'
+import { facetsFor, getField, isCategory, projectorResolution, type Column } from '@/lib/catalog'
 import { cn } from '@/lib/ui/cn'
 import { formatHz, formatNumber, formatPrice } from '@/lib/ui/format'
 import { displayPrice, type LeanProduct } from './model'
@@ -76,7 +76,7 @@ export function CellValue({ product, column, className }: { product: LeanProduct
       if (v === false)
         return (
           <span className={cn('text-fg-subtle', className)} aria-label="No">
-            No
+            –
           </span>
         )
       return <Dash className={className} />
@@ -93,6 +93,8 @@ export function CellValue({ product, column, className }: { product: LeanProduct
       const text = hi !== null && hi !== lo ? `${formatNumber(lo)}–${formatNumber(hi)}` : formatNumber(lo)
       return <Spec value={text} unit=":1" className={className} />
     }
+    case 'projectorRes':
+      return <Spec value={projectorResolution(p.specs)} className={className} />
     case 'freqRange':
       return (
         <span className={className}>

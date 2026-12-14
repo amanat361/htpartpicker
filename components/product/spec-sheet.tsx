@@ -1,5 +1,6 @@
 import { Check, CircleHelp } from 'lucide-react'
 import { Tooltip } from '@/components/ui/tooltip'
+import { projectorResolution } from '@/lib/catalog/display'
 import { cn } from '@/lib/ui/cn'
 import { formatHz, formatNumber, formatPrice } from '@/lib/ui/format'
 import { SPEC_SECTIONS, type SpecRow, type SpecSection } from './spec-sections'
@@ -68,6 +69,7 @@ function renderValue(row: SpecRow, specs: Specs): React.ReactNode | null {
     }
     case 'text':
     case 'mono': {
+      if (row.key === 'nativeResolution') return projectorResolution(specs)
       if (typeof raw !== 'string' || raw.trim() === '') return null
       const text = row.labels?.[raw] ?? raw
       return <span className={cn(row.format === 'mono' && 'font-mono text-[0.95em]')}>{text}</span>

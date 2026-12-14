@@ -264,6 +264,13 @@ export function CommandPalette({
                 className="h-12 w-full bg-transparent pr-14 pl-11 text-base text-fg outline-none placeholder:text-fg-subtle sm:text-sm"
                 placeholder={placeholder}
                 onChange={(e) => setQuery(e.target.value)}
+                onKeyDown={(e) => {
+                  // The combobox's own Esc clears the text but not our results; close instead.
+                  if (e.key === 'Escape') {
+                    e.preventDefault()
+                    handleClose()
+                  }
+                }}
                 autoComplete="off"
                 spellCheck={false}
               />

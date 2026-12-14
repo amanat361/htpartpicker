@@ -2,6 +2,7 @@ import { ChevronRight } from 'lucide-react'
 import NextLink from 'next/link'
 import { ProductImage } from '@/components/browse/product-image'
 import { COLUMNS, SPEAKER_ROLE_LABEL, getField, type Column } from '@/lib/catalog/categories'
+import { projectorResolution } from '@/lib/catalog/display'
 import type { SpeakerRole } from '@/lib/catalog/types'
 import { formatHz, formatNumber, formatPrice } from '@/lib/ui/format'
 import type { LeanProduct } from './types'
@@ -23,6 +24,8 @@ function columnText(col: Column, row: LeanProduct): string | null {
       return raw
     case 'bool':
       return raw === true ? col.label : null
+    case 'projectorRes':
+      return projectorResolution(row.specs)
     case 'list':
       return Array.isArray(raw) && raw.length > 0 ? raw.join(', ') : null
     case 'throw': {

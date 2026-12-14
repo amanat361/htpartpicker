@@ -586,7 +586,7 @@
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://electronics.sony.ca/tv-video/projectors/all-projectors/p/vplxw6100es-w",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/VPL-XW6100ES-B.webp",
-    "summary": "The newer replacement for the XW6000ES, with a brighter laser and Sony's XR processor. Street prices have been well below list.",
+    "summary": "The newer replacement for the XW6000ES, with a brighter laser and Sony's XR processor.",
     "highlights": [
       "Native 4K SXRD, 2,700 lumens",
       "Throw ratio 1.34 to 2.87",
@@ -776,7 +776,7 @@
     "name": "Optoma UHD35STx",
     "family": "optoma-uhd35stx",
     "releaseYear": 2022,
-    "msrp": 2699,
+    "msrp": null,
     "prices": [
       {
         "retailer": "ProjectorScreen.com",
@@ -1153,7 +1153,7 @@
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.projectorcentral.com/valerion-visionmaster_pro.htm",
     "imageUrl": null,
-    "summary": "The smaller, cheaper VisionMaster: triple laser, 4K, standard throw lens. Street price has dropped to the low $2,000s.",
+    "summary": "The smaller, cheaper VisionMaster: triple laser, 4K by pixel shift, standard throw lens.",
     "highlights": [
       "Triple laser, 4K DLP",
       "Throw ratio 0.9 to 1.5",
@@ -1165,7 +1165,7 @@
       "lightSource": "Laser",
       "nativeResolution": "4K",
       "pixelShift4K": true,
-      "lumens": null,
+      "lumens": 2500,
       "throwRatioMin": 0.9,
       "throwRatioMax": 1.5,
       "ust": false,

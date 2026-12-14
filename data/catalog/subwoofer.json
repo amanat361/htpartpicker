@@ -1237,7 +1237,7 @@
   {
     "slug": "polk-hts-12",
     "category": "subwoofer",
-    "brand": "Polk Audio",
+    "brand": "Polk",
     "model": "HTS 12",
     "name": "Polk HTS 12",
     "family": "polk-hts",
@@ -1278,7 +1278,7 @@
   {
     "slug": "polk-hts-10",
     "category": "subwoofer",
-    "brand": "Polk Audio",
+    "brand": "Polk",
     "model": "HTS 10",
     "name": "Polk HTS 10",
     "family": "polk-hts",
@@ -1319,7 +1319,7 @@
   {
     "slug": "polk-monitor-xt-mxt10",
     "category": "subwoofer",
-    "brand": "Polk Audio",
+    "brand": "Polk",
     "model": "MXT10",
     "name": "Polk Monitor XT MXT10",
     "family": "polk-monitor-xt",

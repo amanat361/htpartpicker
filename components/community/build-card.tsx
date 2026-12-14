@@ -51,22 +51,30 @@ export function BuildCard({ build, priority = false }: { build: BuildCardData; p
               className="block text-lg/6 font-semibold tracking-[-0.01em] text-fg"
               emptyLabel="No prices yet"
             />
-            <span className="block text-xs/5 text-fg-subtle" title={fullDate(build.publishedAt)}>
-              {humanTime(build.publishedAt)}
-            </span>
+            {/* Staff picks are seeded together, so "1 hour ago" on all of them says nothing. */}
+            {!build.author.isStaff && (
+              <span className="block text-xs/5 text-fg-subtle" title={fullDate(build.publishedAt)}>
+                {humanTime(build.publishedAt)}
+              </span>
+            )}
           </div>
           <div className="flex shrink-0 items-center gap-3 text-sm/5 text-fg-muted tabular-nums">
-            <span className="inline-flex items-center gap-1" aria-label={`${build.voteCount} ${build.voteCount === 1 ? 'vote' : 'votes'}`}>
-              <ArrowBigUp aria-hidden="true" className="size-4.5 text-fg-subtle" strokeWidth={1.75} />
-              {build.voteCount}
-            </span>
-            <span
-              className="inline-flex items-center gap-1"
-              aria-label={`${build.commentCount} ${build.commentCount === 1 ? 'comment' : 'comments'}`}
-            >
-              <MessageSquare aria-hidden="true" className="size-4 text-fg-subtle" strokeWidth={1.75} />
-              {build.commentCount}
-            </span>
+            {/* Zero counts read as an empty room; show them once there is something to count. */}
+            {build.voteCount > 0 && (
+              <span className="inline-flex items-center gap-1" aria-label={`${build.voteCount} ${build.voteCount === 1 ? 'vote' : 'votes'}`}>
+                <ArrowBigUp aria-hidden="true" className="size-4.5 text-fg-subtle" strokeWidth={1.75} />
+                {build.voteCount}
+              </span>
+            )}
+            {build.commentCount > 0 && (
+              <span
+                className="inline-flex items-center gap-1"
+                aria-label={`${build.commentCount} ${build.commentCount === 1 ? 'comment' : 'comments'}`}
+              >
+                <MessageSquare aria-hidden="true" className="size-4 text-fg-subtle" strokeWidth={1.75} />
+                {build.commentCount}
+              </span>
+            )}
           </div>
         </div>
       </div>
@@ -130,15 +138,15 @@ function PartsCover({ parts, priority }: { parts: BuildCardData['preview']; prio
   // ProductImage's own size classes come first, so overrides here are marked important.
   const tile = 'size-full rounded-none! ring-0!'
   if (rest.length === 0) {
-    return <ProductImage src={hero!.imageUrl} alt="" category={hero!.category} size="fill" priority={priority} className={cn(tile, 'p-6!')} />
+    return <ProductImage src={hero!.imageUrl} alt="" category={hero!.category} specs={hero!.specs} size="fill" priority={priority} className={cn(tile, 'p-6!')} />
   }
   return (
     <div className="grid size-full grid-cols-3 gap-px bg-border" style={{ gridTemplateRows: `repeat(${rest.length}, minmax(0, 1fr))` }}>
       <div className="col-span-2" style={{ gridRow: '1 / -1' }}>
-        <ProductImage src={hero!.imageUrl} alt="" category={hero!.category} size="fill" priority={priority} className={cn(tile, 'p-5!')} />
+        <ProductImage src={hero!.imageUrl} alt="" category={hero!.category} specs={hero!.specs} size="fill" priority={priority} className={cn(tile, 'p-5!')} />
       </div>
       {rest.map((p, i) => (
-        <ProductImage key={i} src={p.imageUrl} alt="" category={p.category} size="fill" priority={priority} className={cn(tile, 'p-2!')} />
+        <ProductImage key={i} src={p.imageUrl} alt="" category={p.category} specs={p.specs} size="fill" priority={priority} className={cn(tile, 'p-2!')} />
       ))}
     </div>
   )

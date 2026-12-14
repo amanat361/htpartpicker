@@ -9,7 +9,7 @@
 import { parseLayout, speakerSlotQty } from "../catalog/layout";
 import { SLOTS, productFitsSlot } from "../catalog/types";
 import { lineCost } from "../build/cost";
-import { buildView, issue, num, str, type BuildView } from "./context";
+import { SOUNDBAR_LAYOUT, buildView, issue, num, str, type BuildView } from "./context";
 import {
   frontHeadroom,
   layoutGaps,
@@ -186,6 +186,8 @@ export function slotMismatch(candidate: Product, slot: Slot): Issue {
   );
 }
 
+const RECEIVER_PATH_SLOTS = new Set<Slot>(["receiver", "amplifier", "front", "center", "surround", "rear", "height"]);
+
 export function checkCandidate(
   ctx: BuildContext,
   candidate: Product,
@@ -194,6 +196,22 @@ export function checkCandidate(
   const role = str(candidate, "role");
   if (!productFitsSlot(slot, { category: candidate.category, speakerRole: role })) {
     return { status: "incompatible", issues: [slotMismatch(candidate, slot)] };
+  }
+  // A soundbar setup has no receiver path: receivers, amps and passive speakers have nothing to
+  // plug into, so they can't count as compatible with it.
+  if (ctx.layout === SOUNDBAR_LAYOUT && RECEIVER_PATH_SLOTS.has(slot)) {
+    return {
+      status: "incompatible",
+      issues: [
+        issue(
+          "soundbar-vs-receiver",
+          "error",
+          "Not used with a soundbar",
+          `Your build is set up for a soundbar, so the ${candidate.name} has nothing to connect to. Switch the layout to a speaker layout to use it.`,
+          { slots: [slot], products: [candidate], guide: "soundbar-vs-receiver" },
+        ),
+      ],
+    };
   }
   const issues = evaluateBuild(withCandidate(ctx, candidate, slot)).filter(
     (i) => i.severity !== "ok" && !isCompleteness(i) && i.productIds.includes(candidate._id),

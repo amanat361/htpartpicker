@@ -12,6 +12,8 @@ function unitNote(p: PageProduct): string | null {
   return null
 }
 
+const MAX_CLAIMED_SAVINGS_PCT = 40
+
 function MsrpDelta({ best, msrp, fromRetailer }: { best: number | null; msrp: number | null; fromRetailer: boolean }) {
   if (msrp === null) return null
   if (best === null || !fromRetailer) {
@@ -26,6 +28,15 @@ function MsrpDelta({ best, msrp, fromRetailer }: { best: number | null; msrp: nu
     )
   }
   const pct = Math.round((Math.abs(diff) / msrp) * 100)
+  // A gap this wide usually means the "MSRP" is a store's inflated compare-at price, not a deal
+  // we can stand behind, so show the list price without a savings claim.
+  if (diff > 0 && pct > MAX_CLAIMED_SAVINGS_PCT) {
+    return (
+      <p className="text-sm/6 text-fg-muted">
+        <span className="tabular-nums">MSRP {formatPrice(msrp, 'whole')}</span>
+      </p>
+    )
+  }
   return diff > 0 ? (
     <p className="text-sm/6 text-fg-muted">
       <span className="font-medium text-ok tabular-nums">

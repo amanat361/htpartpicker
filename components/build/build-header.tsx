@@ -25,11 +25,11 @@ import { Listbox, ListboxDescription, ListboxLabel, ListboxOption } from '@/comp
 import { Price } from '@/components/ui/price'
 import { api } from '@/convex/_generated/api'
 import { setCurrentBuildId, type CurrentBuild } from '@/hooks/useCurrentBuild'
-import { useEnsureSession } from '@/lib/auth/client'
 import { formatPrice, formatRelative } from '@/lib/ui/format'
 import { cn } from '@/lib/ui/cn'
 import { errorMessage, showBuildToast } from './build-toast'
-import { copyName, LAYOUT_OPTIONS, layoutDescription, layoutLabel, SOUNDBAR_LAYOUT, type BuildWithLines, type Totals } from './model'
+import { setFreshStart } from './first-run'
+import { copyName, LAYOUT_OPTIONS, layoutDescription, layoutLabel, type BuildWithLines, type Totals } from './model'
 import { ShareDialog } from './share-dialog'
 import { PublishBuildButton } from '@/components/community'
 
@@ -203,24 +203,13 @@ export function BuildHeader({
 }) {
   const [sharing, setSharing] = useState(false)
   const [confirm, setConfirm] = useState<'clear' | 'delete' | null>(null)
-  const ensureSession = useEnsureSession()
-  const create = useMutation(api.builds.create)
-  const setSoundbar = useMutation(api.buildView.setSoundbarSetup)
   const duplicate = useMutation(api.builds.duplicate)
   const remove = useMutation(api.builds.delete)
 
-  async function startNew() {
-    try {
-      await ensureSession()
-      const soundbar = build.layout === SOUNDBAR_LAYOUT
-      const { id } = await create({ layout: soundbar ? undefined : build.layout })
-      // builds.create only takes channel layouts; a soundbar setup carries over in a second step.
-      if (soundbar) await setSoundbar({ id })
-      setCurrentBuildId(id)
-      showBuildToast({ message: 'Started a new build' })
-    } catch (e) {
-      showBuildToast({ message: errorMessage(e), tone: 'err' })
-    }
+  function startNew() {
+    // Same first-run screen as a first visit: pick a layout and a display, then the build is made.
+    setFreshStart(true)
+    window.scrollTo({ top: 0 })
   }
 
   async function duplicateBuild() {
@@ -283,13 +272,13 @@ export function BuildHeader({
               {unpriced} {unpriced === 1 ? 'part' : 'parts'} without a price
             </span>
           )}
-          <Price value={totals.priced > 0 ? totals.total : null} style="whole" className="text-[2rem]/9 font-semibold tracking-[-0.02em] text-fg" emptyLabel="No prices yet" />
+          <Price value={totals.priced > 0 ? totals.total : totals.parts === 0 ? 0 : null} style="whole" className="text-[2rem]/9 font-semibold tracking-[-0.02em] text-fg" emptyLabel="No prices yet" />
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <BuildSwitcher currentId={build._id} onNew={() => void startNew()} />
           <Button outline onClick={() => setSharing(true)}>
             <Share2 data-slot="icon" />
-            Share
+            <span className="max-sm:sr-only">Share</span>
           </Button>
           <PublishBuildButton buildId={build._id} />
           <Dropdown>

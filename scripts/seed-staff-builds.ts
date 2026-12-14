@@ -65,7 +65,7 @@ export const STAFF_BUILDS: StaffBuild[] = [
     description:
       "Built for listening first and movies second. A pair of KEF Q11 Meta towers with the Anthem's ARC Genesis room correction, and a REL sub that blends under the towers instead of announcing itself. The towers are 4 ohm speakers, so pick a receiver rated for 4 ohm loads, as the Anthem is.",
     items: [
-      { slot: "display", slug: "lg-c6-oled-55", qty: 1 },
+      { slot: "display", slug: "sony-bravia-8-ii-55", qty: 1 },
       { slot: "receiver", slug: "anthem-mrx-540-8k", qty: 1 },
       { slot: "front", slug: "kef-q11-meta", qty: 2 },
       { slot: "subwoofer", slug: "rel-t-9x", qty: 1 },
@@ -111,7 +111,7 @@ export const STAFF_BUILDS: StaffBuild[] = [
     description:
       "The full Dolby Atmos layout without a dedicated room. Side surrounds sit just behind the couch at 90 to 110 degrees, rears at 135 to 150, and four Atmos modules ride on the front towers and rear speakers. The Onkyo powers all eleven channels by itself, so there is no separate amp to fit.",
     items: [
-      { slot: "display", slug: "lg-c6-oled-77", qty: 1 },
+      { slot: "display", slug: "lg-g6-oled-77", qty: 1 },
       { slot: "receiver", slug: "onkyo-tx-rz70", qty: 1 },
       { slot: "front", slug: "elac-debut-3-df63", qty: 2 },
       { slot: "center", slug: "elac-debut-3-dc53", qty: 1 },
@@ -147,7 +147,7 @@ export const STAFF_BUILDS: StaffBuild[] = [
     title: "Big-room 9.4.6 flagship",
     layout: "9.4.6",
     description:
-      "Everything the format can do. The Marantz AV 10 processes all fifteen channels and the AMP 10 powers them, with front wides filling the gap between the fronts and side surrounds and six in-ceiling KEFs for the top front, middle and rear pairs. Four sealed 17 inch subs, one per wall midpoint, flatten the bass across three rows.",
+      "Everything the format can do. The Marantz AV 10 processes all fifteen channels and the AMP 10 powers them. Four R3 Metas line the side walls as front wides and side surrounds (the Surrounds row), and six in-ceiling KEFs cover the top front, middle and rear pairs. Four sealed 17 inch subs, one per wall midpoint, flatten the bass across three rows.",
     room: { widthFt: 20, lengthFt: 28, heightFt: 10, seatDistanceFt: 14, rows: 3, seatsPerRow: 4 },
     items: [
       { slot: "display", slug: "sony-vpl-xw7000es", qty: 1 },

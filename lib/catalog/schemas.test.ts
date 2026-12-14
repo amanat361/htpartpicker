@@ -168,7 +168,10 @@ describe("derived fields and slots", () => {
   });
 
   test("searchText", () => {
-    expect(computeSearchText(tv)).toBe('lg oled65c5pua lg c5 oled 65" lg c5 oled');
+    expect(computeSearchText(tv)).toBe('lg oled65c5pua lg c5 oled 65" lg c5 oled 65');
+    expect(computeSearchText({ brand: "Denon", model: "AVR-X3800H", name: "Denon AVR-X3800H" })).toBe(
+      "denon avr-x3800h denon avr-x3800h avr x3800h 3800",
+    );
   });
 
   test("slot eligibility follows speaker role", () => {

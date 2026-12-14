@@ -3,8 +3,11 @@
  * sentence-case labels and units. Units match docs/catalog-spec.md (inches, pounds, watts, Hz,
  * dB, ohms, nits).
  */
-import { SPEAKER_ROLE_LABEL } from '@/lib/catalog/categories'
-import type { Category } from '@/lib/catalog/types'
+import { SPEAKER_ROLE_LABEL, sentenceLabels } from '@/lib/catalog/categories'
+import { SCREEN_MATERIALS, SCREEN_TYPES, SOURCE_KINDS, SUB_ENCLOSURES, type Category } from '@/lib/catalog/types'
+
+/** Title-case enum values ("Fixed Frame") shown in sentence case. */
+const SENTENCE_LABEL = sentenceLabels([...SCREEN_MATERIALS, ...SCREEN_TYPES, ...SOURCE_KINDS, ...SUB_ENCLOSURES])
 
 export type SpecFormat =
   | 'int'
@@ -81,7 +84,7 @@ export const SPEC_SECTIONS: Record<Category, SpecSection[]> = {
     {
       title: 'Picture',
       rows: [
-        { key: 'nativeResolution', label: 'Native resolution', format: 'text' },
+        { key: 'nativeResolution', label: 'Resolution', format: 'text' },
         { key: 'pixelShift4K', label: '4K via pixel shift', format: 'bool' },
         { key: 'tech', label: 'Display tech', format: 'text' },
         { key: 'lightSource', label: 'Light source', format: 'text' },
@@ -119,13 +122,13 @@ export const SPEC_SECTIONS: Record<Category, SpecSection[]> = {
         { key: 'diagonalIn', label: 'Diagonal', unit: 'in', format: 'decimal', decimals: 1 },
         { key: 'aspect', label: 'Aspect ratio', format: 'mono' },
         { key: 'gain', label: 'Gain', format: 'decimal', decimals: 2, hint: 'How much light it reflects back. 1.0 is neutral.' },
-        { key: 'material', label: 'Material', format: 'text' },
+        { key: 'material', label: 'Material', format: 'text', labels: SENTENCE_LABEL },
       ],
     },
     {
       title: 'Build',
       rows: [
-        { key: 'type', label: 'Type', format: 'text' },
+        { key: 'type', label: 'Type', format: 'text', labels: SENTENCE_LABEL },
         { key: 'acousticallyTransparent', label: 'Acoustically transparent', format: 'bool', hint: 'Speakers can sit behind it.' },
         { key: 'ustCompatible', label: 'Works with UST projectors', format: 'bool' },
         { key: 'widthIn', label: 'Viewable width x height', unit: 'in', format: 'dims2' },
@@ -210,7 +213,7 @@ export const SPEC_SECTIONS: Record<Category, SpecSection[]> = {
       rows: [
         { key: 'driverIn', label: 'Driver size', unit: 'in', format: 'decimal', decimals: 1 },
         { key: 'driverCount', label: 'Drivers', format: 'int' },
-        { key: 'enclosure', label: 'Enclosure', format: 'text' },
+        { key: 'enclosure', label: 'Enclosure', format: 'text', labels: SENTENCE_LABEL },
         { key: 'ampWattsRms', label: 'Amplifier power', unit: 'W RMS', format: 'int' },
         { key: 'ampWattsPeak', label: 'Peak power', unit: 'W', format: 'int' },
         { key: 'freqLowHz', label: 'Low extension', unit: 'Hz', format: 'int', hint: 'Lowest rated frequency. Lower is deeper.' },
@@ -251,7 +254,7 @@ export const SPEC_SECTIONS: Record<Category, SpecSection[]> = {
     {
       title: 'Video',
       rows: [
-        { key: 'kind', label: 'Type', format: 'text' },
+        { key: 'kind', label: 'Type', format: 'text', labels: SENTENCE_LABEL },
         { key: 'maxResolution', label: 'Max resolution', format: 'text' },
         { key: 'maxRefreshHz', label: 'Max refresh rate', unit: 'Hz', format: 'int' },
         { key: 'needsHdmi21', label: 'Outputs 4K120 or VRR', format: 'bool', hint: 'Needs HDMI 2.1 on the display and receiver to get it.' },

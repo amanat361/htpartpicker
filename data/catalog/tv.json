@@ -977,7 +977,7 @@
       "resolution": "4K",
       "refreshHz": 60,
       "hdmiPorts": null,
-      "hdmi21Ports": null,
+      "hdmi21Ports": 0,
       "earc": null,
       "hdr": [
         "HDR10",
@@ -1802,7 +1802,7 @@
       "resolution": "4K",
       "refreshHz": 144,
       "hdmiPorts": 4,
-      "hdmi21Ports": null,
+      "hdmi21Ports": 2,
       "earc": true,
       "hdr": [
         "Dolby Vision",
@@ -1850,7 +1850,7 @@
       "resolution": "4K",
       "refreshHz": 144,
       "hdmiPorts": 4,
-      "hdmi21Ports": null,
+      "hdmi21Ports": 2,
       "earc": true,
       "hdr": [
         "Dolby Vision",
@@ -1976,7 +1976,7 @@
       "resolution": "4K",
       "refreshHz": 144,
       "hdmiPorts": 4,
-      "hdmi21Ports": null,
+      "hdmi21Ports": 2,
       "earc": true,
       "hdr": [
         "Dolby Vision",
@@ -2383,7 +2383,7 @@
       "resolution": "4K",
       "refreshHz": 60,
       "hdmiPorts": null,
-      "hdmi21Ports": null,
+      "hdmi21Ports": 0,
       "earc": null,
       "hdr": [],
       "vrr": null,
@@ -3055,7 +3055,7 @@
       "resolution": "4K",
       "refreshHz": 144,
       "hdmiPorts": 4,
-      "hdmi21Ports": null,
+      "hdmi21Ports": 2,
       "earc": true,
       "hdr": [
         "Dolby Vision",

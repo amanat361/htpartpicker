@@ -4086,7 +4086,7 @@
  {
   "slug": "monolith-audition-t5",
   "category": "speaker",
-  "brand": "Monolith by Monoprice",
+  "brand": "Monolith",
   "model": "Audition T5",
   "name": "Monolith Audition T5",
   "family": "monolith-audition",
@@ -4130,7 +4130,7 @@
  {
   "slug": "monolith-audition-t4",
   "category": "speaker",
-  "brand": "Monolith by Monoprice",
+  "brand": "Monolith",
   "model": "Audition T4",
   "name": "Monolith Audition T4",
   "family": "monolith-audition",
@@ -4174,7 +4174,7 @@
  {
   "slug": "monolith-audition-b5",
   "category": "speaker",
-  "brand": "Monolith by Monoprice",
+  "brand": "Monolith",
   "model": "Audition B5",
   "name": "Monolith Audition B5",
   "family": "monolith-audition",
@@ -4218,7 +4218,7 @@
  {
   "slug": "monolith-encore-t6",
   "category": "speaker",
-  "brand": "Monolith by Monoprice",
+  "brand": "Monolith",
   "model": "Encore T6",
   "name": "Monolith Encore T6",
   "family": "monolith-encore",

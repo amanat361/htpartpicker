@@ -445,7 +445,7 @@ function projectorPicks<P extends GuidedProduct>(env: Env<P>) {
       if (angle > 54) continue;
       let bonus = sizeScore(width, room.seatDistanceFt) + priceTrust(p) + priceTrust(s);
       if (fl >= 16) bonus += 0.08;
-      if (pr.movies && str(p, "nativeResolution") === "4K") bonus += 0.1;
+      if (pr.movies && str(p, "nativeResolution") === "4K") bonus += bool(p, "pixelShift4K") === true ? 0.05 : 0.1;
       if (pr.tidy && ust) bonus += 0.1;
       const light = str(p, "lightSource");
       if (light === "Laser" || light === "LED") bonus += 0.05;

@@ -158,9 +158,8 @@ export function explainLine(line: PlanLine, ctx: ExplainContext): string[] {
         }
         if (ctx.priorities.gaming && bool(p, "hdmi21") === true) out.push("4K120 over HDMI 2.1");
         else {
-          const res = str(p, "nativeResolution");
-          if (res === "4K") out.push("Native 4K");
-          else if (bool(p, "pixelShift4K") === true) out.push("4K by pixel shift");
+          if (bool(p, "pixelShift4K") === true) out.push("4K by pixel shift");
+          else if (str(p, "nativeResolution") === "4K") out.push("Native 4K");
         }
       }
       break;

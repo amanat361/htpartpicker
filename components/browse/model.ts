@@ -36,6 +36,15 @@ export function displayPrice(p: Pick<LeanProduct, 'bestPrice' | 'msrp'>): number
   return p.bestPrice ?? p.msrp ?? null
 }
 
+/**
+ * The price per speaker: a pair's price halved, so "each" and "pair" products sort and filter on
+ * one scale. Other categories: the display price.
+ */
+export function unitPrice(p: Pick<LeanProduct, 'bestPrice' | 'msrp' | 'category' | 'specs'>): number | null {
+  const price = displayPrice(p)
+  return price !== null && priceUnit(p) === 'pair' ? price / 2 : price
+}
+
 /** Speakers: "pair" or "each" next to the price. Other categories: none. */
 export function priceUnit(p: Pick<LeanProduct, 'category' | 'specs'>): 'pair' | 'each' | null {
   if (p.category !== 'speaker') return null
@@ -176,7 +185,7 @@ export function clearFilters(state: BrowseState): BrowseState {
 
 /** Value of a field for filtering and sorting; price reads the display price. */
 export function fieldValue(p: LeanProduct, key: string): unknown {
-  if (key === 'bestPrice') return displayPrice(p)
+  if (key === 'bestPrice') return unitPrice(p)
   return getField(p, key)
 }
 

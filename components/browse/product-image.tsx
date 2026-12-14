@@ -15,8 +15,11 @@ const SIZES = {
   md: 'size-20 rounded-lg p-2',
   lg: 'size-32 rounded-lg p-3',
   /** Full width of its container: pass an aspect ratio class (aspect-[4/3]). */
-  fill: 'w-full rounded-lg p-4',
+  fill: 'h-full w-full rounded-lg p-4',
 } as const
+
+/** Intrinsic box for the fixed sizes, so the browser reserves the slot before the image arrives. */
+const PIXELS: Partial<Record<keyof typeof SIZES, number>> = { '2xs': 32, xs: 40, sm: 48, md: 80, lg: 128 }
 
 /** Small tiles drop the fine detail (vents, LEDs, tweeter domes) so the silhouette stays crisp. */
 const ART_DETAIL = { '2xs': 'low', xs: 'low', sm: 'low', md: 'high', lg: 'high', fill: 'high' } as const
@@ -79,14 +82,11 @@ export function ProductImage({
           className="size-full"
         />
       )}
-      {!showArt && (!showImage || !loaded) && meta && (
+      {/* While a photo loads the off-white tile is the placeholder; the icon is only for no photo. */}
+      {!showArt && !showImage && meta && (
         <CategoryIcon
           name={meta.icon}
-          className={cn(
-            'absolute transition-opacity duration-150',
-            ICON_SIZES[size],
-            showImage ? 'text-image-tile-icon' : 'text-fg-subtle'
-          )}
+          className={cn('absolute text-fg-subtle', ICON_SIZES[size])}
         />
       )}
       {showImage && (
@@ -95,6 +95,7 @@ export function ProductImage({
           key={src}
           src={src}
           alt={alt}
+          {...(PIXELS[size] ? { width: PIXELS[size], height: PIXELS[size] } : {})}
           loading={priority ? 'eager' : 'lazy'}
           decoding="async"
           referrerPolicy="no-referrer"

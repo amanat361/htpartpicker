@@ -140,6 +140,8 @@ const vPreviewImage = v.object({
   imageUrl: v.union(v.string(), v.null()),
   category: vCategory,
   name: v.string(),
+  /** So a part without a photo can still be drawn (product art) instead of a bare icon. */
+  specs: v.any(),
 });
 
 const vCard = v.object({
@@ -208,8 +210,11 @@ async function cardOf(
     if (preview.length >= 4) break;
     const p = productIn(slot);
     if (p === undefined) continue;
-    preview.push({ imageUrl: await productImageUrl(ctx, p), category: p.category as Category, name: p.name });
+    preview.push({ imageUrl: await productImageUrl(ctx, p), category: p.category as Category, name: p.name, specs: p.specs });
   }
+  // The first part is the big tile: lead with one that has a photo when the display has none.
+  const photoAt = preview.findIndex((x) => x.imageUrl !== null);
+  if (photoAt > 0 && preview[0].imageUrl === null) preview.unshift(...preview.splice(photoAt, 1));
 
   const coverId = build.photoIds[0];
   const coverUrl = coverId === undefined ? null : await ctx.storage.getUrl(coverId);

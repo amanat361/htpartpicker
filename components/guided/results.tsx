@@ -221,10 +221,10 @@ function qtyText(line: Line): string | null {
   const unit = priceOf(line.product)
   if (line.product.category === 'speaker') {
     const pair = line.product.specs.soldAs === 'pair'
-    if (pair) return `${line.qty} ${line.qty === 1 ? 'speaker' : 'speakers'}, ${units} ${units === 1 ? 'pair' : 'pairs'}${units > 1 && unit ? ` at ${formatPrice(unit)}` : ''}`
-    return line.qty > 1 ? `${line.qty} speakers${unit ? ` at ${formatPrice(unit)}` : ''}` : null
+    if (pair) return `${line.qty} ${line.qty === 1 ? 'speaker' : 'speakers'}, ${units} ${units === 1 ? 'pair' : 'pairs'}${units > 1 && unit ? ` at ${usd(unit)}` : ''}`
+    return line.qty > 1 ? `${line.qty} speakers${unit ? ` at ${usd(unit)}` : ''}` : null
   }
-  return units > 1 ? `${units} at ${formatPrice(unit) ?? ''}` : null
+  return units > 1 ? `${units} at ${unit ? usd(unit) : ''}` : null
 }
 
 function Cell({ lines }: { lines: Line[] }) {
@@ -249,7 +249,7 @@ function Cell({ lines }: { lines: Line[] }) {
                 {line.owned ? (
                   <span className="shrink-0 text-sm/5 text-fg-muted">Owned</span>
                 ) : (
-                  <Price value={line.cost} className="shrink-0 text-sm/5 font-medium text-fg" />
+                  <Price value={line.cost} style="whole" className="shrink-0 text-sm/5 font-medium text-fg" />
                 )}
               </div>
               {qty && <p className="text-xs/5 text-fg-subtle tabular-nums">{qty}</p>}

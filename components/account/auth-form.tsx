@@ -130,7 +130,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
             <p>
               {formError.message}
               {failedOnce && mode === 'signin' && (
-                <span className="mt-1 block text-fg-muted">Password reset by email isn&apos;t available yet.</span>
+                <span className="mt-1 block text-fg-muted">We can&apos;t reset passwords by email yet, so check your password manager for this site.</span>
               )}
             </p>
           </div>
@@ -170,7 +170,9 @@ export function AuthForm({ mode }: { mode: Mode }) {
           <Field>
             <Label>Password</Label>
             {mode === 'signup' && !passwordError && (
-              <Description>At least {DEFAULT_MIN_PASSWORD_LENGTH} characters. Save it in your password manager.</Description>
+              <Description>
+                At least {DEFAULT_MIN_PASSWORD_LENGTH} characters. Save it in your password manager: we can&apos;t reset a forgotten password yet.
+              </Description>
             )}
             <PasswordInput
               ref={passwordRef}

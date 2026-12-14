@@ -75,6 +75,11 @@ describe('slotRows', () => {
     expect(rows.some((r) => r.slot === 'screen')).toBe(true)
     expect(addable).not.toContain('screen')
   })
+  test('a TV build does not offer a screen', () => {
+    const { rows, addable } = slotRows('5.1', [line('display', 1, product('tv', {}))])
+    expect(rows.some((r) => r.slot === 'screen')).toBe(false)
+    expect(addable).not.toContain('screen')
+  })
   test('2.0 has no center or subwoofer row; sub is addable', () => {
     const { rows, addable } = slotRows('2.0', [])
     expect(rows.map((r) => r.slot)).toEqual(['display', 'receiver', 'front', 'source'])
@@ -153,5 +158,13 @@ describe('compat verdict', () => {
     expect(verdictOf([mk('error', 'a'), mk('warning', 'b'), mk('note', 'c')]).text).toBe('1 problem, 1 thing to check, 1 note')
     expect(verdictOf([mk('error', 'a'), mk('note', 'c'), mk('note', 'd')]).text).toBe('1 problem, 2 notes')
     expect(verdictOf([mk('note', 'c'), mk('ok', 'd')]).text).toBe('No problems found, 1 note')
+  })
+  test('empty slots fold into one line after the real conflicts', async () => {
+    const { displayIssues, verdictOf } = await import('./compat-panel')
+    const miss = (slot: 'center' | 'surround' | 'height') => ({ id: `layout-missing-${slot}`, severity: 'warning' as const, title: `No ${slot}`, detail: '', slots: [slot], productIds: [] })
+    const conflict = { id: 'impedance', severity: 'error' as const, title: '4 ohm speakers', detail: '', slots: [], productIds: [] }
+    const shown = displayIssues([miss('center'), miss('surround'), miss('height'), conflict])
+    expect(shown.map((i) => i.title)).toEqual(['4 ohm speakers', '3 slots left to fill'])
+    expect(verdictOf([miss('center'), miss('surround'), conflict]).text).toBe('1 problem, 1 thing to check')
   })
 })

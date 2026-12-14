@@ -13,6 +13,7 @@ import { Price } from '@/components/ui/price'
 import { lineCost, lineUnits, priceOf } from '@/lib/build/cost'
 import { Tooltip } from '@/components/ui/tooltip'
 import { cn } from '@/lib/ui/cn'
+import { formatPrice } from '@/lib/ui/format'
 import {
   chooseHref,
   chooseLabel,
@@ -49,6 +50,8 @@ export function SlotList({ layout, lines, issues, actions }: Props) {
   const { rows, addable } = slotRows(layout, lines)
   const readOnly = !actions
   const visibleRows = readOnly ? rows.filter((r) => r.lines.length > 0) : rows
+  // Amber is for the one next step: only the first empty slot gets it, the rest stay quiet.
+  const nextSlot = visibleRows.find((r) => r.lines.length === 0 && !r.unused)?.slot
 
   return (
     <div>
@@ -87,7 +90,7 @@ export function SlotList({ layout, lines, issues, actions }: Props) {
           {visibleRows.map((row) => (
             <Fragment key={row.slot}>
               {row.lines.length === 0 ? (
-                <EmptyRow row={row} readOnly={readOnly} />
+                <EmptyRow row={row} readOnly={readOnly} next={row.slot === nextSlot} />
               ) : (
                 row.lines.map((line, i) => (
                   <LineRow
@@ -112,7 +115,7 @@ export function SlotList({ layout, lines, issues, actions }: Props) {
           row.lines.length === 0 ? (
             <li key={row.slot} className="flex items-center justify-between gap-3 py-3">
               <SlotLabel row={row} />
-              {!readOnly && <ChooseLinks slot={row.slot} compact />}
+              {!readOnly && <ChooseLinks slot={row.slot} compact next={row.slot === nextSlot} />}
             </li>
           ) : (
             <Fragment key={row.slot}>
@@ -174,10 +177,14 @@ function SlotLabel({ row, issue, hidden }: { row: SlotRow; issue?: Issue; hidden
   )
 }
 
-function ChooseLinks({ slot, compact }: { slot: Slot; compact?: boolean }) {
+function ChooseLinks({ slot, compact, next }: { slot: Slot; compact?: boolean; next?: boolean }) {
   const cats = slotCategories(slot) as Category[]
-  const primary =
-    'inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg border border-accent/35 bg-accent-soft px-2.5 text-[0.8125rem]/5 font-semibold whitespace-nowrap text-accent-ink transition-colors duration-150 hover:border-accent/55 hover:bg-accent/22 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent'
+  const primary = cn(
+    'inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg border px-2.5 text-[0.8125rem]/5 whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
+    next
+      ? 'border-accent/35 bg-accent-soft font-semibold text-accent-ink hover:border-accent/55 hover:bg-accent/22'
+      : 'border-border-strong bg-panel font-medium text-fg-muted hover:text-fg'
+  )
   return (
     <span className="flex flex-wrap items-center gap-2">
       <NextLink href={chooseHref(slot, cats[0])} className={primary}>
@@ -197,14 +204,14 @@ function ChooseLinks({ slot, compact }: { slot: Slot; compact?: boolean }) {
   )
 }
 
-function EmptyRow({ row, readOnly }: { row: SlotRow; readOnly: boolean }) {
+function EmptyRow({ row, readOnly, next }: { row: SlotRow; readOnly: boolean; next: boolean }) {
   return (
     <tr className="border-b border-border">
       <td className="py-3 pr-3 align-middle">
         <SlotLabel row={row} />
       </td>
       <td colSpan={readOnly ? 4 : 6} className="py-3 pr-3">
-        {readOnly ? <span className="text-fg-subtle">None</span> : <ChooseLinks slot={row.slot} />}
+        {readOnly ? <span className="text-fg-subtle">None</span> : <ChooseLinks slot={row.slot} next={next} />}
         {!readOnly && row.target > 1 && SLOTS[row.slot].qtyIsSpeakers && (
           <span className="ml-3 text-xs/5 text-fg-subtle tabular-nums">{row.target} speakers</span>
         )}
@@ -240,10 +247,11 @@ function AddAnotherRow({ row }: { row: SlotRow }) {
 function PriceCell({ line }: { line: BuildLine }) {
   const pair = soldAsOf(line.product) === 'pair'
   const price = priceOf(line.product)
+  // One unit for the whole column: speakers read per speaker, a pair's own price underneath.
   return (
     <span className="inline-flex flex-col items-end">
-      <Price value={price} style="whole" className="text-fg-muted" />
-      {pair && price !== null && <span className="text-xs/4 text-fg-subtle">per pair</span>}
+      <Price value={pair && price !== null ? price / 2 : price} style="whole" className="text-fg-muted" />
+      {pair && price !== null && <span className="text-xs/4 whitespace-nowrap text-fg-subtle">pair {formatPrice(price, 'whole')}</span>}
     </span>
   )
 }

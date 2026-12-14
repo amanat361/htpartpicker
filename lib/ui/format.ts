@@ -73,7 +73,7 @@ export function formatFeet(feet: number | null | undefined): string | null {
   return inches === 0 ? `${whole}'` : `${whole}' ${inches}"`
 }
 
-const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 function ordinal(n: number): string {
   const rem100 = n % 100
@@ -91,7 +91,7 @@ function ordinal(n: number): string {
 }
 
 /**
- * Human date: "dec 14th, 2026". Accepts an ISO date ("2026-12-14"), ISO timestamp or epoch ms.
+ * Human date: "Dec 14th, 2026". Accepts an ISO date ("2026-12-14"), ISO timestamp or epoch ms.
  * Date-only strings are read as calendar dates (no timezone shift).
  */
 export function formatDate(input: string | number | Date | null | undefined): string | null {

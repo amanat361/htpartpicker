@@ -81,7 +81,7 @@ export function BuildToastPortal() {
             ) : (
               <Check aria-hidden="true" className="size-4 shrink-0 text-ok" strokeWidth={2.25} />
             )}
-            <span className="min-w-0 flex-1 truncate">{toast.message}</span>
+            <span className="min-w-0 flex-1 text-pretty">{toast.message}</span>
             {toast.action &&
               ('href' in toast.action ? (
                 <NextLink

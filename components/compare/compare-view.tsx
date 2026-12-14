@@ -145,7 +145,8 @@ function CompareTable({ products }: { products: LeanProduct[] }) {
       </div>
 
       {/* One horizontal scroller for the table; the page itself never scrolls sideways. */}
-      <div className="-mx-4 mt-5 overflow-x-auto overscroll-x-contain px-4 sm:mx-0 sm:px-0">
+      {/* relative: sr-only spans in the cells are absolute, and must be clipped by this scroller, not the page. */}
+      <div className="relative -mx-4 mt-5 overflow-x-auto overscroll-x-contain px-4 sm:mx-0 sm:px-0">
         <table className="w-full min-w-max border-separate border-spacing-0 text-left tabular-nums sm:table-fixed">
           <caption className="sr-only">Specs side by side</caption>
           <colgroup>

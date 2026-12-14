@@ -6,6 +6,7 @@ import type { FunctionReturnType } from 'convex/server'
 import type { api } from '@/convex/_generated/api'
 import type { Doc, Id } from '@/convex/_generated/dataModel'
 import { CATEGORY_BY_KEY } from '@/lib/catalog/categories'
+import { projectorResolution } from '@/lib/catalog/display'
 import { parseLayout, speakerSlotQty } from '@/lib/catalog/layout'
 import { lineCost } from '@/lib/build/cost'
 import { SLOTS, type Category, type Slot, type SoldAs } from '@/lib/catalog/types'
@@ -151,7 +152,8 @@ export function slotRows(layout: string, lines: readonly BuildLine[]): { rows: S
     const filled = has(s)
     if (!p && !filled) continue
     if (p && !p.required && !filled) {
-      addable.push(s)
+      // A screen only goes with a projector: offer it while the display is open or a projector.
+      if (s !== 'screen' || !display) addable.push(s)
       continue
     }
     rows.push({
@@ -253,7 +255,7 @@ export function keySpecs(product: Pick<LeanProduct, 'category' | 'specs'>): Spec
       const hi = num(s.throwRatioMax)
       const throwChip: SpecChip | null =
         s.ust === true ? { value: 'UST' } : lo === null ? null : { value: hi !== null && hi !== lo ? `${lo}–${hi}` : lo, unit: ':1' }
-      out.push(t(s.nativeResolution), n(s.lumens, 'lm'), throwChip)
+      out.push(t(projectorResolution(s)), n(s.lumens, 'lm'), throwChip)
       break
     }
     case 'screen':

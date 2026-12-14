@@ -75,7 +75,7 @@ export function queryArgs(f: GalleryFilters) {
   }
 }
 
-const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 function ordinal(n: number): string {
   const r = n % 100
@@ -99,7 +99,7 @@ export function humanTime(epochMs: number, now: number = Date.now()): string {
   return d.getFullYear() === new Date(now).getFullYear() ? day : `${day}, ${d.getFullYear()}`
 }
 
-/** Full date for a title attribute: "dec 14th, 2026". */
+/** Full date for a title attribute: "Dec 14th, 2026". */
 export function fullDate(epochMs: number): string {
   return formatDate(epochMs) ?? ''
 }

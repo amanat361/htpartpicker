@@ -57,7 +57,8 @@ export function PublishBuildButton({ buildId, className }: { buildId: Id<'builds
   const button = (
     <Button outline onClick={() => setOpen(true)} disabled={state === undefined || empty} className={className}>
       <Globe data-slot="icon" />
-      {published ? 'Published' : 'Publish'}
+      {/* Icon only on phones so the build actions stay on one row. */}
+      <span className="max-sm:sr-only">{published ? 'Published' : 'Publish'}</span>
     </Button>
   )
   return (

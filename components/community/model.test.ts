@@ -43,9 +43,9 @@ describe('humanTime', () => {
     expect(humanTime(now - 5 * 3600_000, now)).toBe('5 hours ago')
   })
   test('dates', () => {
-    expect(humanTime(new Date(2026, 11, 2, 9).getTime(), now)).toBe('dec 2nd')
-    expect(humanTime(new Date(2026, 10, 11, 9).getTime(), now)).toBe('nov 11th')
-    expect(humanTime(new Date(2025, 0, 23, 9).getTime(), now)).toBe('jan 23rd, 2025')
+    expect(humanTime(new Date(2026, 11, 2, 9).getTime(), now)).toBe('Dec 2nd')
+    expect(humanTime(new Date(2026, 10, 11, 9).getTime(), now)).toBe('Nov 11th')
+    expect(humanTime(new Date(2025, 0, 23, 9).getTime(), now)).toBe('Jan 23rd, 2025')
   })
 })
 

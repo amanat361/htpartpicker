@@ -11,19 +11,22 @@ import { BuildHeader } from './build-header'
 import { BuildToastPortal, errorMessage, showBuildToast } from './build-toast'
 import { CompatPanel, verdictOf } from './compat-panel'
 import { FactsStrip } from './facts-strip'
-import { FirstRun } from './first-run'
+import { FirstRun, useFreshStart } from './first-run'
 import { totalsOf, type BuildLine, type BuildWithLines } from './model'
 import { SlotList, type SlotListActions } from './slot-list'
 import { useCompat } from './use-compat'
 
 export function BuildPage() {
   const current = useCurrentBuild()
+  const fresh = useFreshStart()
   return (
     <div className="mx-auto w-full max-w-7xl px-4 pt-6 pb-28 sm:px-6 sm:pt-10 md:pb-16 lg:px-8">
       {current.build === undefined ? (
         <BuildSkeleton />
       ) : current.build === null ? (
         <FirstRun />
+      ) : fresh ? (
+        <FirstRun restart />
       ) : (
         <BuildEditor build={current.build} current={current} />
       )}

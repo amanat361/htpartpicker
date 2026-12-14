@@ -150,6 +150,32 @@ export const getFamily = query({
   },
 });
 
+/**
+ * Re-rank full-text hits: each query word scores most when it is in the model number, then the
+ * name, then the brand. Ties keep the search index's own relevance order.
+ */
+function rankSearch(rows: Doc<"products">[], term: string): Doc<"products">[] {
+  const words = term.split(/\s+/).filter(Boolean);
+  const compact = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const score = (p: Doc<"products">) => {
+    const model = compact(p.model);
+    const name = p.name.toLowerCase();
+    const brand = p.brand.toLowerCase();
+    let s = 0;
+    for (const w of words) {
+      const cw = compact(w);
+      if (cw && model.includes(cw)) s += 4;
+      else if (name.includes(w)) s += 2;
+      else if (brand.includes(w)) s += 1;
+    }
+    return s;
+  };
+  return rows
+    .map((p, i) => ({ p, i, s: score(p) }))
+    .sort((a, b) => b.s - a.s || a.i - b.i)
+    .map((x) => x.p);
+}
+
 /** Full-text search over brand, model and name. Empty term returns []. */
 export const search = query({
   args: {
@@ -162,13 +188,16 @@ export const search = query({
     const t = term.trim().toLowerCase();
     if (t.length === 0) return [];
     const take = Math.min(Math.max(1, Math.floor(limit ?? 20)), 50);
-    const rows = await ctx.db
+    // Read a wider pool, then rank model-number hits above brand-only ones: "denon 3800" should
+    // put the AVR-X3800H first, not every Denon that happens to say "denon" twice.
+    const pool = await ctx.db
       .query("products")
       .withSearchIndex("search", (q) => {
         const base = q.search("searchText", t).eq("hidden", false);
         return category === undefined ? base : base.eq("category", category);
       })
-      .take(take);
+      .take(Math.max(take, 50));
+    const rows = rankSearch(pool, t).slice(0, take);
     return await Promise.all(rows.map((p) => toLean(ctx, p)));
   },
 });

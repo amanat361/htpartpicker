@@ -161,6 +161,8 @@ export type ValueFormat =
   | "list"
   /** Throw ratio range: "1.13-1.47:1" (reads throwRatioMin + throwRatioMax) */
   | "throw"
+  /** Projector resolution, "4K (pixel shift)" when the chip isn't native 4K (reads pixelShift4K) */
+  | "projectorRes"
   /** Frequency range: "35 Hz-25 kHz" (reads freqLowHz + freqHighHz) */
   | "freqRange"
   /** Power range: "15-120 W" (reads powerMinW + powerMaxW) */
@@ -219,27 +221,27 @@ export const COLUMNS: Record<Category, readonly Column[]> = {
   tv: [
     { id: "size", key: "specs.sizeIn", label: "Size", unit: "in", format: "int", align: "right", mobile: true },
     { id: "panel", key: "specs.panel", label: "Panel", format: "text", align: "left", mobile: true },
-    { id: "res", key: "specs.resolution", label: "Resolution", format: "text", align: "left" },
     { id: "refresh", key: "specs.refreshHz", label: "Refresh", unit: "Hz", format: "int", align: "right" },
     { id: "hdmi21", key: "specs.hdmi21Ports", label: "HDMI 2.1", format: "int", align: "right", hint: "Ports that carry 4K120 and VRR." },
+    { id: "res", key: "specs.resolution", label: "Resolution", format: "text", align: "left" },
     { id: "brightness", key: "specs.peakBrightnessNits", label: "Peak brightness", unit: "nits", format: "int", align: "right", hint: "Approximate, 10% window, from reviews." },
     { id: "hdr", key: "specs.hdr", label: "HDR", format: "list", align: "left", sortKey: null },
   ],
   projector: [
-    { id: "res", key: "specs.nativeResolution", label: "Native res", format: "text", align: "left", mobile: true },
+    { id: "res", key: "specs.nativeResolution", label: "Resolution", format: "projectorRes", align: "left", mobile: true, hint: "Pixel shift puts a 4K image on screen from a lower-resolution chip." },
     { id: "lumens", key: "specs.lumens", label: "Brightness", unit: "lm", format: "int", align: "right", mobile: true },
+    { id: "throw", key: "specs.throwRatioMin", label: "Throw", format: "throw", align: "right", hint: "Throw ratio: distance to screen divided by image width." },
     { id: "light", key: "specs.lightSource", label: "Light source", format: "text", align: "left" },
     { id: "tech", key: "specs.tech", label: "Tech", format: "text", align: "left" },
-    { id: "throw", key: "specs.throwRatioMin", label: "Throw ratio", format: "throw", align: "right", hint: "Distance to screen divided by image width." },
     { id: "ust", key: "specs.ust", label: "UST", format: "bool", align: "left", hint: "Ultra short throw: sits right below the screen." },
     { id: "lag", key: "specs.inputLagMs", label: "Input lag", unit: "ms", format: "int", align: "right" },
   ],
   screen: [
     { id: "diag", key: "specs.diagonalIn", label: "Diagonal", unit: "in", format: "int", align: "right", mobile: true },
-    { id: "aspect", key: "specs.aspect", label: "Aspect", format: "mono", align: "left" },
+    { id: "type", key: "specs.type", label: "Type", format: "text", align: "left" },
     { id: "material", key: "specs.material", label: "Material", format: "text", align: "left", mobile: true },
     { id: "gain", key: "specs.gain", label: "Gain", format: "decimal", decimals: 1, align: "right" },
-    { id: "type", key: "specs.type", label: "Type", format: "text", align: "left" },
+    { id: "aspect", key: "specs.aspect", label: "Aspect", format: "mono", align: "left" },
     { id: "at", key: "specs.acousticallyTransparent", label: "Acoustically transparent", format: "bool", align: "left" },
     { id: "ust", key: "specs.ustCompatible", label: "UST ready", format: "bool", align: "left" },
   ],
@@ -279,7 +281,7 @@ export const COLUMNS: Record<Category, readonly Column[]> = {
     { id: "weight", key: "specs.weightLbs", label: "Weight", unit: "lb", format: "int", align: "right" },
   ],
   soundbar: [
-    { id: "channels", key: "specs.channels", label: "Channels", format: "mono", align: "left", mobile: true, sortKey: null },
+    { id: "channels", key: "specs.channels", label: "Channels", format: "text", align: "left", mobile: true, sortKey: null },
     { id: "atmos", key: "specs.atmos", label: "Atmos", format: "bool", align: "left", mobile: true },
     { id: "sub", key: "specs.subIncluded", label: "Sub included", format: "bool", align: "left" },
     { id: "rears", key: "specs.rearsIncluded", label: "Rears included", format: "bool", align: "left" },
@@ -321,6 +323,18 @@ export type RangeFacet = FacetBase & {
   format: "int" | "decimal" | "price";
   decimals?: number;
 };
+
+/** "Fixed Frame" -> "Fixed frame"; acronyms ("ALR", "CLR/UST") keep their caps. */
+export function sentenceLabels(options: readonly string[]): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const o of options) {
+    out[o] = o
+      .split(" ")
+      .map((w, i) => (i === 0 || /^[A-Z0-9/+-]+$/.test(w) ? w : w.toLowerCase()))
+      .join(" ");
+  }
+  return out;
+}
 
 export type EnumFacet = FacetBase & {
   kind: "enum";
@@ -400,8 +414,8 @@ export const FACETS: Record<Category, readonly Facet[]> = {
   screen: [
     { id: "diag", kind: "range", key: "specs.diagonalIn", label: "Diagonal", unit: "in", step: 5, format: "int" },
     { id: "aspect", kind: "enum", key: "specs.aspect", label: "Aspect ratio", options: SCREEN_ASPECTS },
-    { id: "material", kind: "enum", key: "specs.material", label: "Material", options: SCREEN_MATERIALS },
-    { id: "type", kind: "enum", key: "specs.type", label: "Type", options: SCREEN_TYPES },
+    { id: "material", kind: "enum", key: "specs.material", label: "Material", options: SCREEN_MATERIALS, optionLabels: sentenceLabels(SCREEN_MATERIALS) },
+    { id: "type", kind: "enum", key: "specs.type", label: "Type", options: SCREEN_TYPES, optionLabels: sentenceLabels(SCREEN_TYPES) },
     { id: "gain", kind: "range", key: "specs.gain", label: "Gain", step: 0.1, format: "decimal", decimals: 1 },
     { id: "at", kind: "boolean", key: "specs.acousticallyTransparent", label: "Acoustically transparent", checkboxLabel: "Speakers can go behind it" },
     { id: "ust", kind: "boolean", key: "specs.ustCompatible", label: "UST compatible", checkboxLabel: "Works with UST projectors" },
@@ -440,7 +454,7 @@ export const FACETS: Record<Category, readonly Facet[]> = {
     { id: "driver", kind: "range", key: "specs.driverIn", label: "Driver size", unit: "in", step: 1, format: "int" },
     { id: "rms", kind: "range", key: "specs.ampWattsRms", label: "Amp power", unit: "W", step: 50, format: "int" },
     { id: "low", kind: "range", key: "specs.freqLowHz", label: "Low extension", unit: "Hz", step: 1, format: "int" },
-    { id: "enclosure", kind: "enum", key: "specs.enclosure", label: "Enclosure", options: SUB_ENCLOSURES },
+    { id: "enclosure", kind: "enum", key: "specs.enclosure", label: "Enclosure", options: SUB_ENCLOSURES, optionLabels: sentenceLabels(SUB_ENCLOSURES) },
     { id: "wireless", kind: "boolean", key: "specs.wireless", label: "Wireless", checkboxLabel: "Wireless ready" },
     { id: "app", kind: "boolean", key: "specs.appControl", label: "App control", checkboxLabel: "App control" },
   ],
@@ -453,7 +467,7 @@ export const FACETS: Record<Category, readonly Facet[]> = {
     { id: "width", kind: "range", key: "specs.widthIn", label: "Width", unit: "in", step: 1, format: "int" },
   ],
   source: [
-    { id: "kind", kind: "enum", key: "specs.kind", label: "Type", options: SOURCE_KINDS },
+    { id: "kind", kind: "enum", key: "specs.kind", label: "Type", options: SOURCE_KINDS, optionLabels: sentenceLabels(SOURCE_KINDS) },
     { id: "res", kind: "enum", key: "specs.maxResolution", label: "Max resolution", options: SOURCE_RESOLUTIONS },
     { id: "hdr", kind: "enum", key: "specs.hdr", label: "HDR formats", options: HDR_FORMATS, arrayField: true },
     { id: "needs21", kind: "boolean", key: "specs.needsHdmi21", label: "4K120 output", checkboxLabel: "Outputs 4K120 or VRR" },

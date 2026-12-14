@@ -36,7 +36,7 @@ import {
   type PlannerState,
 } from '@/lib/planner/state'
 import { computePlan, type PlanProjector } from '@/lib/planner/plan'
-import { SIZE_MAX_IN, SIZE_MIN_IN, clampSize, defaultSize } from '@/lib/planner/screen'
+import { SIZE_MAX_IN, SIZE_MIN_IN, clampSize, defaultSize, displayAdvice } from '@/lib/planner/screen'
 import type { UnitSystem } from '@/lib/planner/units'
 import { CountField, LengthField, Segmented, SizeField } from './controls'
 import { Findings, Panel, SizePanel, SpeakerTable, SubPanel, ThrowPanel, findingsFor } from './results'
@@ -87,6 +87,9 @@ function factsOf(build: BuildWithLines | null | undefined): BuildFacts {
 function initialState(build: BuildWithLines | null, stored: Partial<PlannerState> | null): PlannerState {
   const s: PlannerState = { ...DEFAULT_STATE, ...stored }
   if (!stored?.sizeIn) s.sizeIn = defaultSize(s.seatDistanceFt)
+  // Past about 100 in only a projector makes sense, so a first visit that lands there starts on one
+  // rather than offering TVs that don't exist.
+  if (!stored?.displayType && displayAdvice(s.sizeIn).suits === 'projector') s.displayType = 'projector'
   if (build) {
     if (build.room) Object.assign(s, fromSavedRoom(build.room))
     s.layout = plannerLayoutFor(build.layout)

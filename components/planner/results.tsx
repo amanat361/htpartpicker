@@ -117,6 +117,8 @@ export function SizePanel({
         <ScaleStop label="Immersive" angle={50} sizeIn={size.immersiveIn} />
       </dl>
 
+      {/* Advice that only repeats the choice already made ("Projector territory" on a projector) is noise. */}
+      {!(displayType === 'projector' && display.suits === 'projector') && (
       <div className="mt-5 flex gap-3 border-t border-border pt-4">
         <AdviceIcon aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-fg-subtle" strokeWidth={1.75} />
         <div className="min-w-0">
@@ -124,13 +126,17 @@ export function SizePanel({
           <p className="text-sm/6 text-pretty text-fg-muted">{display.detail}</p>
         </div>
       </div>
+      )}
 
       <div className="mt-4 flex flex-wrap gap-2">
         {displayType === 'tv' ? (
-          <Button outline href={tvBrowseHref(size)}>
-            Find TVs that fit
-            {tvCount !== undefined && <span className="font-normal text-fg-subtle tabular-nums">{tvCount}</span>}
-          </Button>
+          // No TVs at this size: a button to an empty list would be a dead end.
+          tvCount !== 0 && (
+            <Button outline href={tvBrowseHref(size)}>
+              Find TVs that fit
+              {tvCount !== undefined && <span className="font-normal text-fg-subtle tabular-nums">{tvCount}</span>}
+            </Button>
+          )
         ) : (
           <>
             <Button outline href={projectorBrowseHref(plan.throw.maxRatio)}>

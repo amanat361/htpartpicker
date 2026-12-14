@@ -242,7 +242,7 @@ export const create = mutation({
     const shareId = await newShareId(ctx);
     const id = await ctx.db.insert("builds", {
       ownerId,
-      name: cleanName(args.name ?? "My home theater"),
+      name: cleanName(args.name ?? `${layout} build`),
       shareId,
       layout,
       items: [],

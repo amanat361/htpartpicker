@@ -13,7 +13,7 @@ import type { Slot } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 import { formatPrice, pluralize } from '@/lib/ui/format'
 import { CellValue } from './cell'
-import { displayPrice, firstDir, priceUnit, type LeanProduct, type SortState } from './model'
+import { displayPrice, firstDir, priceUnit, unitPrice, type LeanProduct, type SortState } from './model'
 import { ProductImage } from './product-image'
 import type { CompatResult } from './use-compat'
 
@@ -216,7 +216,9 @@ function PriceCell({ p, align = 'right' }: { p: LeanProduct; align?: 'right' | '
   const price = displayPrice(p)
   const unit = priceUnit(p)
   const sub =
-    p.priceCount > 1
+    unit === 'pair' && price !== null
+      ? `pair ${formatPrice(price, 'whole')}`
+      : p.priceCount > 1
       ? pluralize(p.priceCount, 'retailer')
       : p.priceCount === 1
         ? p.bestRetailer
@@ -230,8 +232,8 @@ function PriceCell({ p, align = 'right' }: { p: LeanProduct; align?: 'right' | '
           <span className="font-normal text-fg-subtle">No price</span>
         ) : (
           <>
-            {formatPrice(price, 'whole')}
-            {unit && <span className="ml-1 text-xs font-normal text-fg-subtle">{unit === 'pair' ? 'per pair' : 'each'}</span>}
+            {formatPrice(unitPrice(p), 'whole')}
+            {unit && <span className="ml-1 text-xs font-normal text-fg-subtle">each</span>}
           </>
         )}
       </span>

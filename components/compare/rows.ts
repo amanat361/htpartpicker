@@ -90,6 +90,8 @@ export function cellKey(p: LeanProduct, column: Column): string {
       return `${v('specs.freqLowHz')}|${v('specs.freqHighHz')}`
     case 'powerRange':
       return `${v('specs.powerMinW')}|${v('specs.powerMaxW')}`
+    case 'projectorRes':
+      return `${v('specs.nativeResolution')}|${v('specs.pixelShift4K')}`
     case 'list': {
       const raw = fieldValue(p, column.key)
       return Array.isArray(raw) ? JSON.stringify([...raw].map(String).sort()) : 'null'

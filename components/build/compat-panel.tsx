@@ -9,7 +9,7 @@ import { BookOpen, ChevronDown, CircleCheck, CircleX, Info, TriangleAlert, type 
 import { AnimatePresence, motion } from 'motion/react'
 import NextLink from 'next/link'
 import { useId, useState } from 'react'
-import type { Issue, Severity } from '@/lib/compat'
+import { isCompleteness, type Issue, type Severity } from '@/lib/compat'
 import { SLOTS } from '@/lib/catalog/types'
 import { guideHref } from '@/lib/routes'
 import { cn } from '@/lib/ui/cn'
@@ -24,7 +24,32 @@ const SEVERITY: Record<Severity, { icon: LucideIcon; tone: string; label: string
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 
-export function verdictOf(issues: readonly Issue[]): { severity: Severity; text: string } {
+const RANK: Record<Severity, number> = { error: 0, warning: 1, note: 2, ok: 3 }
+
+/**
+ * What the panel lists: real conflicts first (worst first), then the empty slots folded into one
+ * line. The slot list already shows each empty slot as "Choose X", so five "No center / No
+ * surrounds..." rows would only bury the problems that matter.
+ */
+export function displayIssues(issues: readonly Issue[]): Issue[] {
+  const byRank = (a: Issue, b: Issue) => RANK[a.severity] - RANK[b.severity]
+  const conflicts = issues.filter((i) => i.severity === 'ok' || !isCompleteness(i)).sort(byRank)
+  const missing = issues.filter((i) => i.severity !== 'ok' && isCompleteness(i)).sort(byRank)
+  if (missing.length < 2) return [...conflicts, ...missing].sort(byRank)
+  const slots = [...new Set(missing.flatMap((i) => i.slots))]
+  const folded: Issue = {
+    id: 'layout-slots-empty',
+    severity: missing[0].severity,
+    title: `${slots.length} ${slots.length === 1 ? 'slot' : 'slots'} left to fill`,
+    detail: 'Choose parts for these slots to finish the layout.',
+    slots,
+    productIds: [],
+  }
+  return [...conflicts, folded].sort(byRank)
+}
+
+export function verdictOf(all: readonly Issue[]): { severity: Severity; text: string } {
+  const issues = displayIssues(all)
   const errors = issues.filter((i) => i.severity === 'error').length
   const warnings = issues.filter((i) => i.severity === 'warning').length
   const notes = issues.filter((i) => i.severity === 'note').length
@@ -49,8 +74,9 @@ export function CompatPanel({
   /** No parts yet: nothing to check. */
   empty: boolean
 }) {
-  const open = issues.filter((i) => i.severity !== 'ok')
-  const checked = issues.filter((i) => i.severity === 'ok')
+  const shown = displayIssues(issues)
+  const open = shown.filter((i) => i.severity !== 'ok')
+  const checked = shown.filter((i) => i.severity === 'ok')
   const verdict = verdictOf(issues)
   const hasProblems = verdict.severity === 'error' || verdict.severity === 'warning'
   const [expanded, setExpanded] = useState<boolean | null>(null)
