@@ -1,0 +1,1833 @@
+[
+  {
+    "slug": "svs-sb-1000-pro",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "SB-1000 Pro",
+    "name": "SVS SB-1000 Pro",
+    "family": "svs-1000-pro",
+    "releaseYear": 2020,
+    "msrp": 599.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 599.99,
+        "url": "https://www.svsound.com/products/sb-1000-pro-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/sb-1000-pro-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/sb-1000-pro-ba.png?v=1612802282",
+    "summary": "The smallest sealed sub in SVS's Pro line. A good first real subwoofer for a small to mid-size room where tight, musical bass matters more than chest-rattling output.",
+    "highlights": [
+      "12-inch driver, 325W RMS amp (820W+ peak)",
+      "Sealed cabinet, 20-270Hz (+/-3dB)",
+      "SVS app control with DSP presets"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 325,
+      "ampWattsPeak": 820,
+      "enclosure": "Sealed",
+      "freqLowHz": 20,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 13,
+      "heightIn": 13.5,
+      "depthIn": 14.76,
+      "weightLbs": 26
+    }
+  },
+  {
+    "slug": "svs-sb-2000-pro",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "SB-2000 Pro",
+    "name": "SVS SB-2000 Pro",
+    "family": "svs-2000-pro",
+    "releaseYear": 2019,
+    "msrp": 899.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 899.99,
+        "url": "https://www.svsound.com/products/sb-2000-pro"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/sb-2000-pro",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/sb-2000-pro-ba.png?v=1575925287",
+    "summary": "A compact sealed sub with a lot more amplifier than the 1000 Pro. Fits a small cabinet footprint and goes properly low for movies.",
+    "highlights": [
+      "12-inch driver, 550W RMS amp (1,500W+ peak)",
+      "Sealed cabinet, 19-240Hz (+/-3dB)",
+      "SVS app control with DSP presets"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 550,
+      "ampWattsPeak": 1500,
+      "enclosure": "Sealed",
+      "freqLowHz": 19,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 14.2,
+      "heightIn": 14.6,
+      "depthIn": 15.6,
+      "weightLbs": 38.6
+    }
+  },
+  {
+    "slug": "svs-pb-1000-pro",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "PB-1000 Pro",
+    "name": "SVS PB-1000 Pro",
+    "family": "svs-1000-pro",
+    "releaseYear": 2020,
+    "msrp": 849.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 849.99,
+        "url": "https://www.svsound.com/products/pb-1000-pro-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/pb-1000-pro-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/pb-1000-pro-ba.png?v=1614310984",
+    "summary": "Ported version of the entry Pro sub. Digs lower and plays louder than the sealed SB-1000 Pro for movies, at the cost of a bigger cabinet.",
+    "highlights": [
+      "12-inch driver, 325W RMS amp (820W+ peak)",
+      "Ported cabinet, 17-260Hz (+/-3dB)",
+      "SVS app control with DSP presets"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 325,
+      "ampWattsPeak": 820,
+      "enclosure": "Ported",
+      "freqLowHz": 17,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 15,
+      "heightIn": 18.9,
+      "depthIn": 20,
+      "weightLbs": 42.5
+    }
+  },
+  {
+    "slug": "svs-pb-2000-pro",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "PB-2000 Pro",
+    "name": "SVS PB-2000 Pro",
+    "family": "svs-2000-pro",
+    "releaseYear": 2019,
+    "msrp": 1199.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1199.99,
+        "url": "https://www.svsound.com/products/pb-2000-pro"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/pb-2000-pro",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/pb-2000-pro.png?v=1738707106",
+    "summary": "The popular home theater workhorse from SVS: ported, 550W, and deep enough for explosive movie bass in medium to large rooms.",
+    "highlights": [
+      "12-inch driver, 550W RMS amp (1,500W+ peak)",
+      "Dual-port cabinet, 16-290Hz (+/-3dB)",
+      "SVS app control with DSP presets"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 550,
+      "ampWattsPeak": 1500,
+      "enclosure": "Ported",
+      "freqLowHz": 16,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 17.3,
+      "heightIn": 20.9,
+      "depthIn": 23.6,
+      "weightLbs": 64.8
+    }
+  },
+  {
+    "slug": "svs-3000-micro",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "3000 Micro",
+    "name": "SVS 3000 Micro",
+    "family": "svs-3000-micro",
+    "releaseYear": 2024,
+    "msrp": 699.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 699.99,
+        "url": "https://www.svsound.com/products/3000-micro-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/3000-micro-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/3kmicro-wg.png?v=1766155926",
+    "summary": "A small cube sub with two opposing drivers to cancel cabinet vibration. For people who want strong bass but not a big black box in the room.",
+    "highlights": [
+      "Dual opposing 8-inch drivers, 800W RMS amp (2,500W+ peak)",
+      "Sealed, 23-240Hz (+/-3dB)",
+      "About 11 inches on each side"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 8,
+      "driverCount": 2,
+      "ampWattsRms": 800,
+      "ampWattsPeak": 2500,
+      "enclosure": "Sealed",
+      "freqLowHz": 23,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 11.7,
+      "heightIn": 10.9,
+      "depthIn": 10.7,
+      "weightLbs": 22.5
+    }
+  },
+  {
+    "slug": "svs-3000-micro-revolution",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "3000 Micro R|Evolution",
+    "name": "SVS 3000 Micro R|Evolution",
+    "family": "svs-3000-micro",
+    "releaseYear": 2026,
+    "msrp": 999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 999.99,
+        "url": "https://www.svsound.com/products/3000-micro-revolution-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/3000-micro-revolution-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/files/3k-micro-rev-hero3.png?v=1775741312",
+    "summary": "The 2026 refresh of the 3000 Micro: bigger drivers and a 1,200W amp in the same compact cube, plus Auto EQ room correction in the app.",
+    "highlights": [
+      "Dual opposing 9-inch drivers, 1,200W RMS amp (4,000W+ peak)",
+      "Sealed, 20-230Hz (+/-3dB)",
+      "SVS app with Auto EQ room correction"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 9,
+      "driverCount": 2,
+      "ampWattsRms": 1200,
+      "ampWattsPeak": 4000,
+      "enclosure": "Sealed",
+      "freqLowHz": 20,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 11.8,
+      "heightIn": 10.9,
+      "depthIn": 10.8,
+      "weightLbs": 22.5
+    }
+  },
+  {
+    "slug": "svs-sb-3000-revolution",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "SB-3000 R|Evolution",
+    "name": "SVS SB-3000 R|Evolution",
+    "family": "svs-3000-revolution",
+    "releaseYear": 2026,
+    "msrp": 1299.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1299.99,
+        "url": "https://www.svsound.com/products/sb-3000-revolution-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/sb-3000-revolution-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/files/sb-3000-revolution-hero-BA.png?v=1767638873",
+    "summary": "The 2026 sealed SB-3000. A 13-inch driver and 1,200W amp in a compact cabinet, with Auto EQ built into the app. Replaces the older SB-3000.",
+    "highlights": [
+      "13-inch driver, 1,200W RMS amp (4,000W+ peak)",
+      "Sealed, 17-230Hz (+/-3dB)",
+      "SVS app with Auto EQ room correction"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 13,
+      "driverCount": 1,
+      "ampWattsRms": 1200,
+      "ampWattsPeak": 4000,
+      "enclosure": "Sealed",
+      "freqLowHz": 17,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 15.2,
+      "heightIn": 15.6,
+      "depthIn": 16.8,
+      "weightLbs": 54.8
+    }
+  },
+  {
+    "slug": "svs-pb-3000-revolution",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "PB-3000 R|Evolution",
+    "name": "SVS PB-3000 R|Evolution",
+    "family": "svs-3000-revolution",
+    "releaseYear": 2026,
+    "msrp": 1799.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1799.99,
+        "url": "https://www.svsound.com/products/pb-3000-revolution-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/pb-3000-revolution-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/files/pb-3000-revolution-hero.png?v=1767803393",
+    "summary": "The ported 2026 3000 sub, with variable port tuning. Room-filling output for larger theaters when you have the floor space.",
+    "highlights": [
+      "13-inch driver, 1,200W RMS amp (4,000W+ peak)",
+      "Ported with variable port tuning, 16-270Hz (+/-3dB)",
+      "SVS app with Auto EQ room correction"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 13,
+      "driverCount": 1,
+      "ampWattsRms": 1200,
+      "ampWattsPeak": 4000,
+      "enclosure": "Ported",
+      "freqLowHz": 16,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 18.3,
+      "heightIn": 21.9,
+      "depthIn": 24.7,
+      "weightLbs": 85.1
+    }
+  },
+  {
+    "slug": "svs-sb-5000-revolution",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "SB-5000 R|Evolution",
+    "name": "SVS SB-5000 R|Evolution",
+    "family": "svs-5000-revolution",
+    "releaseYear": 2025,
+    "msrp": 1999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1999.99,
+        "url": "https://www.svsound.com/products/sb-5000-revolution-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/sb-5000-revolution-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/files/sb-5000-revolution-ba.png?v=1743168843",
+    "summary": "A big sealed 15-inch sub for people who want reference-level output without port noise. Heavy and expensive, but very controlled.",
+    "highlights": [
+      "15-inch driver, 2,000W RMS dual-monoblock amp (5,000W+ peak)",
+      "Sealed, 17-280Hz (+/-3dB)",
+      "SVS app with Auto EQ room correction"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 2000,
+      "ampWattsPeak": 5000,
+      "enclosure": "Sealed",
+      "freqLowHz": 17,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 17.8,
+      "heightIn": 18.3,
+      "depthIn": 19.5,
+      "weightLbs": 102.1
+    }
+  },
+  {
+    "slug": "svs-pb-5000-revolution",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "PB-5000 R|Evolution",
+    "name": "SVS PB-5000 R|Evolution",
+    "family": "svs-5000-revolution",
+    "releaseYear": 2025,
+    "msrp": 2599.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2599.99,
+        "url": "https://www.svsound.com/products/pb-5000-revolution-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/pb-5000-revolution-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/files/pb-5000-revolution-ba.png?v=1743169315",
+    "summary": "A ported 15-inch monster that reaches down to the low teens. Meant for big rooms and people who watch movies loud.",
+    "highlights": [
+      "15-inch driver, 2,000W RMS dual-monoblock amp (5,000W+ peak)",
+      "Ported with variable tuning, 15-180Hz (+/-3dB)",
+      "SVS app with Auto EQ room correction"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 2000,
+      "ampWattsPeak": 5000,
+      "enclosure": "Ported",
+      "freqLowHz": 15,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 20.5,
+      "heightIn": 23.4,
+      "depthIn": 28.7,
+      "weightLbs": 153.9
+    }
+  },
+  {
+    "slug": "svs-sb17-ultra-revolution",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "SB17-Ultra R|Evolution",
+    "name": "SVS SB17-Ultra R|Evolution",
+    "family": "svs-17-ultra-revolution",
+    "releaseYear": 2024,
+    "msrp": 2699.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2699.99,
+        "url": "https://www.svsound.com/products/sb17-ultra-revolution-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/sb17-ultra-revolution-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/files/sb17-u-rev-pg-phone1.png?v=1727716055",
+    "summary": "SVS's flagship sealed sub, replacing the SB16-Ultra. A 17-inch driver with dual voice coils and a 2,800W amp; weighs 124 lbs.",
+    "highlights": [
+      "17-inch driver, 2,800W RMS amp (6,000W+ peak)",
+      "Sealed, 15-320Hz (+/-3dB)",
+      "SVS app with Auto EQ room correction"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "driverIn": 17,
+      "driverCount": 1,
+      "ampWattsRms": 2800,
+      "ampWattsPeak": 6000,
+      "enclosure": "Sealed",
+      "freqLowHz": 15,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 19.5,
+      "heightIn": 20.0,
+      "depthIn": 21.2,
+      "weightLbs": 124
+    }
+  },
+  {
+    "slug": "svs-pb17-ultra-revolution",
+    "category": "subwoofer",
+    "brand": "SVS",
+    "model": "PB17-Ultra R|Evolution",
+    "name": "SVS PB17-Ultra R|Evolution",
+    "family": "svs-17-ultra-revolution",
+    "releaseYear": 2024,
+    "msrp": 2999.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2999.99,
+        "url": "https://www.svsound.com/products/pb17-ultra-revolution-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.svsound.com/products/pb17-ultra-revolution-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/files/pb17-u-rev-pg-phone1.png?v=1727716025",
+    "summary": "SVS's flagship ported sub, replacing the PB16-Ultra. Extremely deep and loud, but huge: 165 lbs and nearly 30 inches deep.",
+    "highlights": [
+      "17-inch driver, 2,800W RMS amp (6,000W+ peak)",
+      "Ported with variable tuning, 14-220Hz (+/-3dB)",
+      "SVS app with Auto EQ room correction"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "driverIn": 17,
+      "driverCount": 1,
+      "ampWattsRms": 2800,
+      "ampWattsPeak": 6000,
+      "enclosure": "Ported",
+      "freqLowHz": 14,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 21.7,
+      "heightIn": 25.0,
+      "depthIn": 29.3,
+      "weightLbs": 164.7
+    }
+  },
+  {
+    "slug": "hsu-vtf-2-mk5",
+    "category": "subwoofer",
+    "brand": "HSU Research",
+    "model": "VTF-2 MK5",
+    "name": "HSU VTF-2 MK5",
+    "family": null,
+    "releaseYear": 2023,
+    "msrp": 729,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 729,
+        "url": "https://www.hsuresearch.com/products/vtf-2-mk5-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hsuresearch.com/products/vtf-2-mk5-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/8849/4889/files/low-resvtf2-c.jpg?v=1710881850",
+    "summary": "The cheapest HSU and one of the best-value 12-inch subs for the money. Variable port tuning lets you trade depth for output, or run it sealed.",
+    "highlights": [
+      "12-inch front-firing driver, 350W continuous amp (1,400W short term)",
+      "Variable tuning: 2 ports, 1 port, or sealed",
+      "Direct-from-HSU with a 7-year woofer warranty"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 350,
+      "ampWattsPeak": 1400,
+      "enclosure": "Ported",
+      "freqLowHz": 16,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 15,
+      "heightIn": 20.5,
+      "depthIn": 24,
+      "weightLbs": 62
+    }
+  },
+  {
+    "slug": "hsu-vtf-3-mk5-hp",
+    "category": "subwoofer",
+    "brand": "HSU Research",
+    "model": "VTF-3 MK5 HP",
+    "name": "HSU VTF-3 MK5 HP",
+    "family": null,
+    "releaseYear": 2023,
+    "msrp": 1049,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1049,
+        "url": "https://www.hsuresearch.com/products/vtf-3-mk5-hp-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hsuresearch.com/products/vtf-3-mk5-hp-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/8849/4889/files/307A7562-Edit-Edit.jpg?v=1710877595",
+    "summary": "A long-time home theater favorite: a 15-inch ported sub with a 600W amp at a price that undercuts most rivals. Big, plain cabinet and strong output.",
+    "highlights": [
+      "15-inch front-firing driver, 600W continuous amp (2,000W short term)",
+      "Variable tuning: 2 ports, 1 port, or sealed",
+      "7-year woofer warranty"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 600,
+      "ampWattsPeak": 2000,
+      "enclosure": "Ported",
+      "freqLowHz": 17,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 17.25,
+      "heightIn": 25,
+      "depthIn": 24,
+      "weightLbs": 85
+    }
+  },
+  {
+    "slug": "hsu-uls-15-mk2",
+    "category": "subwoofer",
+    "brand": "HSU Research",
+    "model": "ULS-15 MK2",
+    "name": "HSU ULS-15 MK2",
+    "family": null,
+    "releaseYear": 2023,
+    "msrp": 949,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 949,
+        "url": "https://www.hsuresearch.com/products/uls-15-mk2-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hsuresearch.com/products/uls-15-mk2-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/8849/4889/files/307A7486-Edit-Edit.jpg?v=1710875258",
+    "summary": "HSU's sealed 15-inch sub, popular for music and in recording studios. Compact for a 15, with balanced XLR inputs.",
+    "highlights": [
+      "15-inch driver, 600W continuous amp (2,000W short term)",
+      "Sealed, 20-200Hz (+/-1dB)",
+      "Balanced XLR plus RCA and speaker-level inputs"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 600,
+      "ampWattsPeak": 2000,
+      "enclosure": "Sealed",
+      "freqLowHz": 20,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 18,
+      "heightIn": 19,
+      "depthIn": 19.5,
+      "weightLbs": 65
+    }
+  },
+  {
+    "slug": "hsu-vtf-tn1",
+    "category": "subwoofer",
+    "brand": "HSU Research",
+    "model": "VTF-TN1",
+    "name": "HSU VTF-TN1",
+    "family": null,
+    "releaseYear": 2024,
+    "msrp": 1249,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1249,
+        "url": "https://www.hsuresearch.com/products/vtf-tn1"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hsuresearch.com/products/vtf-tn1",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/8849/4889/files/tn-1anglesquare_ec708d08-21a6-4a57-9ae8-dd430d3a8607.jpg?v=1710430553",
+    "summary": "HSU's top sub and the replacement for the VTF-15H MK2. A tall 15-inch ported cabinet with down-firing ports, tuned to go below 15Hz.",
+    "highlights": [
+      "15-inch driver, 600W continuous amp (2,000W short term)",
+      "Dual 4-inch down-firing ports, 14Hz extension (1 port open)",
+      "Balanced XLR, RCA and speaker-level inputs"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 600,
+      "ampWattsPeak": 2000,
+      "enclosure": "Ported",
+      "freqLowHz": 14,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 18.5,
+      "heightIn": 32,
+      "depthIn": 20.75,
+      "weightLbs": 85
+    }
+  },
+  {
+    "slug": "rel-t-5x",
+    "category": "subwoofer",
+    "brand": "REL",
+    "model": "T/5x",
+    "name": "REL T/5x",
+    "family": null,
+    "releaseYear": 2021,
+    "msrp": 799,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 799,
+        "url": "https://www.rel.net/products/t-5x"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rel.net/products/t-5x",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0702/9293/0776/files/t5x-1-1.png?v=1763069609",
+    "summary": "REL's smallest T/x sub. Built for music and small rooms where speed matters more than ultimate depth.",
+    "highlights": [
+      "8-inch FibreAlloy down-firing driver, 125W Class A/B amp",
+      "Sealed, -6dB at 32Hz",
+      "High-level Speakon input for stereo systems"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 8,
+      "driverCount": 1,
+      "ampWattsRms": 125,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 32,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 11.8,
+      "heightIn": 12,
+      "depthIn": 12.3,
+      "weightLbs": 31.5
+    }
+  },
+  {
+    "slug": "rel-t-7x",
+    "category": "subwoofer",
+    "brand": "REL",
+    "model": "T/7x",
+    "name": "REL T/7x",
+    "family": null,
+    "releaseYear": 2021,
+    "msrp": 1299,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1299,
+        "url": "https://www.rel.net/products/t-7x"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rel.net/products/t-7x",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0702/9293/0776/files/T7X_Wht_TQ_WOGrillshadow.png?v=1763069340",
+    "summary": "A musical small-room sub from REL with a passive radiator for extra depth. Best with stereo or modest home theater systems.",
+    "highlights": [
+      "8-inch driver plus 10-inch passive radiator, 200W Class A/B amp",
+      "Passive radiator design, -6dB at 30Hz",
+      "High-level Speakon input; optional REL Arrow wireless"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 8,
+      "driverCount": 1,
+      "ampWattsRms": 200,
+      "ampWattsPeak": null,
+      "enclosure": "Passive Radiator",
+      "freqLowHz": 30,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 14,
+      "heightIn": 12.6,
+      "depthIn": 14.3,
+      "weightLbs": 38.5
+    }
+  },
+  {
+    "slug": "rel-t-9x",
+    "category": "subwoofer",
+    "brand": "REL",
+    "model": "T/9x",
+    "name": "REL T/9x",
+    "family": null,
+    "releaseYear": 2021,
+    "msrp": 1699,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1699,
+        "url": "https://www.rel.net/products/t-9x"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rel.net/products/t-9x",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0702/9293/0776/files/9x-Grey.png?v=1769207761",
+    "summary": "The bigger T/x sub, with a 10-inch driver and 300W amp. Good for mixed music and movie use in medium rooms.",
+    "highlights": [
+      "10-inch driver plus 10-inch passive radiator, 300W Class A/B amp",
+      "Passive radiator design, -6dB at 27Hz",
+      "High-level Speakon input; optional REL Arrow wireless"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 300,
+      "ampWattsPeak": null,
+      "enclosure": "Passive Radiator",
+      "freqLowHz": 27,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 14.5,
+      "heightIn": 13.4,
+      "depthIn": 15.5,
+      "weightLbs": 45.5
+    }
+  },
+  {
+    "slug": "rel-ht-1003-mkii",
+    "category": "subwoofer",
+    "brand": "REL",
+    "model": "HT/1003 MKII",
+    "name": "REL HT/1003 MKII",
+    "family": null,
+    "releaseYear": 2022,
+    "msrp": 699,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 699,
+        "url": "https://www.rel.net/products/ht-1003-mkii"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rel.net/products/ht-1003-mkii",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0702/9293/0776/files/1003_MKII.png?v=1763409114",
+    "summary": "REL's entry home theater sub, sealed with a 10-inch driver and a 300W amp. Small footprint, built for small and mid-sized rooms.",
+    "highlights": [
+      "10-inch CarbonGlas driver, 300W Class D amp",
+      "Sealed, -6dB at 24Hz",
+      "Optional HT-Air MKII wireless"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 300,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 24,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 14.25,
+      "heightIn": 13.25,
+      "depthIn": 15.25,
+      "weightLbs": 34.2
+    }
+  },
+  {
+    "slug": "rel-ht-1205-mkii",
+    "category": "subwoofer",
+    "brand": "REL",
+    "model": "HT/1205 MKII",
+    "name": "REL HT/1205 MKII",
+    "family": null,
+    "releaseYear": 2022,
+    "msrp": 999,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 999,
+        "url": "https://www.rel.net/products/ht-1205-mkii"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rel.net/products/ht-1205-mkii",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0702/9293/0776/files/1205-MKII-WHITE-1.png?v=1762274548",
+    "summary": "A compact 12-inch sealed theater sub with 500W. A solid middle choice for people who want REL speed in a movie system.",
+    "highlights": [
+      "12-inch CarbonGlas driver, 500W Class D amp",
+      "Sealed, -6dB at 22Hz",
+      "Optional HT-Air MKII wireless"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 500,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 22,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 16.25,
+      "heightIn": 15.25,
+      "depthIn": 17.25,
+      "weightLbs": 43.2
+    }
+  },
+  {
+    "slug": "klipsch-r-120sw",
+    "category": "subwoofer",
+    "brand": "Klipsch",
+    "model": "R-120SW",
+    "name": "Klipsch R-120SW",
+    "family": "klipsch-reference-sub",
+    "releaseYear": 2018,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 329,
+        "url": "https://www.abt.com/Klipsch-R-120SW-Subwoofer-1065959/p/127761.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.klipsch.com/products/r-120sw-subwoofer",
+    "imageUrl": "https://klipsch.imgix.net/product-images/R-120SW_Angle.jpg",
+    "summary": "A cheap 12-inch ported sub for a first home theater. It does the job in a small room but will not shake the walls.",
+    "highlights": [
+      "12-inch driver, 200W continuous / 400W peak amp",
+      "Rear-ported, 29-120Hz (+/-3dB)",
+      "Plain wired RCA/LFE input; no wireless"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 200,
+      "ampWattsPeak": 400,
+      "enclosure": "Ported",
+      "freqLowHz": 29,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 14,
+      "heightIn": 16.5,
+      "depthIn": 19.2,
+      "weightLbs": 31
+    }
+  },
+  {
+    "slug": "klipsch-r-121sw",
+    "category": "subwoofer",
+    "brand": "Klipsch",
+    "model": "R-121SW",
+    "name": "Klipsch R-121SW",
+    "family": "klipsch-reference-sub",
+    "releaseYear": 2022,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 449.99,
+        "url": "https://www.abt.com/Klipsch-R-121SW-Subwoofer-1070408/p/186795.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.klipsch.com/products/r-121sw-subwoofer",
+    "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-R-121SW-Subwoofer-Carousel-1.png",
+    "summary": "The current Reference 12-inch sub and the one most people mean when they say Klipsch sub. Cheap, big-sounding, and fine for small to medium rooms.",
+    "highlights": [
+      "12-inch driver, 200W continuous / 400W peak amp",
+      "Rear-ported, 28-120Hz",
+      "Price at Abt includes a rebate that ends dec 27th, 2026"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 200,
+      "ampWattsPeak": 400,
+      "enclosure": "Ported",
+      "freqLowHz": 28,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 16,
+      "heightIn": 16.6,
+      "depthIn": 19.7,
+      "weightLbs": 35
+    }
+  },
+  {
+    "slug": "klipsch-rp-1200sw",
+    "category": "subwoofer",
+    "brand": "Klipsch",
+    "model": "RP-1200SW",
+    "name": "Klipsch RP-1200SW",
+    "family": "klipsch-reference-premiere-sub",
+    "releaseYear": 2023,
+    "msrp": 999,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 899.99,
+        "url": "https://www.abt.com/Klipsch-Reference-Premiere-12-High-Excursion-Subwoofer-1070646/p/190489.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.klipsch.com/products/rp-1200sw-subwoofer",
+    "imageUrl": "https://klipsch.imgix.net/product-images/RP-1200SW-Carousel-1.png",
+    "summary": "A step-up ported 12-inch from Klipsch with a front slot port, so it is easier to place near walls. Good all-round sub for movies.",
+    "highlights": [
+      "12-inch Cerametallic driver, 400W RMS / 800W peak amp",
+      "Front slot port, 16.5-138Hz (+/-3dB)",
+      "Takes the WA-2 wireless kit (sold separately)"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 400,
+      "ampWattsPeak": 800,
+      "enclosure": "Ported",
+      "freqLowHz": 16.5,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 17,
+      "heightIn": 18.89,
+      "depthIn": 25.92,
+      "weightLbs": 68.6
+    }
+  },
+  {
+    "slug": "klipsch-rp-1400sw",
+    "category": "subwoofer",
+    "brand": "Klipsch",
+    "model": "RP-1400SW",
+    "name": "Klipsch RP-1400SW",
+    "family": "klipsch-reference-premiere-sub",
+    "releaseYear": 2023,
+    "msrp": 1399,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 1249.99,
+        "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-1400sw-subwoofer"
+      },
+      {
+        "retailer": "Audiolab",
+        "price": 1249.99,
+        "url": "https://audiolab.com/collections/subwoofers-sale/products/klipsch-rp-1400sw-14-high-excursion-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.klipsch.com/products/rp-1400sw-subwoofer",
+    "imageUrl": "https://klipsch.imgix.net/product-images/RP-1400SW-Carousel-10_2023-01-05-172734_saqt.png",
+    "summary": "The bigger ported Reference Premiere sub, with a 14-inch driver and 500W amp. For large rooms; Abt no longer lists it, so check availability.",
+    "highlights": [
+      "14-inch Cerametallic driver, 500W RMS / 1,000W peak amp",
+      "Front slot port, 16-141Hz (+/-3dB)",
+      "Takes the WA-2 wireless kit (sold separately)"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 14,
+      "driverCount": 1,
+      "ampWattsRms": 500,
+      "ampWattsPeak": 1000,
+      "enclosure": "Ported",
+      "freqLowHz": 16,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 20,
+      "heightIn": 21.34,
+      "depthIn": 25.67,
+      "weightLbs": 83.7
+    }
+  },
+  {
+    "slug": "klipsch-rp-1400csw",
+    "category": "subwoofer",
+    "brand": "Klipsch",
+    "model": "RP-1400CSW",
+    "name": "Klipsch RP-1400CSW",
+    "family": "klipsch-reference-premiere-compact-sub",
+    "releaseYear": 2026,
+    "msrp": 1099.99,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 1099.99,
+        "url": "https://www.abt.com/Klipsch-Reference-Premiere-Compact-14-Inch-Powered-Subwoofer-in-Ebony-Vinyl-Each-1080555/p/253179.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/KlipschRP-1400CSWReferencePremiereCompactSubwoofer-Ebony-Each_10.png?v=1790587512",
+    "summary": "New for late 2026: a sealed 14-inch sub in a much smaller box than the ported RP-1400SW, for people who want a Klipsch with more clean bass and less size.",
+    "highlights": [
+      "14-inch Cerametallic driver, 500W RMS / 1,000W peak amp",
+      "Sealed, 15-180Hz (+/-3dB), about 60 lbs",
+      "Takes the WA-2 wireless kit (sold separately)"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 14,
+      "driverCount": 1,
+      "ampWattsRms": 500,
+      "ampWattsPeak": 1000,
+      "enclosure": "Sealed",
+      "freqLowHz": 15,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 16.6,
+      "heightIn": 17.48,
+      "depthIn": 16.6,
+      "weightLbs": 59.7
+    }
+  },
+  {
+    "slug": "rythmik-l12",
+    "category": "subwoofer",
+    "brand": "Rythmik",
+    "model": "L12",
+    "name": "Rythmik L12",
+    "family": null,
+    "releaseYear": 2018,
+    "msrp": 791,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 791,
+        "url": "https://www.rythmikaudio.com/L12.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rythmikaudio.com/L12.html",
+    "imageUrl": "https://www.rythmikaudio.com/images/L12BM_45d_sm.jpg",
+    "summary": "Rythmik's cheapest servo sub: a sealed 12-inch built for tight, accurate bass in music and home theater. Sold direct, with shipping included in the US.",
+    "highlights": [
+      "12-inch driver, 300W RMS Class D servo amp",
+      "Sealed, 18Hz at -3dB",
+      "Direct Servo design with a rumble filter for home theater"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 300,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 18,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 14,
+      "heightIn": 14,
+      "depthIn": 15.5,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "rythmik-f12",
+    "category": "subwoofer",
+    "brand": "Rythmik",
+    "model": "F12",
+    "name": "Rythmik F12",
+    "family": null,
+    "releaseYear": 2014,
+    "msrp": 1439,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1439,
+        "url": "https://www.rythmikaudio.com/F12.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rythmikaudio.com/F12.html",
+    "imageUrl": "https://www.rythmikaudio.com/images/F12BM_45d_sm.jpg",
+    "summary": "The audiophile 12-inch sealed servo sub from Rythmik. Strong reputation for accuracy; the page lists it on back order, so expect a wait.",
+    "highlights": [
+      "12-inch driver, 370W RMS Class A/B servo amp",
+      "Sealed, 14Hz at -2dB",
+      "XLR and RCA inputs"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 370,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 14,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 15.75,
+      "heightIn": 15.75,
+      "depthIn": 17,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "rythmik-fv15hp",
+    "category": "subwoofer",
+    "brand": "Rythmik",
+    "model": "FV15HP",
+    "name": "Rythmik FV15HP",
+    "family": null,
+    "releaseYear": 2011,
+    "msrp": 2127,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2127,
+        "url": "https://www.rythmikaudio.com/FV15HP.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rythmikaudio.com/FV15HP.html",
+    "imageUrl": "https://www.rythmikaudio.com/images/FV15HPBM_45d_sm.jpg",
+    "summary": "A big ported 15-inch servo sub that can be tuned for 18Hz with two ports or 12Hz with one port plugged. For large rooms and demanding listeners.",
+    "highlights": [
+      "15-inch driver, 600W RMS Class H servo amp",
+      "Ported, switchable 18Hz or 12Hz tuning",
+      "Page lists it on back order"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 600,
+      "ampWattsPeak": null,
+      "enclosure": "Ported",
+      "freqLowHz": 12,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 18.25,
+      "heightIn": 24.5,
+      "depthIn": 24.25,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "rythmik-e15hp2",
+    "category": "subwoofer",
+    "brand": "Rythmik",
+    "model": "E15HP2",
+    "name": "Rythmik E15HP2",
+    "family": null,
+    "releaseYear": 2022,
+    "msrp": 1943,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1943,
+        "url": "https://www.rythmikaudio.com/E15.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.rythmikaudio.com/E15.html",
+    "imageUrl": "https://www.rythmikaudio.com/images/E15HPBO_45d.jpeg.jpg",
+    "summary": "A slimmer sealed 15-inch servo sub with the upgraded 900W Hypex amp; the current form of the E15HP. Good for rooms where a full F15 is too deep.",
+    "highlights": [
+      "15-inch driver, 900W RMS Hypex amp",
+      "Sealed, 14Hz at -2dB",
+      "About 20 inches deep and 17 wide"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 900,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 14,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 17,
+      "heightIn": 19,
+      "depthIn": 20,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "polk-hts-12",
+    "category": "subwoofer",
+    "brand": "Polk Audio",
+    "model": "HTS 12",
+    "name": "Polk HTS 12",
+    "family": "polk-hts",
+    "releaseYear": 2017,
+    "msrp": 549,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 549,
+        "url": "https://www.polkaudio.com/en-us/product/subwoofers/hts-12"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.polkaudio.com/en-us/product/subwoofers/hts-12",
+    "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw2a515e1c/polk/PDP_Images/Home-Speakers/Subwoofer/HTS/HTS-12-Brown/HTS-12_Brown_Image_angle-right.png",
+    "summary": "A 12-inch ported sub that has been Polk's step-up home theater sub for years. Polk's own page shows it out of stock and several retailers list it as backordered, so check availability first.",
+    "highlights": [
+      "12-inch driver, 200W RMS / 400W peak Class D amp",
+      "Power Port vent, 22Hz total response (28Hz at -3dB)",
+      "Walnut finishes"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 200,
+      "ampWattsPeak": 400,
+      "enclosure": "Ported",
+      "freqLowHz": 22,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 17.126,
+      "heightIn": 18.5,
+      "depthIn": 18.11,
+      "weightLbs": 49.9
+    }
+  },
+  {
+    "slug": "polk-hts-10",
+    "category": "subwoofer",
+    "brand": "Polk Audio",
+    "model": "HTS 10",
+    "name": "Polk HTS 10",
+    "family": "polk-hts",
+    "releaseYear": 2017,
+    "msrp": 449,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 449,
+        "url": "https://www.polkaudio.com/en-us/product/subwoofers/hts-10"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.polkaudio.com/en-us/product/subwoofers/hts-10",
+    "imageUrl": "https://www.polkaudio.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw0cff3dbb/polk/PDP_Images/Home-Speakers/Subwoofer/HTS/HTS-10-Brown/HTS-10_Brown_Image_angle-right.png",
+    "summary": "The smaller HTS: a 10-inch ported sub for small rooms. Polk's page shows it out of stock and several retailers list it as backordered or discontinued.",
+    "highlights": [
+      "10-inch driver, 100W RMS / 200W peak Class D amp",
+      "Power Port vent, 25Hz total response (30Hz at -3dB)",
+      "LFE and stereo RCA inputs"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 100,
+      "ampWattsPeak": 200,
+      "enclosure": "Ported",
+      "freqLowHz": 25,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 15.118,
+      "heightIn": 16.614,
+      "depthIn": 16.1,
+      "weightLbs": 37.75
+    }
+  },
+  {
+    "slug": "polk-monitor-xt-mxt10",
+    "category": "subwoofer",
+    "brand": "Polk Audio",
+    "model": "MXT10",
+    "name": "Polk Monitor XT MXT10",
+    "family": "polk-monitor-xt",
+    "releaseYear": 2021,
+    "msrp": 349,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 349,
+        "url": "https://www.abt.com/Polk-Audio-Subwoofer-10-Inch-Powered-High-performance-in-Black-3006480100101/p/202701.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw64784bf4/polk/PDP_Images/Home-Speakers/Subwoofer/Monitor-XT/Monitor-XT10-Black/Monitor-XT10-Black_Image_front-angle-left-grille.png",
+    "summary": "A cheap down-firing 10-inch sub for a first surround system. Modest power, so best for small rooms and casual movies.",
+    "highlights": [
+      "10-inch driver, 50W RMS / 100W peak Class D amp",
+      "Down-firing port, goes down to about 24Hz",
+      "Single RCA/LFE input"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 50,
+      "ampWattsPeak": 100,
+      "enclosure": "Ported",
+      "freqLowHz": 24,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 11.9,
+      "heightIn": 15.7,
+      "depthIn": 16.6,
+      "weightLbs": 23
+    }
+  },
+  {
+    "slug": "kef-kc62",
+    "category": "subwoofer",
+    "brand": "KEF",
+    "model": "KC62",
+    "name": "KEF KC62",
+    "family": "kef-kc62",
+    "releaseYear": 2022,
+    "msrp": 1699.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1699.99,
+        "url": "https://us.kef.com/products/kc62-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.kef.com/products/kc62-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/kc62-subwoofer_sp3949h_product__front-side.png?v=1787120376",
+    "summary": "A tiny cube with two opposing 6.5-inch drivers and 1,000W of amp, built for people who want deep bass out of a box the size of a football. Expensive for its size, but reaches very low.",
+    "highlights": [
+      "Two 6.5-inch force-cancelling drivers, 1,000W RMS (2 x 500W) Class D amp",
+      "Sealed, 11-200Hz (+/-3dB)",
+      "Optional KW1 wireless kit"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 6.5,
+      "driverCount": 2,
+      "ampWattsRms": 1000,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 11,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 10.1,
+      "heightIn": 9.7,
+      "depthIn": 9.8,
+      "weightLbs": 30.9
+    }
+  },
+  {
+    "slug": "kef-kube-10-mie",
+    "category": "subwoofer",
+    "brand": "KEF",
+    "model": "Kube 10 MIE",
+    "name": "KEF Kube 10 MIE",
+    "family": "kef-kube-mie",
+    "releaseYear": 2021,
+    "msrp": 899.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 699.99,
+        "url": "https://us.kef.com/products/kube-10-mie-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.kef.com/products/kube-10-mie-subwoofer",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/kube-10-mie-subwoofer_sp4074b0_product__front-side.png?v=1787053907",
+    "summary": "A sealed 10-inch sub with KEF's DSP tuning. A tidy, good-looking pick for small to mid-size rooms; KEF's own price shows a discount from $899.99 right now.",
+    "highlights": [
+      "10-inch driver, 300W RMS Class D amp",
+      "Sealed, 24-140Hz (+/-3dB)",
+      "Expansion port for the optional KW1 wireless kit"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 300,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 24,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 13.9,
+      "heightIn": 14.6,
+      "depthIn": 14.6,
+      "weightLbs": 34
+    }
+  },
+  {
+    "slug": "bowers-wilkins-db4s",
+    "category": "subwoofer",
+    "brand": "Bowers & Wilkins",
+    "model": "DB4S",
+    "name": "Bowers & Wilkins DB4S",
+    "family": "bowers-wilkins-db-series",
+    "releaseYear": 2021,
+    "msrp": 2900,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2900,
+        "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/db4s"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/db4s",
+    "imageUrl": "https://www.bowerswilkins.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwdfeba882/bowers/PDP/DB4S/DB4S-White/DB4S-White_Image_1.png",
+    "summary": "A high-end sealed 10-inch sub with very low extension and app setup over Bluetooth. Costs a lot for a 10-inch, but it is fast and flat and has XLR inputs.",
+    "highlights": [
+      "10-inch Aerofoil cone, about 1,000W amp",
+      "Sealed, 10-350Hz (-3dB)",
+      "App setup and control over Bluetooth LE"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 1000,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 10,
+      "wireless": false,
+      "appControl": true,
+      "widthIn": 14.1,
+      "heightIn": 14.8,
+      "depthIn": 14.5,
+      "weightLbs": 57.3
+    }
+  },
+  {
+    "slug": "jl-audio-dominion-d110",
+    "category": "subwoofer",
+    "brand": "JL Audio",
+    "model": "Dominion d110",
+    "name": "JL Audio Dominion d110",
+    "family": "jl-audio-dominion",
+    "releaseYear": 2014,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Paragon Sight & Sound",
+        "price": 1200,
+        "url": "https://www.paragonsns.com/products/jl-audio-d110"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0242/3334/5087/files/jlaudio_d110_1000x1000_26999ee7-6bd8-4e1d-a7a8-d75554b50b6e.jpg?v=1684632095",
+    "summary": "A compact, sealed 10-inch sub known for tight, clean bass. A solid choice for small rooms and music, sold mostly through specialty dealers.",
+    "highlights": [
+      "10-inch driver, 750W RMS (short-term) Class D amp",
+      "Sealed, 27-111Hz (+/-1.5dB), -3dB at 25Hz",
+      "Optional JLINK TRX wireless kit"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 750,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 25,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 12,
+      "heightIn": 13.4,
+      "depthIn": 15.86,
+      "weightLbs": 38.2
+    }
+  },
+  {
+    "slug": "jl-audio-dominion-d108",
+    "category": "subwoofer",
+    "brand": "JL Audio",
+    "model": "Dominion d108",
+    "name": "JL Audio Dominion d108",
+    "family": "jl-audio-dominion",
+    "releaseYear": 2014,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Paragon Sight & Sound",
+        "price": 899,
+        "url": "https://www.paragonsns.com/products/jl-audio-d108"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0242/3334/5087/files/jlaudio_d108_1000x1000_722cb6a7-0133-490b-a762-bb3bf30f61f7.jpg?v=1684632038",
+    "summary": "JL's smallest sealed Dominion. A neat 8-inch sub for small spaces or desktop and nearfield use; not a big-room movie sub.",
+    "highlights": [
+      "8-inch driver, 500W RMS (short-term) Class D amp",
+      "Sealed, 31-112Hz (+/-1.5dB), -3dB at 29Hz",
+      "Optional JLINK TRX wireless kit"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 8,
+      "driverCount": 1,
+      "ampWattsRms": 500,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 29,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 10,
+      "heightIn": 11.37,
+      "depthIn": 13.23,
+      "weightLbs": 26.4
+    }
+  },
+  {
+    "slug": "monolith-m-10-v2-thx",
+    "category": "subwoofer",
+    "brand": "Monolith",
+    "model": "M-10 V2",
+    "name": "Monolith M-10 V2 THX Select",
+    "family": "monolith-thx-v2",
+    "releaseYear": 2021,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A THX-certified 10-inch ported sub from Monoprice's Monolith line. Big for a 10, with a 500W amp, aimed at small to medium rooms.",
+    "highlights": [
+      "10-inch driver, 500W RMS Class D amp",
+      "One port that can run open or sealed; 17-200Hz vented (-6dB)",
+      "THX certified"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 500,
+      "ampWattsPeak": null,
+      "enclosure": "Ported",
+      "freqLowHz": 17,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": 72.5
+    }
+  },
+  {
+    "slug": "monolith-m-12-v2-thx",
+    "category": "subwoofer",
+    "brand": "Monolith",
+    "model": "M-12 V2",
+    "name": "Monolith M-12 V2 THX Ultra",
+    "family": "monolith-thx-v2",
+    "releaseYear": 2021,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.monoprice.com/product?p_id=42847",
+    "imageUrl": null,
+    "summary": "A THX Ultra 12-inch with two ports that can be plugged. A budget-friendly way to get a large, properly braced cabinet; check stock, since it has been sold out at Monoprice.",
+    "highlights": [
+      "12-inch driver, 500W RMS Class D amp",
+      "Two ports that can run open or sealed; 17-200Hz vented (-6dB)",
+      "THX Ultra certified"
+    ],
+    "tier": "mid",
+    "specs": {
+      "driverIn": 12,
+      "driverCount": 1,
+      "ampWattsRms": 500,
+      "ampWattsPeak": null,
+      "enclosure": "Ported",
+      "freqLowHz": 17,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": 98.34
+    }
+  },
+  {
+    "slug": "monolith-m-15-v2-thx",
+    "category": "subwoofer",
+    "brand": "Monolith",
+    "model": "M-15 V2",
+    "name": "Monolith M-15 V2 THX Ultra",
+    "family": "monolith-thx-v2",
+    "releaseYear": 2021,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "The big one in the Monolith line: a 15-inch THX Ultra sub with three ports that can be plugged. For large rooms and a lot of output per dollar.",
+    "highlights": [
+      "15-inch driver, 1,000W RMS Class D amp (one source lists 500W)",
+      "Three ports, 14-200Hz with two vents open (-6dB)",
+      "THX Ultra certified"
+    ],
+    "tier": "premium",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 1000,
+      "ampWattsPeak": null,
+      "enclosure": "Ported",
+      "freqLowHz": 14,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": 132.9
+    }
+  },
+  {
+    "slug": "kanto-sub8",
+    "category": "subwoofer",
+    "brand": "Kanto",
+    "model": "SUB8",
+    "name": "Kanto SUB8",
+    "family": null,
+    "releaseYear": 2022,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Abt",
+        "price": 349.99,
+        "url": "https://www.abt.com/Kanto-8-Vinyl-Black-Updated-SUB8-Powered-Subwoofer-2022-SUB8VMB/p/184870.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/httpswww.audioadvice.compubmediacatalogproductkakanto-sub8-mb_1_1_3.jpg?v=1718141177",
+    "summary": "A small sealed 8-inch sub made to pair with Kanto desktop speakers. Fine for a bedroom or desk system, but too small for a real home theater.",
+    "highlights": [
+      "8-inch driver, 150W RMS / 300W peak Class D amp",
+      "Sealed, 35-175Hz",
+      "RCA line-level input only, no wireless"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 8,
+      "driverCount": 1,
+      "ampWattsRms": 150,
+      "ampWattsPeak": 300,
+      "enclosure": "Sealed",
+      "freqLowHz": 35,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 11,
+      "heightIn": 11.9,
+      "depthIn": 11,
+      "weightLbs": 18.3
+    }
+  },
+  {
+    "slug": "elac-debut-2-s10-2",
+    "category": "subwoofer",
+    "brand": "ELAC",
+    "model": "Debut 2.0 S10.2",
+    "name": "ELAC Debut 2.0 S10.2",
+    "family": "elac-debut-2",
+    "releaseYear": 2018,
+    "msrp": 399,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 279,
+        "url": "https://projectorscreen.com/elac-debut-2-0-s10-2-10-in-200w-subwoofer"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Andrew Jones' budget 10-inch sub and the current model after the discontinued Debut S10EQ. Does the basics for a small room or an entry-level surround system.",
+    "highlights": [
+      "10-inch driver, 100W RMS / 200W peak amp",
+      "Dual flared ports, 35-150Hz",
+      "Stereo RCA/LFE input, no app"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 100,
+      "ampWattsPeak": 200,
+      "enclosure": "Ported",
+      "freqLowHz": 35,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 13.5,
+      "heightIn": 13.5,
+      "depthIn": 13.5,
+      "weightLbs": 28.7
+    }
+  },
+  {
+    "slug": "sony-sa-cs9m2",
+    "category": "subwoofer",
+    "brand": "Sony",
+    "model": "SA-CS9M2",
+    "name": "Sony SA-CS9M2",
+    "family": null,
+    "releaseYear": 2026,
+    "msrp": 329.99,
+    "prices": [
+      {
+        "retailer": "Worldwide Stereo",
+        "price": 248,
+        "url": "https://www.worldwidestereo.com/products/sony-sa-cs9m2-10-inch-active-subwoofer"
+      },
+      {
+        "retailer": "Datavision",
+        "price": 248,
+        "url": "https://datavision.com/products/sony-sa-cs9m2-active-subwoofer-2026"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sony-SA-CS9M2-Active-Subwoofer-Image-01.jpg?v=1793894873",
+    "summary": "The 2026 update of Sony's entry sub, made to match Sony AV receivers. A basic 10-inch ported sub for small rooms; no price confirmed yet.",
+    "highlights": [
+      "10-inch cone driver, 125W output rating",
+      "Bass reflex, 28-200Hz",
+      "Level, crossover and phase controls"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 10,
+      "driverCount": 1,
+      "ampWattsRms": 125,
+      "ampWattsPeak": null,
+      "enclosure": "Ported",
+      "freqLowHz": 28,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 11.625,
+      "heightIn": 13.625,
+      "depthIn": 14.625,
+      "weightLbs": 21.4
+    }
+  },
+  {
+    "slug": "dayton-audio-sub-1500",
+    "category": "subwoofer",
+    "brand": "Dayton Audio",
+    "model": "SUB-1500",
+    "name": "Dayton Audio SUB-1500",
+    "family": null,
+    "releaseYear": 2013,
+    "msrp": 389.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.daytonaudio.com/product/1197/sub-1500-15-powered-subwoofer",
+    "imageUrl": null,
+    "summary": "A very cheap 15-inch sealed sub that gets reviewed well for the money. Big and plain, with modest rated power; listed as a budget way to add output.",
+    "highlights": [
+      "15-inch long-throw driver",
+      "Sealed, 23-140Hz",
+      "Dayton lists 80W RMS; reviewers cite 150W"
+    ],
+    "tier": "budget",
+    "specs": {
+      "driverIn": 15,
+      "driverCount": 1,
+      "ampWattsRms": 80,
+      "ampWattsPeak": null,
+      "enclosure": "Sealed",
+      "freqLowHz": 23,
+      "wireless": false,
+      "appControl": false,
+      "widthIn": 19.25,
+      "heightIn": 19.75,
+      "depthIn": 19.75,
+      "weightLbs": null
+    }
+  }
+]

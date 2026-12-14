@@ -1,0 +1,520 @@
+[
+  {
+    "slug": "emotiva-basx-a5-plus",
+    "category": "amplifier",
+    "brand": "Emotiva",
+    "model": "BasX A5+",
+    "name": "Emotiva BasX A5+ 5-Channel",
+    "family": "emotiva-basx",
+    "releaseYear": 2024,
+    "msrp": 899,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 899,
+        "url": "https://emotiva.com/products/basx-a5-five-channel-power-amplifier-1"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://emotiva.com/products/basx-a5-five-channel-power-amplifier-1",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2572/6926/files/basX_a5__front_web.png?v=1778009631",
+    "summary": "Budget five-channel amp for the front three plus surrounds, with balanced XLR and RCA inputs on every channel.",
+    "highlights": [
+      "95 W x 5 at 8 ohms, all channels driven",
+      "XLR and RCA inputs",
+      "Class A/B"
+    ],
+    "tier": "budget",
+    "specs": {
+      "channels": 5,
+      "wattsPerChannel8": 95,
+      "wattsPerChannel4": 130,
+      "class": "AB",
+      "inputs": "RCA+XLR",
+      "widthIn": 17.0,
+      "heightIn": 4.25,
+      "depthIn": 15.5,
+      "weightLbs": 25.2
+    }
+  },
+  {
+    "slug": "emotiva-basx-a7-plus",
+    "category": "amplifier",
+    "brand": "Emotiva",
+    "model": "BasX A7+",
+    "name": "Emotiva BasX A7+ 7-Channel",
+    "family": "emotiva-basx",
+    "releaseYear": 2024,
+    "msrp": 999,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 999,
+        "url": "https://emotiva.com/products/basx-a7-seven-channel-power-amplifier-1"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://emotiva.com/products/basx-a7-seven-channel-power-amplifier-1",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2572/6926/files/BasX_A7__front_web.png?v=1768862478",
+    "summary": "Seven channels of Class A/B power for a 5.1.2 or 7.1 bed layout at a very low cost per channel.",
+    "highlights": [
+      "90 W x 7 at 8 ohms, all channels driven",
+      "XLR and RCA inputs",
+      "Large toroidal transformer"
+    ],
+    "tier": "budget",
+    "specs": {
+      "channels": 7,
+      "wattsPerChannel8": 90,
+      "wattsPerChannel4": 125,
+      "class": "AB",
+      "inputs": "RCA+XLR",
+      "widthIn": 17.0,
+      "heightIn": 4.25,
+      "depthIn": 15.5,
+      "weightLbs": 28.0
+    }
+  },
+  {
+    "slug": "emotiva-xpa-5-gen3",
+    "category": "amplifier",
+    "brand": "Emotiva",
+    "model": "XPA-5 Gen3",
+    "name": "Emotiva XPA-5 Gen3 5-Channel",
+    "family": "emotiva-xpa-gen3",
+    "releaseYear": 2023,
+    "msrp": 2249,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2249,
+        "url": "https://emotiva.com/products/xpa-5-gen3"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://emotiva.com/products/xpa-5-gen3",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2572/6926/products/xpag3_5_front.png?v=1680152558",
+    "summary": "Emotiva's high-power five-channel amp, rated 250 W per channel with all five driven. Class A/B outputs with a high-efficiency switching supply.",
+    "highlights": [
+      "250 W x 5 at 8 ohms, all driven",
+      "380 W x 5 at 4 ohms",
+      "XLR and RCA inputs"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": 5,
+      "wattsPerChannel8": 250,
+      "wattsPerChannel4": 380,
+      "class": "AB",
+      "inputs": "RCA+XLR",
+      "widthIn": 17.0,
+      "heightIn": 8.0,
+      "depthIn": 19.0,
+      "weightLbs": 46.0
+    }
+  },
+  {
+    "slug": "emotiva-xpa-7-gen3",
+    "category": "amplifier",
+    "brand": "Emotiva",
+    "model": "XPA-7 Gen3",
+    "name": "Emotiva XPA-7 Gen3 7-Channel",
+    "family": "emotiva-xpa-gen3",
+    "releaseYear": 2023,
+    "msrp": 2749,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2749,
+        "url": "https://emotiva.com/products/xpa-7-gen3"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://emotiva.com/products/xpa-7-gen3",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2572/6926/products/xpag3_7_front.png?v=1680152830",
+    "summary": "Seven channels at 200 W each with all driven. A big, heavy amp for a full 7.1 or 5.1.2 layout.",
+    "highlights": [
+      "200 W x 7 at 8 ohms, all driven",
+      "320 W x 7 at 4 ohms",
+      "XLR and RCA inputs"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": 7,
+      "wattsPerChannel8": 200,
+      "wattsPerChannel4": 320,
+      "class": "AB",
+      "inputs": "RCA+XLR",
+      "widthIn": 17.0,
+      "heightIn": 8.0,
+      "depthIn": 19.0,
+      "weightLbs": 53.0
+    }
+  },
+  {
+    "slug": "monolith-7x200",
+    "category": "amplifier",
+    "brand": "Monoprice",
+    "model": "7x200",
+    "name": "Monolith 7x200 7-Channel",
+    "family": "monolith-multichannel",
+    "releaseYear": 2016,
+    "msrp": 1499.99,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.monoprice.com/Product?p_id=14566",
+    "imageUrl": null,
+    "summary": "Seven channels at 200 W into 8 ohms, 300 W into 4. Very heavy, well measured, and cheap per channel, but often out of stock.",
+    "highlights": [
+      "200 W x 7 at 8 ohms, all driven",
+      "300 W x 7 at 4 ohms",
+      "XLR inputs",
+      "93 lb"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": 7,
+      "wattsPerChannel8": 200,
+      "wattsPerChannel4": 300,
+      "class": null,
+      "inputs": "RCA+XLR",
+      "widthIn": 17.0,
+      "heightIn": 7.0,
+      "depthIn": 16.5,
+      "weightLbs": 93.2
+    }
+  },
+  {
+    "slug": "outlaw-model-7000x",
+    "category": "amplifier",
+    "brand": "Outlaw Audio",
+    "model": "Model 7000x",
+    "name": "Outlaw Audio Model 7000x 7-Channel",
+    "family": "outlaw-model-7000x",
+    "releaseYear": 2013,
+    "msrp": 1099,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1099,
+        "url": "https://outlawaudio.com/shop/power_amplifiers/25-model-7000x-7-channel-amplifier.html"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://outlawaudio.com/shop/369-large_default/model-7000x-7-channel-amplifier.jpg",
+    "summary": "Seven channels at 130 W into 8 ohms (200 W into 4) with both RCA and XLR inputs. Availability is unconfirmed, so check before relying on it.",
+    "highlights": [
+      "130 W x 7 at 8 ohms, all driven",
+      "200 W x 7 at 4 ohms",
+      "XLR and RCA inputs"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": 7,
+      "wattsPerChannel8": 130,
+      "wattsPerChannel4": 200,
+      "class": null,
+      "inputs": "RCA+XLR",
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": 61.5
+    }
+  },
+  {
+    "slug": "anthem-mca-525-gen-2",
+    "category": "amplifier",
+    "brand": "Anthem",
+    "model": "MCA 525 Gen 2",
+    "name": "Anthem MCA 525 Gen 2 5-Channel",
+    "family": "anthem-mca-gen2",
+    "releaseYear": 2020,
+    "msrp": 3799.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 3229.99,
+        "url": "https://anthemav.com/mca-525-gen-2"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://anthemav.com/mca-525-gen-2",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-1jr7uauyna/images/stencil/original/products/123/640/MCA-525-Gen-2_-_FRONT__70418.1765835573.png",
+    "summary": "Five channels at 225 W each into 8 ohms, built in Canada. A clean, powerful bed-layer amp for an Anthem or other high-end processor.",
+    "highlights": [
+      "225 W x 5 at 8 ohms",
+      "Made in Canada",
+      "61 lb"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": 5,
+      "wattsPerChannel8": 225,
+      "wattsPerChannel4": null,
+      "class": null,
+      "inputs": null,
+      "widthIn": 17.25,
+      "heightIn": 6.6,
+      "depthIn": 18.1,
+      "weightLbs": 61.0
+    }
+  },
+  {
+    "slug": "marantz-amp-30",
+    "category": "amplifier",
+    "brand": "Marantz",
+    "model": "AMP 30",
+    "name": "Marantz AMP 30 6-Channel",
+    "family": "marantz-amp",
+    "releaseYear": 2026,
+    "msrp": 4000,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 4000,
+        "url": "https://www.audioadvisor.com/products/marantz-amp-30-reference-6-channel-200-watt-amplifier"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MAAMP30_02_front_2025__12705.1769438602.1280.1280_7329942c-8c55-4328-a2c8-6743c9ddf3fa.jpg?v=1778165829",
+    "summary": "A six-channel Class D amp that fits 200 W per channel into a 4.4 inch chassis, built to pair with the AV 30 and AV 20 processors. The 200 W figure is measured at 1 kHz.",
+    "highlights": [
+      "200 W x 6 at 8 ohms",
+      "400 W at 4 ohms",
+      "XLR and RCA inputs",
+      "Bridgeable pairs"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": 6,
+      "wattsPerChannel8": 200,
+      "wattsPerChannel4": 400,
+      "class": "D",
+      "inputs": "RCA+XLR",
+      "widthIn": 17.4,
+      "heightIn": 4.4,
+      "depthIn": 17.4,
+      "weightLbs": 22.0
+    }
+  },
+  {
+    "slug": "marantz-amp-10",
+    "category": "amplifier",
+    "brand": "Marantz",
+    "model": "AMP 10",
+    "name": "Marantz AMP 10 16-Channel",
+    "family": "marantz-amp",
+    "releaseYear": 2023,
+    "msrp": 7000,
+    "prices": [
+      {
+        "retailer": "Best Buy",
+        "price": 8000,
+        "url": "https://www.bestbuy.com/site/marantz-amp-10-200w-16-ch-power-amplifier-black/6522067.p"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/marantz-amp10-front.jpg?v=1718144535",
+    "summary": "Sixteen channels of 200 W Class D power in one chassis, the match for the AV 10 processor. Enough for a big Atmos system from a single amp.",
+    "highlights": [
+      "200 W x 16 at 8 ohms",
+      "400 W at 4 ohms",
+      "Class D switching",
+      "43.7 lb"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "channels": 16,
+      "wattsPerChannel8": 200,
+      "wattsPerChannel4": 400,
+      "class": "D",
+      "inputs": null,
+      "widthIn": 17.4,
+      "heightIn": 7.4,
+      "depthIn": 19.2,
+      "weightLbs": 43.7
+    }
+  },
+  {
+    "slug": "rotel-rmb-1585-mkii",
+    "category": "amplifier",
+    "brand": "Rotel",
+    "model": "RMB-1585 MKII",
+    "name": "Rotel RMB-1585 MKII 5-Channel",
+    "family": "rotel-rmb-mkii",
+    "releaseYear": 2023,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 4599,
+        "url": "https://www.audioadvisor.com/products/rotel-rmb-1585-mkii-five-channel-amplifier-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/layer_2_159_2.jpg?v=1718141519",
+    "summary": "Five channels of Class AB power from Rotel, rated 210 W into 8 ohms with all channels driven.",
+    "highlights": [
+      "210 W x 5 at 8 ohms",
+      "340 W x 5 at 4 ohms",
+      "Class AB"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": 5,
+      "wattsPerChannel8": 210,
+      "wattsPerChannel4": 340,
+      "class": "AB",
+      "inputs": null,
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "rotel-rmb-1587-mkii",
+    "category": "amplifier",
+    "brand": "Rotel",
+    "model": "RMB-1587 MKII",
+    "name": "Rotel RMB-1587 MKII 7-Channel",
+    "family": "rotel-rmb-mkii",
+    "releaseYear": 2023,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 4799,
+        "url": "https://www.audioadvisor.com/products/rotel-rmb-1587-mkii-seven-channel-amplifier-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/rmb-1587mkii_black.jpg?v=1718141525",
+    "summary": "Seven channels of Class AB power from Rotel, 155 W per channel into 8 ohms with all seven driven.",
+    "highlights": [
+      "155 W x 7 at 8 ohms, all driven",
+      "250 W x 7 at 4 ohms, all driven",
+      "Class AB"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": 7,
+      "wattsPerChannel8": 155,
+      "wattsPerChannel4": 250,
+      "class": "AB",
+      "inputs": null,
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "rotel-rmb-1506",
+    "category": "amplifier",
+    "brand": "Rotel",
+    "model": "RMB-1506",
+    "name": "Rotel RMB-1506 6-Channel",
+    "family": "rotel-rmb",
+    "releaseYear": 2008,
+    "msrp": null,
+    "prices": [
+      {
+        "retailer": "Audio Advisor",
+        "price": 1699,
+        "url": "https://www.audioadvisor.com/products/rotel-rmb-1506-six-channel-power-amplifier-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "A six-channel 50 W amp aimed at distributed audio and efficient small rooms. Not a match for demanding speakers; 4 ohm minimum.",
+    "highlights": [
+      "50 W x 6 at 8 ohms",
+      "Class AB",
+      "6 channels in a 17 in chassis"
+    ],
+    "tier": "mid",
+    "specs": {
+      "channels": 6,
+      "wattsPerChannel8": 50,
+      "wattsPerChannel4": null,
+      "class": "AB",
+      "inputs": null,
+      "widthIn": 17.0,
+      "heightIn": 5.6,
+      "depthIn": 16.6,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "ati-at527nc",
+    "category": "amplifier",
+    "brand": "ATI",
+    "model": "AT527NC",
+    "name": "ATI AT527NC 7-Channel",
+    "family": "ati-at5xxnc",
+    "releaseYear": 2021,
+    "msrp": 3695,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Seven channels of 200 W Class D amplification using Hypex NCore modules. Heavy at about 65 lb, and well measured by Sound & Vision.",
+    "highlights": [
+      "200 W x 7 at 8 ohms",
+      "about 300 W at 4 ohms",
+      "Hypex NCore Class D",
+      "65 lb"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": 7,
+      "wattsPerChannel8": 200,
+      "wattsPerChannel4": 300,
+      "class": "D",
+      "inputs": null,
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": 65.0
+    }
+  },
+  {
+    "slug": "ati-at525nc",
+    "category": "amplifier",
+    "brand": "ATI",
+    "model": "AT525NC",
+    "name": "ATI AT525NC 5-Channel",
+    "family": "ati-at5xxnc",
+    "releaseYear": 2021,
+    "msrp": 2995,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": null,
+    "summary": "Five channels of 200 W Class D using Hypex NCore modules, the five-channel member of ATI's AT5xxNC line.",
+    "highlights": [
+      "200 W x 5 at 8 ohms",
+      "about 300 W at 4 ohms",
+      "Hypex NCore Class D"
+    ],
+    "tier": "premium",
+    "specs": {
+      "channels": 5,
+      "wattsPerChannel8": 200,
+      "wattsPerChannel4": 300,
+      "class": "D",
+      "inputs": null,
+      "widthIn": null,
+      "heightIn": null,
+      "depthIn": null,
+      "weightLbs": null
+    }
+  }
+]

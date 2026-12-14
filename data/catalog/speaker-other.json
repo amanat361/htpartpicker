@@ -1,0 +1,2700 @@
+[
+ {
+  "slug": "klipsch-r-50c",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "R-50C",
+  "name": "Klipsch Reference R-50C Center",
+  "family": "klipsch-reference",
+  "releaseYear": 2019,
+  "msrp": 374.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 269.99,
+    "url": "https://www.abt.com/Klipsch-R-50C-Reference-Black-Center-Channel-Speaker-Each-1069857/p/178855.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.klipsch.com/products/r-50c-center-channel-speaker",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Klipsch-R50C-178855.jpg",
+  "summary": "Horn-loaded center that matches the Reference R-series towers and bookshelves. Bright and punchy, so it suits movie dialogue in a mid-size room.",
+  "highlights": [
+   "Horn-loaded 1\" tweeter, very efficient at 96 dB",
+   "Rated 100 W RMS, easy for any receiver",
+   "Sealed cabinet, 18.75\" wide"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 96,
+   "freqLowHz": 90,
+   "freqHighHz": 21000,
+   "powerMinW": null,
+   "powerMaxW": 100,
+   "drivers": "2x 5.25\" spun-copper TCP woofer, 1\" aluminum LTS tweeter on 90x90 Tractrix horn",
+   "widthIn": 18.75,
+   "heightIn": 7,
+   "depthIn": 8.2,
+   "weightLbs": 14,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-rp-5203c",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-5203C",
+  "name": "Klipsch Reference Premiere III RP-5203C Center",
+  "family": "klipsch-reference-premiere-iii",
+  "releaseYear": 2026,
+  "msrp": 449.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 449.99,
+    "url": "https://www.abt.com/Klipsch-Reference-Premiere-Series-III-Dual-5.25-Center-Speaker-in-Ebony-1080659/p/253165.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/klipsch-speakers-RP5203C-front.jpg",
+  "summary": "Compact center from Klipsch's 2026 Reference Premiere III refresh, with the new flush-mounted horn. A good match for RP-5103M and RP-6103M speakers.",
+  "highlights": [
+   "2026 Reference Premiere III generation",
+   "Titanium tweeter on a flush BMC Tractrix horn",
+   "Fits narrower media shelves at 19.3\" wide"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 94,
+   "freqLowHz": 56,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "2x 5.25\" Cerametallic woofer, 1\" titanium LTS tweeter on Tractrix horn",
+   "widthIn": 19.34,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-rp-5403c",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-5403C",
+  "name": "Klipsch Reference Premiere III RP-5403C Center",
+  "family": "klipsch-reference-premiere-iii",
+  "releaseYear": 2026,
+  "msrp": 749.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 749.99,
+    "url": "https://www.abt.com/Klipsch-Reference-Premiere-Series-III-Quad-5.25-Center-Speaker-in-Ebony-1080653/p/253166.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/klipsch-speakers-RP5403C-front.jpg",
+  "summary": "Four-woofer center for larger rooms and bigger Reference Premiere III setups. Wide cabinet, so measure your stand first.",
+  "highlights": [
+   "Four 5.25\" Cerametallic woofers",
+   "96 dB sensitivity",
+   "32\" wide cabinet"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 96,
+   "freqLowHz": 50,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "4x 5.25\" Cerametallic woofer, 1\" titanium LTS tweeter on Tractrix horn",
+   "widthIn": 32.06,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [
+    "Ebony"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-monitor-xt30",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Monitor XT30",
+  "name": "Polk Monitor XT30 Center",
+  "family": "polk-monitor-xt",
+  "releaseYear": 2025,
+  "msrp": 179,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 179.0,
+    "url": "https://www.abt.com/Polk-Audio-Monitor-XT30-Center-Channel-Speaker-in-Black-Each-3001500100005/p/253627.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/polk-audio-center-channel-speakers-300150-01-00-005-angle.jpg",
+  "summary": "Entry-level center from Polk's Monitor XT line. Easy on a budget receiver and shaped to sit under most TVs.",
+  "highlights": [
+   "Hi-Res Audio certified",
+   "Rated for 30 to 200 W amplifiers",
+   "Keyhole slots for wall mounting"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": null,
+   "sensitivityDb": 89,
+   "freqLowHz": 55,
+   "freqHighHz": 40000,
+   "powerMinW": 30,
+   "powerMaxW": 200,
+   "drivers": "2x 5.25\" Dynamic Balance woofer, 1\" Terylene dome tweeter",
+   "widthIn": 19.9,
+   "heightIn": 6.5,
+   "depthIn": 8.13,
+   "weightLbs": 13,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-monitor-xt35",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Monitor XT35",
+  "name": "Polk Monitor XT35 Slim Center",
+  "family": "polk-monitor-xt",
+  "releaseYear": 2025,
+  "msrp": 279,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 279.0,
+    "url": "https://www.abt.com/Polk-Audio-Monitor-XT35-Slim-Center-Channel-Speaker-in-Black-Each-3001490100005/p/253632.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Polk-Audio-MXT35-253632.jpg",
+  "summary": "Slim center that fits under a TV with a low stand. Uses four small woofers in a flat cabinet.",
+  "highlights": [
+   "Only 4.15\" tall",
+   "Four 3\" woofers",
+   "Wall-mountable"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": null,
+   "sensitivityDb": 87,
+   "freqLowHz": 57,
+   "freqHighHz": 40000,
+   "powerMinW": 25,
+   "powerMaxW": 200,
+   "drivers": "4x 3\" Dynamic Balance woofer, 1\" Terylene dome tweeter",
+   "widthIn": 24.4,
+   "heightIn": 4.15,
+   "depthIn": 5.55,
+   "weightLbs": 14,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-es35",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Signature Elite ES35",
+  "name": "Polk Signature Elite ES35 Slim Center",
+  "family": "polk-signature-elite",
+  "releaseYear": 2022,
+  "msrp": 399,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 399.0,
+    "url": "https://www.abt.com/Polk-Audio-Signature-Elite-ES35-Black-Slim-Center-Channel-Loudspeaker-Each-3003660100005/p/169510.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Polk-Audio-Signature-Elite-ES35-Black-Slim-Center-Channel-Loudspeaker-ES35BLK-Front-View.jpg",
+  "summary": "Low-profile center from the Signature Elite line. A fit for TVs on low stands where a standard center will not clear the screen.",
+  "highlights": [
+   "4.1\" tall",
+   "Six 3\" woofers",
+   "Rated for 20 to 150 W amplifiers"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": null,
+   "sensitivityDb": 88,
+   "freqLowHz": 70,
+   "freqHighHz": 40000,
+   "powerMinW": 20,
+   "powerMaxW": 150,
+   "drivers": "6x 3\" mica polypropylene woofer, 1\" Terylene dome tweeter",
+   "widthIn": 24.4,
+   "heightIn": 4.1,
+   "depthIn": 6.1,
+   "weightLbs": 14,
+   "finishes": [
+    "Black",
+    "Walnut",
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-reserve-r300",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Reserve R300",
+  "name": "Polk Reserve R300 Center",
+  "family": "polk-reserve",
+  "releaseYear": 2021,
+  "msrp": 499,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 499.0,
+    "url": "https://www.abt.com/Polk-Audio-Reserve-R300-Black-Compact-Center-Channel-Speaker-3000300100005/p/161616.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Polk-Audio-Reserve-R300-Black-Compact-Center-Channel-Speaker-300030-01-00-005.jpg",
+  "summary": "Compact sealed center from the Reserve line. Easy to place under a TV.",
+  "highlights": [
+   "Sealed cabinet",
+   "Two 5.25\" Turbine Cone woofers",
+   "Magnetic anti-diffraction grille"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": null,
+   "sensitivityDb": 86.5,
+   "freqLowHz": 65,
+   "freqHighHz": 38000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "2x 5.25\" Turbine Cone woofer, 1\" Pinnacle ring radiator tweeter",
+   "widthIn": 19,
+   "heightIn": 6.8,
+   "depthIn": 8.9,
+   "weightLbs": 16.8,
+   "finishes": [
+    "Black",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-prime-center",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Prime Center",
+  "name": "SVS Prime Center",
+  "family": "svs-prime",
+  "releaseYear": 2019,
+  "msrp": 449.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 449.0,
+    "url": "https://www.abt.com/SVS-Premium-Black-Ash-Prime-Center-Speaker-PRIMECENTERBA/p/130138.html"
+   },
+   {
+    "retailer": "Manufacturer",
+    "price": 449.99,
+    "url": "https://www.svsound.com/products/prime-center"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/prime-center",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-PRIMECENTERBA.jpg",
+  "summary": "Three-way center from the Prime line with a dedicated midrange for clear dialogue. Pairs with Prime Pinnacle and Prime Tower speakers.",
+  "highlights": [
+   "Dedicated 3.5\" midrange",
+   "Wide power range, 20 to 200 W",
+   "Ported, 18.6\" wide"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 86,
+   "freqLowHz": 48,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 200,
+   "drivers": "2x 5.25\" woofer, 3.5\" midrange, 1\" aluminum dome tweeter",
+   "widthIn": 18.6,
+   "heightIn": 7.7,
+   "depthIn": 9.2,
+   "weightLbs": 20.2,
+   "finishes": [
+    "Premium Black Ash",
+    "Piano Gloss Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-ultra-evolution-center",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Ultra Evolution Center",
+  "name": "SVS Ultra Evolution Center",
+  "family": "svs-ultra-evolution",
+  "releaseYear": 2024,
+  "msrp": 799.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 799.0,
+    "url": "https://www.abt.com/SVS-Ultra-Evolution-Center-Speaker-in-Black-Oak-Veneer-Each-ULTRAEVOCENTERBA/p/206100.html"
+   },
+   {
+    "retailer": "Manufacturer",
+    "price": 799.99,
+    "url": "https://www.svsound.com/products/ultra-evolution-center"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/ultra-evolution-center",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/svs-speaker-ULTRAEVOCENTERBA-frontleftgrilleoff.jpg",
+  "summary": "SVS's top center, built for big rooms and high output. Goes down to 40 Hz, so it can run with a fairly low crossover.",
+  "highlights": [
+   "Diamond-coated tweeter",
+   "Two 6.5\" woofers plus a 4.5\" midrange",
+   "20 to 225 W amplifier range"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87,
+   "freqLowHz": 40,
+   "freqHighHz": 40000,
+   "powerMinW": 20,
+   "powerMaxW": 225,
+   "drivers": "2x 6.5\" glass-fiber woofer, 4.5\" glass-fiber midrange, 1\" diamond-coated tweeter",
+   "widthIn": 22.05,
+   "heightIn": 7.83,
+   "depthIn": 11.78,
+   "weightLbs": 26.8,
+   "finishes": [
+    "Black Oak Veneer",
+    "Piano Gloss Black",
+    "Piano Gloss White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "elac-debut-3-dc53",
+  "category": "speaker",
+  "brand": "ELAC",
+  "model": "DC53",
+  "name": "ELAC Debut 3.0 DC53 Center",
+  "family": "elac-debut-3",
+  "releaseYear": 2024,
+  "msrp": 349,
+  "prices": [
+   {
+    "retailer": "TMR Audio",
+    "price": 349.0,
+    "url": "https://tmraudio.com/products/elac-debut-3-0-dc53-center-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0844/4225/1545/files/ELAC_Debut_3.0_DC53_Center_Channel_Speaker_1__90710.jpg?v=1777585518",
+  "summary": "Sealed center for the Debut 3.0 line (the C5.3 in older naming). A low-cost way to match ELAC fronts.",
+  "highlights": [
+   "Sealed cabinet, easy placement",
+   "Rated for 30 to 120 W amplifiers",
+   "Aluminum tweeter, aramid-fiber woofers"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87.5,
+   "freqLowHz": 57,
+   "freqHighHz": 38000,
+   "powerMinW": 30,
+   "powerMaxW": 120,
+   "drivers": "2x 5.25\" aramid-fiber woofer, 1\" aluminum dome tweeter",
+   "widthIn": 19,
+   "heightIn": 6.8,
+   "depthIn": 9.2,
+   "weightLbs": 19.2,
+   "finishes": [
+    "Black",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-q6-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Q6 Meta",
+  "name": "KEF Q6 Meta Center",
+  "family": "kef-q-meta",
+  "releaseYear": 2025,
+  "msrp": 849.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 849.99,
+    "url": "https://www.abt.com/KEF-Q6-Meta-3-Way-Center-Channel-Speaker-in-Black-SP4091B0AA/p/212701.html"
+   },
+   {
+    "retailer": "Manufacturer",
+    "price": 849.99,
+    "url": "https://us.kef.com/products/q6-meta"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/q6-meta",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/KEF-Q6MBK-212701.jpg",
+  "summary": "Three-way center for the Q Meta line, with a Uni-Q midrange for even sound across the seats. Needs a wide stand at nearly 25 inches.",
+  "highlights": [
+   "12th-gen Uni-Q with MAT",
+   "Two 6.5\" bass drivers",
+   "Rated for 15 to 200 W amplifiers"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 86,
+   "freqLowHz": 63,
+   "freqHighHz": 20000,
+   "powerMinW": 15,
+   "powerMaxW": 200,
+   "drivers": "2x 6.5\" hybrid aluminum bass driver, 4.25\" Uni-Q array with 0.75\" aluminum dome tweeter",
+   "widthIn": 24.8,
+   "heightIn": 8.3,
+   "depthIn": 11.9,
+   "weightLbs": 31.1,
+   "finishes": [
+    "Satin Black",
+    "Satin White",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-r2-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "R2 Meta",
+  "name": "KEF R2 Meta Center",
+  "family": "kef-r-meta",
+  "releaseYear": 2023,
+  "msrp": 1599.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1599.99,
+    "url": "https://www.abt.com/KEF-R2-Meta-3-way-Centre-Channel-Speaker-in-Gloss-Black-Each-R2METAGB/p/209185.html"
+   },
+   {
+    "retailer": "Manufacturer",
+    "price": 1599.99,
+    "url": "https://us.kef.com/products/r2-meta"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/r2-meta",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/kef-centre-channel-speaker-R2METAGB-front-right.jpg",
+  "summary": "KEF's step-up center from the R Meta line. Pairs with R3 Meta and R5 Meta fronts.",
+  "highlights": [
+   "Uni-Q array with Metamaterial Absorption",
+   "3-way closed box",
+   "110 dB max output"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 87,
+   "freqLowHz": 67,
+   "freqHighHz": 28000,
+   "powerMinW": 15,
+   "powerMaxW": 200,
+   "drivers": "5\" Uni-Q midrange with 1\" vented aluminum dome tweeter, 5.25\" hybrid aluminum bass driver",
+   "widthIn": 21.7,
+   "heightIn": 6.9,
+   "depthIn": 12.2,
+   "weightLbs": 34,
+   "finishes": [
+    "Gloss Black",
+    "Gloss White",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "bowers-wilkins-htm6-s3",
+  "category": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "HTM6 S3",
+  "name": "Bowers & Wilkins HTM6 S3 Center",
+  "family": "bowers-wilkins-600-s3",
+  "releaseYear": 2024,
+  "msrp": 900,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 900.0,
+    "url": "https://www.abt.com/Bowers-Wilkins-600-Series-HTM6-S3-Center-Channel-Loudspeaker-System-in-Black-Each-FP43990/p/196898.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/bowers-wilkins-black-center-channel-speaker-HTM6S3BK.jpg",
+  "summary": "Two-way center for the 600 S3 line. Small enough for a media console and a match for 603 S3 and 606 S3.",
+  "highlights": [
+   "Titanium dome tweeter",
+   "Flowport bass loading",
+   "Rated for 30 to 120 W amplifiers"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 87,
+   "freqLowHz": 72,
+   "freqHighHz": 28000,
+   "powerMinW": 30,
+   "powerMaxW": 120,
+   "drivers": "2x 5\" Continuum cone bass/midrange, 1\" titanium dome tweeter",
+   "widthIn": 18.9,
+   "heightIn": 6.3,
+   "depthIn": 10,
+   "weightLbs": 17,
+   "finishes": [
+    "Black",
+    "White",
+    "Oak"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "bowers-wilkins-htm71-s3",
+  "category": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "HTM71 S3",
+  "name": "Bowers & Wilkins HTM71 S3 Center",
+  "family": "bowers-wilkins-700-s3",
+  "releaseYear": 2023,
+  "msrp": 2800,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 2800.0,
+    "url": "https://www.abt.com/Bowers-Wilkins-700-Series-Gloss-Black-3-Way-Center-Channel-Speaker-FP43214/p/182082.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Bowers-Wilkins-HTM71S3BK-182082.jpg",
+  "summary": "Three-way center for the 700 S3 line. Big, heavy and low-reaching, so it needs a solid shelf or a stand.",
+  "highlights": [
+   "Decoupled carbon dome tweeter",
+   "Dedicated Continuum FST midrange",
+   "Down to 50 Hz"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 50,
+   "freqHighHz": 28000,
+   "powerMinW": 30,
+   "powerMaxW": 200,
+   "drivers": "2x 5\" Aerofoil bass, 5\" Continuum FST midrange, 1\" carbon dome tweeter",
+   "widthIn": 24.7,
+   "heightIn": 9.2,
+   "depthIn": 12.5,
+   "weightLbs": 38.5,
+   "finishes": [
+    "Gloss Black",
+    "Mocha",
+    "Satin White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "jbl-stage-245c",
+  "category": "speaker",
+  "brand": "JBL",
+  "model": "Stage 245C",
+  "name": "JBL Stage 245C Center",
+  "family": "jbl-stage",
+  "releaseYear": 2024,
+  "msrp": 439.95,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 299.95,
+    "url": "https://www.abt.com/JBL-Stage-245C-2.5-Way-Center-Channel-Loudspeaker-in-Black-Ash-JBL245CBLA/p/238713.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/jbl-center-speaker-JBL245CBLA-front.jpg",
+  "summary": "Wide 2.5-way center with four small woofers and a horn tweeter. Loud and cheap, but too wide for many media consoles.",
+  "highlights": [
+   "Horn-loaded 1\" aluminum tweeter",
+   "Four 4.5\" woofers, dual rear ports",
+   "29\" wide"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 91,
+   "freqLowHz": 55,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 150,
+   "drivers": "4x 4.5\" polycellulose woofer, 1\" aluminum tweeter on HDI horn",
+   "widthIn": 29.1,
+   "heightIn": 6.1,
+   "depthIn": 8.5,
+   "weightLbs": 26.4,
+   "finishes": [
+    "Black Ash"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "sony-ss-cs8m2",
+  "category": "speaker",
+  "brand": "Sony",
+  "model": "SS-CS8M2",
+  "name": "Sony SS-CS8M2 Center",
+  "family": "sony-ss-cs",
+  "releaseYear": 2024,
+  "msrp": 229.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 168.0,
+    "url": "https://www.abt.com/Sony-Center-Channel-Speaker-in-Black-Each-SSCS8M2/p/225613.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-center-channel-speaker-SS-CS8M2-front.jpg",
+  "summary": "Small center that suits a budget Sony or Yamaha receiver. Not a speaker for large rooms.",
+  "highlights": [
+   "17\" wide",
+   "6 ohm nominal",
+   "Bass reflex, 55 Hz low end"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": null,
+   "freqLowHz": 55,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "2x 3.98\" woofer, 1\" dome tweeter",
+   "widthIn": 17,
+   "heightIn": 5.75,
+   "depthIn": 8.75,
+   "weightLbs": 11.25,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-omada-center",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Omada Center",
+  "name": "Focal Omada Center",
+  "family": "focal-omada",
+  "releaseYear": 2025,
+  "msrp": 699,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 428.0,
+    "url": "https://www.abt.com/Focal-Omada-Center-2-Way-Center-Channel-Speaker-in-Black-Each-FOAESFOMCT0B000/p/232503.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/focal-center-channel-speaker-FOAESFOMCT0B000-front-right.jpg",
+  "summary": "Entry Focal center with Slatefiber cones. The 3.6 ohm minimum impedance asks a bit more from the receiver than most budget centers.",
+  "highlights": [
+   "Slatefiber recycled-carbon cones",
+   "91.5 dB sensitivity",
+   "Rated for 40 to 200 W amplifiers"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 91.5,
+   "freqLowHz": 58,
+   "freqHighHz": 30000,
+   "powerMinW": 40,
+   "powerMaxW": 200,
+   "drivers": "2x 6.5\" Slatefiber bass/midrange, 1\" Al/Mg inverted-dome tweeter",
+   "widthIn": 21.13,
+   "heightIn": 8.5,
+   "depthIn": 10.25,
+   "weightLbs": 22,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "q-acoustics-5090-center",
+  "category": "speaker",
+  "brand": "Q Acoustics",
+  "model": "5090",
+  "name": "Q Acoustics 5090 Center",
+  "family": "q-acoustics-5000",
+  "releaseYear": 2025,
+  "msrp": 799,
+  "prices": [
+   {
+    "retailer": "Audiolab",
+    "price": 799.0,
+    "url": "https://audiolab.com/products/q-acoustics-5090-center-channel-speaker"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0583/1537/4703/files/QAC5090CHOLOAK.jpg?v=1738874151",
+  "summary": "Center for the Q Acoustics 5000 line. A compact option with a phase-aligned crossover.",
+  "highlights": [
+   "Dual rear ports with foam bungs",
+   "Magnetic cloth grille",
+   "25 to 150 W recommended"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "center",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 90.5,
+   "freqLowHz": 57,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 150,
+   "drivers": "2x 4.5\" C3 mid/bass, 1\" soft-dome tweeter",
+   "widthIn": 18.9,
+   "heightIn": 6.5,
+   "depthIn": 9.6,
+   "weightLbs": 18.7,
+   "finishes": [
+    "Holme Oak",
+    "Satin Black",
+    "Satin White",
+    "Santos Rosewood"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-rp-502s-ii",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-502S II",
+  "name": "Klipsch Reference Premiere RP-502S II Surrounds",
+  "family": "klipsch-reference-premiere-ii",
+  "releaseYear": 2021,
+  "msrp": 849.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 549.99,
+    "url": "https://www.abt.com/Klipsch-RP-502S-II-Reference-Premiere-Walnut-Rear-Speakers-Pair-1070044/p/176017.html"
+   },
+   {
+    "retailer": "Best Buy",
+    "price": 599.99,
+    "url": "https://www.bestbuy.com/product/klipsch-rp-502s-ii-reference-premiere-dual-5-25-400-watt-passive-2-way-surround-sound-speaker-pair-walnut/JX44FCKV9R"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Klipsch-RP-502S-II-Reference-Premiere-Walnut-Rear-Speakers-RP502SIIWAL-Front.jpg",
+  "summary": "Dedicated Reference Premiere surround pair with a wide-dispersion design for side and rear walls. Matches the RP-II towers and centers.",
+  "highlights": [
+   "Horn-loaded titanium tweeter",
+   "Two 5.25\" woofers per speaker",
+   "Rated 100 W RMS"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "surround",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 94,
+   "freqLowHz": 62,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 100,
+   "drivers": "2x 5.25\" Cerametallic woofer, 1\" titanium LTS tweeter on Tractrix horn (per speaker)",
+   "widthIn": 11.9,
+   "heightIn": 14.2,
+   "depthIn": 7.6,
+   "weightLbs": null,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-rp-240d",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-240D",
+  "name": "Klipsch Reference Premiere RP-240D On-Wall",
+  "family": "klipsch-reference-premiere",
+  "releaseYear": 2018,
+  "msrp": 374.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 374.99,
+    "url": "https://www.abt.com/Klipsch-Reference-Premiere-Matte-Black-On-Wall-Speaker-Each-RP240D/p/133333.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-RP240DBK.jpg",
+  "summary": "Slim on-wall speaker, 2.4\" deep, that works as a surround or a wall-mounted left/right. Sold singly.",
+  "highlights": [
+   "Only 2.4\" deep",
+   "Wrap-around magnetic grille",
+   "Keyhole mounts and a table mount included"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "surround",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 94,
+   "freqLowHz": 67,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 75,
+   "drivers": "2x 3.5\" Cerametallic woofer, 1\" titanium LTS tweeter on 90x90 Tractrix horn",
+   "widthIn": 6,
+   "heightIn": 16,
+   "depthIn": 2.4,
+   "weightLbs": null,
+   "finishes": [
+    "Matte Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-prime-satellite",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Prime Satellite",
+  "name": "SVS Prime Satellite (pair)",
+  "family": "svs-prime",
+  "releaseYear": 2019,
+  "msrp": 399.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 399.0,
+    "url": "https://www.abt.com/SVS-Piano-Gloss-Black-Prime-Satellite-Speakers-Pair-PRIMESATELLITEGB/p/100364.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/prime-satellite",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/SVS-Piano-Gloss-Black-Satellite-Speakers-PRIMESATELLITEGB.jpg",
+  "summary": "Small two-way speakers that work as surrounds, wall-mounted heights or fronts in a small room. Sold as a pair.",
+  "highlights": [
+   "4.9\" wide, 6.3\" deep",
+   "Rated for amplifiers from 20 W",
+   "Black, white or black ash finish"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "surround",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 85,
+   "freqLowHz": 69,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": null,
+   "drivers": "4.5\" midwoofer, 1\" aluminum dome tweeter",
+   "widthIn": 4.9,
+   "heightIn": 8.85,
+   "depthIn": 6.3,
+   "weightLbs": null,
+   "finishes": [
+    "Piano Gloss Black",
+    "Piano Gloss White",
+    "Premium Black Ash"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-q4-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Q4 Meta",
+  "name": "KEF Q4 Meta On-Wall",
+  "family": "kef-q-meta",
+  "releaseYear": 2025,
+  "msrp": 399.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 399.99,
+    "url": "https://us.kef.com/products/q4-meta"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/q4-meta",
+  "imageUrl": "https://us.kef.com/cdn/shop/files/q4-meta_sp4088b0_product__front-side.png?v=1787127511",
+  "summary": "Slim on-wall that can be a left/center/right speaker or a surround. Sold singly.",
+  "highlights": [
+   "Uni-Q array with MAT",
+   "Two-way bass reflex",
+   "12.6 lb each"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "surround",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 86,
+   "freqLowHz": 65,
+   "freqHighHz": 20000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "5.25\" aluminum cone Uni-Q array with 1\" vented aluminum dome tweeter",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": 12.6,
+   "finishes": [
+    "Satin Black",
+    "Satin White",
+    "Walnut"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "definitive-technology-dymension-dm95",
+  "category": "speaker",
+  "brand": "Definitive Technology",
+  "model": "Dymension DM95",
+  "name": "Definitive Technology Dymension DM95 On-Wall Surrounds (pair)",
+  "family": "definitive-technology-dymension",
+  "releaseYear": 2022,
+  "msrp": 649,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 649.0,
+    "url": "https://www.abt.com/Definitive-Technology-Dymension-DM95-On-Wall-Surround-Speakers-Pair-DYMENSIONDM95/p/190525.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Definitive-Technology-On-Wall-Surround-Speaker-DYMENSIONDM95.jpg",
+  "summary": "On-wall surround pair built to go with Dymension towers. Its 4 ohm rating needs a receiver that is happy at 4 ohms.",
+  "highlights": [
+   "5.25\" driver and 1\" tweeter, 13\" deep",
+   "Rated for 25 to 100 W amplifiers",
+   "Made for Dolby Surround, Atmos and DTS:X systems"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "surround",
+   "soldAs": "pair",
+   "impedanceOhms": 4,
+   "sensitivityDb": 90,
+   "freqLowHz": 110,
+   "freqHighHz": 23000,
+   "powerMinW": 25,
+   "powerMaxW": 100,
+   "drivers": "5.25\" BDSS midrange/woofer, 1\" aluminum-oxide dome tweeter",
+   "widthIn": 7.3,
+   "heightIn": 8.3,
+   "depthIn": 13,
+   "weightLbs": null,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-rp-500sa-ii",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-500SA II",
+  "name": "Klipsch Reference Premiere RP-500SA II Atmos Modules",
+  "family": "klipsch-reference-premiere-ii",
+  "releaseYear": 2021,
+  "msrp": 649.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 449.99,
+    "url": "https://www.abt.com/Klipsch-RP-500SA-II-Reference-Premiere-Walnut-Dolby-Atmos-Elevation-Surround-Speakers-Pair-1070045/p/175998.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Klipsch-RP500SAIIWAL-175998.jpg",
+  "summary": "Atmos module pair with an upward-firing driver, made to sit on top of Reference Premiere towers or bookshelves. Also usable as a surround.",
+  "highlights": [
+   "Dolby Atmos upfiring design",
+   "Switchable crossover",
+   "Rated 75 W RMS"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": null,
+   "freqLowHz": null,
+   "freqHighHz": null,
+   "powerMinW": null,
+   "powerMaxW": 75,
+   "drivers": "2x 5.25\" Cerametallic woofer, 1\" titanium LTS tweeter on Tractrix horn (per speaker)",
+   "widthIn": 6.8,
+   "heightIn": 8.5,
+   "depthIn": 12.6,
+   "weightLbs": null,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "klipsch-rp-5103sa-iii",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "RP-5103SA",
+  "name": "Klipsch Reference Premiere III RP-5103SA Atmos",
+  "family": "klipsch-reference-premiere-iii",
+  "releaseYear": 2026,
+  "msrp": 649.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 649.99,
+    "url": "https://www.abt.com/Klipsch-RP-5103SA-Reference-Premiere-Series-III-Dolby-Atmos-Surround-Speakers-in-Ebony-Pair-1080671/p/253168.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/klipsch-surround-speakers-1080671-front-left.jpg",
+  "summary": "Atmos height and surround pair from the 2026 Reference Premiere III line. Sold as a pair.",
+  "highlights": [
+   "Dolby Atmos speakers",
+   "Rated 75 W RMS",
+   "Knife-edge cabinet, floating grille"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": null,
+   "freqLowHz": null,
+   "freqHighHz": null,
+   "powerMinW": null,
+   "powerMaxW": 75,
+   "drivers": "5.25\" Cerametallic woofer, 1\" titanium LTS tweeter (per speaker)",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [
+    "Ebony",
+    "Walnut"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "klipsch-r-40sa",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "R-40SA",
+  "name": "Klipsch Reference R-40SA Atmos Modules",
+  "family": "klipsch-reference",
+  "releaseYear": 2019,
+  "msrp": 674.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 469.99,
+    "url": "https://www.abt.com/Klipsch-R-40SA-Reference-Black-Dolby-Atmos-Elevation-Surround-Speakers-Pair-1069858/p/178858.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Klipsch-R-40SA-Reference-Dolby-Atmos-Satellite-Speakers-R40SA-Top-Angled.jpg",
+  "summary": "Compact Atmos module pair from the R-series, sized for Reference R-41M and R-51M bookshelves.",
+  "highlights": [
+   "Dolby Atmos elevation or surround",
+   "Rated 50 W RMS",
+   "5.75\" wide"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": null,
+   "freqLowHz": null,
+   "freqHighHz": null,
+   "powerMinW": null,
+   "powerMaxW": 50,
+   "drivers": "4\" spun-copper TCP woofer, 1\" aluminum LTS tweeter on 90x90 Tractrix horn (per speaker)",
+   "widthIn": 5.75,
+   "heightIn": 7,
+   "depthIn": 12.7,
+   "weightLbs": null,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "polk-monitor-xt90",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Monitor XT90",
+  "name": "Polk Monitor XT90 Atmos Modules",
+  "family": "polk-monitor-xt",
+  "releaseYear": 2025,
+  "msrp": 119,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 119.0,
+    "url": "https://www.abt.com/Polk-Audio-Monitor-XT90-Dolby-Atmos-Height-Speakers-in-Black-Pair-3001480100005/p/253636.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/polk-audio-satellite-speakers-300148-01-00-005-angle-2.jpg",
+  "summary": "Cheap Atmos module pair for Monitor XT towers and bookshelves, with keyhole wall mounting.",
+  "highlights": [
+   "Dolby Atmos and DTS:X height",
+   "Rated for 30 to 100 W amplifiers",
+   "Fits XT20, XT60 and XT70"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": null,
+   "sensitivityDb": 89,
+   "freqLowHz": 94,
+   "freqHighHz": 22000,
+   "powerMinW": 30,
+   "powerMaxW": 100,
+   "drivers": "4\" bi-laminate paper woofer (per speaker)",
+   "widthIn": 7.5,
+   "heightIn": 5.64,
+   "depthIn": 8.38,
+   "weightLbs": null,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "polk-es90",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Signature Elite ES90",
+  "name": "Polk Signature Elite ES90 Atmos Modules",
+  "family": "polk-signature-elite",
+  "releaseYear": 2023,
+  "msrp": 449,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 449.0,
+    "url": "https://www.abt.com/Polk-Audio-Signature-Elite-ES90-Dolby-Atmos-Height-Speakers-in-Black-Pair-3008490100005/p/253689.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/polk-audio-satellite-speakers-300849-01-00-005-front.jpg",
+  "summary": "Atmos module pair for Signature Elite and Signature towers, with a rubber isolation base.",
+  "highlights": [
+   "Dolby Atmos and DTS:X height",
+   "Rated for 20 to 150 W amplifiers",
+   "Fits ES20, ES55, ES60, S20, S55, S60"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": 4,
+   "sensitivityDb": 85,
+   "freqLowHz": 142,
+   "freqHighHz": 26000,
+   "powerMinW": 20,
+   "powerMaxW": 150,
+   "drivers": "5.25\" mica polypropylene woofer, 1\" Terylene dome tweeter (per speaker)",
+   "widthIn": 7.5,
+   "heightIn": 7.3,
+   "depthIn": 12.1,
+   "weightLbs": null,
+   "finishes": [
+    "Black",
+    "Brown"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "polk-reserve-r900",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "Reserve R900",
+  "name": "Polk Reserve R900 Atmos Modules",
+  "family": "polk-reserve",
+  "releaseYear": 2021,
+  "msrp": 599,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 599.0,
+    "url": "https://www.abt.com/Polk-Audio-Reserve-R900-Black-Height-Module-Pair-3000360100005/p/161636.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Polk-Audio-Reserve-R900-Black-Height-Module-300036-01-00-005.jpg",
+  "summary": "Height modules for the Reserve line. They can sit on a speaker or mount on the wall. Dolby Atmos and IMAX Enhanced certified.",
+  "highlights": [
+   "Atmos and IMAX Enhanced certified",
+   "Wall or speaker mount",
+   "4.2 ohm minimum impedance"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": null,
+   "sensitivityDb": 85.5,
+   "freqLowHz": 70,
+   "freqHighHz": 32000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "4\" Turbine Cone woofers, 0.75\" Pinnacle ring radiator tweeter",
+   "widthIn": 6.5,
+   "heightIn": 6.2,
+   "depthIn": 12.6,
+   "weightLbs": null,
+   "finishes": [
+    "Black",
+    "Walnut"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "svs-prime-elevation",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Prime Elevation",
+  "name": "SVS Prime Elevation (pair)",
+  "family": "svs-prime",
+  "releaseYear": 2019,
+  "msrp": 649.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 649.0,
+    "url": "https://www.abt.com/SVS-Gloss-White-Prime-Elevation-Speakers-Pair-PRIMEELEVATIONWH/p/135547.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/prime-elevation",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-PRIMEELEVATIONWH.jpg",
+  "summary": "Angled-baffle speakers for wall or ceiling mounting as Atmos heights. They fire at you from above rather than bounce off the ceiling.",
+  "highlights": [
+   "Angled baffle for height channels",
+   "Rated for 20 to 150 W amplifiers",
+   "8 ohm, 87 dB"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "height",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 87,
+   "freqLowHz": 55,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": 150,
+   "drivers": "4.5\" woofer, 1\" aluminum dome tweeter",
+   "widthIn": 5.44,
+   "heightIn": 9.4,
+   "depthIn": 8.33,
+   "weightLbs": null,
+   "finishes": [
+    "Premium Black Ash",
+    "Piano Gloss Black",
+    "Piano Gloss White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-ultra-elevation",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Ultra Elevation",
+  "name": "SVS Ultra Evolution Elevation (pair)",
+  "family": "svs-ultra-evolution",
+  "releaseYear": 2024,
+  "msrp": 899.98,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 899.0,
+    "url": "https://www.abt.com/SVS-Ultra-Elevation-Speaker-in-Black-Oak-Veneer-Pair-ULTRAELEVATIONBA/p/206097.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://www.svsound.com/products/ultra-elevation",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/svs-speakers-ULTRAELEVATIONBA-frontleftgrilleoff.jpg",
+  "summary": "Top SVS height speaker. Angled front baffle and a multi-angle bracket, for ceiling or high-wall mounting.",
+  "highlights": [
+   "Diamond-coated tweeter",
+   "Multi-angle mounting bracket",
+   "Down to 48 Hz"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "height",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 87,
+   "freqLowHz": 48,
+   "freqHighHz": 40000,
+   "powerMinW": 20,
+   "powerMaxW": 150,
+   "drivers": "5.25\" glass-fiber composite midwoofer, 1\" diamond-coated tweeter",
+   "widthIn": 7.28,
+   "heightIn": 11.14,
+   "depthIn": 9.17,
+   "weightLbs": null,
+   "finishes": [
+    "Black Oak Veneer",
+    "Piano Gloss Black",
+    "Piano Gloss White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "sony-ss-csem2",
+  "category": "speaker",
+  "brand": "Sony",
+  "model": "SS-CSEM2",
+  "name": "Sony SS-CSEM2 Atmos Modules",
+  "family": "sony-ss-cs",
+  "releaseYear": 2024,
+  "msrp": 279.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 198.0,
+    "url": "https://www.abt.com/Sony-Dolby-Atmos-Enabled-Upfiring-Height-Speakers-in-Black-Pair-SSCSEM2/p/225614.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-upfiring-speaker-SS-CSEM2-front.jpg",
+  "summary": "Simple upfiring Atmos pair for Sony SS-CS center and tower systems. Wall-mountable.",
+  "highlights": [
+   "Dolby Atmos enabled upfiring",
+   "One 3.94\" full-range driver each",
+   "Wall-mountable"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 86,
+   "freqLowHz": 70,
+   "freqHighHz": 32000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "3.94\" full-range driver (per speaker)",
+   "widthIn": 7.13,
+   "heightIn": 5.75,
+   "depthIn": 7.5,
+   "weightLbs": null,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "elac-debut-3-da43",
+  "category": "speaker",
+  "brand": "ELAC",
+  "model": "DA43",
+  "name": "ELAC Debut 3.0 DA43 Atmos Modules",
+  "family": "elac-debut-3",
+  "releaseYear": 2024,
+  "msrp": 599,
+  "prices": [
+   {
+    "retailer": "TMR Audio",
+    "price": 599.0,
+    "url": "https://tmraudio.com/products/elac-debut-3-0-da43-atmos-enabled-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0844/4225/1545/files/ELAC_Debut_3.0_DA43_Atmos_Enabled_Speakers_1__15331.jpg?v=1778602085",
+  "summary": "Atmos module pair that sits on Debut 3.0 speakers, with a sealed cabinet.",
+  "highlights": [
+   "Dolby Atmos enabled",
+   "Sealed cabinet, 6.8\" wide",
+   "Rated for 20 to 120 W amplifiers"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": 6,
+   "sensitivityDb": 88,
+   "freqLowHz": 48,
+   "freqHighHz": 38000,
+   "powerMinW": 20,
+   "powerMaxW": 120,
+   "drivers": "4\" aramid-fiber woofer, 1\" aluminum dome tweeter (per speaker)",
+   "widthIn": 6.8,
+   "heightIn": 6.7,
+   "depthIn": 9.7,
+   "weightLbs": null,
+   "finishes": [
+    "Black",
+    "Walnut"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "kef-q8-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Q8 Meta",
+  "name": "KEF Q8 Meta Atmos Speakers (pair)",
+  "family": "kef-q-meta",
+  "releaseYear": 2025,
+  "msrp": 899.99,
+  "prices": [
+   {
+    "retailer": "Manufacturer",
+    "price": 899.99,
+    "url": "https://us.kef.com/products/q8-meta"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/q8-meta",
+  "imageUrl": "https://us.kef.com/cdn/shop/files/q8-meta_sp4094b0_product__front-side.png?v=1787038785",
+  "summary": "KEF's Q Meta Atmos speaker pair, with a Uni-Q driver in a closed box.",
+  "highlights": [
+   "Uni-Q array with MAT",
+   "Two-way closed box",
+   "86 dB sensitivity"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": null,
+   "sensitivityDb": 86,
+   "freqLowHz": 105,
+   "freqHighHz": 20000,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "5.25\" aluminum cone Uni-Q array with 1\" vented aluminum dome tweeter (per speaker)",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": 9.9,
+   "finishes": [
+    "Satin Black",
+    "Satin White",
+    "Walnut"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "kef-r8-meta",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "R8 Meta",
+  "name": "KEF R8 Meta Atmos Surrounds (pair)",
+  "family": "kef-r-meta",
+  "releaseYear": 2023,
+  "msrp": 1799.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1800.0,
+    "url": "https://www.abt.com/KEF-R8-Meta-Dolby-Atmos-Surround-Speakers-in-Walnut-Pair-SP4059WA/p/241462.html"
+   },
+   {
+    "retailer": "Manufacturer",
+    "price": 1799.99,
+    "url": "https://us.kef.com/products/r8-meta"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/r8-meta",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/kef-surround-speakers-SP4059WA-top-angled.jpg",
+  "summary": "Flexible surround and height speaker: wall-mount it as a surround or set it on another speaker to bounce Atmos off the ceiling.",
+  "highlights": [
+   "Surround or Atmos height use",
+   "Uni-Q array with MAT",
+   "Rated for 25 to 150 W amplifiers"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "atmos-module",
+   "soldAs": "pair",
+   "impedanceOhms": 4,
+   "sensitivityDb": 85,
+   "freqLowHz": 88,
+   "freqHighHz": 19500,
+   "powerMinW": 25,
+   "powerMaxW": 150,
+   "drivers": "5.25\" aluminum cone Uni-Q array with 1\" vented aluminum dome tweeter (per speaker)",
+   "widthIn": 6.9,
+   "heightIn": 6.9,
+   "depthIn": 10.2,
+   "weightLbs": 9.9,
+   "finishes": [
+    "Black Gloss",
+    "White Gloss",
+    "Walnut"
+   ],
+   "dolbyEnabled": true
+  }
+ },
+ {
+  "slug": "polk-rc80i",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "RC80i",
+  "name": "Polk RC80i 8\" In-Ceiling (pair)",
+  "family": "polk-rci",
+  "releaseYear": 2012,
+  "msrp": null,
+  "prices": [
+   {
+    "retailer": "Worldwide Stereo",
+    "price": 249.0,
+    "url": "https://www.worldwidestereo.com/products/polk-audio-rc80i-8-in-ceiling-2-way-speakers-pair"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_RC80I.jpg",
+  "summary": "Long-running budget 8\" in-ceiling pair. Big woofer for an in-ceiling speaker, with a swivel tweeter you can aim.",
+  "highlights": [
+   "8\" woofer for more bass than 6.5\" models",
+   "Aimable 1\" tweeter",
+   "Paintable grille"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 35,
+   "freqHighHz": 20000,
+   "powerMinW": 20,
+   "powerMaxW": 100,
+   "drivers": "8\" Dynamic Balance composite woofer, 1\" swivel-mount tweeter",
+   "widthIn": 10.75,
+   "heightIn": 10.75,
+   "depthIn": 3.63,
+   "weightLbs": null,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-cdt-5650-c-ii",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "CDT-5650-C II",
+  "name": "Klipsch CDT-5650-C II 6.5\" In-Ceiling",
+  "family": "klipsch-cdt",
+  "releaseYear": 2014,
+  "msrp": 429.0,
+  "prices": [
+   {
+    "retailer": "Best Buy",
+    "price": 160.99,
+    "url": "https://www.bestbuy.com/site/klipsch-cdt-5650-c-ii-in-ceiling-speaker-each-black/11914448.p"
+   },
+   {
+    "retailer": "Target",
+    "price": 192.59,
+    "url": "https://www.target.com/p/-/A-1007932499"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_CDT5650CII.jpg",
+  "summary": "6.5\" in-ceiling with a pivoting woofer and tweeter, so you can aim the sound at the seats. A long-standing Klipsch install speaker.",
+  "highlights": [
+   "Pivoting woofer and compression driver",
+   "Treble and midbass attenuation switches",
+   "Rated 50 W RMS"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 94,
+   "freqLowHz": 60,
+   "freqHighHz": 23000,
+   "powerMinW": null,
+   "powerMaxW": 50,
+   "drivers": "6.5\" pivoting Cerametallic woofer, 1\" titanium compression-driver tweeter",
+   "widthIn": 9.5,
+   "heightIn": 9.5,
+   "depthIn": 4.5,
+   "weightLbs": null,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-pro-16rc",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "PRO-16RC",
+  "name": "Klipsch PRO-16RC 6.5\" In-Ceiling",
+  "family": "klipsch-pro",
+  "releaseYear": 2016,
+  "msrp": 429.0,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 474.99,
+    "url": "https://www.abt.com/Klipsch-PRO-16RC-Pro-Series-6.5-In-Ceiling-Speaker-Each-1064446/p/117110.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_PRO16RC.jpg",
+  "summary": "6.5\" in-ceiling from Klipsch's Pro series, with a pivoting tweeter and the SecureFit installation system.",
+  "highlights": [
+   "94 dB sensitivity",
+   "SecureFit installation system",
+   "Rated 50 W RMS"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 94,
+   "freqLowHz": 63,
+   "freqHighHz": 23000,
+   "powerMinW": null,
+   "powerMaxW": 50,
+   "drivers": "6.5\" woofer, 1\" pivoting aluminum dome tweeter",
+   "widthIn": 9.2,
+   "heightIn": 9.2,
+   "depthIn": 4.5,
+   "weightLbs": 7,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-ci200rr-thx",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Ci200RR-THX",
+  "name": "KEF Ci200RR-THX In-Ceiling",
+  "family": "kef-ci",
+  "releaseYear": 2018,
+  "msrp": 1199.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1199.99,
+    "url": "https://www.abt.com/KEF-Ci200RR-THX-In-Ceiling-Speaker-Each-SP3836AA/p/183155.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/KEF-In-Ceiling-Speaker-CI200RR.jpg",
+  "summary": "THX-certified Uni-Q in-ceiling for dedicated theaters. Goes down to 33 Hz with an open back, so it needs a clear ceiling void.",
+  "highlights": [
+   "Uni-Q driver array",
+   "THX certified",
+   "Rated for 40 to 250 W amplifiers"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 90,
+   "freqLowHz": 33,
+   "freqHighHz": 28000,
+   "powerMinW": 40,
+   "powerMaxW": 250,
+   "drivers": "Uni-Q driver array with 1.5\" aluminum dome tweeter",
+   "widthIn": 11.42,
+   "heightIn": 11.42,
+   "depthIn": 4.98,
+   "weightLbs": 7.94,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-ci160qr",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Ci160QR",
+  "name": "KEF Ci160QR 6.5\" In-Ceiling",
+  "family": "kef-ci",
+  "releaseYear": 2022,
+  "msrp": 499.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 499.99,
+    "url": "https://www.abt.com/KEF-In-Ceiling-Speaker-in-White-Each-CI160QR/p/201816.html"
+   },
+   {
+    "retailer": "Manufacturer",
+    "price": 499.99,
+    "url": "https://us.kef.com/products/ci160qr"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": "https://us.kef.com/products/ci160qr",
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/kef-in-ceiling-speakers-CI160QR-front-no-grille.jpg",
+  "summary": "Slim-bezel 6.5\" Uni-Q in-ceiling that is IP64 rated, so it also works in bathrooms and covered porches.",
+  "highlights": [
+   "6.5\" Uni-Q array",
+   "IP64 weather resistance",
+   "Ultra-thin bezel and magnetic grille"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 38,
+   "freqHighHz": 34000,
+   "powerMinW": 10,
+   "powerMaxW": 125,
+   "drivers": "6.5\" Uni-Q array with 0.75\" aluminum dome tweeter",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "bowers-wilkins-ccm7-5-s2",
+  "category": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "CCM7.5 S2",
+  "name": "Bowers & Wilkins CCM7.5 S2 In-Ceiling",
+  "family": "bowers-wilkins-ccm",
+  "releaseYear": 2021,
+  "msrp": 1250,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1250.0,
+    "url": "https://www.abt.com/Bowers-Wilkins-CCM7.5-S2-White-In-Ceiling-Loudspeaker-Each-FP41114/p/143354.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-CCM75S2.jpg",
+  "summary": "7\" two-way in-ceiling with a carbon dome tweeter. A step up for a main theater ceiling.",
+  "highlights": [
+   "Carbon dome tweeter",
+   "7\" Continuum cone bass",
+   "Rated for 25 to 150 W amplifiers"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 25,
+   "freqHighHz": 33000,
+   "powerMinW": 25,
+   "powerMaxW": 150,
+   "drivers": "7\" Continuum cone mid/bass, 1\" carbon dome tweeter",
+   "widthIn": 11.4,
+   "heightIn": 11.4,
+   "depthIn": 5,
+   "weightLbs": 6.83,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-100-icw6",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "100 ICW6",
+  "name": "Focal 100 ICW6 In-Wall/In-Ceiling",
+  "family": "focal-100-series",
+  "releaseYear": 2020,
+  "msrp": 399,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 329.0,
+    "url": "https://www.abt.com/Focal-100ICW6-White-In-Wall-In-Ceiling-2-Way-Coaxial-Loudspeaker-Each-F100ICW6/p/164705.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Focal-In-Wall-In-Ceiling-2-Way-Coaxial-Loudspeaker-F100ICW6.jpg",
+  "summary": "Coaxial 6.5\" that can go in a wall or a ceiling. An entry Focal install speaker.",
+  "highlights": [
+   "Works in a wall or a ceiling",
+   "Coaxial driver",
+   "Rated for 25 to 100 W amplifiers"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 62,
+   "freqHighHz": 23000,
+   "powerMinW": 25,
+   "powerMaxW": 100,
+   "drivers": "6.5\" polyglass midbass, 1\" aluminum inverted-dome tweeter (coaxial)",
+   "widthIn": 8.2,
+   "heightIn": 8.2,
+   "depthIn": 3.7,
+   "weightLbs": 3.3,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-70rt",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "70RT",
+  "name": "Polk Vanishing 70RT 7\" 3-Way In-Ceiling",
+  "family": "polk-rt",
+  "releaseYear": 2023,
+  "msrp": 199,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 199.0,
+    "url": "https://www.abt.com/Polk-Audio-Vanishing-RT-Series-In-Ceiling-7-inch-3-Way-Loudspeaker-Each-70RT/p/207889.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/polk-audio-in-ceiling-speaker-70RT-top-no-grille.jpg",
+  "summary": "Cheap three-way in-ceiling with a 7\" woofer, midrange and tweeter. Also mounts in a wall.",
+  "highlights": [
+   "Three-way design",
+   "7\" woofer",
+   "Rated for 10 to 125 W amplifiers"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 34,
+   "freqHighHz": 27000,
+   "powerMinW": 10,
+   "powerMaxW": 125,
+   "drivers": "7\" woofer, 2.5\" midrange, 0.75\" silk/polymer tweeter",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "martinlogan-motion-mc6",
+  "category": "speaker",
+  "brand": "MartinLogan",
+  "model": "Motion MC6",
+  "name": "MartinLogan Motion MC6 6.5\" In-Ceiling",
+  "family": "martinlogan-motion",
+  "releaseYear": 2018,
+  "msrp": 499.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 499.99,
+    "url": "https://www.abt.com/MartinLogan-Motion-MC6-White-In-Ceiling-Speaker-Each-MC6/p/160812.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/MartinLogan-Motion-MC6-White-In-Ceiling-Speaker-MC6.jpg",
+  "summary": "6.5\" in-ceiling with MartinLogan's folded-motion tweeter.",
+  "highlights": [
+   "Folded Motion tweeter",
+   "6.5\" woven fiberglass cone",
+   "Rated 75 W max"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 62,
+   "freqHighHz": 25000,
+   "powerMinW": null,
+   "powerMaxW": 75,
+   "drivers": "6.5\" woven fiberglass midrange, 1\" x 1.4\" Folded Motion tweeter",
+   "widthIn": 8.64,
+   "heightIn": 8.64,
+   "depthIn": 4.57,
+   "weightLbs": 5.1,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "sonance-visual-experience-96012",
+  "category": "speaker",
+  "brand": "Sonance",
+  "model": "96012",
+  "name": "Sonance Visual Experience 6.5\" Round In-Ceiling (pair)",
+  "family": "sonance-visual-experience",
+  "releaseYear": 2023,
+  "msrp": 550,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 550.0,
+    "url": "https://www.abt.com/Sonance-In-Ceiling-Speaker-6.5-Inch-Round-Visual-Experience-Series-Pair-96012/p/203557.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sonance-in-ceiling-speaker-VX62R.jpg",
+  "summary": "Round 6.5\" in-ceiling pair from Sonance's Visual Experience series, designed to nearly disappear into the ceiling.",
+  "highlights": [
+   "Pivoting woofer and tweeter",
+   "Rated 5 to 125 W",
+   "Sold as a pair"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "pair",
+   "impedanceOhms": 8,
+   "sensitivityDb": 89,
+   "freqLowHz": 45,
+   "freqHighHz": 20000,
+   "powerMinW": 5,
+   "powerMaxW": 125,
+   "drivers": "6.5\" pivoting polypropylene woofer, 1\" cloth dome tweeter",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "jbl-synthesis-scl-8",
+  "category": "speaker",
+  "brand": "JBL",
+  "model": "Synthesis SCL-8",
+  "name": "JBL Synthesis SCL-8 5.25\" In-Ceiling",
+  "family": "jbl-synthesis",
+  "releaseYear": 2021,
+  "msrp": 1209.95,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1209.95,
+    "url": "https://www.abt.com/JBL-Synthesis-2-Way-5.25-In-Ceiling-Loudspeaker-Each-SCL8/p/169980.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/JBL-Synthesis-2-Way-5.25-In-Ceiling-Loudspeaker-SCL8.jpg",
+  "summary": "High-end open-back in-ceiling built for off-axis seats, with a compression-driver tweeter.",
+  "highlights": [
+   "Compression driver tweeter",
+   "Open-back enclosure",
+   "Rated 25 to 100 W RMS"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "in-ceiling",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 85,
+   "freqLowHz": 55,
+   "freqHighHz": 30000,
+   "powerMinW": 25,
+   "powerMaxW": 100,
+   "drivers": "5.25\" aluminum matrix cone, 1\" compression-driver tweeter",
+   "widthIn": 10.77,
+   "heightIn": 10.77,
+   "depthIn": 4.73,
+   "weightLbs": 7.8,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "klipsch-pro-250rpw",
+  "category": "speaker",
+  "brand": "Klipsch",
+  "model": "PRO-250RPW",
+  "name": "Klipsch PRO-250RPW Dual 5.25\" In-Wall LCR",
+  "family": "klipsch-pro",
+  "releaseYear": 2016,
+  "msrp": 689.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 689.99,
+    "url": "https://www.abt.com/Klipsch-PRO-250RPW-Professional-Series-Dual-5.25-In-Wall-LCR-Speaker-Each-1063965A/p/126936.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-PRO250RPWLCR.jpg",
+  "summary": "Horn-loaded in-wall that can be a left, center or right. The dual woofers make it work as a hidden center.",
+  "highlights": [
+   "94 dB sensitivity",
+   "Dual 5.25\" woofers",
+   "Rated 75 W RMS"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "in-wall",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 94,
+   "freqLowHz": 46,
+   "freqHighHz": 23000,
+   "powerMinW": null,
+   "powerMaxW": 75,
+   "drivers": "2x 5.25\" Cerametallic woofer, 1\" titanium dome tweeter",
+   "widthIn": 7.5,
+   "heightIn": 17.4,
+   "depthIn": 3.8,
+   "weightLbs": 6.5,
+   "finishes": [
+    "White paintable grille"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "kef-ci200ql",
+  "category": "speaker",
+  "brand": "KEF",
+  "model": "Ci200QL",
+  "name": "KEF Ci200QL In-Wall",
+  "family": "kef-ci",
+  "releaseYear": 2022,
+  "msrp": 599.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 600.0,
+    "url": "https://www.abt.com/KEF-Ci200QL-In-Wall-Speaker-Each-SP3777AA/p/224874.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/kef-in-wall-speaker-SP3777AA.jpg",
+  "summary": "Uni-Q in-wall for left, center or right use. IP64 rated.",
+  "highlights": [
+   "Uni-Q driver array",
+   "115° nominal coverage",
+   "Rated for 10 to 150 W amplifiers"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "in-wall",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 35,
+   "freqHighHz": 34000,
+   "powerMinW": 10,
+   "powerMaxW": 150,
+   "drivers": "Uni-Q driver array",
+   "widthIn": 10.75,
+   "heightIn": 14.53,
+   "depthIn": 4.17,
+   "weightLbs": 5.77,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "bowers-wilkins-ci700-5-2way",
+  "category": "speaker",
+  "brand": "Bowers & Wilkins",
+  "model": "FP41106",
+  "name": "Bowers & Wilkins CI 700 5\" 2-Way In-Wall",
+  "family": "bowers-wilkins-ci700",
+  "releaseYear": 2021,
+  "msrp": 1350,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1350.0,
+    "url": "https://www.abt.com/Bowers-Wilkins-CI-700-Series-5-White-2-Way-In-Wall-Speaker-Each-FP41106/p/141746.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Bowers-Wilkins-CWM75S2-141746.jpg",
+  "summary": "Two-way in-wall with a carbon dome tweeter and QuickDogs bracket system.",
+  "highlights": [
+   "Carbon dome tweeter",
+   "Continuum cone driver",
+   "Rated for 25 to 150 W amplifiers"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "in-wall",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 86,
+   "freqLowHz": 45,
+   "freqHighHz": 28000,
+   "powerMinW": 25,
+   "powerMaxW": 150,
+   "drivers": "5\" Continuum cone mid/bass, 1\" carbon dome tweeter",
+   "widthIn": 8.5,
+   "heightIn": 14,
+   "depthIn": 4,
+   "weightLbs": 8.4,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-300iw6",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "300 IW6",
+  "name": "Focal 300 IW6 In-Wall",
+  "family": "focal-300-series",
+  "releaseYear": 2020,
+  "msrp": 849,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 849.0,
+    "url": "https://www.abt.com/Focal-300IW6-White-2-Way-In-Wall-Loudspeaker-Each-F300IW6/p/164723.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/focal-300-white-2-way-in-wall-loudspeaker-F300IWLCR6.jpg",
+  "summary": "Two-way in-wall with a flax woofer and an adjustable tweeter.",
+  "highlights": [
+   "Flax cone woofer",
+   "Adjustable tweeter",
+   "Rated for 25 to 130 W amplifiers"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "in-wall",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 55,
+   "freqHighHz": 28000,
+   "powerMinW": 25,
+   "powerMaxW": 130,
+   "drivers": "6.5\" flax cone woofer, 1\" Al/Mg inverted-dome tweeter",
+   "widthIn": 8.7,
+   "heightIn": 12.8,
+   "depthIn": 3.9,
+   "weightLbs": 4.9,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-300iwlcr6",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "300 IWLCR6",
+  "name": "Focal 300 IWLCR6 3-Way In-Wall LCR",
+  "family": "focal-300-series",
+  "releaseYear": 2020,
+  "msrp": 1299,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1299.0,
+    "url": "https://www.abt.com/Focal-300IWLCR6-White-3-Way-In-Wall-Loudspeaker-Each-F300IWLCR6/p/164724.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Focal-F300IWLCR6-164724.jpg",
+  "summary": "Three-way in-wall LCR for a hidden center or main speakers. Its 2.9 ohm minimum is a heavy load for a receiver.",
+  "highlights": [
+   "Dual 6.5\" woofers plus flax midrange",
+   "92 dB sensitivity",
+   "Rated for 50 to 150 W amplifiers"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "in-wall",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 92,
+   "freqLowHz": 40,
+   "freqHighHz": 28000,
+   "powerMinW": 50,
+   "powerMaxW": 150,
+   "drivers": "2x 6.5\" woofer, 4\" flax midrange, 1\" Al/Mg inverted-dome tweeter",
+   "widthIn": 8.7,
+   "heightIn": 23.6,
+   "depthIn": 3.9,
+   "weightLbs": null,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "jbl-conceal-c62",
+  "category": "speaker",
+  "brand": "JBL",
+  "model": "Conceal C62",
+  "name": "JBL Conceal C62 6.5\" In-Wall",
+  "family": "jbl-conceal",
+  "releaseYear": 2025,
+  "msrp": 800,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 800.0,
+    "url": "https://www.abt.com/JBL-Conceal-C62-2-Way-6.5-Inch-In-Wall-Loudspeaker-Each-JBLC62/p/218261.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/jbl-in-wall-speaker-JBLC62-1.jpg",
+  "summary": "Nearly invisible in-wall speaker: the baffle is a paintable glass panel, so there is no visible grille.",
+  "highlights": [
+   "FidelityGlass panel, paintable",
+   "Sealed back box",
+   "Rated 50 to 100 W RMS"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "in-wall",
+   "soldAs": "single",
+   "impedanceOhms": 4,
+   "sensitivityDb": 83,
+   "freqLowHz": 45,
+   "freqHighHz": 20000,
+   "powerMinW": 50,
+   "powerMaxW": 100,
+   "drivers": "Direct-coupled HF/MF transducers with acoustic levered-cone woofer",
+   "widthIn": 11.87,
+   "heightIn": 15.87,
+   "depthIn": 3.87,
+   "weightLbs": 13,
+   "finishes": [
+    "Black with grey paintable grille"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "polk-vanishing-aw4065",
+  "category": "speaker",
+  "brand": "Polk",
+  "model": "AW4065",
+  "name": "Polk Vanishing 6.5\" In-Wall",
+  "family": "polk-vanishing",
+  "releaseYear": 2024,
+  "msrp": 279,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 279.0,
+    "url": "https://www.abt.com/Polk-Audio-Vanishing-Series-6.5-Inch-In-Wall-Speaker-in-White-Each-AW4065/p/253655.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/polk-audio-in-wall-speakers-AW4065-front.jpg",
+  "summary": "Budget 6.5\" in-wall with a swivel tweeter and a thin paintable grille.",
+  "highlights": [
+   "Swivel silk-dome tweeter",
+   "Rated for 10 to 125 W amplifiers",
+   "3.4\" mounting depth"
+  ],
+  "tier": "budget",
+  "specs": {
+   "role": "in-wall",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 90,
+   "freqLowHz": 32,
+   "freqHighHz": 27000,
+   "powerMinW": 10,
+   "powerMaxW": 125,
+   "drivers": "6.5\" composite polymer woofer, 1\" swivel silk-dome tweeter",
+   "widthIn": 7.25,
+   "heightIn": 12.75,
+   "depthIn": 3.38,
+   "weightLbs": null,
+   "finishes": [
+    "White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "definitive-technology-dw-65-max",
+  "category": "speaker",
+  "brand": "Definitive Technology",
+  "model": "DW-65 MAX",
+  "name": "Definitive Technology Dymension DW-65 MAX 6.5\" In-Wall",
+  "family": "definitive-technology-dymension",
+  "releaseYear": 2022,
+  "msrp": 479,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 479.0,
+    "url": "https://www.abt.com/Definitive-Technology-In-Wall-Speaker-Dymension-Series-6.5-Inch-Each-DW65MAX/p/206401.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/definitive-technology-in-wall-speaker-DW-65-MAX.jpg",
+  "summary": "6.5\" in-wall from the Dymension series, with a border-free flush design and a tweeter attenuation switch.",
+  "highlights": [
+   "Pivoting tweeter",
+   "Toolless installation",
+   "Flush, border-free grille"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "in-wall",
+   "soldAs": "single",
+   "impedanceOhms": null,
+   "sensitivityDb": null,
+   "freqLowHz": null,
+   "freqHighHz": null,
+   "powerMinW": null,
+   "powerMaxW": null,
+   "drivers": "6.5\" mineral-filled BDSS woofer, 1\" pivoting aluminum-oxide dome tweeter",
+   "widthIn": 9.15,
+   "heightIn": 13.68,
+   "depthIn": 3.95,
+   "weightLbs": null,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "svs-prime-satellite-5-1",
+  "category": "speaker",
+  "brand": "SVS",
+  "model": "Prime Satellite 5.1",
+  "name": "SVS Prime Satellite 5.1 System",
+  "family": "svs-prime",
+  "releaseYear": 2019,
+  "msrp": 1399.99,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1399.0,
+    "url": "https://www.abt.com/SVS-Piano-Gloss-Black-Prime-Satellite-5.1-System-PRIMESATELLITE51GB/p/123930.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_PRIMESATPKG.jpg",
+  "summary": "Five Prime Satellites and a 12\" SVS subwoofer in one box. The satellites also work as a center, so the pack gives you a complete 5.1.",
+  "highlights": [
+   "Five satellites and one 12\" subwoofer",
+   "Satellites rated for 20 to 150 W",
+   "Subwoofer: 20-270 Hz"
+  ],
+  "tier": "mid",
+  "specs": {
+   "role": "satellite-pack",
+   "soldAs": "single",
+   "impedanceOhms": 8,
+   "sensitivityDb": 85,
+   "freqLowHz": 69,
+   "freqHighHz": 25000,
+   "powerMinW": 20,
+   "powerMaxW": null,
+   "drivers": "5x satellite (4.5\" midwoofer, 1\" aluminum dome tweeter) plus 12\" subwoofer",
+   "widthIn": null,
+   "heightIn": null,
+   "depthIn": null,
+   "weightLbs": null,
+   "finishes": [
+    "Piano Gloss Black",
+    "Piano Gloss White"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-sib-evo-5-1",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Sib Evo 5.1",
+  "name": "Focal Sib Evo 5.1 System",
+  "family": "focal-sib-evo",
+  "releaseYear": 2022,
+  "msrp": null,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1729.0,
+    "url": "https://www.abt.com/Focal-Sib-Evo-5.1-Black-Home-Speaker-System-With-Cub-Evo-Subwoofer-FSIBEVO51/p/174083.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Focal-FSIBEVO51-174083.jpg",
+  "summary": "Five compact Sib Evo satellites with a Cub Evo subwoofer. Small and good-looking, for living rooms.",
+  "highlights": [
+   "Five satellites and Cub Evo subwoofer",
+   "Satellites rated for 25 to 200 W",
+   "High gloss black finish"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "satellite-pack",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 90,
+   "freqLowHz": 70,
+   "freqHighHz": 25000,
+   "powerMinW": 25,
+   "powerMaxW": 200,
+   "drivers": "5x Sib Evo satellite (5\" Polyflex woofer, 0.75\" soft-dome tweeter) plus Cub Evo subwoofer (8.25\" woofer)",
+   "widthIn": 6.38,
+   "heightIn": 9.94,
+   "depthIn": 6.38,
+   "weightLbs": null,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": false
+  }
+ },
+ {
+  "slug": "focal-sib-evo-5-1-2-atmos",
+  "category": "speaker",
+  "brand": "Focal",
+  "model": "Sib Evo 5.1.2 Dolby Atmos",
+  "name": "Focal Sib Evo 5.1.2 Dolby Atmos System",
+  "family": "focal-sib-evo",
+  "releaseYear": 2022,
+  "msrp": null,
+  "prices": [
+   {
+    "retailer": "Abt",
+    "price": 1999.0,
+    "url": "https://www.abt.com/Focal-Sib-Evo-5.1.2-Black-Home-Speaker-System-With-Dolby-Atmos-Subwoofer-FSIBEVO512ATMOS/p/174084.html"
+   }
+  ],
+  "priceCheckedAt": "2026-12-14",
+  "productUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Focal-FSIBEVO512ATMOS-174084.jpg",
+  "summary": "Sib Evo system with three satellites, two Atmos speakers and a Cub Evo subwoofer, for a 5.1.2 setup.",
+  "highlights": [
+   "Two Atmos speakers included",
+   "Three satellites and Cub Evo subwoofer",
+   "Satellites rated for 25 to 200 W"
+  ],
+  "tier": "premium",
+  "specs": {
+   "role": "satellite-pack",
+   "soldAs": "single",
+   "impedanceOhms": 6,
+   "sensitivityDb": 90,
+   "freqLowHz": 65,
+   "freqHighHz": 25000,
+   "powerMinW": 25,
+   "powerMaxW": 200,
+   "drivers": "3x Sib Evo satellite (5\" Polyflex woofer, 0.75\" soft-dome tweeter), 2x Atmos speaker, Cub Evo subwoofer (8.25\" woofer)",
+   "widthIn": 6.38,
+   "heightIn": 9.94,
+   "depthIn": 6.38,
+   "weightLbs": null,
+   "finishes": [
+    "Black"
+   ],
+   "dolbyEnabled": true
+  }
+ }
+]

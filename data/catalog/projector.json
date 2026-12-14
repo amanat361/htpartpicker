@@ -1,0 +1,1290 @@
+[
+  {
+    "slug": "epson-pro-cinema-ls12000",
+    "category": "projector",
+    "brand": "Epson",
+    "model": "V11HA47020MB",
+    "name": "Epson Pro Cinema LS12000",
+    "family": "epson-pro-cinema-ls",
+    "releaseYear": 2023,
+    "msrp": 5999,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 5999,
+        "url": "https://www.projectorscreen.com/products/epson-ls12000-4k-home-theater-laser-projector-with-2700-lumens-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://epson.com/For-Home/Projectors/Home-Cinema/Pro-Cinema-LS12000-4K-PRO-UHD-Laser-Projector/p/V11HA47020MB",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/ls12000b.png",
+    "summary": "A bright 3LCD laser projector for dedicated theater rooms. It has HDMI 2.1, a motorized lens and a wide zoom range, so it fits most rooms.",
+    "highlights": [
+      "2,700 lumens, laser light source",
+      "4K120 over HDMI 2.1 with eARC",
+      "Motorized lens with 2.1x zoom and lens shift"
+    ],
+    "tier": "premium",
+    "specs": {
+      "tech": "3LCD",
+      "lightSource": "Laser",
+      "nativeResolution": "1080p",
+      "pixelShift4K": true,
+      "lumens": 2700,
+      "throwRatioMin": 1.35,
+      "throwRatioMax": 2.84,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": 300,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 120,
+      "noiseDb": 30,
+      "smart": false,
+      "weightLbs": 28
+    }
+  },
+  {
+    "slug": "epson-home-cinema-5050ub",
+    "category": "projector",
+    "brand": "Epson",
+    "model": "V11H930020",
+    "name": "Epson Home Cinema 5050UB",
+    "family": "epson-home-cinema-5050",
+    "releaseYear": 2019,
+    "msrp": 2999,
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 3799,
+        "url": "https://listenup.com/products/epson-home-cinema-5050ub-4k-pro-uhd-projector"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-5050UB-4K-PRO-UHD%C2%AE1-3-Chip-HDR2-Projector/p/V11H930020",
+    "imageUrl": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=a70e1437e7382c9f2edeba3baa2c22964c46d27c&vid=a70e1437e7382c9f2edeba3baa2c22964c46d27c&prid=1200Wx1200H&clid=SAPDAM&prclid=productpictures&assetDescr=hc5050ub_hero_v3_690x460",
+    "summary": "A lamp-based 3LCD projector that was a go-to for dark home theaters. Epson now lists it as discontinued, so expect to find it only used or leftover.",
+    "highlights": [
+      "2,600 lumens, 250 W UHE lamp",
+      "Horizontal and vertical powered lens shift",
+      "Quiet: 20 to 31 dB"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "3LCD",
+      "lightSource": "Lamp",
+      "nativeResolution": "1080p",
+      "pixelShift4K": true,
+      "lumens": 2600,
+      "throwRatioMin": 1.35,
+      "throwRatioMax": 2.84,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": false,
+      "earc": null,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 60,
+      "noiseDb": 31,
+      "smart": false,
+      "weightLbs": 24.7
+    }
+  },
+  {
+    "slug": "epson-home-cinema-2350",
+    "category": "projector",
+    "brand": "Epson",
+    "model": "V11HA73020",
+    "name": "Epson Home Cinema 2350",
+    "family": "epson-home-cinema-2350",
+    "releaseYear": 2022,
+    "msrp": 1499.99,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1499.99,
+        "url": "https://epson.com/p/V11HA73020"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1499.99,
+        "url": "https://listenup.com/products/epson-home-cinema-2350-4k-pro-uhd-projector"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://epson.com/For-Home/Projectors/Streaming-Entertainment/Home-Cinema-2350-4K-PRO-UHD-3-Chip-3LCD-Smart-Streaming-Projector/p/V11HA73020",
+    "imageUrl": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=974801f0648bf2eceffb9265deab1307b5772e07&vid=974801f0648bf2eceffb9265deab1307b5772e07&prid=1200Wx1200H&clid=SAPDAM&prclid=productpictures&assetDescr=HC-2350_headon_690x460",
+    "summary": "A budget lamp projector with Android TV built in, aimed at living rooms and first home theaters. Input lag is under 20 ms.",
+    "highlights": [
+      "2,800 lumens, 3-chip 3LCD",
+      "Android TV streaming included",
+      "Vertical lens shift, up to 500 in image"
+    ],
+    "tier": "budget",
+    "specs": {
+      "tech": "3LCD",
+      "lightSource": "Lamp",
+      "nativeResolution": "1080p",
+      "pixelShift4K": true,
+      "lumens": 2800,
+      "throwRatioMin": 1.32,
+      "throwRatioMax": 2.15,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": 500,
+      "hdmiPorts": 2,
+      "hdmi21": false,
+      "earc": null,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "epson-epiqvision-ultra-ls800",
+    "category": "projector",
+    "brand": "Epson",
+    "model": "V11HA90020",
+    "name": "Epson EpiqVision Ultra LS800",
+    "family": "epson-epiqvision-ultra-ls",
+    "releaseYear": 2023,
+    "msrp": 3799.99,
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 3799.99,
+        "url": "https://listenup.com/products/epson-ls800-4k-pro-uhd-short-throw-projector"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://epson.com/For-Home/Projectors/Laser-Projection-TV/EpiqVision-Ultra-LS800-4K-PRO-UHD-Ultra-Short-Throw-3-Chip-3LCD-Smart-Streaming-Laser-Projector/p/V11HA90020",
+    "imageUrl": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=30c243488589ffef24c39b8e674df49fd6d34699&vid=30c243488589ffef24c39b8e674df49fd6d34699&prid=1200Wx1200H&clid=SAPDAM&prclid=productpictures&assetDescr=LS800W_top-headon_690x460",
+    "summary": "A very bright ultra short throw laser projector that replaces a big TV. Epson lists it as discontinued; it still turns up refurbished.",
+    "highlights": [
+      "4,000 lumens, laser light source",
+      "Throw ratio 0.16 to 0.40, up to 150 in",
+      "Android TV and built-in Yamaha sound"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "3LCD",
+      "lightSource": "Laser",
+      "nativeResolution": "1080p",
+      "pixelShift4K": true,
+      "lumens": 4000,
+      "throwRatioMin": 0.16,
+      "throwRatioMax": 0.4,
+      "ust": true,
+      "lensShift": false,
+      "maxImageIn": 150,
+      "hdmiPorts": 3,
+      "hdmi21": false,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 120,
+      "noiseDb": 32,
+      "smart": true,
+      "weightLbs": 27.6
+    }
+  },
+  {
+    "slug": "epson-epiqvision-ultra-ls650",
+    "category": "projector",
+    "brand": "Epson",
+    "model": "V11HB07120",
+    "name": "Epson EpiqVision Ultra LS650",
+    "family": "epson-epiqvision-ultra-ls",
+    "releaseYear": 2024,
+    "msrp": 1799.99,
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 2499.99,
+        "url": "https://listenup.com/products/epson-ultra-ls650-smart-streaming-laser-projector"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://epson.com/For-Home/Projectors/Streaming-Entertainment/Epson-EpiqVision-Ultra-LS650-Smart-Streaming-Laser-Projector/p/V11HB07120",
+    "imageUrl": "https://mediaserver.goepson.com/adaptivemedia/rendition?id=4658315deedc9c00b515b82090a8f903e2dbd46f&vid=4658315deedc9c00b515b82090a8f903e2dbd46f&prid=1200Wx1200H&clid=SAPDAM&prclid=productpictures&assetDescr=LS650_Blk_headon_690x460",
+    "summary": "A lower-priced ultra short throw laser projector for 60 to 120 inch images. It has Android TV and an eARC HDMI port for a soundbar or receiver.",
+    "highlights": [
+      "3,600 lumens, laser light source",
+      "Throw ratio 0.26 to 0.41",
+      "One of two HDMI ports supports eARC"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "3LCD",
+      "lightSource": "Laser",
+      "nativeResolution": "1080p",
+      "pixelShift4K": true,
+      "lumens": 3600,
+      "throwRatioMin": 0.26,
+      "throwRatioMax": 0.41,
+      "ust": true,
+      "lensShift": false,
+      "maxImageIn": 120,
+      "hdmiPorts": 2,
+      "hdmi21": false,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 60,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "jvc-dla-nz500",
+    "category": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ500",
+    "name": "JVC DLA-NZ500",
+    "family": "jvc-dla-nz",
+    "releaseYear": 2024,
+    "msrp": 6999.95,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 5999.95,
+        "url": "https://www.projectorscreen.com/products/jvc-dla-nz500-d-ila-4k-laser-projector-for-home-theaters-with-2000-lumens-same-as-rs1200"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.jvc.com/usa/projectors/procision/dla-nz500/",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/JVC_DLANZ500.png",
+    "summary": "The entry point to JVC's native 4K D-ILA laser line. It is the pick for dark rooms where black level matters more than brightness.",
+    "highlights": [
+      "Native 4K D-ILA with BLU-Escent laser",
+      "Motorized lens, 70% vertical and 28% horizontal shift",
+      "Two HDMI 2.1 inputs"
+    ],
+    "tier": "premium",
+    "specs": {
+      "tech": "LCoS",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": false,
+      "lumens": 2000,
+      "throwRatioMin": 1.34,
+      "throwRatioMax": 2.14,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": 200,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 120,
+      "noiseDb": 23,
+      "smart": false,
+      "weightLbs": 32.2
+    }
+  },
+  {
+    "slug": "jvc-dla-nz700",
+    "category": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ700",
+    "name": "JVC DLA-NZ700",
+    "family": "jvc-dla-nz",
+    "releaseYear": 2024,
+    "msrp": 9999.95,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 7999.95,
+        "url": "https://www.projectorscreen.com/products/jvc-dla-nz700-4k-home-theater-laser-projector-with-2300-lumens-and-hdr10-same-as-rs2200"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.jvc.com/usa/projectors/procision/dla-nz700/",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/JVC_DLANZ700.png",
+    "summary": "A brighter step up from the NZ500 with better contrast, using the same lens and chassis. Good for larger screens in a light-controlled room.",
+    "highlights": [
+      "Native 4K D-ILA, 2,300 lumens",
+      "Same motorized lens and shift as the NZ500",
+      "80,000:1 native contrast"
+    ],
+    "tier": "premium",
+    "specs": {
+      "tech": "LCoS",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": false,
+      "lumens": 2300,
+      "throwRatioMin": 1.34,
+      "throwRatioMax": 2.14,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 120,
+      "noiseDb": 23,
+      "smart": false,
+      "weightLbs": 32.6
+    }
+  },
+  {
+    "slug": "jvc-dla-nz800",
+    "category": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ800",
+    "name": "JVC DLA-NZ800",
+    "family": "jvc-dla-nz",
+    "releaseYear": 2023,
+    "msrp": 18999.95,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 18999.95,
+        "url": "https://www.projectorscreen.com/products/jvc-dla-nz800-d-ila-8k-laser-projector-for-home-theaters-with-2700-lumens-same-as-rs3200"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.jvc.com/usa/projectors/procision/dla-nz800/",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/NZ-Main_797c0f1c-4391-4b72-96eb-3b9d3f0001bc.jpg",
+    "summary": "JVC's 8K e-shift laser projector for high-end rooms and large screens. It takes 8K60 and 4K120 input.",
+    "highlights": [
+      "Native 4K D-ILA with 8K e-shiftX",
+      "2,700 lumens, 24 dB fan noise",
+      "17-element all-glass lens"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "tech": "LCoS",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": false,
+      "lumens": 2700,
+      "throwRatioMin": 1.43,
+      "throwRatioMax": 2.92,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 120,
+      "noiseDb": 24,
+      "smart": false,
+      "weightLbs": 50.8
+    }
+  },
+  {
+    "slug": "sony-vpl-xw5000es",
+    "category": "projector",
+    "brand": "Sony",
+    "model": "VPL-XW5000ES",
+    "name": "Sony VPL-XW5000ES",
+    "family": "sony-vpl-xw",
+    "releaseYear": 2023,
+    "msrp": 5999,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 5998,
+        "url": "https://www.projectorscreen.com/products/sony-vplxw5000es-4k-uhd-laser-home-theater-projector-with-native-4k-sxrd-panel-124-2000-lumens-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.sony.ca/en/electronics/projector/vpl-xw5000es/specifications",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/VPLXW5000ES-B.png",
+    "summary": "Sony's entry native 4K laser projector, with a manual zoom lens and no lens shift to fuss over. Easy to set up for a first dedicated theater.",
+    "highlights": [
+      "Native 4K SXRD, 2,000 lumens",
+      "24 dB acoustic noise",
+      "Laser light source"
+    ],
+    "tier": "premium",
+    "specs": {
+      "tech": "LCoS",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": false,
+      "lumens": 2000,
+      "throwRatioMin": 1.38,
+      "throwRatioMax": 2.21,
+      "ust": false,
+      "lensShift": null,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": 24,
+      "smart": false,
+      "weightLbs": 28
+    }
+  },
+  {
+    "slug": "sony-vpl-xw6000es",
+    "category": "projector",
+    "brand": "Sony",
+    "model": "VPL-XW6000ES",
+    "name": "Sony VPL-XW6000ES",
+    "family": "sony-vpl-xw",
+    "releaseYear": 2024,
+    "msrp": 11999.99,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 9998,
+        "url": "https://www.audioadvice.com/products/sony-vpl-xw6000es-native-4k-sxrd-laser-projector-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.sony.ca/en/electronics/projector/vpl-xw6000es/specifications",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/vplxw6000_3q_220201_01.png",
+    "summary": "A mid-tier Sony native 4K laser projector with a powered 2.1x lens. ProjectorCentral lists it as discontinued, replaced by the XW6100ES.",
+    "highlights": [
+      "Native 4K SXRD, 2,500 lumens",
+      "Powered zoom and lens shift: 85% vertical, 36% horizontal",
+      "26 dB acoustic noise"
+    ],
+    "tier": "budget",
+    "specs": {
+      "tech": "LCoS",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": false,
+      "lumens": 2500,
+      "throwRatioMin": 1.35,
+      "throwRatioMax": 2.84,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": 26,
+      "smart": false,
+      "weightLbs": 30.9
+    }
+  },
+  {
+    "slug": "sony-vpl-xw7000es",
+    "category": "projector",
+    "brand": "Sony",
+    "model": "VPL-XW7000ES",
+    "name": "Sony VPL-XW7000ES",
+    "family": "sony-vpl-xw",
+    "releaseYear": 2023,
+    "msrp": 27999,
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 27998,
+        "url": "https://www.audioadvice.com/products/sony-vpl-xw7000es-native-4k-sxrd-laser-projector"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.sony.ca/en/electronics/projector/vpl-xw7000es/specifications",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/7000es-hero.png",
+    "summary": "Sony's brightest ES laser model of its generation, with a powered lens for large screens. It cost about five times the XW5000ES at launch.",
+    "highlights": [
+      "Native 4K SXRD, 3,200 lumens",
+      "Powered lens, 85% vertical and 36% horizontal shift",
+      "26 dB acoustic noise"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "tech": "LCoS",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": false,
+      "lumens": 3200,
+      "throwRatioMin": 1.35,
+      "throwRatioMax": 2.84,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": 26,
+      "smart": false,
+      "weightLbs": 30.9
+    }
+  },
+  {
+    "slug": "sony-vpl-xw6100es",
+    "category": "projector",
+    "brand": "Sony",
+    "model": "VPL-XW6100ES",
+    "name": "Sony VPL-XW6100ES (Bravia Projector 8)",
+    "family": "sony-vpl-xw",
+    "releaseYear": 2025,
+    "msrp": 18999.99,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 15998,
+        "url": "https://www.projectorscreen.com/products/sony-vpl-xw6100es-bravia-8-4k-hdr-laser-projector-for-home-theaters-with-native-4k-sxrd-panel-124-2700-lumens-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://electronics.sony.ca/tv-video/projectors/all-projectors/p/vplxw6100es-w",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/VPL-XW6100ES-B.webp",
+    "summary": "The newer replacement for the XW6000ES, with a brighter laser and Sony's XR processor. Street prices have been well below list.",
+    "highlights": [
+      "Native 4K SXRD, 2,700 lumens",
+      "Throw ratio 1.34 to 2.87",
+      "XR processor"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "tech": "LCoS",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": false,
+      "lumens": 2700,
+      "throwRatioMin": 1.34,
+      "throwRatioMax": 2.87,
+      "ust": false,
+      "lensShift": null,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": null,
+      "smart": false,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "benq-tk710sti",
+    "category": "projector",
+    "brand": "BenQ",
+    "model": "TK710STi",
+    "name": "BenQ TK710STi",
+    "family": "benq-tk710sti",
+    "releaseYear": 2023,
+    "msrp": 2399,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2199,
+        "url": "https://www.projectorscreen.com/products/benq-tk710sti-4k-laser-hdr-gaming-short-throw-projector-with-3200-lumens"
+      },
+      {
+        "retailer": "AVI-SPL",
+        "price": 1999,
+        "url": "https://shop.avispl.com/products/benq-tk710sti-4k-3200-lumens-laser-short-throw-casual-gaming-projector"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.benq.com/en-us/projector/home-projectors/tk710sti/spec.html",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/TK710STi.jpg",
+    "summary": "A small short-throw 4K projector built for gaming in a living room. It has low input lag and an Android TV dongle in the box.",
+    "highlights": [
+      "3,200 lumens, laser light source",
+      "Input lag 16.7 ms at 4K60, 4.2 ms at 1080p240",
+      "Short throw 0.69 to 0.83"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 3200,
+      "throwRatioMin": 0.69,
+      "throwRatioMax": 0.83,
+      "ust": false,
+      "lensShift": null,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": false,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": 16.7,
+      "refreshHz": 240,
+      "noiseDb": 31,
+      "smart": true,
+      "weightLbs": 6.8
+    }
+  },
+  {
+    "slug": "benq-w5850",
+    "category": "projector",
+    "brand": "BenQ",
+    "model": "W5850",
+    "name": "BenQ W5850",
+    "family": "benq-w5850",
+    "releaseYear": 2025,
+    "msrp": 6999,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 6999,
+        "url": "https://www.projectorscreen.com/products/benq-w5850-4k-laser-home-cinema-projector-with-hdr-pro-2600-lumens"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.benq.com/en-us/projector/cinema/w5850.html",
+    "imageUrl": "https://image.benq.com/is/image/benqco/w5850-right30?fmt=png-alpha&wid=1000",
+    "summary": "A 4K laser DLP home cinema projector with a shorter throw than its predecessor, so it fits smaller rooms. A 200 in image needs about 14.5 ft.",
+    "highlights": [
+      "2,600 lumens, laser light source",
+      "Throw ratio 1.0 to 1.6",
+      "Vertical lens shift"
+    ],
+    "tier": "premium",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 2600,
+      "throwRatioMin": 1,
+      "throwRatioMax": 1.6,
+      "ust": false,
+      "lensShift": true,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": null,
+      "earc": null,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": null,
+      "smart": null,
+      "weightLbs": 23.1
+    }
+  },
+  {
+    "slug": "benq-v7050i",
+    "category": "projector",
+    "brand": "BenQ",
+    "model": "V7050i",
+    "name": "BenQ V7050i",
+    "family": "benq-v7050i",
+    "releaseYear": 2023,
+    "msrp": 3499,
+    "prices": [],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.benq.com/en-us/projector/tv-projector/v7050i.html",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/V7050I.jpg",
+    "summary": "A 4K ultra short throw laser projector with Android TV built in, sold as a TV replacement. It stands in for the V5010i, whose specs we could not confirm.",
+    "highlights": [
+      "2,500 lumens, laser light source",
+      "Throw ratio about 0.25",
+      "Android TV wireless adapter included"
+    ],
+    "tier": "budget",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 2500,
+      "throwRatioMin": 0.25,
+      "throwRatioMax": 0.25,
+      "ust": true,
+      "lensShift": false,
+      "maxImageIn": 120,
+      "hdmiPorts": null,
+      "hdmi21": null,
+      "earc": null,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": 22
+    }
+  },
+  {
+    "slug": "optoma-uhd35stx",
+    "category": "projector",
+    "brand": "Optoma",
+    "model": "UHD35STx",
+    "name": "Optoma UHD35STx",
+    "family": "optoma-uhd35stx",
+    "releaseYear": 2022,
+    "msrp": 2699,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1299,
+        "url": "https://www.projectorscreen.com/products/optoma-uhd35stx-4k-uhd-short-throw-home-and-gaming-projector-3600-lumens-124-240hz-refresh-rate-124-4-2ms-lag-time"
+      },
+      {
+        "retailer": "AVI-SPL",
+        "price": 1549,
+        "url": "https://shop.avispl.com/products/optoma-uhd35stx-short-throw-4k-uhd-gaming-and-home-entertainment-projector"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/UHD35STx.jpg",
+    "summary": "A short-throw 4K gaming projector. It reaches 300 in images and has very low input lag at 1080p.",
+    "highlights": [
+      "3,600 lumens",
+      "4.2 ms lag at 1080p/240 Hz, 16.9 ms at 4K60",
+      "Throw ratio 0.5"
+    ],
+    "tier": "budget",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Lamp",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 3600,
+      "throwRatioMin": 0.5,
+      "throwRatioMax": 0.5,
+      "ust": false,
+      "lensShift": null,
+      "maxImageIn": 300,
+      "hdmiPorts": 2,
+      "hdmi21": false,
+      "earc": null,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": 16.9,
+      "refreshHz": 240,
+      "noiseDb": 28,
+      "smart": false,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "optoma-cinemax-d2",
+    "category": "projector",
+    "brand": "Optoma",
+    "model": "CinemaX D2",
+    "name": "Optoma CinemaX D2",
+    "family": "optoma-cinemax-d2",
+    "releaseYear": 2022,
+    "msrp": 2499,
+    "prices": [
+      {
+        "retailer": "Buy Direct NY",
+        "price": 2999,
+        "url": "https://buydirectny.com/products/optoma-cinemax-d2-laser-dlp-projector-4k-uhd"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.optomausa.com/product/cinemax-d2",
+    "imageUrl": "https://region-resource.optoma.com/country/ig4Jh8LWF0uqQAoDpEV0qNhWtjuQPVexkNYv4Q3k.png",
+    "summary": "A 4K ultra short throw laser projector with three HDMI inputs and eARC. Optoma and ProjectorCentral list it as discontinued.",
+    "highlights": [
+      "3,000 lumens, laser light source",
+      "Throw ratio 0.25",
+      "HDMI 2.0 only: no VRR or ALLM"
+    ],
+    "tier": "budget",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 3000,
+      "throwRatioMin": 0.25,
+      "throwRatioMax": 0.25,
+      "ust": true,
+      "lensShift": false,
+      "maxImageIn": 120,
+      "hdmiPorts": 3,
+      "hdmi21": false,
+      "earc": true,
+      "hdr": [
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": 16,
+      "refreshHz": 240,
+      "noiseDb": null,
+      "smart": false,
+      "weightLbs": 18.5
+    }
+  },
+  {
+    "slug": "hisense-px3-pro",
+    "category": "projector",
+    "brand": "Hisense",
+    "model": "PX3-PRO",
+    "name": "Hisense PX3-PRO",
+    "family": "hisense-px3-pro",
+    "releaseYear": 2023,
+    "msrp": 3499.99,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2349,
+        "url": "https://www.projectorscreen.com/products/hisense-px3-pro-dolby-vision-3d-triple-laser-4k-ultra-short-throw-ust-projector-3000-lumens"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://hisense-canada.com/-/px3-pro",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/hisense-px3-pro.jpg",
+    "summary": "A triple-laser ultra short throw projector with Dolby Vision, 4K120 gaming and 50 W Harman Kardon speakers. A good living room TV replacement.",
+    "highlights": [
+      "3,000 lumens, triple laser",
+      "Two HDMI 2.1 ports, 4K120 and 1080p240",
+      "80 to 150 in image from 4.7 to 18.1 in away"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 3000,
+      "throwRatioMin": 0.22,
+      "throwRatioMax": 0.22,
+      "ust": true,
+      "lensShift": false,
+      "maxImageIn": 150,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 240,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": 19.8
+    }
+  },
+  {
+    "slug": "hisense-c2-ultra",
+    "category": "projector",
+    "brand": "Hisense",
+    "model": "C2 Ultra",
+    "name": "Hisense C2 Ultra",
+    "family": "hisense-c2",
+    "releaseYear": 2024,
+    "msrp": 2999,
+    "prices": [
+      {
+        "retailer": "AVI-SPL",
+        "price": 2499.99,
+        "url": "https://shop.avispl.com/products/hisense-c2-ultra-trichroma-laser-mini-projector-up-to-300"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.hisense-usa.com/product-page/hisense-c2-ultra-triple-laser-smart-mini-projector",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0864/5859/7655/files/HISC2ULTRA.jpg",
+    "summary": "A compact triple-laser projector with a standard throw and a 1.67x zoom, for 65 to 300 in images. It has JBL sound and Dolby Vision.",
+    "highlights": [
+      "3,000 ANSI lumens, triple laser",
+      "Throw ratio 0.9 to 1.5",
+      "40 W JBL 2.1 speakers"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 3000,
+      "throwRatioMin": 0.9,
+      "throwRatioMax": 1.5,
+      "ust": false,
+      "lensShift": null,
+      "maxImageIn": 300,
+      "hdmiPorts": null,
+      "hdmi21": null,
+      "earc": null,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10+",
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": 13.9
+    }
+  },
+  {
+    "slug": "xgimi-horizon-30-max",
+    "category": "projector",
+    "brand": "XGIMI",
+    "model": "Horizon 30 Max",
+    "name": "XGIMI Horizon 30 Max",
+    "family": "xgimi-horizon-30",
+    "releaseYear": 2025,
+    "msrp": 2999,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2999,
+        "url": "https://www.projectorscreen.com/products/xgimi-horizon-30-max"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://us.xgimi.com/products/horizon-30-max",
+    "imageUrl": "https://us.xgimi.com/cdn/shop/files/HORIZON30Max_1460d89a-66e8-4391-81bc-d0f31de47703_1200x1200.png",
+    "summary": "A bright RGB triple-laser projector with a dual iris, replacing the older Horizon S Max. It is a standard-throw model that works as a living room or theater projector.",
+    "highlights": [
+      "5,300 ISO lumens, RGB laser",
+      "Two HDMI 2.1 ports, 4K120, one with eARC",
+      "Input lag 3 ms at 4K60 in game mode"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 5300,
+      "throwRatioMin": 1.2,
+      "throwRatioMax": 1.5,
+      "ust": false,
+      "lensShift": null,
+      "maxImageIn": null,
+      "hdmiPorts": 2,
+      "hdmi21": true,
+      "earc": true,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": 3,
+      "refreshHz": 240,
+      "noiseDb": 28,
+      "smart": true,
+      "weightLbs": 11.9
+    }
+  },
+  {
+    "slug": "xgimi-aura-2",
+    "category": "projector",
+    "brand": "XGIMI",
+    "model": "Aura 2",
+    "name": "XGIMI Aura 2",
+    "family": "xgimi-aura-2",
+    "releaseYear": 2024,
+    "msrp": 2699,
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1699,
+        "url": "https://www.projectorscreen.com/products/xgimi-aura-2-ultra-short-throw-4k-laser-projector-2300-lumens-imax-enhanced-google-tv-black"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/aura2gtvblack.jpg",
+    "summary": "A 4K ultra short throw laser projector with Google TV and IMAX Enhanced support. It is capped at 60 Hz, so it is a movie projector more than a gaming one.",
+    "highlights": [
+      "2,300 lumens, laser",
+      "Throw ratio about 0.18, 90 to 150 in",
+      "One of three HDMI ports supports eARC"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 2300,
+      "throwRatioMin": 0.18,
+      "throwRatioMax": 0.18,
+      "ust": true,
+      "lensShift": false,
+      "maxImageIn": 150,
+      "hdmiPorts": 3,
+      "hdmi21": null,
+      "earc": true,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 60,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": null
+    }
+  },
+  {
+    "slug": "valerion-visionmaster-max",
+    "category": "projector",
+    "brand": "Valerion",
+    "model": "VisionMaster Max",
+    "name": "Valerion VisionMaster Max",
+    "family": "valerion-visionmaster",
+    "releaseYear": 2025,
+    "msrp": 3999,
+    "prices": [
+      {
+        "retailer": "AWOL Vision",
+        "price": 3299,
+        "url": "https://www.awolvision.com/products/long-throw-4k-rgb-triple-laser-projector-valerion-visionmaster-max"
+      },
+      {
+        "retailer": "Manufacturer",
+        "price": 3399,
+        "url": "https://us.valerion.com/products/max"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.valerion.com/uk/product/max",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0660/5497/9680/files/max_afde26d1-9787-49f4-8363-48bea7493055.webp",
+    "summary": "A triple-laser 4K projector with a standard-throw lens and HDMI 2.1. Brightness is quoted anywhere from 3,000 to 3,500 ISO lumens depending on the source.",
+    "highlights": [
+      "Triple laser, 4K DLP",
+      "Throw ratio 0.9 to 1.5",
+      "Two HDMI 2.1 ports and one HDMI 2.0 with eARC"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": null,
+      "throwRatioMin": 0.9,
+      "throwRatioMax": 1.5,
+      "ust": false,
+      "lensShift": null,
+      "maxImageIn": null,
+      "hdmiPorts": 3,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": 16.5
+    }
+  },
+  {
+    "slug": "valerion-visionmaster-pro",
+    "category": "projector",
+    "brand": "Valerion",
+    "model": "VisionMaster Pro",
+    "name": "Valerion VisionMaster Pro",
+    "family": "valerion-visionmaster",
+    "releaseYear": 2024,
+    "msrp": 2499,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 1699,
+        "url": "https://us.valerion.com/products/valerion-visionmaster-pro-free-accessory-bundle"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://www.projectorcentral.com/valerion-visionmaster_pro.htm",
+    "imageUrl": null,
+    "summary": "The smaller, cheaper VisionMaster: triple laser, 4K, standard throw lens. Street price has dropped to the low $2,000s.",
+    "highlights": [
+      "Triple laser, 4K DLP",
+      "Throw ratio 0.9 to 1.5",
+      "About 2,500 ISO lumens"
+    ],
+    "tier": "budget",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": null,
+      "throwRatioMin": 0.9,
+      "throwRatioMax": 1.5,
+      "ust": false,
+      "lensShift": null,
+      "maxImageIn": null,
+      "hdmiPorts": null,
+      "hdmi21": null,
+      "earc": null,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": 15.4
+    }
+  },
+  {
+    "slug": "formovie-theater-premium",
+    "category": "projector",
+    "brand": "Formovie",
+    "model": "Theater Premium",
+    "name": "Formovie Theater Premium",
+    "family": "formovie-theater",
+    "releaseYear": 2024,
+    "msrp": 3499,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2499,
+        "url": "https://us.formovie.com/products/theater-premium-4k-laser-projector"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/formovie-theater-premium_5c8498cc-c085-45d2-8196-6439540db87d.jpg",
+    "summary": "A triple-laser 4K ultra short throw projector with Dolby Vision, Dolby Atmos speakers and Android TV. ProjectorCentral reports no VRR support.",
+    "highlights": [
+      "Up to 2,200 ISO lumens, RGB+ triple laser",
+      "4K at up to 60 Hz",
+      "Built-in 2x15 W speakers with Atmos and DTS:X"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 2200,
+      "throwRatioMin": null,
+      "throwRatioMax": null,
+      "ust": true,
+      "lensShift": false,
+      "maxImageIn": null,
+      "hdmiPorts": null,
+      "hdmi21": null,
+      "earc": null,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10+",
+        "HDR10",
+        "HLG"
+      ],
+      "inputLagMs": null,
+      "refreshHz": 60,
+      "noiseDb": null,
+      "smart": true,
+      "weightLbs": 21.6
+    }
+  },
+  {
+    "slug": "awol-vision-aetherion-pro",
+    "category": "projector",
+    "brand": "AWOL Vision",
+    "model": "Aetherion Pro",
+    "name": "AWOL Vision Aetherion Pro",
+    "family": "awol-vision-aetherion",
+    "releaseYear": 2026,
+    "msrp": 3499,
+    "prices": [
+      {
+        "retailer": "Manufacturer",
+        "price": 2699,
+        "url": "https://www.awolvision.com/products/rgb-laser-ust-projector-aetherion-pro"
+      }
+    ],
+    "priceCheckedAt": "2026-12-14",
+    "productUrl": "https://awolvision.com/pages/aetherion",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0554/7445/4576/files/pro_168e2bde-56e0-4b71-a2ad-08d3b74148a0.webp",
+    "summary": "A 4K triple-laser ultra short throw projector from AWOL, with three HDMI 2.1 ports. It replaces the older LTV-3500 Pro at a lower price.",
+    "highlights": [
+      "2,600 ISO lumens, triple laser",
+      "Three HDMI 2.1 ports",
+      "Throw ratio about 0.2, 80 to 200 in"
+    ],
+    "tier": "mid",
+    "specs": {
+      "tech": "DLP",
+      "lightSource": "Laser",
+      "nativeResolution": "4K",
+      "pixelShift4K": true,
+      "lumens": 2600,
+      "throwRatioMin": 0.2,
+      "throwRatioMax": 0.2,
+      "ust": true,
+      "lensShift": false,
+      "maxImageIn": 200,
+      "hdmiPorts": 3,
+      "hdmi21": true,
+      "earc": null,
+      "hdr": [
+        "HDR10"
+      ],
+      "inputLagMs": null,
+      "refreshHz": null,
+      "noiseDb": null,
+      "smart": null,
+      "weightLbs": null
+    }
+  }
+]
