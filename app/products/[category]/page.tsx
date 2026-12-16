@@ -1,3 +1,4 @@
+import { ChevronRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import NextLink from 'next/link'
 import { notFound } from 'next/navigation'
@@ -32,12 +33,12 @@ export default function CategoryPage({ params }: PageProps<'/products/[category]
 
 function CategoryPageSkeleton() {
   return (
-    <div className="mx-auto max-w-7xl px-4 pt-6 pb-16 sm:px-6 lg:px-8 lg:pt-8" role="status" aria-busy="true">
+    <div className="mx-auto max-w-7xl px-4 pt-8 pb-20 sm:px-6 lg:px-8 lg:pt-10" role="status" aria-busy="true">
       <span className="sr-only">Loading parts</span>
       <Skeleton className="h-4 w-24" />
-      <Skeleton className="mt-3.5 h-7 w-40 sm:h-8" />
+      <Skeleton className="mt-4 h-8 w-48 sm:h-9" />
       <Skeleton className="mt-3 h-4 w-full max-w-md" />
-      <div className="mt-8 space-y-3">
+      <div className="mt-10 space-y-3">
         {[0, 1, 2, 3, 4, 5].map((i) => (
           <Skeleton key={i} className="h-12 w-full" />
         ))}
@@ -52,22 +53,20 @@ async function CategoryView({ params }: Pick<PageProps<'/products/[category]'>, 
   if (!meta) notFound()
 
   return (
-    <div className="mx-auto max-w-7xl px-4 pt-6 pb-16 sm:px-6 lg:px-8 lg:pt-8">
-      <nav aria-label="Breadcrumb" className="text-sm/5 text-fg-subtle">
-        <NextLink href="/products" className="rounded transition-colors hover:text-fg">
+    <div className="mx-auto max-w-7xl px-4 pt-8 pb-20 sm:px-6 lg:px-8 lg:pt-10">
+      <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-sm/5 text-fg-muted">
+        <NextLink href="/products" className="rounded-sm transition-colors hover:text-fg">
           Parts
         </NextLink>
-        <span aria-hidden="true" className="px-1.5">
-          /
-        </span>
-        <span aria-current="page" className="text-fg-muted">
+        <ChevronRight aria-hidden="true" className="size-3.5 text-fg-subtle" />
+        <span aria-current="page" className="text-fg-subtle">
           {meta.plural}
         </span>
       </nav>
-      <h1 className="mt-2 text-2xl/8 font-semibold tracking-[-0.02em] text-fg sm:text-3xl/9">{meta.plural}</h1>
-      <p className="mt-1 max-w-2xl text-sm/6 text-pretty text-fg-muted sm:text-base/7">{meta.description}</p>
+      <h1 className="mt-3 text-3xl/9 font-semibold tracking-[-0.03em] text-fg sm:text-4xl/10">{meta.plural}</h1>
+      <p className="mt-2 max-w-2xl text-base/7 text-pretty text-fg-muted">{meta.description}</p>
 
-      <div className="mt-6">
+      <div className="mt-8">
         <Suspense fallback={<CategoryBrowserSkeleton category={meta.key} />}>
           <ServerRows category={meta.key} />
         </Suspense>

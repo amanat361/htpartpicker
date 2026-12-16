@@ -1,7 +1,6 @@
 import { ChevronRight, ExternalLink } from 'lucide-react'
 import NextLink from 'next/link'
 import { ProductImage } from '@/components/browse/product-image'
-import { Badge } from '@/components/catalyst/badge'
 import { categoryHref } from '@/components/shell/nav'
 import { CATEGORY_BY_KEY } from '@/lib/catalog/categories'
 import type { Tier } from '@/lib/catalog/types'
@@ -47,7 +46,7 @@ export function Breadcrumb({ product }: { product: Pick<PageProduct, 'category' 
 /** Large product image on a quiet panel. */
 export function ProductHero({ product }: { product: PageProduct }) {
   return (
-    <div className="aspect-[4/3] rounded-lg shadow-card">
+    <div className="aspect-[4/3] overflow-hidden rounded-2xl shadow-card">
       <ProductImage
         src={product.imageUrl}
         alt={product.name}
@@ -65,27 +64,32 @@ export function ProductHero({ product }: { product: PageProduct }) {
 export function ProductIdentity({ product, family }: { product: PageProduct; family: LeanProduct[] }) {
   return (
     <div className="min-w-0">
-      <p className="text-sm/6 font-medium text-fg-muted">{product.brand}</p>
-      <h1 className="mt-0.5 text-[1.75rem]/[1.15] font-semibold tracking-[-0.025em] text-pretty text-fg sm:text-[2rem]/[1.12]">
+      <p className="text-sm/6 font-semibold text-accent-ink">{product.brand}</p>
+      <h1 className="mt-1 text-3xl/[1.12] font-semibold tracking-[-0.03em] text-pretty text-fg sm:text-[2.25rem]/[1.1]">
         {product.name}
       </h1>
-      <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm/6">
-        <span className="font-mono text-[0.9em] break-all text-fg-muted">{product.model}</span>
-        <Badge>{TIER_LABEL[product.tier]}</Badge>
+      <dl className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm/6 text-fg-muted">
+        <dt className="sr-only">Model</dt>
+        <dd className="font-mono text-[0.9em] break-all">{product.model}</dd>
+        <dt className="sr-only">Tier</dt>
+        <dd className="before:mr-2 before:text-fg-subtle before:content-['·']">{TIER_LABEL[product.tier]}</dd>
         {product.releaseYear !== null && (
-          <span className="text-fg-subtle tabular-nums">Released {product.releaseYear}</span>
+          <>
+            <dt className="sr-only">Released</dt>
+            <dd className="tabular-nums before:mr-2 before:text-fg-subtle before:content-['·']">{product.releaseYear}</dd>
+          </>
         )}
-      </div>
+      </dl>
 
-      <p className="mt-5 max-w-prose text-base/7 text-pretty text-fg">{product.summary}</p>
+      <p className="mt-5 max-w-prose text-base/7 text-pretty text-fg-muted">{product.summary}</p>
 
       {product.highlights.length > 0 && (
-        <ul className="mt-4 space-y-1.5">
+        <ul className="mt-5 space-y-2 border-t border-border pt-5">
           {product.highlights.map((h) => (
             <li key={h} className="flex gap-2.5 text-sm/6 text-fg-muted">
               {/* A neutral bullet: highlights are facts, and a check mark would read as an endorsement. */}
               <span aria-hidden="true" className="mt-[0.6875rem] size-1 shrink-0 rounded-full bg-fg-subtle" />
-              <span className="min-w-0">{h}</span>
+              <span className="min-w-0 text-fg">{h}</span>
             </li>
           ))}
         </ul>

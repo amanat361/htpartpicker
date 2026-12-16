@@ -127,3 +127,30 @@ test('category nouns keep acronyms', () => {
   expect(categoryNoun({ label: 'TV', plural: 'TVs' }, 4)).toBe('TVs')
   expect(categoryNoun({ label: 'Projector screen', plural: 'Projector screens' }, 3)).toBe('projector screens')
 })
+
+describe('price availability', () => {
+  const priced = row({ bestPrice: 900, priceCount: 2 })
+  const msrpOnly = row({ bestPrice: null, msrp: 1500, priceCount: 0, releaseYear: 2019 })
+  const bare = row({ bestPrice: null, msrp: null, priceCount: 0, releaseYear: 2017 })
+  const all = [priced, msrpOnly, bare]
+
+  test('round-trips through the URL and counts as a filter', () => {
+    const s = parseState('tv', new URLSearchParams('avail=unpriced'))
+    expect(s.avail).toBe('unpriced')
+    expect(serializeState('tv', s)).toBe('avail=unpriced')
+    expect(activeFilterCount(s)).toBe(1)
+    expect(parseState('tv', new URLSearchParams('avail=junk')).avail).toBe('all')
+  })
+
+  test('unpriced keeps MSRP-only and bare rows; priced keeps sourced offers', () => {
+    const base = parseState('tv', new URLSearchParams())
+    expect(applyFilters(all, 'tv', { ...base, avail: 'unpriced' }).map((p) => p._id)).toEqual([msrpOnly._id, bare._id])
+    expect(applyFilters(all, 'tv', { ...base, avail: 'priced' }).map((p) => p._id)).toEqual([priced._id])
+  })
+
+  test('no-results help offers to drop it', () => {
+    const s = { ...parseState('tv', new URLSearchParams()), avail: 'unpriced' as const, q: 'zzz-nothing' }
+    const tips = loosenSuggestions(all, 'tv', { ...s, q: '' , enums: { brand: ['Nope'] } }, null)
+    expect(tips.some((t) => t.id === 'brand')).toBe(true)
+  })
+})

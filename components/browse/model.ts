@@ -10,6 +10,7 @@
  *   price=200-900         range facet: "min-max", either side may be empty ("200-", "-900")
  *   priceNull=1           with a range set, also keep rows that have no value for it
  *   earc=1                boolean facet
+ *   avail=priced|unpriced only parts with a retailer price, or only parts without one (older models)
  */
 import type { FunctionReturnType } from 'convex/server'
 import type { api } from '@/convex/_generated/api'
@@ -65,18 +66,32 @@ export function nullKey(facetId: string): string {
 
 export type SortState = { id: string; dir: 'asc' | 'desc' }
 
+/** Price availability: every part, parts a retailer sells now, or parts without a sourced price. */
+export type Avail = 'all' | 'priced' | 'unpriced'
+
+/** Whether a retailer price was sourced. MSRP alone does not count: it is the list price, not an offer. */
+export function isPriced(p: Pick<LeanProduct, 'bestPrice' | 'priceCount'>): boolean {
+  return p.priceCount > 0 && p.bestPrice !== null
+}
+
+export function availMatch(p: Pick<LeanProduct, 'bestPrice' | 'priceCount'>, avail: Avail): boolean {
+  if (avail === 'all') return true
+  return avail === 'priced' ? isPriced(p) : !isPriced(p)
+}
+
 export type BrowseState = {
   q: string
   sort: SortState | null
   compat: boolean
+  avail: Avail
   enums: Record<string, string[]>
   ranges: Record<string, RangeValue>
   bools: Record<string, boolean>
 }
 
-export const EMPTY_STATE: BrowseState = { q: '', sort: null, compat: false, enums: {}, ranges: {}, bools: {} }
+export const EMPTY_STATE: BrowseState = { q: '', sort: null, compat: false, avail: 'all', enums: {}, ranges: {}, bools: {} }
 
-const RESERVED = new Set(['q', 'sort', 'compat'])
+const RESERVED = new Set(['q', 'sort', 'compat', 'avail'])
 
 function parseNum(s: string): number | null {
   if (s.trim() === '') return null
@@ -87,7 +102,16 @@ function parseNum(s: string): number | null {
 /** Read the browse state for a category from URL search params. Unknown keys are ignored. */
 export function parseState(category: Category, params: URLSearchParams): BrowseState {
   const facets = facetsFor(category)
-  const state: BrowseState = { q: params.get('q') ?? '', sort: null, compat: params.get('compat') === '1', enums: {}, ranges: {}, bools: {} }
+  const availRaw = params.get('avail')
+  const state: BrowseState = {
+    q: params.get('q') ?? '',
+    sort: null,
+    compat: params.get('compat') === '1',
+    avail: availRaw === 'priced' || availRaw === 'unpriced' ? availRaw : 'all',
+    enums: {},
+    ranges: {},
+    bools: {},
+  }
 
   const sortRaw = params.get('sort')
   if (sortRaw) {
@@ -160,6 +184,7 @@ export function serializeState(category: Category, state: BrowseState, passthrou
     }
   }
   if (state.compat) parts.push('compat=1')
+  if (state.avail !== 'all') parts.push(`avail=${state.avail}`)
   if (state.sort) parts.push(`sort=${state.sort.dir === 'desc' ? '-' : ''}${state.sort.id}`)
   return parts.join('&')
 }
@@ -169,6 +194,7 @@ export function activeFilterCount(state: BrowseState): number {
   return (
     (state.q.trim() ? 1 : 0) +
     (state.compat ? 1 : 0) +
+    (state.avail !== 'all' ? 1 : 0) +
     Object.values(state.enums).filter((v) => v.length > 0).length +
     Object.values(state.ranges).filter((r) => r.min !== null || r.max !== null).length +
     Object.values(state.bools).filter(Boolean).length
@@ -258,11 +284,13 @@ export function applyFilters(
   rows: readonly LeanProduct[],
   category: Category,
   state: BrowseState,
-  opts: { skipFacet?: string; skipText?: boolean; extra?: (p: LeanProduct) => boolean } = {}
+  opts: { skipFacet?: string; skipText?: boolean; skipAvail?: boolean; extra?: (p: LeanProduct) => boolean } = {}
 ): LeanProduct[] {
   const facets = facetsFor(category).filter((f) => f.id !== opts.skipFacet)
+  const avail = opts.skipAvail || opts.skipFacet === 'avail' ? 'all' : state.avail
   return rows.filter(
     (p) =>
+      availMatch(p, avail) &&
       (opts.skipText || textMatch(p, state.q)) &&
       facets.every((f) => facetMatch(p, f, state)) &&
       (!opts.extra || opts.extra(p))
@@ -402,6 +430,13 @@ export function loosenSuggestions(
   if (state.q.trim()) {
     out.push({ id: 'q', label: `Search "${state.q.trim()}"`, count: applyFilters(rows, category, state, { skipText: true, extra }).length })
   }
+  if (state.avail !== 'all') {
+    out.push({
+      id: 'avail',
+      label: state.avail === 'priced' ? 'Priced only' : 'Unpriced only',
+      count: applyFilters(rows, category, state, { skipAvail: true, extra }).length,
+    })
+  }
   if (state.compat && compatOk) {
     out.push({ id: 'compat', label: 'Compatible with my build', count: applyFilters(rows, category, state).length })
   }
@@ -420,6 +455,7 @@ export function loosenSuggestions(
 export function withoutFilter(state: BrowseState, id: string): BrowseState {
   if (id === 'q') return { ...state, q: '' }
   if (id === 'compat') return { ...state, compat: false }
+  if (id === 'avail') return { ...state, avail: 'all' }
   const enums = { ...state.enums }
   const ranges = { ...state.ranges }
   const bools = { ...state.bools }

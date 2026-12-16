@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
 import { PAGE_GRID, PAGE_WRAP } from '@/components/product/layout'
+import { MobileBuyBar } from '@/components/product/mobile-buy-bar'
 import { PricePanel } from '@/components/product/price-panel'
 import { Breadcrumb, ProductHero, ProductIdentity } from '@/components/product/product-overview'
 import { ProductSkeleton } from '@/components/product/product-skeleton'
@@ -101,7 +102,7 @@ async function ProductView({ params }: Props) {
         </aside>
 
         <section aria-labelledby="specs-heading" className="min-w-0 lg:col-start-1">
-          <h2 id="specs-heading" className="text-lg/7 font-semibold tracking-tight text-fg">
+          <h2 id="specs-heading" className="text-xl/8 font-semibold tracking-[-0.02em] text-fg">
             Specs
           </h2>
           <div className="mt-4">
@@ -110,7 +111,7 @@ async function ProductView({ params }: Props) {
         </section>
 
         <section aria-labelledby="similar-heading" className="min-w-0 lg:col-start-1">
-          <h2 id="similar-heading" className="text-lg/7 font-semibold tracking-tight text-fg">
+          <h2 id="similar-heading" className="text-xl/8 font-semibold tracking-[-0.02em] text-fg">
             Similar {cat.plural.replace(/^([A-Z])(?=[a-z])/, (c) => c.toLowerCase())}
           </h2>
           <div className="mt-3">
@@ -118,6 +119,7 @@ async function ProductView({ params }: Props) {
           </div>
         </section>
       </div>
+      <MobileBuyBar product={product} />
     </article>
   )
 }

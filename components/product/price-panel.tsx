@@ -1,6 +1,5 @@
-import { ExternalLink } from 'lucide-react'
 import { AddToBuildButton } from '@/components/build/add-to-build'
-import { cn } from '@/lib/ui/cn'
+import { OfferList } from '@/components/retailer/retailer-mark'
 import { formatDate, formatPrice, pluralize } from '@/lib/ui/format'
 import { asAddableProduct, soldAsOf, type PageProduct } from './types'
 
@@ -54,7 +53,9 @@ function MsrpDelta({ best, msrp, fromRetailer }: { best: number | null; msrp: nu
 
 /**
  * The buy box: best price, MSRP difference, Add to build (the page's one primary action), then
- * every retailer price low to high with an outbound link, and when prices were checked.
+ * every store that sells it, cheapest first, each with its own mark and an outbound link. A part
+ * without a store price (usually an older model) still gets Add, with a line saying why it has no
+ * price, so people can plan around gear they already own.
  */
 export function PricePanel({ product }: { product: PageProduct }) {
   const prices = product.prices // sorted low to high by the query
@@ -64,75 +65,56 @@ export function PricePanel({ product }: { product: PageProduct }) {
   const checked = formatDate(product.priceCheckedAt)
 
   return (
-    <section
-      aria-labelledby="price-heading"
-      className="rounded-xl border border-border bg-panel shadow-card"
-    >
-      <div className="p-4 sm:p-5">
+    <section id="buy-box" aria-labelledby="price-heading" className="overflow-hidden rounded-2xl bg-panel shadow-card ring-1 ring-border">
+      <div className="p-5 sm:p-6">
         <h2 id="price-heading" className="sr-only">
           Price
         </h2>
-        <div className="flex items-baseline gap-2">
-          {best === null ? (
-            <span className="text-2xl/9 font-semibold tracking-tight text-fg-muted">No price yet</span>
-          ) : (
-            <span className="text-3xl/9 font-semibold tracking-tight text-fg tabular-nums">
-              {formatPrice(best, 'whole')}
-            </span>
-          )}
-          {best !== null && note && <span className="text-sm text-fg-subtle">{note}</span>}
-        </div>
-        <div className="mt-1 min-h-6">
-          {fromRetailer ? (
-            <MsrpDelta best={best} msrp={product.msrp} fromRetailer />
-          ) : product.msrp !== null ? (
-            <MsrpDelta best={best} msrp={product.msrp} fromRetailer={false} />
-          ) : (
-            <p className="text-sm/6 text-fg-muted">No retailer or MSRP price yet.</p>
-          )}
-        </div>
-        <AddToBuildButton product={asAddableProduct(product)} size="md" className="mt-4 w-full" />
+        {fromRetailer && best !== null ? (
+          <>
+            <p className="text-sm/6 font-medium text-fg-muted">
+              {prices.length > 1 ? `Lowest of ${pluralize(prices.length, 'store')}` : 'Store price'}
+            </p>
+            <div className="mt-1 flex items-baseline gap-2">
+              <span className="text-4xl/10 font-semibold tracking-[-0.02em] text-fg tabular-nums">{formatPrice(best, 'whole')}</span>
+              {note && <span className="text-sm text-fg-subtle">{note}</span>}
+            </div>
+            <div className="mt-1 min-h-6">
+              <MsrpDelta best={best} msrp={product.msrp} fromRetailer />
+            </div>
+          </>
+        ) : (
+          <>
+            <p className="text-sm/6 font-medium text-fg-muted">No store price</p>
+            <p className="mt-1 text-2xl/8 font-semibold tracking-[-0.02em] text-fg tabular-nums">
+              {product.msrp !== null ? (
+                <>
+                  {formatPrice(product.msrp, 'whole')}
+                  <span className="ml-2 text-sm font-normal tracking-normal text-fg-subtle">MSRP{note ? `, ${note}` : ''}</span>
+                </>
+              ) : (
+                'Price unavailable'
+              )}
+            </p>
+            <p className="mt-2 text-sm/6 text-pretty text-fg-muted">
+              {product.releaseYear !== null ? `Released ${product.releaseYear}. ` : ''}
+              We don’t have a current offer for this model.
+              Add it to plan around gear you own.
+            </p>
+          </>
+        )}
+        <AddToBuildButton product={asAddableProduct(product)} size="md" className="mt-5 w-full" />
       </div>
 
       {fromRetailer && (
-        <div className="border-t border-border">
-          <h3 className="px-4 pt-3 text-xs/5 font-medium text-fg-subtle sm:px-5">
-            {pluralize(prices.length, 'retailer')}
-          </h3>
-          <ul className="px-1.5 pt-1 pb-1.5">
-            {prices.map((p, i) => (
-              <li key={`${p.retailer}-${i}`}>
-                <a
-                  href={p.url}
-                  target="_blank"
-                  rel="nofollow noopener sponsored"
-                  className="group flex items-center gap-3 rounded-lg px-2.5 py-2 text-sm/6 transition-colors duration-150 hover:bg-raised sm:px-3.5"
-                >
-                  <span className="min-w-0 flex-1 truncate text-fg">{p.retailer}</span>
-                  {i === 0 && prices.length > 1 && <span className="sr-only">(lowest price)</span>}
-                  <span
-                    className={cn(
-                      'shrink-0 tabular-nums',
-                      i === 0 ? 'font-semibold text-fg' : 'text-fg-muted'
-                    )}
-                  >
-                    {/* The retailer list is the one place with cents: it is what the checkout shows. */}
-                    {formatPrice(p.price, 'cents')}
-                  </span>
-                  <span className="inline-flex shrink-0 items-center gap-1 text-xs font-medium text-fg-subtle transition-colors group-hover:text-accent-ink">
-                    <span className="max-[380px]:sr-only">Go to store</span>
-                    <ExternalLink aria-hidden="true" className="size-3.5" strokeWidth={1.75} />
-                    <span className="sr-only">(opens in a new tab)</span>
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
+        <div className="border-t border-border px-5 pt-4 pb-1 sm:px-6">
+          <h3 className="text-sm/6 font-semibold text-fg">Where to buy</h3>
+          <OfferList offers={prices} brand={product.brand} className="mt-1" />
         </div>
       )}
 
       {checked && (
-        <p className="border-t border-border px-4 py-2.5 text-xs/5 text-fg-subtle sm:px-5">Prices checked {checked}</p>
+        <p className="border-t border-border bg-raised/50 px-5 py-3 text-xs/5 text-fg-subtle sm:px-6">Prices checked {checked}</p>
       )}
     </section>
   )

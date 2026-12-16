@@ -28,6 +28,8 @@ import { FilterRail } from './filter-rail'
 import {
   activeFilterCount,
   applyFilters,
+  isPriced,
+  type Avail,
   categoryNoun,
   clearFilters,
   firstDir,
@@ -40,6 +42,7 @@ import {
   type LeanProduct,
   type SortState,
 } from './model'
+import { AvailTabs } from './avail-tabs'
 import { RoleTabs } from './role-tabs'
 import { useBrowseState } from './use-browse-state'
 import { useCompat } from './use-compat'
@@ -116,6 +119,14 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
     }
   }, [allRows, category, state, extra])
 
+  const availCounts = useMemo(() => {
+    const base = rowsExcept('avail')
+    let priced = 0
+    for (const p of base) if (isPriced(p)) priced++
+    return { all: base.length, priced, unpriced: base.length - priced }
+  }, [rowsExcept])
+  const unpricedTotal = useMemo(() => (allRows ? allRows.filter((p) => !isPriced(p)).length : 0), [allRows])
+
   const compatCount = useMemo(
     () => (allRows && compat.active ? applyFilters(allRows, category, state, { extra: compat.isOk }).length : 0),
     [allRows, category, state, compat.active, compat.isOk]
@@ -162,6 +173,7 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
   )
 
   const resultLabel = `${formatNumber(sorted.length, 0)} ${categoryNoun(meta, sorted.length)}`
+  const setAvail = (avail: Avail) => setState((s) => ({ ...s, avail }))
 
   return (
     <div>
@@ -176,10 +188,10 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
         </div>
       )}
 
-      <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-8">
+      <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10">
         <aside aria-label="Filters" className="max-lg:hidden">
           <div className="sticky top-[4.5rem] -mr-3 max-h-[calc(100dvh-5.5rem)] overflow-y-auto overscroll-contain pr-3 pb-8">
-            <div className="flex h-9 items-center justify-between">
+            <div className="flex h-10 items-center justify-between">
               <h2 className="text-sm/5 font-semibold text-fg">Filters</h2>
               {activeCount > 0 && (
                 <button
@@ -200,10 +212,20 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
             category={category}
             state={state}
             setState={setState}
-            resultLabel={resultLabel}
             activeCount={activeCount}
             onOpenFilters={() => setSheetOpen(true)}
           />
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+            {unpricedTotal > 0 && <AvailTabs value={state.avail} counts={availCounts} onChange={setAvail} />}
+            <p className="text-sm/5 font-semibold text-fg tabular-nums sm:order-first" aria-live="polite">
+              {resultLabel}
+            </p>
+          </div>
+          {state.avail === 'unpriced' && sorted.length > 0 && (
+            <p className="mt-3 max-w-2xl text-sm/6 text-pretty text-fg-muted">
+              These models have no current store price. Add one to plan around gear you already own.
+            </p>
+          )}
           <ActiveChips category={category} facets={facets} state={state} compatOn={compatOn} setState={setState} />
 
           {sorted.length === 0 ? (
@@ -215,7 +237,7 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
               setState={setState}
             />
           ) : (
-            <div className="mt-3">
+            <div className="mt-4">
               <BrowseTable
                 category={category}
                 rows={sorted}
@@ -283,14 +305,12 @@ function Toolbar({
   category,
   state,
   setState,
-  resultLabel,
   activeCount,
   onOpenFilters,
 }: {
   category: Category
   state: BrowseState
   setState: (fn: (prev: BrowseState) => BrowseState) => void
-  resultLabel: string
   activeCount: number
   onOpenFilters: () => void
 }) {
@@ -326,13 +346,10 @@ function Toolbar({
   const col = state.sort ? columnsFor(category).find((c) => c.id === state.sort?.id) : undefined
 
   return (
-    <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-      <p className="mr-auto text-sm/5 font-medium text-fg tabular-nums" aria-live="polite">
-        {resultLabel}
-      </p>
+    <div className="flex flex-col gap-3">
       {/* Phones: search gets its own full row so the placeholder and sort label never clip. */}
-      <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto sm:flex-nowrap">
-        <label className="relative flex h-11 min-w-0 flex-1 items-center max-sm:basis-full sm:h-9 rounded-lg border border-border-strong bg-panel shadow-card focus-within:ring-2 focus-within:ring-accent sm:w-60 sm:flex-none">
+      <div className="flex w-full flex-wrap items-center gap-2 sm:flex-nowrap">
+        <label className="relative flex h-11 min-w-0 flex-1 items-center rounded-lg border border-border-strong bg-panel shadow-card transition-shadow focus-within:border-accent focus-within:ring-3 focus-within:ring-accent/20 max-sm:basis-full sm:h-10">
           <span className="sr-only">Filter {meta.plural.toLowerCase()} by name</span>
           <Search aria-hidden="true" className="ml-2.5 size-4 shrink-0 text-fg-subtle" strokeWidth={1.75} />
           <input
@@ -350,7 +367,7 @@ function Toolbar({
                 push('', 0)
               }
             }}
-            placeholder="Filter by name or model"
+            placeholder="Search by brand, name or model"
             autoComplete="off"
             spellCheck={false}
             className="h-full w-full min-w-0 bg-transparent px-2 text-sm text-fg outline-none placeholder:text-fg-subtle [&::-webkit-search-cancel-button]:hidden"
@@ -371,7 +388,7 @@ function Toolbar({
             <Kbd className="mr-2 max-sm:hidden">/</Kbd>
           )}
         </label>
-        <div className="w-40 shrink-0 max-sm:flex-1 xl:w-48">
+        <div className="w-44 shrink-0 max-sm:flex-1 xl:w-52">
           <Select
             aria-label="Sort"
             value={known ? sortValue : '__custom'}
@@ -437,6 +454,7 @@ function ActiveChips({
 }) {
   const chips: { key: string; label: string; remove: () => void }[] = []
   if (state.q.trim()) chips.push({ key: 'q', label: `“${state.q.trim()}”`, remove: () => setState((s) => ({ ...s, q: '' })) })
+  // Price availability shows in its own segmented control, so it gets no chip.
   if (compatOn) chips.push({ key: 'compat', label: 'Compatible with my build', remove: () => setState((s) => ({ ...s, compat: false })) })
   for (const f of facets) {
     if (f.kind === 'enum') {
@@ -467,7 +485,7 @@ function ActiveChips({
           type="button"
           onClick={c.remove}
           aria-label={`Remove filter ${c.label}`}
-          className="group inline-flex h-7 max-w-full items-center gap-1 rounded-md bg-fg/7 pr-1.5 pl-2 text-xs/5 font-medium text-fg-muted transition-colors hover:bg-fg/12 hover:text-fg"
+          className="group inline-flex h-7 max-w-full items-center gap-1 rounded-md bg-panel pr-1.5 pl-2.5 text-xs/5 font-medium text-fg ring-1 ring-border-strong transition-colors ring-inset hover:bg-raised"
         >
           <span className="truncate">{c.label}</span>
           <X aria-hidden="true" className="size-3 shrink-0 text-fg-subtle group-hover:text-fg" strokeWidth={2} />
@@ -513,14 +531,14 @@ function NoResults({
       title={`No ${categoryNoun(meta, 2)} match these filters`}
       description={
         top
-          ? `Remove ${top.id === 'q' ? 'the text filter' : `the ${top.label.toLowerCase()} filter`} to see ${formatNumber(top.count, 0)} ${categoryNoun(meta, top.count)}.`
+          ? `Remove ${top.id === 'q' ? 'the search' : top.id === 'avail' ? 'the price filter' : `the ${top.label.toLowerCase()} filter`} to see ${formatNumber(top.count, 0)} ${categoryNoun(meta, top.count)}.`
           : 'Loosen a filter or clear them all.'
       }
       action={
         <div className="flex flex-wrap items-center justify-center gap-2">
           {top && (
             <Button outline onClick={() => setState((s) => withoutFilter(s, top.id))}>
-              Remove {top.id === 'q' ? 'text filter' : top.label.toLowerCase()}
+              Remove {top.id === 'q' ? 'search' : top.id === 'avail' ? 'price filter' : top.label.toLowerCase()}
             </Button>
           )}
           <Button plain onClick={() => setState(clearFilters)}>
@@ -608,9 +626,9 @@ export function CategoryBrowserSkeleton({ category }: { category: Category }) {
           ))}
         </div>
       )}
-      <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-8" aria-hidden="true">
+      <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10" aria-hidden="true">
         <div className="max-lg:hidden">
-          <div className="flex h-9 items-center">
+          <div className="flex h-10 items-center">
             <Skeleton className="h-4 w-14" />
           </div>
           <div className="mt-2 divide-y divide-border border-t border-border">
@@ -625,15 +643,18 @@ export function CategoryBrowserSkeleton({ category }: { category: Category }) {
           </div>
         </div>
         <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-            <Skeleton className="mr-auto h-4 w-20" />
-            <div className="flex w-full flex-wrap gap-2 sm:w-auto sm:flex-nowrap">
-              <Skeleton className="h-11 flex-1 rounded-lg max-sm:basis-full sm:h-9 sm:w-60 sm:flex-none" />
-              <Skeleton className="h-9 w-40 rounded-lg xl:w-48" />
-              <Skeleton className="h-9 w-24 rounded-lg lg:hidden" />
+          <div className="flex flex-col gap-3">
+            <div className="flex w-full flex-wrap gap-2 sm:flex-nowrap">
+              <Skeleton className="h-11 flex-1 rounded-lg max-sm:basis-full sm:h-10" />
+              <Skeleton className="h-10 w-44 rounded-lg max-sm:flex-1 xl:w-52" />
+              <Skeleton className="h-10 w-24 rounded-lg lg:hidden" />
             </div>
           </div>
-          <div className="mt-3">
+          <div className="mt-4 flex items-center justify-between">
+            <Skeleton className="h-4 w-20" />
+            <Skeleton className="h-9 w-56 rounded-lg" />
+          </div>
+          <div className="mt-4">
             <BrowseTableSkeleton category={category} />
           </div>
         </div>

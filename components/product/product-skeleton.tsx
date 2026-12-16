@@ -12,7 +12,7 @@ export function ProductSkeleton() {
 
       <div className={PAGE_GRID}>
         <div className="grid gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-8 lg:col-start-1 lg:row-start-1">
-          <Skeleton className="aspect-[4/3] w-full rounded-lg" />
+          <Skeleton className="aspect-[4/3] w-full rounded-2xl" />
           <div>
             <Skeleton className="h-4 w-16" />
             <Skeleton className="mt-2 h-8 w-4/5" />
@@ -31,7 +31,7 @@ export function ProductSkeleton() {
         </div>
 
         <div className="space-y-4 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-start">
-          <div className="rounded-xl border border-border bg-panel p-4 shadow-card sm:p-5">
+          <div className="rounded-2xl bg-panel p-5 shadow-card ring-1 ring-border sm:p-6">
             <Skeleton className="h-8 w-32" />
             <Skeleton className="mt-2.5 h-3.5 w-48" />
             <Skeleton className="mt-5 h-10 w-full rounded-lg" />
@@ -44,7 +44,7 @@ export function ProductSkeleton() {
               ))}
             </div>
           </div>
-          <div className="rounded-xl border border-border bg-panel p-4 shadow-card sm:p-5">
+          <div className="rounded-2xl bg-panel p-5 shadow-card ring-1 ring-border sm:p-6">
             <Skeleton className="h-4 w-28" />
             <SkeletonText lines={2} className="mt-4" />
           </div>

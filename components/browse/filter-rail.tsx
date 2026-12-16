@@ -20,7 +20,7 @@ import {
 import { RangeFilter } from './range-filter'
 
 /** Facets open by default; the rest start collapsed unless they hold an active filter. */
-const OPEN_BY_DEFAULT = 6
+const OPEN_BY_DEFAULT = 4
 const ENUM_PREVIEW = 6
 
 export type FilterRailProps = {
@@ -47,9 +47,28 @@ function isActive(facet: Facet, state: BrowseState): boolean {
   return !!state.bools[facet.id]
 }
 
+/**
+ * Whether a facet can narrow this category at all: an enum with two or more values, a range whose
+ * rows span more than one value, a feature at least one row has but not every row. Facets that
+ * can't change the result only add noise, so the rail leaves them out (unless one is active).
+ */
+function isUseful(facet: Facet, rows: readonly LeanProduct[], state: BrowseState): boolean {
+  if (isActive(facet, state)) return true
+  if (facet.kind === 'enum') return enumOptions(rows, rows, facet, []).length > 1
+  if (facet.kind === 'range') {
+    const b = rangeBounds(rows, facet)
+    return b.min !== null && b.max !== null && b.max > b.min
+  }
+  const n = booleanCount(rows, facet.key)
+  return n > 0 && n < rows.length
+}
+
 /** The facet list: sections with a hairline between, each collapsible. */
 export function FilterRail({ category, facets, allRows, rowsExcept, state, setState, hidden = [], compat }: FilterRailProps) {
-  const shown = facets.filter((f) => !hidden.includes(f.id))
+  const shown = useMemo(
+    () => facets.filter((f) => !hidden.includes(f.id) && isUseful(f, allRows, state)),
+    [facets, hidden, allRows, state]
+  )
 
   const clearFacet = (f: Facet) =>
     setState((s) => {
@@ -153,11 +172,11 @@ function FacetSection({
   children: React.ReactNode
 }) {
   return (
-    <Headless.Disclosure as="section" defaultOpen={defaultOpen} className="py-3">
+    <Headless.Disclosure as="section" defaultOpen={defaultOpen} className="py-3.5">
       {({ open }) => (
         <>
           <div className="flex items-center gap-2">
-            <Headless.DisclosureButton className="group -mx-1.5 flex min-w-0 flex-1 items-center gap-1.5 rounded-md px-1.5 py-1 text-left text-sm/5 font-medium text-fg">
+            <Headless.DisclosureButton className="group -mx-1.5 flex min-h-9 min-w-0 flex-1 items-center gap-1.5 rounded-md px-1.5 py-1 text-left text-sm/5 font-semibold text-fg outline-offset-0 focus-visible:outline-2 focus-visible:outline-accent">
               <span className="truncate">{facet.label}</span>
               {active && <span aria-label="Active" className="size-1.5 shrink-0 rounded-full bg-accent" />}
               <ChevronDown
@@ -175,7 +194,7 @@ function FacetSection({
               </button>
             )}
           </div>
-          <Headless.DisclosurePanel className="pt-2.5 pb-1">{children}</Headless.DisclosurePanel>
+          <Headless.DisclosurePanel className="pt-2 pb-1">{children}</Headless.DisclosurePanel>
         </>
       )}
     </Headless.Disclosure>

@@ -6,6 +6,8 @@ import NextLink from 'next/link'
 import { memo, useEffect, useRef, useState } from 'react'
 import { AddToBuildButton } from '@/components/build/add-to-build'
 import { Checkbox } from '@/components/catalyst/checkbox'
+import { RetailerMark } from '@/components/retailer/retailer-mark'
+import { retailerInfo } from '@/components/retailer/retailer'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Tooltip } from '@/components/ui/tooltip'
 import { COLUMNS, NAME_COLUMN, PRICE_COLUMN, type Category, type Column } from '@/lib/catalog'
@@ -29,7 +31,7 @@ const ASSUMED_WIDTH = 944
  * columns that fit, so names stay readable (two lines at most) and the page never scrolls sideways.
  */
 const NAME_MIN = 300
-const FIXED_WIDTH = 28 + 24 + NAME_MIN + 110 + 84
+const FIXED_WIDTH = 28 + 24 + NAME_MIN + 140 + 84
 
 /** Rough rendered width of a spec column: the wider of its header and a typical value, plus padding. */
 export function columnWidth(c: Column): number {
@@ -176,7 +178,7 @@ function SortHeader({
     <th
       scope="col"
       aria-sort={sortable ? ariaSort : undefined}
-      className={cn('border-b border-border-strong py-2 text-xs/5 font-medium text-fg-subtle', first ? 'pr-3 pl-2' : 'px-3', right ? 'text-right' : 'text-left', className)}
+      className={cn('border-b border-border-strong py-2.5 text-xs/5 font-medium text-fg-muted', first ? 'pr-3 pl-2' : 'px-3', right ? 'text-right' : 'text-left', className)}
     >
       {column.hint ? (
         <Tooltip content={column.hint} side="bottom" align={right ? 'end' : 'start'}>
@@ -212,22 +214,18 @@ function CompatDot({ result }: { result: CompatResult | undefined }) {
   )
 }
 
+/**
+ * Price, then where it comes from: the cheapest store's mark and name ("+2" when more stores carry
+ * it), "MSRP" for a list price only, or nothing for a part without any price (it can still be added).
+ */
 function PriceCell({ p, align = 'right' }: { p: LeanProduct; align?: 'right' | 'left' }) {
   const price = displayPrice(p)
   const unit = priceUnit(p)
-  const sub =
-    unit === 'pair' && price !== null
-      ? `pair ${formatPrice(price, 'whole')}`
-      : p.priceCount > 1
-      ? pluralize(p.priceCount, 'retailer')
-      : p.priceCount === 1
-        ? p.bestRetailer
-        : price !== null
-          ? 'MSRP'
-          : null
+  const sourced = p.priceCount > 0 && p.bestRetailer !== null
+  const store = sourced ? retailerInfo(p.bestRetailer as string, null, p.brand) : null
   return (
-    <div className={cn('flex flex-col', align === 'right' ? 'items-end' : 'items-start')}>
-      <span className="text-sm/5 font-medium whitespace-nowrap text-fg tabular-nums">
+    <div className={cn('flex flex-col gap-0.5', align === 'right' ? 'items-end' : 'items-start')}>
+      <span className="text-sm/5 font-semibold whitespace-nowrap text-fg tabular-nums">
         {price === null ? (
           <span className="font-normal text-fg-subtle">No price</span>
         ) : (
@@ -237,7 +235,19 @@ function PriceCell({ p, align = 'right' }: { p: LeanProduct; align?: 'right' | '
           </>
         )}
       </span>
-      {sub && <span className="text-xs/4 whitespace-nowrap text-fg-subtle">{sub}</span>}
+      {store ? (
+        <span className="flex max-w-36 items-center gap-1.5 text-xs/4 whitespace-nowrap text-fg-subtle">
+          <RetailerMark info={store} size="xs" />
+          <span className="min-w-0 truncate">{store.name}</span>
+          {p.priceCount > 1 && (
+            <span className="shrink-0 tabular-nums" title={pluralize(p.priceCount, 'store')}>
+              +{p.priceCount - 1}
+            </span>
+          )}
+        </span>
+      ) : price !== null ? (
+        <span className="text-xs/4 whitespace-nowrap text-fg-subtle">{unit === 'pair' ? `MSRP, pair ${formatPrice(price, 'whole')}` : 'MSRP'}</span>
+      ) : null}
     </div>
   )
 }
@@ -303,25 +313,25 @@ const Row = memo(function Row({
 }) {
   const prominent = PROMINENT[category]
   return (
-    <tr className={cn('transition-colors duration-150', inCompare ? 'bg-accent-soft/40 hover:bg-accent-soft/60' : 'hover:bg-raised')}>
-      <td className="w-9 border-b border-border py-2 pr-1 pl-2 align-middle">
+    <tr className={cn('transition-colors duration-150', inCompare ? 'bg-accent-soft/50 hover:bg-accent-soft/70' : 'hover:bg-fg/[0.025]')}>
+      <td className="w-9 border-b border-border py-2.5 pr-1 pl-2 align-middle">
         <CompareBox p={p} checked={inCompare} disabled={!inCompare && compareFull} onToggle={() => onToggleCompare(p)} />
       </td>
       {showCompat && (
-        <td className="w-6 border-b border-border px-0 py-2 align-middle">
+        <td className="w-6 border-b border-border px-0 py-2.5 align-middle">
           <span className="relative z-10 inline-flex">
             <CompatDot result={compat} />
           </span>
         </td>
       )}
-      <td className="relative w-full max-w-0 border-b border-border py-2 pr-3 pl-2 align-middle">
+      <td className="relative w-full max-w-0 border-b border-border py-2.5 pr-3 pl-2 align-middle">
         <NameCell p={p} />
       </td>
       {specCols.map((c) => (
         <td
           key={c.id}
           className={cn(
-            'border-b border-border px-3 py-2 align-middle text-sm/5 whitespace-nowrap',
+            'border-b border-border px-3 py-2.5 align-middle text-sm/5 whitespace-nowrap',
             c.align === 'right' ? 'text-right' : 'text-left',
             c.id === prominent ? 'font-medium text-fg' : 'text-fg-muted'
           )}
@@ -329,10 +339,10 @@ const Row = memo(function Row({
           <CellValue product={p} column={c} className={c.format === 'list' ? 'block max-w-48 truncate' : undefined} />
         </td>
       ))}
-      <td className="border-b border-border px-3 py-2 text-right align-middle">
+      <td className="border-b border-border px-3 py-2.5 text-right align-middle">
         <PriceCell p={p} />
       </td>
-      <td className="w-px border-b border-border py-2 pr-2 pl-1 text-right align-middle">
+      <td className="w-px border-b border-border py-2.5 pr-2 pl-1 text-right align-middle">
         <span className="relative z-10 inline-flex">
           <AddToBuildButton product={p} slot={slot} size="sm" />
         </span>
@@ -399,13 +409,13 @@ export function BrowseList({ category, rows, compat, compareIds, compareFull, on
   const mobileCols = COLUMNS[category].filter((c) => c.mobile).slice(0, 3)
   const prominent = PROMINENT[category]
   return (
-    <ul className="divide-y divide-border border-y border-border lg:hidden">
+    <ul className="-mx-4 divide-y divide-border border-y border-border sm:mx-0 lg:hidden">
       {rows.map((p) => {
         const { brand, rest } = splitName(p)
         const inCompare = compareIds.has(p._id)
         const result = compat?.get(p._id)
         return (
-          <li key={p._id} className={cn('relative flex gap-3 py-3', inCompare && 'bg-accent-soft/40')}>
+          <li key={p._id} className={cn('relative flex gap-3.5 px-4 py-4 transition-colors sm:px-2', inCompare && 'bg-accent-soft/50')}>
             <div className="relative">
               <ProductImage src={p.imageUrl} alt="" category={p.category} specs={p.specs} size="md" />
               {compat && result && (
@@ -419,7 +429,7 @@ export function BrowseList({ category, rows, compat, compareIds, compareFull, on
                 <div className="min-w-0 flex-1">
                   <NextLink
                     href={productHref(p)}
-                    className="line-clamp-2 text-[15px]/5 font-medium text-fg after:absolute after:inset-0"
+                    className="line-clamp-2 text-[15px]/5 font-semibold text-fg after:absolute after:inset-0"
                   >
                     <span className="font-normal text-fg-muted">{brand}</span> {rest}
                   </NextLink>
@@ -428,9 +438,14 @@ export function BrowseList({ category, rows, compat, compareIds, compareFull, on
                   <PriceCell p={p} />
                 </div>
               </div>
-              <dl className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-[13px]/5 text-fg-muted">
-                {mobileCols.map((c) => (
-                  <div key={c.id} className="flex min-w-0 items-baseline gap-1">
+              <dl className="mt-1 flex flex-wrap gap-y-0.5 text-[13px]/5 text-fg-muted">
+                {mobileCols.map((c, i) => (
+                  <div key={c.id} className="flex min-w-0 items-baseline">
+                    {i > 0 && (
+                      <span aria-hidden="true" className="px-1.5 text-fg-subtle">
+                        ·
+                      </span>
+                    )}
                     <dt className="sr-only">{c.label}</dt>
                     <dd className={cn('truncate', c.id === prominent && 'font-medium text-fg')}>
                       <CellValue product={p} column={c} />
@@ -439,7 +454,7 @@ export function BrowseList({ category, rows, compat, compareIds, compareFull, on
                   </div>
                 ))}
               </dl>
-              <div className="relative z-10 mt-2 flex items-center justify-between gap-3">
+              <div className="relative z-10 mt-3 flex items-center justify-between gap-3">
                 <Headless.Field className="flex items-center gap-2">
                   <Checkbox
                     checked={inCompare}
@@ -472,34 +487,34 @@ export function BrowseTableSkeleton({ category, rows = 10 }: { category: Categor
         <table className="w-full border-separate border-spacing-0">
           <thead>
             <tr>
-              <th className="w-9 border-b border-border-strong py-2 pr-1 pl-2" />
-              <th className="border-b border-border-strong py-2 pr-3 pl-2 text-left text-xs/5 font-medium text-fg-subtle">
+              <th className="w-9 border-b border-border-strong py-2.5 pr-1 pl-2" />
+              <th className="border-b border-border-strong py-2.5 pr-3 pl-2 text-left text-xs/5 font-medium text-fg-muted">
                 {NAME_COLUMN.label}
               </th>
               {specCols.map((c) => (
                 <th
                   key={c.id}
                   className={cn(
-                    'border-b border-border-strong px-3 py-2 text-xs/5 font-medium whitespace-nowrap text-fg-subtle',
+                    'border-b border-border-strong px-3 py-2.5 text-xs/5 font-medium whitespace-nowrap text-fg-muted',
                     c.align === 'right' ? 'text-right' : 'text-left'
                   )}
                 >
                   {c.label}
                 </th>
               ))}
-              <th className="border-b border-border-strong px-3 py-2 text-right text-xs/5 font-medium text-fg-subtle">
+              <th className="border-b border-border-strong px-3 py-2.5 text-right text-xs/5 font-medium text-fg-muted">
                 {PRICE_COLUMN.label}
               </th>
-              <th className="w-px border-b border-border-strong py-2 pr-2 pl-1" />
+              <th className="w-px border-b border-border-strong py-2.5 pr-2 pl-1" />
             </tr>
           </thead>
           <tbody>
             {Array.from({ length: rows }, (_, r) => (
               <tr key={r}>
-                <td className="border-b border-border py-2 pr-1 pl-2">
+                <td className="border-b border-border py-2.5 pr-1 pl-2">
                   <Skeleton className="size-4 rounded-[0.3125rem]" />
                 </td>
-                <td className="border-b border-border py-2 pr-3 pl-2">
+                <td className="border-b border-border py-2.5 pr-3 pl-2">
                   <div className="flex items-center gap-3">
                     <Skeleton className="size-10 shrink-0 rounded-md" />
                     <div className="w-full space-y-1.5">
@@ -509,15 +524,15 @@ export function BrowseTableSkeleton({ category, rows = 10 }: { category: Categor
                   </div>
                 </td>
                 {specCols.map((c) => (
-                  <td key={c.id} className="border-b border-border px-3 py-2">
+                  <td key={c.id} className="border-b border-border px-3 py-2.5">
                     <Skeleton className={cn('h-3.5 w-10', c.align === 'right' && 'ml-auto')} />
                   </td>
                 ))}
-                <td className="border-b border-border px-3 py-2">
+                <td className="border-b border-border px-3 py-2.5">
                   <Skeleton className="ml-auto h-3.5 w-14" />
                   <Skeleton className="mt-1.5 ml-auto h-2.5 w-16" />
                 </td>
-                <td className="border-b border-border py-2 pr-2 pl-1">
+                <td className="border-b border-border py-2.5 pr-2 pl-1">
                   <Skeleton className="h-8 w-[4.5rem] rounded-lg" />
                 </td>
               </tr>
@@ -525,9 +540,9 @@ export function BrowseTableSkeleton({ category, rows = 10 }: { category: Categor
           </tbody>
         </table>
       </div>
-      <ul className="divide-y divide-border border-y border-border lg:hidden" aria-hidden="true">
+      <ul className="-mx-4 divide-y divide-border border-y border-border sm:mx-0 lg:hidden" aria-hidden="true">
         {Array.from({ length: Math.min(rows, 6) }, (_, r) => (
-          <li key={r} className="flex gap-3 py-3">
+          <li key={r} className="flex gap-3.5 px-4 py-4 sm:px-2">
             <Skeleton className="size-20 shrink-0 rounded-lg" />
             <div className="flex-1 space-y-2">
               <div className="flex justify-between gap-3">

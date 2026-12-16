@@ -1,4 +1,4 @@
-import { ChevronRight } from 'lucide-react'
+import { ArrowRight, ChevronRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import NextLink from 'next/link'
 import { CategoryIcon } from '@/components/shell/category-icon'
@@ -22,47 +22,49 @@ export default async function ProductsIndex() {
   // Cached for hours, so the counts are part of the static page. A failed read drops the counts,
   // never the page.
   const counts = await getCategoryCounts().catch(() => ({}) as Awaited<ReturnType<typeof getCategoryCounts>>)
+  const total = Object.values(counts).reduce<number>((a, b) => a + (b ?? 0), 0)
   return (
-    <div className="mx-auto max-w-7xl px-4 pt-10 pb-20 sm:px-6 lg:px-8 lg:pt-14">
-      <h1 className="text-3xl/9 font-semibold tracking-[-0.025em] text-fg sm:text-4xl/10">Browse parts</h1>
-      <p className="mt-2 max-w-xl text-base/7 text-pretty text-fg-muted">
-        Filter by the specs that matter, compare side by side and add parts to your build.
-      </p>
+    <div className="mx-auto max-w-7xl px-4 pt-12 pb-24 sm:px-6 lg:px-8 lg:pt-16">
+      <div className="max-w-2xl">
+        <h1 className="text-4xl/[1.1] font-semibold tracking-[-0.03em] text-balance text-fg sm:text-5xl/[1.05]">Browse parts</h1>
+        <p className="mt-4 text-lg/8 text-pretty text-fg-muted">
+          {total > 0 ? `${formatNumber(total, 0)} parts with full specs and real store prices. ` : 'Full specs and real store prices. '}
+          Filter by what matters, compare side by side, add to your build.
+        </p>
+      </div>
 
-      <div className="mt-10 grid gap-x-10 gap-y-10 md:grid-cols-3">
+      <div className="mt-14 space-y-14">
         {GROUPS.map((g) => (
           <section key={g.title} aria-labelledby={`group-${g.title}`}>
-            <h2 id={`group-${g.title}`} className="border-b border-border pb-2 text-sm/6 font-medium text-fg-subtle">
+            <h2 id={`group-${g.title}`} className="text-base/7 font-semibold text-fg">
               {g.title}
             </h2>
-            <ul className="divide-y divide-border">
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {g.keys.map((key) => {
                 const c = CATEGORIES.find((x) => x.key === key)
                 if (!c) return null
+                const n = counts[c.key]
                 return (
                   <li key={c.key}>
                     <NextLink
                       href={categoryHref(c.slug)}
-                      className="group -mx-3 flex items-start gap-3.5 rounded-lg px-3 py-4 transition-colors duration-150 hover:bg-raised focus-visible:bg-raised"
+                      className="group relative flex h-full items-start gap-4 rounded-xl bg-panel p-5 shadow-card ring-1 ring-border transition-[box-shadow,background-color] duration-150 ease-out hover:ring-border-strong focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                     >
-                      <CategoryIcon
-                        name={c.icon}
-                        className="mt-0.5 size-5 shrink-0 text-fg-subtle transition-colors group-hover:text-accent-ink"
-                      />
+                      <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent-ink">
+                        <CategoryIcon name={c.icon} className="size-5" />
+                      </span>
                       <span className="min-w-0 flex-1">
                         <span className="flex items-baseline justify-between gap-3">
-                          <span className="text-[15px]/6 font-medium text-fg">{c.plural}</span>
-                          {counts[c.key] !== undefined && (
-                            <span className="shrink-0 text-xs/5 text-fg-subtle tabular-nums">
-                              {formatNumber(counts[c.key], 0)} {counts[c.key] === 1 ? 'product' : 'products'}
-                            </span>
+                          <span className="text-base/6 font-semibold text-fg">{c.plural}</span>
+                          {n !== undefined && (
+                            <span className="shrink-0 text-sm/6 text-fg-subtle tabular-nums">{formatNumber(n, 0)}</span>
                           )}
                         </span>
-                        <span className="mt-0.5 block text-sm/5 text-pretty text-fg-muted">{c.description}</span>
+                        <span className="mt-1 block text-sm/6 text-pretty text-fg-muted">{c.description}</span>
                       </span>
                       <ChevronRight
                         aria-hidden="true"
-                        className="mt-1 size-4 shrink-0 text-fg-subtle transition-colors group-hover:text-fg-muted"
+                        className="mt-0.5 size-5 shrink-0 text-fg-subtle transition-[color,translate] duration-150 ease-out group-hover:translate-x-0.5 group-hover:text-accent-ink"
                         strokeWidth={1.75}
                       />
                     </NextLink>
@@ -73,6 +75,46 @@ export default async function ProductsIndex() {
           </section>
         ))}
       </div>
+
+      {/* Navy alternate: the one place to say older, unpriced models are here too. */}
+      <section
+        data-theme="dark"
+        aria-labelledby="older-gear"
+        className="mt-20 overflow-hidden rounded-2xl bg-bg px-6 py-10 text-fg ring-1 ring-border sm:px-10 sm:py-12"
+      >
+        <div className="lg:flex lg:items-end lg:justify-between lg:gap-12">
+          <div className="max-w-xl">
+            <h2 id="older-gear" className="text-2xl/8 font-semibold tracking-[-0.02em] text-fg sm:text-3xl/9">
+              Already own some gear?
+            </h2>
+            <p className="mt-3 text-base/7 text-pretty text-fg-muted">
+              Older and discontinued models stay in the catalog without a store price. Add yours to a build and
+              check what works with it.
+            </p>
+          </div>
+          <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-1 sm:grid-cols-3 lg:mt-0 lg:shrink-0">
+            {['receiver', 'tv', 'speaker', 'subwoofer', 'projector', 'amplifier'].map((key) => {
+              const c = CATEGORIES.find((x) => x.key === key)
+              if (!c) return null
+              return (
+                <li key={key}>
+                  <NextLink
+                    href={`${categoryHref(c.slug)}?avail=unpriced`}
+                    className="group flex min-h-11 items-center gap-1.5 rounded-md text-sm/6 font-medium text-fg-muted transition-colors hover:text-fg focus-visible:outline-2 focus-visible:outline-accent"
+                  >
+                    Older {c.plural.replace(/^AV /, '').replace(/^([A-Z])(?=[a-z])/, (m) => m.toLowerCase())}
+                    <ArrowRight
+                      aria-hidden="true"
+                      className="size-4 text-fg-subtle transition-[color,translate] duration-150 group-hover:translate-x-0.5 group-hover:text-accent-ink"
+                      strokeWidth={1.75}
+                    />
+                  </NextLink>
+                </li>
+              )
+            })}
+          </ul>
+        </div>
+      </section>
     </div>
   )
 }

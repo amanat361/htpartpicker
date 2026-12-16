@@ -15,6 +15,8 @@ import { categoryNoun, displayPrice, priceUnit, type LeanProduct } from '@/compo
 import { ProductImage } from '@/components/browse/product-image'
 import { AddToBuildButton } from '@/components/build/add-to-build'
 import { Switch } from '@/components/catalyst/switch'
+import { RetailerMark } from '@/components/retailer/retailer-mark'
+import { retailerInfo } from '@/components/retailer/retailer'
 import { CategoryIcon } from '@/components/shell/category-icon'
 import { EmptyState } from '@/components/ui/empty-state'
 import { Skeleton } from '@/components/ui/skeleton'
@@ -176,7 +178,7 @@ function CompareTable({ products }: { products: LeanProduct[] }) {
                 <th scope="col" className="min-w-[10.5rem] px-3 pb-4 align-top font-normal sm:min-w-[12rem]">
                   <NextLink
                     href={`/products/${meta.slug}`}
-                    className="flex aspect-[4/3] w-full flex-col items-center justify-center gap-1.5 rounded-lg border border-dashed border-border-strong text-sm/5 font-medium text-fg-muted transition-colors hover:border-fg-subtle hover:bg-raised hover:text-fg"
+                    className="flex aspect-[4/3] w-full flex-col items-center justify-center gap-1.5 rounded-xl border border-dashed border-border-strong text-sm/5 font-medium text-fg-muted transition-colors hover:border-accent hover:bg-accent-soft hover:text-accent-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   >
                     <Plus aria-hidden="true" className="size-4" strokeWidth={2} />
                     Add {/^([aeiou]|AV\b)/i.test(categoryNoun(meta, 1)) ? 'an' : 'a'} {categoryNoun(meta, 1)}
@@ -201,15 +203,7 @@ function CompareTable({ products }: { products: LeanProduct[] }) {
                       )}
                       {best && <span className="sr-only"> (lowest)</span>}
                     </span>
-                    <span className="block text-xs/4 text-fg-subtle">
-                      {p.priceCount > 1
-                        ? `Best of ${p.priceCount} retailers`
-                        : p.priceCount === 1
-                          ? `at ${p.bestRetailer}`
-                          : price !== null
-                            ? 'MSRP'
-                            : ''}
-                    </span>
+                    <PriceSource p={p} hasPrice={price !== null} />
                   </td>
                 )
               })}
@@ -224,7 +218,7 @@ function CompareTable({ products }: { products: LeanProduct[] }) {
                       <th
                         scope="rowgroup"
                         colSpan={1}
-                        className="sticky left-0 z-10 bg-bg pt-6 pb-2 text-left text-xs/5 font-medium text-fg-subtle"
+                        className="sticky left-0 z-10 bg-bg pt-8 pb-2 text-left text-sm/5 font-semibold text-fg"
                       >
                         {row.group}
                       </th>
@@ -247,6 +241,21 @@ function CompareTable({ products }: { products: LeanProduct[] }) {
       </div>
     </div>
   )
+}
+
+/** Where the price comes from: the cheapest store's mark and name, "MSRP", or nothing. */
+function PriceSource({ p, hasPrice }: { p: LeanProduct; hasPrice: boolean }) {
+  if (p.priceCount > 0 && p.bestRetailer) {
+    const store = retailerInfo(p.bestRetailer, null, p.brand)
+    return (
+      <span className="mt-1 flex min-w-0 items-center gap-1.5 text-xs/4 text-fg-subtle">
+        <RetailerMark info={store} size="xs" />
+        <span className="truncate">{store.name}</span>
+        {p.priceCount > 1 && <span className="shrink-0 tabular-nums">+{p.priceCount - 1}</span>}
+      </span>
+    )
+  }
+  return hasPrice ? <span className="mt-1 block text-xs/4 text-fg-subtle">MSRP, no store price</span> : <span className="mt-1 block text-xs/4 text-fg-subtle">Older model</span>
 }
 
 function RowLabel({ label, hint }: { label: string; hint?: string }) {
@@ -310,7 +319,9 @@ function ProductHead({ product: p, onRemove }: { product: LeanProduct; onRemove:
     // inline-size containment: the photo's natural width must not widen the column.
     <div className="relative flex flex-col [contain:inline-size]">
       <div className="relative">
-        <ProductImage src={p.imageUrl} alt={p.name} category={p.category} specs={p.specs} size="fill" className="aspect-[4/3]" priority />
+        <div className="overflow-hidden rounded-xl">
+          <ProductImage src={p.imageUrl} alt={p.name} category={p.category} specs={p.specs} size="fill" className="aspect-[4/3]" priority />
+        </div>
         {/* Tooltip wraps its trigger in a relative span, so the corner position lives out here. */}
         <div className="absolute top-1.5 right-1.5">
         <Tooltip content="Remove from compare" side="bottom" align="end">
@@ -325,7 +336,7 @@ function ProductHead({ product: p, onRemove }: { product: LeanProduct; onRemove:
         </Tooltip>
         </div>
       </div>
-      <NextLink href={productHref(p)} className="mt-2.5 line-clamp-2 text-sm/5 font-medium text-fg hover:underline hover:decoration-fg-subtle hover:underline-offset-2">
+      <NextLink href={productHref(p)} className="mt-3 line-clamp-2 text-sm/5 font-semibold text-fg hover:underline hover:decoration-fg-subtle hover:underline-offset-2">
         <span className="font-normal text-fg-muted">{brand}</span> {rest}
       </NextLink>
       <span className="mt-0.5 truncate font-mono text-[11px]/4 text-fg-subtle">{p.model}</span>
@@ -349,7 +360,7 @@ function CompareSkeleton({ columns }: { columns: number }) {
           <div />
           {Array.from({ length: columns }, (_, i) => (
             <div key={i} className="pb-4">
-              <Skeleton className="aspect-[4/3] w-full rounded-lg" />
+              <Skeleton className="aspect-[4/3] w-full rounded-xl" />
               <Skeleton className="mt-3 h-4 w-4/5" />
               <Skeleton className="mt-1.5 h-3 w-1/2" />
               <Skeleton className="mt-3 h-8 w-[6.5rem] rounded-lg" />
