@@ -29,7 +29,7 @@ export function SharedBuild({ shareId }: { shareId: string }) {
   const { isLoading: authLoading } = useConvexAuth()
   const view = useQuery(api.buildView.shared, authLoading ? 'skip' : { shareId })
   return (
-    <div className="mx-auto w-full max-w-7xl px-4 pt-6 pb-28 sm:px-6 sm:pt-10 md:pb-16 lg:px-8">
+    <div className="mx-auto w-full max-w-7xl px-4 pt-6 pb-28 sm:px-6 sm:pt-10 lg:px-8 lg:pb-20">
       {view === undefined ? (
         <SharedSkeleton />
       ) : view === null ? (
@@ -103,68 +103,71 @@ function SharedView({ view }: { view: View }) {
 
   return (
     <>
-      <header className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-        <div className="min-w-0">
-          <h1 className="truncate text-2xl/8 font-semibold tracking-[-0.02em] text-fg sm:text-[1.75rem]/9">{title}</h1>
-          <p className="mt-2 flex flex-wrap items-center gap-x-2 text-sm/6 text-fg-muted">
-            {ownerName && (
-              <>
-                <span>
-                  by <span className="font-medium text-fg">{ownerName}</span>
-                </span>
-                <span aria-hidden="true" className="text-fg-subtle">
-                  ·
-                </span>
-              </>
-            )}
-            <span className="tabular-nums">{layoutLabel(build.layout)}</span>
-            <span aria-hidden="true" className="text-fg-subtle">
-              ·
-            </span>
-            <span className="tabular-nums">
-              {totals.parts} {totals.parts === 1 ? 'part' : 'parts'}
-            </span>
-            <span aria-hidden="true" className="text-fg-subtle max-sm:hidden">
-              ·
-            </span>
-            <span className="text-fg-subtle max-sm:hidden">Updated {formatDate(build.updatedAt)}</span>
-          </p>
-          {build.description && <p className="mt-3 max-w-2xl text-sm/6 text-pretty text-fg-muted">{build.description}</p>}
-        </div>
-        <div className="flex flex-col gap-3 lg:items-end">
-          <Price
-            value={totals.priced > 0 ? totals.total : null}
-            style="whole"
-            className="text-[2rem]/9 font-semibold tracking-[-0.02em] text-fg max-md:hidden"
-            emptyLabel="No prices yet"
-          />
-          <div className="flex items-center gap-2 max-md:hidden">
-            <Button outline onClick={() => void copyLink()}>
-              <Link2 data-slot="icon" />
-              Copy link
-            </Button>
-            {primary}
-          </div>
-          <div className="flex md:hidden">
-            <Button outline onClick={() => void copyLink()}>
-              <Link2 data-slot="icon" />
-              Copy link
-            </Button>
-          </div>
-        </div>
+      <header className="min-w-0">
+        <h1 className="text-[1.75rem]/9 font-semibold tracking-[-0.025em] text-balance text-fg sm:text-4xl/11">{title}</h1>
+        <p className="mt-2 flex flex-wrap items-center gap-x-2 text-sm/6 text-fg-muted">
+          {ownerName && (
+            <>
+              <span>
+                by <span className="font-medium text-fg">{ownerName}</span>
+              </span>
+              <span aria-hidden="true" className="text-fg-subtle">
+                ·
+              </span>
+            </>
+          )}
+          <span className="tabular-nums">{layoutLabel(build.layout)}</span>
+          <span aria-hidden="true" className="text-fg-subtle">
+            ·
+          </span>
+          <span className="tabular-nums">
+            {totals.parts} {totals.parts === 1 ? 'part' : 'parts'}
+          </span>
+          <span aria-hidden="true" className="text-fg-subtle max-sm:hidden">
+            ·
+          </span>
+          <span className="text-fg-subtle max-sm:hidden">Updated {formatDate(build.updatedAt)}</span>
+        </p>
+        {build.description && <p className="mt-3 max-w-2xl text-sm/6 text-pretty text-fg-muted">{build.description}</p>}
       </header>
 
-      <div className="mt-6 space-y-6">
-        <CompatPanel issues={issues} lines={lines} empty={lines.length === 0} />
-        {lines.length === 0 ? (
-          <p className="border-y border-border py-10 text-center text-sm/6 text-fg-muted">No parts in this build yet.</p>
-        ) : (
-          <SlotList layout={build.layout} lines={lines} issues={issues} />
-        )}
-        <FactsStrip layout={build.layout} lines={lines} summary={summary} room={build.room} editable={false} />
+      <div className="mt-8 grid gap-8 lg:mt-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-10 xl:grid-cols-[minmax(0,1fr)_22rem]">
+        <div className="min-w-0 space-y-10">
+          {lines.length === 0 ? (
+            <p className="border-y border-border py-10 text-center text-sm/6 text-fg-muted">No parts in this build yet.</p>
+          ) : (
+            <SlotList layout={build.layout} lines={lines} issues={issues} />
+          )}
+          <FactsStrip layout={build.layout} lines={lines} summary={summary} room={build.room} editable={false} />
+        </div>
+        <aside aria-label="Summary" className="space-y-4 max-lg:order-first lg:sticky lg:top-20">
+          <section aria-label="Total" className="rounded-xl border border-border bg-panel p-5 shadow-card max-lg:hidden">
+            <p className="text-sm/5 text-fg-muted">Total</p>
+            <Price
+              value={totals.priced > 0 ? totals.total : null}
+              style="whole"
+              className="mt-1 block text-4xl/10 font-semibold tracking-[-0.03em] text-fg"
+              emptyLabel="No prices yet"
+            />
+            <div className="mt-5 grid gap-2">
+              {primary}
+              <Button outline onClick={() => void copyLink()}>
+                <Link2 data-slot="icon" />
+                Copy link
+              </Button>
+            </div>
+          </section>
+          <CompatPanel issues={issues} lines={lines} empty={lines.length === 0} />
+          <div className="lg:hidden">
+            <Button outline onClick={() => void copyLink()}>
+              <Link2 data-slot="icon" />
+              Copy link
+            </Button>
+          </div>
+        </aside>
       </div>
 
-      <MobileTotals total={totals.priced > 0 ? totals.total : null} parts={totals.parts} verdict={verdictOf(issues).severity}>
+      <MobileTotals total={totals.priced > 0 ? totals.total : null} parts={totals.parts} verdict={verdictOf(issues).severity} until="lg">
         {primary}
       </MobileTotals>
     </>

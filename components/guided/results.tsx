@@ -40,7 +40,7 @@ export function ResultsHeader({ answers, onEdit }: { answers: GuidedAnswers; onE
   return (
     <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
       <div className="min-w-0">
-        <h1 className="text-[1.75rem]/9 font-semibold tracking-[-0.025em] text-fg sm:text-4xl/11">
+        <h1 className="text-[1.75rem]/9 font-semibold tracking-[-0.025em] text-balance text-fg sm:text-4xl/11">
           Builds for <span className="tabular-nums">{budgetLabel(answers.budget)}</span>
         </h1>
         <p className="mt-1.5 text-sm/6 text-fg-muted">{facts.join(' · ')}</p>
@@ -116,7 +116,7 @@ export function Results({
 
       {/* Phones and tablets: one plan at a time */}
       <div className="mt-6 pb-24 lg:hidden">
-        <div role="tablist" aria-label="Plans" className="grid grid-cols-3 gap-1.5">
+        <div role="tablist" aria-label="Plans" className="grid grid-cols-3 gap-0.5 rounded-xl border border-border bg-panel p-1 shadow-card">
           {options.map((o) => {
             const active = o.key === current.key
             return (
@@ -127,8 +127,8 @@ export function Results({
                 aria-selected={active}
                 onClick={() => setShown(o.key)}
                 className={cn(
-                  'flex flex-col items-start rounded-lg border px-2.5 py-2 text-left shadow-card transition-colors duration-150',
-                  active ? 'border-accent bg-accent-soft' : 'border-border-strong bg-panel hover:border-fg/25'
+                  'flex flex-col items-start rounded-lg px-2.5 py-1.5 text-left transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-accent',
+                  active ? 'bg-accent-soft ring-1 ring-accent ring-inset' : 'hover:bg-raised'
                 )}
               >
                 <span className={cn('text-xs/5 font-medium', active ? 'text-accent-ink' : 'text-fg-muted')}>{o.label}</span>
@@ -152,7 +152,7 @@ export function Results({
             </div>
           </div>
         </div>
-        <div className="fixed inset-x-0 bottom-0 z-30 border-t border-border-strong bg-bg/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl lg:hidden">
+        <div className="fixed inset-x-0 bottom-0 z-30 border-t border-border-strong bg-panel/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl lg:hidden">
           <div className="mx-auto flex h-16 max-w-3xl items-center gap-3 px-4">
             <div className="min-w-0 flex-1">
               <Price value={current.total} style="whole" className="block text-xl/7 font-semibold text-fg" />
@@ -197,7 +197,10 @@ function OptionHead({ option, busy, onUse }: { option: Option; busy: PlanKey | n
   const primary = option.key === 'balanced'
   return (
     <div className="pb-5">
-      <h2 className="text-base/6 font-semibold text-fg">{option.label}</h2>
+      <h2 className="flex items-baseline gap-2 text-base/6 font-semibold text-fg">
+        {option.label}
+        {primary && <span className="text-xs/5 font-medium text-accent-ink">Our pick</span>}
+      </h2>
       <div className="mt-1">
         <PlanFacts option={option} />
       </div>
@@ -247,7 +250,7 @@ function Cell({ lines }: { lines: Line[] }) {
                   {line.product.name}
                 </NextLink>
                 {line.owned ? (
-                  <span className="shrink-0 text-sm/5 text-fg-muted">Owned</span>
+                  <span className="shrink-0 text-sm/5 font-medium text-ok">Owned, $0</span>
                 ) : (
                   <Price value={line.cost} style="whole" className="shrink-0 text-sm/5 font-medium text-fg" />
                 )}

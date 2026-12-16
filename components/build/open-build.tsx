@@ -60,7 +60,7 @@ export function OpenBuild({ id }: { id: string }) {
   }, [id, authLoading, isAuthenticated, convex, router])
 
   return (
-    <div className="mx-auto w-full max-w-7xl px-4 pt-6 pb-28 sm:px-6 sm:pt-10 md:pb-16 lg:px-8">
+    <div className="mx-auto w-full max-w-7xl px-4 pt-6 pb-28 sm:px-6 sm:pt-10 lg:px-8 lg:pb-20">
       <BuildSkeleton />
       <BuildToastPortal />
     </div>

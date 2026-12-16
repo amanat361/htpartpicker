@@ -24,9 +24,12 @@ export function SpecChips({ product, className }: { product: Pick<LeanProduct, '
   const chips = keySpecs(product)
   if (chips.length === 0) return null
   return (
-    <span className={cn('flex flex-wrap gap-1', className)}>
+    <span className={cn('flex flex-wrap gap-x-2 whitespace-nowrap', className)}>
       {chips.map((c, i) => (
-        <span key={i} className="inline-flex h-5 items-center rounded bg-fg/6 px-1.5 text-xs/5 text-fg-muted">
+        <span
+          key={i}
+          className="inline-flex h-5 items-center text-xs/5 text-fg-muted not-first:before:mr-2 not-first:before:text-fg-subtle/70 not-first:before:content-['·']"
+        >
           {/* Inch marks hug the number (65"), other units get the thin space (120 Hz). */}
           <Spec value={c.value} unit={c.unit} unitClassName={c.unit === '"' ? 'ml-0 text-[1em] text-fg-muted' : undefined} />
         </span>
@@ -97,13 +100,14 @@ export function QtyStepper({
   )
 }
 
-/** Square icon button with a tooltip, for secondary row actions. */
+/** Square icon button with a tooltip, for secondary row actions. Quiet until hovered or pressed. */
 export function IconButton({
   label,
   onClick,
   href,
   children,
   tone = 'default',
+  pressed,
   className,
 }: {
   label: string
@@ -111,12 +115,15 @@ export function IconButton({
   href?: string
   children: React.ReactNode
   tone?: 'default' | 'danger'
+  /** A toggle: shows its on state and reports aria-pressed. */
+  pressed?: boolean
   className?: string
 }) {
   const cls = cn(
-    'inline-flex size-8 items-center justify-center rounded-md border border-border bg-panel text-fg-subtle shadow-card transition-colors duration-150',
-    'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
-    tone === 'danger' ? 'hover:border-err/40 hover:text-err' : 'hover:border-border-strong hover:text-fg',
+    'inline-flex size-9 items-center justify-center rounded-lg text-fg-subtle transition-colors duration-150 sm:size-8',
+    'focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent',
+    tone === 'danger' ? 'hover:bg-err-soft hover:text-err' : 'hover:bg-raised hover:text-fg',
+    pressed && 'bg-ok-soft text-ok hover:bg-ok-soft hover:text-ok',
     '*:size-4',
     className
   )
@@ -127,7 +134,7 @@ export function IconButton({
           {children}
         </NextLink>
       ) : (
-        <button type="button" aria-label={label} onClick={onClick} className={cls}>
+        <button type="button" aria-label={label} aria-pressed={pressed} onClick={onClick} className={cls}>
           {children}
         </button>
       )}

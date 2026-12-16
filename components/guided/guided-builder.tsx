@@ -6,7 +6,7 @@
  * recommender (lib/guided) runs in the browser once they finish.
  */
 import { useMutation, useQuery } from 'convex/react'
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { Check, ChevronLeft, ChevronRight } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useRouter } from 'next/navigation'
 import { Component, useCallback, useEffect, useMemo, useRef, useState } from 'react'
@@ -14,7 +14,8 @@ import { api } from '@/convex/_generated/api'
 import type { Id } from '@/convex/_generated/dataModel'
 import { Button } from '@/components/catalyst/button'
 import { BuildToastPortal, errorMessage, showBuildToast } from '@/components/build/build-toast'
-import type { LeanProduct } from '@/components/build/model'
+import { layoutLabel, type LeanProduct } from '@/components/build/model'
+import { markOwned } from '@/components/build/owned'
 import { EmptyState } from '@/components/ui/empty-state'
 import { Kbd } from '@/components/ui/kbd'
 import { setCurrentBuildId, useCurrentBuild } from '@/hooks/useCurrentBuild'
@@ -25,7 +26,7 @@ import type { GuidedAnswers, GuidedResult, GuidedRoom, PlanKey, PlanOption } fro
 import { cn } from '@/lib/ui/cn'
 import { Results, ResultsHeader, ResultsSkeleton } from './results'
 import { parseExact, STEPS, useWizardState, type RoomChoice, type StepKey, type WizardState } from './state'
-import { BudgetStep, DisplayStep, LayoutStep, OwnedStep, PrioritiesStep, RoomStep } from './steps'
+import { budgetLabel, BudgetStep, DisplayStep, LayoutStep, OwnedStep, PrioritiesStep, RoomStep } from './steps'
 
 const QUESTIONS: Record<StepKey, { title: string; subtitle: string }> = {
   budget: { title: 'What’s your budget?', subtitle: 'Everything: display, sound and a source.' },
@@ -33,7 +34,7 @@ const QUESTIONS: Record<StepKey, { title: string; subtitle: string }> = {
   display: { title: 'TV or projector?', subtitle: 'A projector needs a darker room and a screen.' },
   layout: { title: 'How many speakers?', subtitle: 'The first number is ear-level speakers, then subs, then heights.' },
   priorities: { title: 'What matters most?', subtitle: 'Pick any, or none.' },
-  owned: { title: 'Keeping any gear?', subtitle: 'It stays in the build at $0. Skip this if you’re buying everything.' },
+  owned: { title: 'Keeping any gear?', subtitle: 'What you keep goes in every plan at $0. Skip this if you’re buying everything.' },
 }
 
 export function GuidedBuilder() {
@@ -140,6 +141,10 @@ function Wizard() {
         items: option.lines.map((l) => ({ slot: l.slot, productId: l.product._id as Id<'products'>, qty: l.qty })),
         ...(owned.length > 0 ? { notes: `Already own: ${owned.join(', ')}. The guided plan counted them at $0.` } : {}),
       })
+      markOwned(
+        id,
+        option.lines.filter((l) => l.owned).map((l) => l.product._id)
+      )
       setCurrentBuildId(id)
       router.push('/build')
     } catch (e) {
@@ -164,94 +169,189 @@ function Wizard() {
   const q = QUESTIONS[key!]
   const last = step === STEPS.length - 1
   return (
-    <form
-      className="mx-auto max-w-2xl pb-24 sm:pb-0"
-      onSubmit={(e) => {
-        e.preventDefault()
-        next()
-      }}
-      onKeyDown={onKeyDown}
-      noValidate
-    >
-      <Progress step={step} />
-      <AnimatePresence mode="wait" initial={false}>
-        <motion.div
-          key={key}
-          initial={{ opacity: 0, x: 8 }}
-          animate={{ opacity: 1, x: 0 }}
-          exit={{ opacity: 0, x: -8 }}
-          transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <h1
-            ref={headingRef}
-            tabIndex={-1}
-            className="mt-6 text-[1.75rem]/9 font-semibold tracking-[-0.025em] text-fg outline-none sm:text-4xl/11"
+    <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-16">
+      <StepRail state={state} catalog={catalog} onGo={go} />
+      <form
+        className="mx-auto max-w-2xl pb-24 sm:pb-0 lg:mx-0"
+        onSubmit={(e) => {
+          e.preventDefault()
+          next()
+        }}
+        onKeyDown={onKeyDown}
+        noValidate
+      >
+        <Progress step={step} />
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.div
+            key={key}
+            initial={{ opacity: 0, x: 8 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: -8 }}
+            transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
           >
-            {q.title}
-          </h1>
-          <p className="mt-2 text-base/7 text-fg-muted">{q.subtitle}</p>
-          <div className="mt-8">
-            {key === 'budget' && <BudgetStep budget={answers.budget} onChange={(budget) => setAnswers({ budget })} />}
-            {key === 'room' && (
-              <RoomStep
-                state={state}
-                buildRoom={buildRoom}
-                error={roomError}
-                onChoose={(choice) => {
-                  setRoomError(null)
-                  update((s) => {
-                    const room = roomOf(choice, s, buildRoom)
-                    return { ...s, roomChoice: choice, answers: room ? { ...s.answers, room } : s.answers }
-                  })
-                }}
-                onExact={(field, value) => {
-                  setRoomError(null)
-                  update((s) => ({ ...s, exact: { ...s.exact, [field]: value } }))
-                }}
-              />
-            )}
-            {key === 'display' && <DisplayStep answers={answers} onChange={(display) => setAnswers({ display })} />}
-            {key === 'layout' && <LayoutStep answers={answers} onChange={(layout) => setAnswers({ layout })} />}
-            {key === 'priorities' && <PrioritiesStep priorities={answers.priorities} onChange={(priorities) => setAnswers({ priorities })} />}
-            {key === 'owned' && (
-              <OwnedStep
-                answers={answers}
-                catalog={catalog}
-                buildDisplay={buildDisplay}
-                buildReceiver={buildReceiver}
-                onChange={(owned) => setAnswers({ owned })}
-              />
-            )}
-          </div>
-        </motion.div>
-      </AnimatePresence>
+            <h1
+              ref={headingRef}
+              tabIndex={-1}
+              className="mt-5 text-[1.75rem]/9 font-semibold tracking-[-0.025em] text-balance text-fg outline-none sm:text-4xl/11 lg:mt-0"
+            >
+              {q.title}
+            </h1>
+            <p className="mt-2 text-base/7 text-pretty text-fg-muted">{q.subtitle}</p>
+            <div className="mt-8">
+              {key === 'budget' && <BudgetStep budget={answers.budget} onChange={(budget) => setAnswers({ budget })} />}
+              {key === 'room' && (
+                <RoomStep
+                  state={state}
+                  buildRoom={buildRoom}
+                  error={roomError}
+                  onChoose={(choice) => {
+                    setRoomError(null)
+                    update((s) => {
+                      const room = roomOf(choice, s, buildRoom)
+                      return { ...s, roomChoice: choice, answers: room ? { ...s.answers, room } : s.answers }
+                    })
+                  }}
+                  onExact={(field, value) => {
+                    setRoomError(null)
+                    update((s) => ({ ...s, exact: { ...s.exact, [field]: value } }))
+                  }}
+                />
+              )}
+              {key === 'display' && <DisplayStep answers={answers} onChange={(display) => setAnswers({ display })} />}
+              {key === 'layout' && <LayoutStep answers={answers} onChange={(layout) => setAnswers({ layout })} />}
+              {key === 'priorities' && <PrioritiesStep priorities={answers.priorities} onChange={(priorities) => setAnswers({ priorities })} />}
+              {key === 'owned' && (
+                <OwnedStep
+                  answers={answers}
+                  catalog={catalog}
+                  buildDisplay={buildDisplay}
+                  buildReceiver={buildReceiver}
+                  onChange={(owned) => setAnswers({ owned })}
+                />
+              )}
+            </div>
+          </motion.div>
+        </AnimatePresence>
 
-      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-border-strong bg-bg/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl sm:static sm:mt-10 sm:border-0 sm:bg-transparent sm:pb-0 sm:backdrop-blur-none">
-        <div className="flex h-16 items-center justify-end gap-3 px-4 sm:h-auto sm:px-0">
-          <span className="mr-auto hidden items-center gap-1.5 text-xs/5 text-fg-subtle sm:flex">
-            Press <Kbd>Enter</Kbd> to continue
-          </span>
-          {step > 0 && (
-            <Button plain onClick={() => go(step - 1)}>
-              <ChevronLeft data-slot="icon" />
-              Back
+        <div className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-panel/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl sm:static sm:mt-10 sm:border-t sm:bg-transparent sm:pt-6 sm:pb-0 sm:backdrop-blur-none">
+          <div className="flex h-16 items-center justify-end gap-3 px-4 sm:h-auto sm:px-0">
+            <span className="mr-auto hidden items-center gap-1.5 text-xs/5 text-fg-subtle sm:flex">
+              Press <Kbd>Enter</Kbd> to continue
+            </span>
+            {step > 0 && (
+              <Button plain onClick={() => go(step - 1)}>
+                <ChevronLeft data-slot="icon" />
+                Back
+              </Button>
+            )}
+            <Button type="submit">
+              {last ? 'See my builds' : 'Continue'}
+              <ChevronRight data-slot="icon" />
             </Button>
-          )}
-          <Button type="submit">
-            {last ? 'See my builds' : 'Continue'}
-            <ChevronRight data-slot="icon" />
-          </Button>
+          </div>
         </div>
-      </div>
-    </form>
+      </form>
+    </div>
+  )
+}
+
+const STEP_NAMES: Record<StepKey, string> = {
+  budget: 'Budget',
+  room: 'Room',
+  display: 'Display',
+  layout: 'Speakers',
+  priorities: 'Priorities',
+  owned: 'Gear you own',
+}
+
+/** The answer a finished step gave, in a few words. */
+function answerText(key: StepKey, state: WizardState, catalog: LeanProduct[] | undefined): string {
+  const a = state.answers
+  switch (key) {
+    case 'budget':
+      return budgetLabel(a.budget)
+    case 'room':
+      return state.roomChoice === 'build'
+        ? 'My build’s room'
+        : state.roomChoice === 'exact'
+          ? `${Number(a.room.widthFt.toFixed(1))} × ${Number(a.room.lengthFt.toFixed(1))} ft`
+          : `${ROOM_PRESETS[state.roomChoice].label} room`
+    case 'display':
+      return a.display === 'recommend' ? 'Pick for me' : a.display === 'tv' ? 'TV' : 'Projector'
+    case 'layout':
+      return a.layout === 'recommend' ? 'Pick for me' : layoutLabel(a.layout)
+    case 'priorities': {
+      const p = a.priorities
+      const on = [p.movies && 'Movies', p.gaming && 'Gaming', p.music && 'Music', p.tidy && 'Tidy'].filter(Boolean)
+      return on.length ? on.join(', ') : 'No preference'
+    }
+    case 'owned': {
+      const ids = [a.owned.displayId, a.owned.receiverId].filter((x): x is string => !!x)
+      if (ids.length === 0) return 'Buying everything'
+      const names = ids.map((id) => catalog?.find((p) => p._id === id)?.name).filter(Boolean)
+      return names.length ? names.join(', ') : `${ids.length} kept`
+    }
+  }
+}
+
+/** Desktop: every step with its answer so far; finished steps jump back. */
+function StepRail({ state, catalog, onGo }: { state: WizardState; catalog: LeanProduct[] | undefined; onGo: (i: number) => void }) {
+  return (
+    <nav aria-label="Steps" className="max-lg:hidden">
+      <ol className="sticky top-24 space-y-1">
+        {STEPS.map((s, i) => {
+          const done = i < state.step
+          const now = i === state.step
+          const body = (
+            <>
+              <span
+                aria-hidden="true"
+                className={cn(
+                  'mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full text-[0.6875rem]/none font-semibold tabular-nums',
+                  done && 'bg-accent text-accent-fg',
+                  now && 'bg-panel text-accent-ink ring-2 ring-accent ring-inset',
+                  !done && !now && 'bg-panel text-fg-subtle ring-1 ring-border-strong ring-inset'
+                )}
+              >
+                {done ? <Check className="size-3" strokeWidth={3} /> : i + 1}
+              </span>
+              <span className="min-w-0">
+                <span className={cn('block text-sm/6 font-medium', now ? 'text-fg' : done ? 'text-fg' : 'text-fg-subtle')}>{STEP_NAMES[s]}</span>
+                {done && <span className="block truncate text-xs/5 text-fg-muted tabular-nums">{answerText(s, state, catalog)}</span>}
+              </span>
+            </>
+          )
+          return (
+            <li key={s}>
+              {done ? (
+                <button
+                  type="button"
+                  onClick={() => onGo(i)}
+                  className="flex w-full items-start gap-3 rounded-lg px-2 py-1.5 text-left transition-colors hover:bg-raised focus-visible:outline-2 focus-visible:outline-accent"
+                >
+                  {body}
+                  <span className="sr-only">, edit</span>
+                </button>
+              ) : (
+                <div aria-current={now ? 'step' : undefined} className="flex items-start gap-3 px-2 py-1.5">
+                  {body}
+                </div>
+              )}
+            </li>
+          )
+        })}
+      </ol>
+    </nav>
   )
 }
 
 function Progress({ step }: { step: number }) {
+  const key = STEPS[step]
   return (
-    <div>
+    <div className="lg:hidden">
       <p className="text-sm/5 text-fg-muted tabular-nums">
         Step {step + 1} of {STEPS.length}
+        {key && <span className="text-fg-subtle"> · {STEP_NAMES[key]}</span>}
       </p>
       <div
         role="progressbar"
@@ -263,10 +363,7 @@ function Progress({ step }: { step: number }) {
         style={{ gridTemplateColumns: `repeat(${STEPS.length}, minmax(0, 1fr))` }}
       >
         {STEPS.map((s, i) => (
-          <span
-            key={s}
-            className={cn('h-1 rounded-[2px] transition-colors duration-200', i <= step ? 'bg-accent' : 'bg-fg/10')}
-          />
+          <span key={s} className={cn('h-1 rounded-full transition-colors duration-200', i <= step ? 'bg-accent' : 'bg-fg/10')} />
         ))}
       </div>
     </div>

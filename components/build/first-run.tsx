@@ -5,7 +5,7 @@
  * Nothing is created until they act.
  */
 import { useMutation } from 'convex/react'
-import { ChevronRight, Route, Ruler } from 'lucide-react'
+import { ChevronRight, Route, Ruler, type LucideIcon } from 'lucide-react'
 import NextLink from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useState, useSyncExternalStore } from 'react'
@@ -83,32 +83,30 @@ export function FirstRun({ restart = false }: { restart?: boolean }) {
   }
 
   return (
-    <div className="mx-auto max-w-2xl py-6 sm:py-12">
-      <h1 className="text-[1.75rem]/9 font-semibold tracking-[-0.025em] text-fg sm:text-4xl/11">{restart ? 'Start a new build' : 'Start your build'}</h1>
-      <p className="mt-2 text-base/7 text-fg-muted">Pick a speaker layout. You can change it any time.</p>
+    <div className="mx-auto max-w-3xl py-4 sm:py-10">
+      <h1 className="text-[1.75rem]/9 font-semibold tracking-[-0.025em] text-balance text-fg sm:text-5xl/14">
+        {restart ? 'Start a new build' : 'Start your system'}
+      </h1>
+      <p className="mt-3 max-w-xl text-base/7 text-pretty text-fg-muted sm:text-lg/8">
+        Pick how many speakers, then the screen you’ll watch. We check every part as you add it.
+      </p>
 
-      <fieldset className="mt-8">
-        <legend className="sr-only">Speaker layout</legend>
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+      <fieldset className="mt-10">
+        <legend className="text-sm/6 font-semibold text-fg">Speaker layout</legend>
+        <p className="text-sm/6 text-fg-muted">You can change it any time.</p>
+        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
           {shown.map((l) => {
             const selected = l === layout
             return (
               <label
                 key={l}
                 className={cn(
-                  'relative flex cursor-pointer flex-col rounded-lg border px-3 py-2.5 shadow-card transition-colors duration-150 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent',
-                  selected ? 'border-accent bg-accent-soft' : 'border-border-strong bg-panel hover:border-fg/25'
+                  'relative flex cursor-pointer flex-col rounded-xl border bg-panel px-4 py-3 shadow-card transition-[border-color,box-shadow] duration-150 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent',
+                  selected ? 'border-accent ring-1 ring-accent ring-inset' : 'border-border hover:border-border-strong'
                 )}
               >
-                <input
-                  type="radio"
-                  name="layout"
-                  value={l}
-                  checked={selected}
-                  onChange={() => setLayout(l)}
-                  className="sr-only"
-                />
-                <span className={cn('text-base/6 font-semibold tabular-nums', selected ? 'text-accent-ink' : 'text-fg')}>
+                <input type="radio" name="layout" value={l} checked={selected} onChange={() => setLayout(l)} className="sr-only" />
+                <span className={cn('text-lg/7 font-semibold tracking-[-0.01em] tabular-nums', selected ? 'text-accent-ink' : 'text-fg')}>
                   {layoutLabel(l)}
                 </span>
                 <span className="text-xs/5 text-pretty text-fg-muted">{layoutDescription(l)}</span>
@@ -119,7 +117,7 @@ export function FirstRun({ restart = false }: { restart?: boolean }) {
             <button
               type="button"
               onClick={() => setMore(true)}
-              className="flex items-center justify-center gap-1 rounded-lg border border-dashed border-border-strong px-3 py-2.5 text-sm/5 font-medium text-fg-muted hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              className="flex items-center justify-center gap-1 rounded-xl border border-dashed border-border-strong px-4 py-3 text-sm/5 font-medium text-fg-muted hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               More layouts
             </button>
@@ -127,51 +125,59 @@ export function FirstRun({ restart = false }: { restart?: boolean }) {
         </div>
       </fieldset>
 
-      <div className="mt-8 flex flex-wrap items-center gap-3">
-        <Button disabled={busy !== null} onClick={() => void start('tv')}>
-          {busy === 'tv' ? 'Starting' : 'Choose a TV'}
-          <ChevronRight data-slot="icon" />
-        </Button>
-        <Button outline disabled={busy !== null} onClick={() => void start('projector')}>
-          {busy === 'projector' ? 'Starting' : 'Choose a projector'}
-        </Button>
-        {restart && (
-          <Button plain disabled={busy !== null} onClick={() => setFreshStart(false)}>
-            Back to my build
+      <div className="mt-10">
+        <p className="text-sm/6 font-semibold text-fg">Then choose your screen</p>
+        <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <Button disabled={busy !== null} onClick={() => void start('tv')} className="max-sm:w-full">
+            {busy === 'tv' ? 'Starting' : 'Choose a TV'}
+            <ChevronRight data-slot="icon" />
           </Button>
-        )}
+          <Button outline disabled={busy !== null} onClick={() => void start('projector')} className="max-sm:w-full">
+            {busy === 'projector' ? 'Starting' : 'Choose a projector'}
+          </Button>
+          {restart && (
+            <Button plain disabled={busy !== null} onClick={() => setFreshStart(false)} className="max-sm:w-full">
+              Back to my build
+            </Button>
+          )}
+        </div>
+        <p className="mt-3 text-sm/6 text-fg-muted">Already own your TV? Add it like any part, then mark it as owned so it leaves the total.</p>
       </div>
 
       {(LIVE_ROUTES.guided || LIVE_ROUTES.planner) && (
-        <div className="mt-12 divide-y divide-border border-y border-border">
-          {LIVE_ROUTES.guided && (
-            <NextLink
-              href="/guided"
-              className="group flex items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-accent"
-            >
-              <Route aria-hidden="true" className="size-5 shrink-0 text-fg-subtle" strokeWidth={1.75} />
-              <span className="min-w-0 flex-1">
-                <span className="block text-sm/5 font-medium text-fg">Use the guided builder</span>
-                <span className="block text-sm/5 text-fg-muted">Set a budget and a room, get a complete build.</span>
-              </span>
-              <ChevronRight aria-hidden="true" className="size-4 shrink-0 text-fg-subtle group-hover:text-fg-muted" strokeWidth={2} />
-            </NextLink>
-          )}
-          {LIVE_ROUTES.planner && (
-            <NextLink
-              href="/planner"
-              className="group flex items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-accent"
-            >
-              <Ruler aria-hidden="true" className="size-5 shrink-0 text-fg-subtle" strokeWidth={1.75} />
-              <span className="min-w-0 flex-1">
-                <span className="block text-sm/5 font-medium text-fg">Plan my room</span>
-                <span className="block text-sm/5 text-fg-muted">Size the screen and place every speaker first.</span>
-              </span>
-              <ChevronRight aria-hidden="true" className="size-4 shrink-0 text-fg-subtle group-hover:text-fg-muted" strokeWidth={2} />
-            </NextLink>
-          )}
+        <div className="mt-14">
+          <h2 className="text-sm/6 font-semibold text-fg">Not sure where to start?</h2>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            {LIVE_ROUTES.guided && (
+              <StartCard
+                href="/guided"
+                icon={Route}
+                title="Use the guided builder"
+                description="Set a budget, keep gear you own, get three complete builds."
+              />
+            )}
+            {LIVE_ROUTES.planner && (
+              <StartCard href="/planner" icon={Ruler} title="Plan my room" description="Size the screen and place every speaker first." />
+            )}
+          </div>
         </div>
       )}
     </div>
+  )
+}
+
+function StartCard({ href, icon: Icon, title, description }: { href: string; icon: LucideIcon; title: string; description: string }) {
+  return (
+    <NextLink
+      href={href}
+      className="group flex items-start gap-3 rounded-xl border border-border bg-panel p-4 shadow-card transition-colors duration-150 hover:border-border-strong focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+    >
+      <Icon aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-accent-ink" strokeWidth={1.75} />
+      <span className="min-w-0 flex-1">
+        <span className="block text-sm/6 font-semibold text-fg">{title}</span>
+        <span className="block text-sm/5 text-pretty text-fg-muted">{description}</span>
+      </span>
+      <ChevronRight aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-fg-subtle transition-colors group-hover:text-fg" strokeWidth={2} />
+    </NextLink>
   )
 }

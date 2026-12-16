@@ -11,7 +11,6 @@
  */
 import { useMutation, useQuery } from 'convex/react'
 import { CircleCheck } from 'lucide-react'
-import NextLink from 'next/link'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Button } from '@/components/catalyst/button'
 import { Listbox, ListboxDescription, ListboxLabel, ListboxOption } from '@/components/catalyst/listbox'
@@ -133,9 +132,9 @@ export function RoomPlanner() {
 
   return (
     <div className="mx-auto w-full max-w-7xl px-4 pt-6 pb-16 sm:px-6 sm:pt-10 lg:px-8">
-      <h1 className="text-2xl/8 font-semibold tracking-[-0.02em] text-fg sm:text-3xl/9">Room planner</h1>
-      <p className="mt-1 max-w-2xl text-sm/6 text-pretty text-fg-muted sm:text-base/7">
-        Enter your room to size the screen and place every speaker.
+      <h1 className="text-[1.75rem]/9 font-semibold tracking-[-0.025em] text-fg sm:text-4xl/11">Plan your room</h1>
+      <p className="mt-2 max-w-2xl text-base/7 text-pretty text-fg-muted">
+        Enter your room to size the screen and place every speaker. Save it to your build to check parts against it.
       </p>
       {state === null ? <PlannerSkeleton /> : <Planner state={state} setState={setState} build={current.build ?? null} current={current} />}
       <BuildToastPortal />
@@ -191,7 +190,7 @@ function Planner({
   }, [projectors, plan.throw.maxRatio])
 
   return (
-    <div className="mt-6 grid gap-6 lg:mt-8 lg:grid-cols-[22rem_minmax(0,1fr)] lg:items-start xl:grid-cols-[24rem_minmax(0,1fr)]">
+    <div className="mt-8 grid gap-8 lg:mt-10 lg:grid-cols-[22rem_minmax(0,1fr)] lg:items-start lg:gap-10 xl:grid-cols-[24rem_minmax(0,1fr)]">
       <Inputs state={state} set={set} errors={errors} valid={valid} facts={facts} build={build} current={current} />
 
       <div className="min-w-0 space-y-6">
@@ -264,7 +263,7 @@ function Inputs({
   const buildSize = facts.sizeIn !== undefined && facts.displayType === state.displayType ? Math.round(facts.sizeIn) : undefined
 
   return (
-    <section aria-label="Your room" className="rounded-xl border border-border bg-panel shadow-card">
+    <section aria-label="Your room" className="rounded-xl border border-border bg-panel shadow-card lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto">
       <div className="flex items-center justify-between gap-3 border-b border-border px-4 py-3 sm:px-5">
         <h2 className="text-sm/6 font-semibold text-fg">Your room</h2>
         <Segmented label="Units" hideLabel value={u} onChange={(v) => set('units', v)} options={UNIT_OPTIONS} className="w-32" />
@@ -380,16 +379,16 @@ function SaveBar({
   }
 
   return (
-    <div className="flex min-h-16 flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-border px-4 py-3 sm:px-5">
+    <div className="flex min-h-16 flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-border bg-panel px-4 py-3 sm:px-5 lg:sticky lg:bottom-0 lg:rounded-b-xl">
       {saved ? (
         <>
-          <p className="flex items-center gap-2 text-sm/6 text-fg-muted">
+          <p className="flex items-center gap-2 text-sm/6 font-medium text-fg">
             <CircleCheck aria-hidden="true" className="size-4 shrink-0 text-ok" strokeWidth={2} />
             Saved to your build
           </p>
-          <NextLink href="/build" className="rounded text-sm/6 font-medium text-accent-ink hover:underline">
+          <Button outline href="/build">
             View build
-          </NextLink>
+          </Button>
         </>
       ) : (
         <>
@@ -398,10 +397,10 @@ function SaveBar({
               ? 'Fix the highlighted fields to save.'
               : build?.room
                 ? 'Changed since you saved.'
-                : 'Your build uses the room to check screen size and projector throw.'}
+                : 'Your build checks screen size and projector throw against it.'}
           </p>
           <Button onClick={() => void save()} disabled={!valid || saving} className="max-sm:w-full">
-            {saving ? 'Saving…' : 'Save to my build'}
+            {saving ? 'Saving' : build ? 'Save to my build' : 'Start a build with this room'}
           </Button>
         </>
       )}
@@ -448,7 +447,7 @@ function Legend({ hasHeights, hasSubs }: { hasHeights: boolean; hasSubs: boolean
 
 function PlannerSkeleton() {
   return (
-    <LoadingRegion label="Loading the planner" className="mt-6 grid gap-6 lg:mt-8 lg:grid-cols-[22rem_minmax(0,1fr)] xl:grid-cols-[24rem_minmax(0,1fr)]">
+    <LoadingRegion label="Loading the planner" className="mt-8 grid gap-8 lg:mt-10 lg:grid-cols-[22rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[24rem_minmax(0,1fr)]">
       <div className="rounded-xl border border-border bg-panel p-5 shadow-card">
         <Skeleton className="h-5 w-24" />
         <div className="mt-6 grid grid-cols-2 gap-3">

@@ -100,7 +100,7 @@ export function CompatPanel({
   const canExpand = open.length > 0 || checked.length > 0
 
   return (
-    <section aria-label="Compatibility" className="rounded-xl border border-border bg-panel shadow-card">
+    <section aria-label="Compatibility" className="@container rounded-xl border border-border bg-panel shadow-card">
       <button
         type="button"
         aria-expanded={isOpen}
@@ -160,7 +160,7 @@ export function CompatPanel({
                   <span className="tabular-nums text-fg-subtle">{checked.length}</span>
                 </button>
                 {(showChecked || open.length === 0) && (
-                  <ul className={cn('grid gap-x-6 gap-y-1.5 px-4 pb-3 sm:grid-cols-2', open.length === 0 && 'pt-3')}>
+                  <ul className={cn('grid gap-x-6 gap-y-1.5 px-4 pb-3 @lg:grid-cols-2', open.length === 0 && 'pt-3')}>
                     {checked.map((issue) => (
                       <li key={issue.id} className="flex min-w-0 items-start gap-2 text-sm/5 text-fg-muted">
                         <CircleCheck aria-hidden="true" className="mt-0.5 size-3.5 shrink-0 text-ok" strokeWidth={2} />
@@ -190,16 +190,16 @@ function IssueRow({ issue, names }: { issue: Issue; names: Map<string, string> }
         <p className="text-sm/5 font-medium text-fg">{issue.title}</p>
         <p className="mt-0.5 text-sm/5 text-pretty text-fg-muted">{issue.detail}</p>
         {(involved.length > 0 || slotLabels.length > 0 || guide) && (
-          <div className="mt-2 flex flex-wrap items-center gap-1.5">
+          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
             {[...involved, ...slotLabels].map((n) => (
-              <span key={n} className="inline-flex h-5 max-w-full items-center truncate rounded bg-fg/6 px-1.5 text-xs/5 text-fg-muted">
+              <span key={n} className="max-w-full truncate text-xs/5 font-medium text-fg-muted">
                 {n}
               </span>
             ))}
             {guide && (
               <NextLink
                 href={guide}
-                className="ml-0.5 inline-flex items-center gap-1 rounded text-xs/5 font-medium text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="inline-flex items-center gap-1 rounded text-xs/5 font-medium text-accent-ink hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 <BookOpen aria-hidden="true" className="size-3.5" strokeWidth={2} />
                 Read the guide

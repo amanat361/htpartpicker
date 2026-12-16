@@ -51,15 +51,20 @@ const MOUNT_SPOT: Record<'ahead' | 'over' | 'behind', string> = {
 }
 
 const VERDICT: Record<SizeVerdict, { label: string; tone: string }> = {
-  'too-small': { label: 'Too small for the seat', tone: 'bg-warn-soft text-warn' },
-  'below-smpte': { label: 'Below SMPTE minimum', tone: 'bg-warn-soft text-warn' },
-  recommended: { label: 'Recommended range', tone: 'bg-ok-soft text-ok' },
-  immersive: { label: 'Immersive', tone: 'bg-info-soft text-info' },
-  'too-big': { label: 'Too big for the seat', tone: 'bg-warn-soft text-warn' },
+  'too-small': { label: 'Too small for the seat', tone: 'text-warn' },
+  'below-smpte': { label: 'Below SMPTE minimum', tone: 'text-warn' },
+  recommended: { label: 'Recommended range', tone: 'text-ok' },
+  immersive: { label: 'Immersive', tone: 'text-info' },
+  'too-big': { label: 'Too big for the seat', tone: 'text-warn' },
 }
 
 export function Chip({ tone, children }: { tone: string; children: React.ReactNode }) {
-  return <span className={cn('inline-flex shrink-0 items-center rounded-md px-2 py-0.5 text-xs/5 font-medium whitespace-nowrap', tone)}>{children}</span>
+  return (
+    <span className={cn('inline-flex shrink-0 items-center gap-1.5 text-xs/5 font-medium whitespace-nowrap', tone)}>
+      <span aria-hidden="true" className="size-1.5 rounded-full bg-current" />
+      {children}
+    </span>
+  )
 }
 
 // ---------------------------------------------------------------------------
@@ -303,7 +308,7 @@ export function SpeakerTable({ plan, units }: { plan: Plan; units: UnitSystem })
   if (rows.length === 0) return null
   return (
     <div>
-      <h2 className="text-base/7 font-semibold text-fg">Speaker placement</h2>
+      <h2 className="text-lg/7 font-semibold tracking-[-0.01em] text-fg">Speaker placement</h2>
       <p className="text-sm/6 text-fg-muted">Angles from the main seat. Ceiling speakers show elevation seen from the side, as Dolby specifies it.</p>
       <table className="mt-3 w-full text-sm/5">
         <thead>

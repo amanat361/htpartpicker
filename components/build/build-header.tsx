@@ -22,7 +22,6 @@ import {
   DropdownSection,
 } from '@/components/catalyst/dropdown'
 import { Listbox, ListboxDescription, ListboxLabel, ListboxOption } from '@/components/catalyst/listbox'
-import { Price } from '@/components/ui/price'
 import { api } from '@/convex/_generated/api'
 import { setCurrentBuildId, type CurrentBuild } from '@/hooks/useCurrentBuild'
 import { formatPrice, formatRelative } from '@/lib/ui/format'
@@ -64,7 +63,7 @@ function BuildName({ name, onRename }: { name: string; onRename: (n: string) => 
     }
   }
 
-  const type = 'text-2xl/8 font-semibold tracking-[-0.02em] sm:text-[1.75rem]/9'
+  const type = 'text-[1.75rem]/9 font-semibold tracking-[-0.025em] sm:text-4xl/11'
 
   if (editing) {
     return (
@@ -247,65 +246,47 @@ export function BuildHeader({
     }
   }
 
-  const unpriced = totals.unpriced
-
   return (
-    <header className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+    <header className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
       <div className="min-w-0 flex-1">
         <BuildName name={build.name} onRename={current.rename} />
-        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm/6 text-fg-muted">
+        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm/6 text-fg-muted">
           <LayoutSelect value={build.layout} onChange={(l) => void changeLayout(l)} className="w-40" />
-          <span className="tabular-nums">
-            {totals.parts} {totals.parts === 1 ? 'part' : 'parts'}
-          </span>
-          <span aria-hidden="true" className="text-fg-subtle max-sm:hidden">
-            ·
-          </span>
           <span className="text-fg-subtle max-sm:hidden">Edited {formatRelative(build.updatedAt)}</span>
         </div>
       </div>
 
-      <div className="flex flex-col gap-3 lg:items-end">
-        <div className="flex items-baseline gap-3 max-md:hidden">
-          {unpriced > 0 && (
-            <span className="text-xs/5 text-fg-subtle tabular-nums">
-              {unpriced} {unpriced === 1 ? 'part' : 'parts'} without a price
-            </span>
-          )}
-          <Price value={totals.priced > 0 ? totals.total : totals.parts === 0 ? 0 : null} style="whole" className="text-[2rem]/9 font-semibold tracking-[-0.02em] text-fg" emptyLabel="No prices yet" />
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <BuildSwitcher currentId={build._id} onNew={() => void startNew()} />
-          <Button outline onClick={() => setSharing(true)}>
-            <Share2 data-slot="icon" />
-            <span className="max-sm:sr-only">Share</span>
-          </Button>
-          <PublishBuildButton buildId={build._id} />
-          <Dropdown>
-            <DropdownButton plain aria-label="More actions" className="px-2!">
-              <MoreHorizontal data-slot="icon" />
-            </DropdownButton>
-            <DropdownMenu anchor="bottom end">
-              <DropdownItem onClick={() => void duplicateBuild()}>
-                <Copy data-slot="icon" />
-                <DropdownLabel>Duplicate</DropdownLabel>
-              </DropdownItem>
-              <DropdownItem onClick={() => void startNew()}>
-                <FilePlus2 data-slot="icon" />
-                <DropdownLabel>Start a new build</DropdownLabel>
-              </DropdownItem>
-              <DropdownDivider />
-              <DropdownItem disabled={build.lines.length === 0} onClick={() => setConfirm('clear')}>
-                <Eraser data-slot="icon" />
-                <DropdownLabel>Remove every part</DropdownLabel>
-              </DropdownItem>
-              <DropdownItem onClick={() => setConfirm('delete')}>
-                <Trash2 data-slot="icon" className="text-err!" />
-                <DropdownLabel className="text-err">Delete build</DropdownLabel>
-              </DropdownItem>
-            </DropdownMenu>
-          </Dropdown>
-        </div>
+      <div className="flex flex-wrap items-center gap-2">
+        <BuildSwitcher currentId={build._id} onNew={() => void startNew()} />
+        <Button outline onClick={() => setSharing(true)}>
+          <Share2 data-slot="icon" />
+          <span className="max-sm:sr-only">Share</span>
+        </Button>
+        <PublishBuildButton buildId={build._id} />
+        <Dropdown>
+          <DropdownButton plain aria-label="More actions" className="px-2!">
+            <MoreHorizontal data-slot="icon" />
+          </DropdownButton>
+          <DropdownMenu anchor="bottom end">
+            <DropdownItem onClick={() => void duplicateBuild()}>
+              <Copy data-slot="icon" />
+              <DropdownLabel>Duplicate</DropdownLabel>
+            </DropdownItem>
+            <DropdownItem onClick={() => void startNew()}>
+              <FilePlus2 data-slot="icon" />
+              <DropdownLabel>Start a new build</DropdownLabel>
+            </DropdownItem>
+            <DropdownDivider />
+            <DropdownItem disabled={build.lines.length === 0} onClick={() => setConfirm('clear')}>
+              <Eraser data-slot="icon" />
+              <DropdownLabel>Remove every part</DropdownLabel>
+            </DropdownItem>
+            <DropdownItem onClick={() => setConfirm('delete')}>
+              <Trash2 data-slot="icon" className="text-err!" />
+              <DropdownLabel className="text-err">Delete build</DropdownLabel>
+            </DropdownItem>
+          </DropdownMenu>
+        </Dropdown>
       </div>
 
       <ShareDialog build={build} open={sharing} onClose={() => setSharing(false)} />

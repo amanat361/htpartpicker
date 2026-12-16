@@ -1,7 +1,7 @@
 'use client'
 
 /** The six wizard steps. Each renders its question's controls; the shell owns the heading and buttons. */
-import { Clapperboard, Compass, EyeOff, Gamepad2, Music, Projector, Ruler, Tv, X } from 'lucide-react'
+import { AudioLines, Clapperboard, Compass, EyeOff, Gamepad2, Music, Projector, Ruler, Tv, X } from 'lucide-react'
 import { useMemo } from 'react'
 import { Button } from '@/components/catalyst/button'
 import { Combobox, ComboboxDescription, ComboboxLabel, ComboboxOption } from '@/components/catalyst/combobox'
@@ -83,7 +83,7 @@ export function BudgetStep({ budget, onChange }: { budget: number; onChange: (bu
         <span>{usd(BUDGET_MIN)}</span>
         <span>{usd(BUDGET_MAX)}</span>
       </div>
-      <div role="group" aria-label="Budget presets" className="mt-6 grid grid-cols-5 gap-1.5">
+      <div role="group" aria-label="Budget presets" className="mt-8 grid grid-cols-5 gap-0.5 rounded-xl border border-border bg-panel p-1 shadow-card">
         {BUDGET_PRESETS.map((p) => {
           const active = budget === p.value
           return (
@@ -93,8 +93,8 @@ export function BudgetStep({ budget, onChange }: { budget: number; onChange: (bu
               aria-pressed={active}
               onClick={() => onChange(p.value)}
               className={cn(
-                'h-9 rounded-lg border px-1 text-[13px]/5 font-medium tabular-nums shadow-card transition-colors duration-150 sm:text-sm/5',
-                active ? 'border-accent bg-accent-soft text-accent-ink' : 'border-border-strong bg-panel text-fg hover:border-fg/25'
+                'h-10 rounded-lg px-1 text-[13px]/5 font-medium tabular-nums transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-accent sm:h-9 sm:text-sm/5',
+                active ? 'bg-accent text-accent-fg shadow-card' : 'text-fg-muted hover:bg-raised hover:text-fg'
               )}
             >
               {p.label}
@@ -320,13 +320,11 @@ function ProductPicker({
   label,
   options,
   value,
-  fromBuild,
   onChange,
 }: {
   label: string
   options: LeanProduct[]
   value: LeanProduct | null
-  fromBuild: LeanProduct | null
   onChange: (p: LeanProduct | null) => void
 }) {
   return (
@@ -340,7 +338,7 @@ function ProductPicker({
           onChange={(p) => onChange(p)}
           displayValue={(p) => p?.name}
           filter={(p, q) => !!p && `${p.brand} ${p.name} ${p.model}`.toLowerCase().includes(q.toLowerCase())}
-          placeholder="None, buy new"
+          placeholder="Search, or leave empty to buy new"
           className="min-w-0 flex-1"
         >
           {(p) => (
@@ -356,15 +354,6 @@ function ProductPicker({
           </Button>
         )}
       </div>
-      {fromBuild && value?._id !== fromBuild._id && (
-        <button
-          type="button"
-          onClick={() => onChange(fromBuild)}
-          className="mt-2 text-sm/5 font-medium text-accent-ink hover:underline"
-        >
-          Keep the {fromBuild.name} from my build
-        </button>
-      )}
     </Field>
   )
 }
@@ -397,22 +386,46 @@ export function OwnedStep({
     )
   }
   const byId = (id: string | null) => (id ? (catalog.find((p) => p._id === id) ?? null) : null)
+  const fromBuild = [
+    buildDisplay && { product: buildDisplay, key: 'displayId' as const, label: 'Display', icon: buildDisplay.category === 'projector' ? Projector : Tv },
+    buildReceiver && { product: buildReceiver, key: 'receiverId' as const, label: 'Receiver', icon: AudioLines },
+  ].filter((x): x is NonNullable<typeof x> => !!x)
   return (
-    <div className="space-y-6">
-      <ProductPicker
-        label="Display"
-        options={displays}
-        value={byId(answers.owned.displayId)}
-        fromBuild={buildDisplay}
-        onChange={(p) => onChange({ ...answers.owned, displayId: p?._id ?? null })}
-      />
-      <ProductPicker
-        label="Receiver"
-        options={receivers}
-        value={byId(answers.owned.receiverId)}
-        fromBuild={buildReceiver}
-        onChange={(p) => onChange({ ...answers.owned, receiverId: p?._id ?? null })}
-      />
+    <div className="space-y-8">
+      {fromBuild.length > 0 && (
+        <div>
+          <p className="mb-3 text-sm/6 font-semibold text-fg">In your build</p>
+          <ChoiceList label="Keep parts from your build">
+            {fromBuild.map((b) => (
+              <ChoiceRow
+                key={b.key}
+                type="checkbox"
+                name={`keep-${b.key}`}
+                checked={answers.owned[b.key] === b.product._id}
+                onChange={(on) => onChange({ ...answers.owned, [b.key]: on ? b.product._id : null })}
+                icon={b.icon}
+                title={b.product.name}
+                description={`${b.label}, I already own it`}
+              />
+            ))}
+          </ChoiceList>
+        </div>
+      )}
+      <div className="space-y-6">
+        {fromBuild.length > 0 && <p className="-mb-3 text-sm/6 font-semibold text-fg">Something else</p>}
+        <ProductPicker
+          label="Display"
+          options={displays}
+          value={byId(answers.owned.displayId)}
+          onChange={(p) => onChange({ ...answers.owned, displayId: p?._id ?? null })}
+        />
+        <ProductPicker
+          label="Receiver"
+          options={receivers}
+          value={byId(answers.owned.receiverId)}
+          onChange={(p) => onChange({ ...answers.owned, receiverId: p?._id ?? null })}
+        />
+      </div>
     </div>
   )
 }
