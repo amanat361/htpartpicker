@@ -1044,5 +1044,193 @@
       "uhdBluray": false,
       "multiRegion": false
     }
+  },
+  {
+    "slug": "apple-tv-4k-1st-gen",
+    "category": "source",
+    "brand": "Apple",
+    "model": "A1842",
+    "name": "Apple TV 4K (1st generation)",
+    "family": "apple-tv-4k",
+    "releaseYear": 2017,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-16",
+    "productUrl": "https://support.apple.com/en-us/111929",
+    "imageUrl": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111929_appletv4k.png",
+    "summary": "The first 4K Apple TV (2017). Still a capable 4K HDR10 and Dolby Vision streamer with Gigabit Ethernet; it lacks HLG and HDR10+.",
+    "highlights": [
+      "4K60 Dolby Vision and HDR10",
+      "Gigabit Ethernet",
+      "HDMI 2.0a"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10"
+      ],
+      "atmos": true,
+      "dtsx": null,
+      "ethernet": true,
+      "os": "tvOS",
+      "uhdBluray": false,
+      "multiRegion": null
+    }
+  },
+  {
+    "slug": "apple-tv-4k-2nd-gen",
+    "category": "source",
+    "brand": "Apple",
+    "model": "A2169",
+    "name": "Apple TV 4K (2nd generation)",
+    "family": "apple-tv-4k",
+    "releaseYear": 2021,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-16",
+    "productUrl": "https://support.apple.com/en-us/111922",
+    "imageUrl": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111922_sp845-apple-tv-4k-2gen.png",
+    "summary": "The 2021 Apple TV 4K with an HDMI 2.1 port, HLG support and Gigabit Ethernet. Plays 4K60 Dolby Vision; no HDR10+.",
+    "highlights": [
+      "4K60 Dolby Vision, HDR10, HLG",
+      "HDMI 2.1 port",
+      "Gigabit Ethernet"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": null,
+      "ethernet": true,
+      "os": "tvOS",
+      "uhdBluray": false,
+      "multiRegion": null
+    }
+  },
+  {
+    "slug": "apple-tv-4k-3rd-gen-128gb",
+    "category": "source",
+    "brand": "Apple",
+    "model": "A2843",
+    "name": "Apple TV 4K (3rd generation) Wi-Fi + Ethernet",
+    "family": "apple-tv-4k",
+    "releaseYear": 2022,
+    "msrp": null,
+    "prices": [],
+    "priceCheckedAt": "2026-12-16",
+    "productUrl": "https://support.apple.com/en-us/111839",
+    "imageUrl": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111839_apple-tv-4k-3gen.png",
+    "summary": "The 2022 Apple TV 4K. The 128GB Wi-Fi + Ethernet model adds Gigabit Ethernet, and this generation added HDR10+ and HDMI QMS.",
+    "highlights": [
+      "Dolby Vision, HDR10+, HDR10, HLG at 4K60",
+      "Gigabit Ethernet (128GB model)",
+      "HDMI 2.1 with QMS"
+    ],
+    "tier": "mid",
+    "specs": {
+      "kind": "Streamer",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10",
+        "HDR10+",
+        "HLG"
+      ],
+      "atmos": true,
+      "dtsx": null,
+      "ethernet": true,
+      "os": "tvOS",
+      "uhdBluray": false,
+      "multiRegion": null
+    }
+  },
+  {
+    "slug": "oppo-udp-203",
+    "category": "source",
+    "brand": "Oppo",
+    "model": "UDP-203",
+    "name": "Oppo UDP-203",
+    "family": "oppo-udp",
+    "releaseYear": 2016,
+    "msrp": 549,
+    "prices": [],
+    "priceCheckedAt": "2026-12-16",
+    "productUrl": "https://www.oppodigital.com/blu-ray-udp-203/",
+    "imageUrl": "https://www.oppodigital.com/blu-ray-udp-203/images/blu-ray-udp-203.jpg",
+    "summary": "Oppo's 2016 4K Blu-ray universal player, discontinued in 2018 and still sought after used. Dolby Vision arrived by firmware; it also plays SACD and DVD-Audio.",
+    "highlights": [
+      "Dolby Vision (firmware) and HDR10",
+      "Plays SACD, DVD-Audio, UHD Blu-ray",
+      "Dual HDMI outputs plus an HDMI input"
+    ],
+    "tier": "premium",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10"
+      ],
+      "atmos": null,
+      "dtsx": null,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": null
+    }
+  },
+  {
+    "slug": "oppo-udp-205",
+    "category": "source",
+    "brand": "Oppo",
+    "model": "UDP-205",
+    "name": "Oppo UDP-205",
+    "family": "oppo-udp",
+    "releaseYear": 2017,
+    "msrp": 1299,
+    "prices": [],
+    "priceCheckedAt": "2026-12-16",
+    "productUrl": "https://www.oppodigital.com/blu-ray-udp-205/",
+    "imageUrl": "https://www.oppodigital.com/blu-ray-udp-205/images/blu-ray-udp-205.jpg",
+    "summary": "The audiophile version of the UDP-203, with two ESS ES9038PRO DACs for stereo and 7.1 analog outputs. Discontinued; for people who want one box for discs and high-end stereo.",
+    "highlights": [
+      "Dual ESS ES9038PRO DACs",
+      "Dolby Vision (firmware) and HDR10",
+      "Plays SACD, DVD-Audio, UHD Blu-ray"
+    ],
+    "tier": "flagship",
+    "specs": {
+      "kind": "Disc Player",
+      "maxResolution": "4K",
+      "maxRefreshHz": 60,
+      "needsHdmi21": false,
+      "hdr": [
+        "Dolby Vision",
+        "HDR10"
+      ],
+      "atmos": null,
+      "dtsx": null,
+      "ethernet": true,
+      "os": null,
+      "uhdBluray": true,
+      "multiRegion": null
+    }
   }
 ]
