@@ -31,6 +31,15 @@ export type BuildLine = { slot: Slot; qty: number; product: Product };
 
 export type BuildContext = { layout: string; lines: BuildLine[]; room?: Room };
 
+/**
+ * - error: won't work as chosen (no channel to power a speaker, a slot mismatch).
+ * - warning: works, but with a real, spec-backed limitation (4K60 instead of 4K120, a load
+ *   the receiver isn't rated for). Makes a candidate "warning".
+ * - note: advice or a preference (placement, timbre matching, a maker's suggested power,
+ *   format fallbacks). Never changes a candidate's status. See docs/community-advice.md.
+ * - ok: a check that passed, shown so people can see what was checked.
+ * Unknown specs stay quiet rather than guessing.
+ */
 export type Severity = "error" | "warning" | "note" | "ok";
 
 export const SEVERITY_ORDER: Record<Severity, number> = { error: 0, warning: 1, note: 2, ok: 3 };

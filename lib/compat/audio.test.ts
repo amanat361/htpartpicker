@@ -117,13 +117,13 @@ describe("receiver channels and processing", () => {
 });
 
 describe("impedance and power", () => {
-  test("4 ohm towers on a 6 ohm receiver warn with nuance", () => {
+  test("efficient 4 ohm towers on a 6 ohm receiver still warn", () => {
     const ctx = f.replace(f.replace(f.good512(), "receiver", f.yamahaV6a), "front", f.defTechD17, 2);
     const i = find(ctx, "impedance")!;
     expect(i.severity).toBe("warning");
     expect(i.title).toBe("4 ohm speakers on a 6 ohm receiver");
     expect(i.detail).toContain("Definitive Technology Dymension DM70");
-    expect(i.detail).toContain("usually plays fine");
+    expect(i.detail).toContain("check the receiver manual");
     expect(i.productIds).toEqual([f.yamahaV6a._id, f.defTechD17._id]);
     expect(i.guide).toBe("speaker-impedance");
   });
@@ -151,8 +151,11 @@ describe("impedance and power", () => {
   test("speakers wanting more than the receiver's rated power", () => {
     const ctx = f.replace(f.good512(), "front", f.hungryTower, 2);
     const i = find(ctx, "speaker-power-low")!;
-    expect(i.severity).toBe("warning");
-    expect(i.detail).toContain("at least 100 W");
+    // A maker's suggested amp power is advice, not an incompatibility.
+    expect(i.severity).toBe("note");
+    expect(i.title).toBe("Below the speakers' suggested power");
+    expect(i.detail).toContain("100 W as the lowest suggested");
+    expect(i.detail).toContain("suggestion rather than a requirement");
     expect(i.detail).toContain("rated 90 W per channel");
   });
 

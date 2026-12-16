@@ -128,6 +128,9 @@ export const xboxX = make("source", "Microsoft", "Xbox Series X", "xbox-series",
 export const appleTv = make("source", "Apple", "Apple TV 4K (3rd gen)", "apple-tv-4k", 149, {
   kind: "Streamer", maxResolution: "4K", maxRefreshHz: 60, needsHdmi21: false, hdr: ["Dolby Vision", "HDR10", "HDR10+", "HLG"], atmos: true, dtsx: false, ethernet: true, os: "tvOS", uhdBluray: false, multiRegion: false,
 });
+export const shieldPro = make("source", "Nvidia", "Nvidia Shield TV Pro", "nvidia-shield-tv", 299.99, {
+  kind: "Streamer", maxResolution: "4K", maxRefreshHz: 60, needsHdmi21: false, hdr: ["Dolby Vision", "HDR10"], atmos: true, dtsx: true, ethernet: true, os: "Android TV 11", uhdBluray: false, multiRegion: false,
+});
 export const panasonicUb820 = make("source", "Panasonic", "Panasonic DP-UB820", "panasonic-ub", 499, {
   kind: "Disc Player", maxResolution: "4K", maxRefreshHz: 60, needsHdmi21: false, hdr: ["Dolby Vision", "HDR10", "HDR10+"], atmos: true, dtsx: true, ethernet: true, os: null, uhdBluray: true, multiRegion: false,
 });

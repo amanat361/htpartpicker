@@ -14,6 +14,7 @@ import {
   plural,
   slotsOf,
   str,
+  unique,
   type BuildView,
   type SpeakerSlot,
 } from "../context";
@@ -21,6 +22,8 @@ import type { Issue, Product } from "../types";
 
 /** Peak level at the seat below which we flag fronts as short on headroom. */
 const HEADROOM_FLOOR_DB = 97;
+/** Below this sensitivity (dB, 2.83 V/1 m) a low-impedance speaker makes a receiver work hard. */
+const LOW_SENSITIVITY_DB = 88;
 
 // ---------------------------------------------------------------------------
 // Receiver channels, processing, amplifiers
@@ -196,9 +199,11 @@ export function speakerImpedance(v: BuildView): Issue[] {
     return [
       issue(
         "impedance",
-        "note",
+        lowZ < 4 ? "warning" : "note",
         `Check the receiver can drive ${fmt(lowZ)} ohm speakers`,
-        `The ${names(lowProducts)} ${lowProducts.length === 1 ? "is" : "are"} rated ${fmt(lowZ)} ohms nominal, and we have no minimum impedance rating for the ${r.name}. Many receivers are rated for 6 ohms and run hot into 4 ohm loads when pushed, so check its manual before you buy.`,
+        lowZ < 4
+          ? `The ${names(lowProducts)} ${lowProducts.length === 1 ? "is" : "are"} rated ${fmt(lowZ)} ohms nominal. Receivers are rarely rated below 4 ohms, and loads under that are meant for all-in-one systems' own amplifiers, so choose speakers rated 4 ohms or more.`
+          : `The ${names(lowProducts)} ${lowProducts.length === 1 ? "is" : "are"} rated ${fmt(lowZ)} ohms nominal, and we have no minimum impedance rating for the ${r.name}. Many receivers are rated for 6 ohms and run hot into 4 ohm loads when pushed, so check its manual before you buy.`,
         { slots: ["receiver", ...slotsOf(v, ...lowProducts)], products: [r, ...lowProducts], guide: "speaker-impedance" },
       ),
     ];
@@ -228,12 +233,24 @@ export function speakerImpedance(v: BuildView): Issue[] {
   const amp = v.ampLine?.product;
   const ampFor4 = amp && num(amp, "wattsPerChannel4") !== null && bool(r, "preOuts") === true;
   const lowProducts = low.map((l) => l.product);
+  const inefficient = lowProducts.filter((p) => (num(p, "sensitivityDb") ?? Infinity) < LOW_SENSITIVITY_DB);
+  const fix = `check the receiver manual for supported speaker loads${ampFor4 && lowZ === 4 ? `, or use the ${amp!.name}, which is rated into 4 ohms` : ""}`;
+  const rated = `The lowest nominal impedance among ${names(lowProducts)} is ${fmt(lowZ)} ohms. The ${r.name} is rated down to ${fmt(minZ)} ohms.`;
+  let detail: string;
+  if (lowZ < 4) {
+    detail = `${rated} Loads under 4 ohms can trigger receiver protection. Choose speakers within the receiver’s rated range.`;
+  } else if (inefficient.length > 0) {
+    const sens = Math.min(...inefficient.map((p) => num(p, "sensitivityDb")!));
+    detail = `${rated} At ${fmt(sens)} dB sensitivity they also need more power for the same volume, a combination that can make it run hot or shut off at loud levels, so ${fix}.`;
+  } else {
+    detail = `${rated} Before pairing them, ${fix}.`;
+  }
   return [
     issue(
       "impedance",
       "warning",
       `${fmt(lowZ)} ohm speakers on a ${fmt(minZ)} ohm receiver`,
-      `The ${names(lowProducts)} ${lowProducts.length === 1 ? "is" : "are"} rated ${fmt(lowZ)} ohms nominal; the ${r.name} is rated down to ${fmt(minZ)} ohms. It usually plays fine at normal levels but can run hot or shut off when pushed, so set its impedance setting, give it ventilation${ampFor4 ? `, or drive them from the ${amp!.name}, which is rated into 4 ohms` : ", or drive them from an external amplifier"}.`,
+      detail,
       { slots: ["receiver", ...slotsOf(v, ...lowProducts)], products: [r, ...lowProducts], guide: "speaker-impedance" },
     ),
   ];
@@ -267,12 +284,14 @@ export function speakerPower(v: BuildView): Issue[] {
     const amp = v.ampLine?.product;
     const ampW = num(amp, "wattsPerChannel8");
     const ampHelps = amp && device !== amp && ampW !== null && ampW >= min && bool(v.receiver, "preOuts") === true;
+    // A maker's suggested amp range is advice, not a requirement: at normal levels speakers draw a
+    // few watts. Real shortfalls show up in the headroom check, which uses sensitivity and distance.
     out.push(
       issue(
         "speaker-power-low",
-        "warning",
-        "Speakers want more power than the receiver has",
-        `The ${names(ps)} ${ps.length === 1 ? "wants" : "want"} at least ${fmt(min)} W; the ${device.name} is rated ${fmt(watts)} W per channel. ${ampHelps ? `Drive them from the ${amp!.name} (${fmt(ampW!)} W)` : "Add an external amplifier"}, or keep the volume below where it starts to sound strained.`,
+        "note",
+        "Below the speakers' suggested power",
+        `The ${names(ps)} ${ps.length === 1 ? "lists" : "list"} ${fmt(min)} W as the lowest suggested amplifier power; the ${device.name} is rated ${fmt(watts)} W per channel. That's a suggestion rather than a requirement, since everyday listening uses only a few watts. If you play near reference level and it starts to sound strained, ${ampHelps ? `drive them from the ${amp!.name} (${fmt(ampW!)} W)` : "add an external amplifier"}.`,
         { slots: [...slotsOf(v, device), ...slotsOf(v, ...ps)], products: [device, ...ps], guide: "external-amplifiers" },
       ),
     );
@@ -370,7 +389,9 @@ export function subwoofers(v: BuildView): Issue[] {
             "sub-outputs",
             "ok",
             `${subNoun(v.subCount)} on ${plural(outs, "sub output")}`,
-            `The ${r.name} can feed each subwoofer its own output, so each can be level- and distance-matched.`,
+            v.subCount === 1
+              ? `The ${r.name} has a subwoofer output for the ${names(subProducts)}.`
+              : `The ${r.name} has an output for each subwoofer, so none need a splitter. Some receivers send the same signal to every sub output; check whether yours sets level and distance per sub.`,
             { slots: ["receiver", "subwoofer"], products: [r, ...subProducts], guide: "subwoofer-placement" },
           ),
         );
@@ -507,6 +528,27 @@ function missingDetail(slot: SpeakerSlot, L: string, need: number, bed: number, 
     case "height":
       return `Your ${L} layout needs ${need} height speakers for Atmos. Add in-ceiling speakers, height speakers or Atmos modules, or switch to ${layoutString(bed, subs, 0)}.`;
   }
+}
+
+/**
+ * Surrounds in the ceiling of an Atmos layout. Dolby's guidelines put listener-level surrounds at
+ * or a little above ear height so the heights sound clearly overhead; with both in the ceiling the
+ * overhead effects lose that separation. Placement advice, so a note: it plays, just less well.
+ */
+export function ceilingSurrounds(v: BuildView): Issue[] {
+  if (v.soundbarMode || !v.layout || v.layout.heights === 0) return [];
+  const lines = v.speakerLines.filter((l) => (l.slot === "surround" || l.slot === "rear") && str(l.product, "role") === "in-ceiling");
+  if (lines.length === 0) return [];
+  const ps = lines.map((l) => l.product);
+  return [
+    issue(
+      "ceiling-surrounds",
+      "note",
+      "Surrounds in the ceiling blur the heights",
+      `The ${names(ps)} ${ps.length === 1 ? "is an in-ceiling speaker" : "are in-ceiling speakers"} in a ${v.layoutStr} layout. Dolby's setup guidelines put surrounds at or a little above ear level so the height speakers sound clearly above them. If you can, use wall-mounted or on-stand surrounds instead.`,
+      { slots: unique(lines.map((l) => l.slot)), products: ps, guide: "atmos-heights" },
+    ),
+  ];
 }
 
 export function missingEssentials(v: BuildView): Issue[] {

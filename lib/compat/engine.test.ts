@@ -74,9 +74,15 @@ describe("checkCandidate", () => {
     expect(checkCandidate(ctx, f.denonX3800, "receiver").status).toBe("compatible");
   });
 
-  test("4 ohm towers against a 6 ohm receiver are a warning", () => {
+  test("efficient 4 ohm towers against a 6 ohm receiver still warn", () => {
     const ctx = f.replace(f.good512(), "receiver", f.yamahaV6a);
     const r = checkCandidate(ctx, f.defTechD17, "front");
+    expect(r.issues.find((i) => i.id === "impedance")!.severity).toBe("warning");
+  });
+
+  test("inefficient 4 ohm towers against a 6 ohm receiver are a warning", () => {
+    const ctx = f.replace(f.good512(), "receiver", f.yamahaV6a);
+    const r = checkCandidate(ctx, f.with_(f.defTechD17, { sensitivityDb: 85 }), "front");
     expect(r.status).toBe("warning");
     expect(r.issues.map((i) => i.id)).toContain("impedance");
   });

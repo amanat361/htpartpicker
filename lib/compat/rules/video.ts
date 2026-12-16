@@ -132,13 +132,22 @@ export function dolbyVision(v: BuildView): Issue[] {
       ),
     ];
   }
+  // A note, never a warning: streaming apps and discs carry an HDR10 (or SDR) version, so the
+  // picture still plays; the display just loses Dolby Vision's scene-by-scene tone mapping.
   const fallback = hdr.includes("HDR10") || hdr.includes("HDR10+") ? "HDR10" : "SDR";
+  // Media-server playback (Plex and the like) on a streamer is the known exception: Dolby Vision
+  // profile 5 files have no HDR10 base layer, so a non-DV display can show them in wrong colors.
+  const streamers = dv.filter((p) => str(p, "kind") === "Streamer");
+  const localFiles =
+    streamers.length > 0
+      ? ` Streaming apps handle this for you. Your own media files are the exception: Dolby Vision files in profile 5, common in web downloads, have no ${fallback} layer and can play in wrong colors, so pick ${fallback} or profile 8 versions for media servers like Plex.`
+      : "";
   return [
     issue(
       "dolby-vision",
       "note",
       "Display doesn't support Dolby Vision",
-      `The ${names(dv)} ${dv.length === 1 ? "plays" : "play"} Dolby Vision, but the ${d.name} doesn't, so that content falls back to ${fallback}.`,
+      `The ${names(dv)} ${dv.length === 1 ? "plays" : "play"} Dolby Vision, but the ${d.name} doesn't, so that content falls back to ${fallback}.${localFiles}`,
       { slots: ["display", "source"], products: [d, ...dv], guide: "dolby-vision" },
     ),
   ];

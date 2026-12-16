@@ -11,6 +11,7 @@ import { SLOTS, productFitsSlot } from "../catalog/types";
 import { lineCost } from "../build/cost";
 import { SOUNDBAR_LAYOUT, buildView, issue, num, str, type BuildView } from "./context";
 import {
+  ceilingSurrounds,
   frontHeadroom,
   layoutGaps,
   missingEssentials,
@@ -46,6 +47,7 @@ const RULES: Rule[] = [
   orphanAmplifier,
   receiverChannels,
   layoutGaps,
+  ceilingSurrounds,
   speakerImpedance,
   speakerPower,
   frontHeadroom,
