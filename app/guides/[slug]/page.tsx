@@ -27,10 +27,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: guide.title,
       description: guide.description,
       type: 'article',
+      url: `/guides/${guide.slug}`,
       modifiedTime: guide.updated,
       section: GUIDE_TOPICS.find((t) => t.id === guide.topic)?.title,
     },
-    twitter: { card: 'summary', title: guide.title, description: guide.description },
+    twitter: { card: 'summary_large_image', title: guide.title, description: guide.description },
   }
 }
 

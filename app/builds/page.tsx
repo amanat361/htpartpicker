@@ -1,13 +1,15 @@
+import { pageMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { BuildCardSkeleton } from '@/components/community/build-card'
 import { Gallery } from '@/components/community/gallery'
 import { LoadingRegion, Skeleton } from '@/components/ui/skeleton'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: '/builds',
   title: 'Community builds',
   description: 'Home theater builds people published, with photos, prices and a compatibility check. Upvote, comment and clone.',
-}
+})
 
 export default function BuildsPage() {
   return (

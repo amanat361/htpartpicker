@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo'
 import { ChevronRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import NextLink from 'next/link'
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<'/products/[categor
   const { category } = await params
   const meta = categoryBySlug(category)
   if (!meta) return { title: 'Not found' }
-  return { title: meta.plural, description: meta.description }
+  return pageMetadata({ path: `/products/${category}`, title: meta.plural, description: meta.description })
 }
 
 /**

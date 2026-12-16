@@ -1,14 +1,15 @@
+import { pageMetadata } from '@/lib/seo'
 import { ChevronRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import NextLink from 'next/link'
 import { getGuide, guidesByTopic } from '@/content/guides'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: '/guides',
   title: 'Guides',
   description:
     'Practical home theater guides: speaker layouts and placement, receiver channels, impedance, screen size, projector throw, HDMI 2.1 and eARC.',
-  alternates: { canonical: '/guides' },
-}
+})
 
 /** Grouped the way questions come up: planning first, then sound, picture and wiring. */
 export default function GuidesIndex() {

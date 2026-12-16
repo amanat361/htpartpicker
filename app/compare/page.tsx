@@ -1,11 +1,13 @@
+import { pageMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { CompareFallback, CompareView } from '@/components/compare/compare-view'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: '/compare',
   title: 'Compare parts',
   description: 'Specs and prices side by side, with the differences and the best values marked.',
-}
+})
 
 export default function ComparePage() {
   return (

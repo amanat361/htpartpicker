@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo'
 import { ArrowRight, ChevronRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import NextLink from 'next/link'
@@ -6,10 +7,11 @@ import { CATEGORIES, categoryHref } from '@/components/shell/nav'
 import { formatNumber } from '@/lib/ui/format'
 import { getCategoryCounts } from './data'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: '/products',
   title: 'Browse parts',
   description: 'Displays, receivers, speakers, subwoofers and sources with full specs and the best price we found.',
-}
+})
 
 /** Grouped the way a theater comes together: picture, then the electronics, then the sound. */
 const GROUPS: { title: string; keys: string[] }[] = [

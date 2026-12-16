@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { fetchQuery } from 'convex/nextjs'
 import { cacheLife, cacheTag } from 'next/cache'
-import { ALL_GUIDE_SLUGS } from '@/content/guides'
+import { GUIDES } from '@/content/guides'
 import { api } from '@/convex/_generated/api'
 import { CATEGORIES } from '@/lib/catalog/categories'
 import { SITE_URL } from '@/lib/site'
@@ -22,7 +22,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const out: MetadataRoute.Sitemap = [
     ...STATIC_PATHS.map((p) => ({ url: url(p), changeFrequency: 'weekly' as const, priority: p === '/' ? 1 : 0.8 })),
     ...CATEGORIES.map((c) => ({ url: url(`/products/${c.slug}`), changeFrequency: 'weekly' as const, priority: 0.7 })),
-    ...ALL_GUIDE_SLUGS.map((slug) => ({ url: url(`/guides/${slug}`), changeFrequency: 'monthly' as const, priority: 0.6 })),
+    // Guides carry the date they were last reviewed: the one lastModified we know for sure.
+    ...GUIDES.map((g) => ({
+      url: url(`/guides/${g.slug}`),
+      lastModified: new Date(`${g.updated}T00:00:00Z`),
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    })),
   ]
 
   try {

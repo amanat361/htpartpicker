@@ -1,3 +1,4 @@
+import { JsonLd, pageMetadata, productJsonLd } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
@@ -34,44 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${p.name} specs and prices`
   const description = describe(p)
   // The share image is ./opengraph-image.tsx (photo or product art, specs, best price).
-  return {
-    title,
-    description,
-    openGraph: { title, description, type: 'website' },
-    twitter: { card: 'summary_large_image', title, description },
-  }
-}
-
-/** schema.org Product, so search results can show the price range. */
-function JsonLd({ p }: { p: FullProduct }) {
-  const prices = p.prices.map((x) => x.price)
-  const data = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: p.name,
-    brand: { '@type': 'Brand', name: p.brand },
-    mpn: p.model,
-    category: CATEGORY_BY_KEY[p.category].label,
-    description: p.summary,
-    ...(p.imageUrl ? { image: p.imageUrl } : {}),
-    ...(prices.length > 0
-      ? {
-          offers: {
-            '@type': 'AggregateOffer',
-            priceCurrency: 'USD',
-            lowPrice: Math.min(...prices),
-            highPrice: Math.max(...prices),
-            offerCount: prices.length,
-          },
-        }
-      : {}),
-  }
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }}
-    />
-  )
+  return pageMetadata({ title, description, path: `/product/${p.slug}` })
 }
 
 async function ProductView({ params }: Props) {
@@ -84,7 +48,7 @@ async function ProductView({ params }: Props) {
 
   return (
     <article className={PAGE_WRAP}>
-      <JsonLd p={data.product} />
+      <JsonLd data={productJsonLd({ ...data.product, categoryLabel: CATEGORY_BY_KEY[data.product.category].label })} />
       <Breadcrumb product={product} />
 
       <div className={PAGE_GRID}>

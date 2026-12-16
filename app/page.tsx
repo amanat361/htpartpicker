@@ -1,3 +1,5 @@
+import { SITE_DESCRIPTION } from '@/lib/site'
+import { pageMetadata } from '@/lib/seo'
 import {
   ArrowRight,
   BookOpen,
@@ -110,6 +112,8 @@ const FEATURES: { title: string; icon: LucideIcon; body: string }[] = [
   { title: 'Guides that get to the point.', icon: BookOpen, body: 'Layouts, power, placement and calibration in plain words.' },
   { title: 'Made for your phone too.', icon: Smartphone, body: 'Check your build in the store aisle, not just at your desk.' },
 ]
+
+export const metadata = pageMetadata({ path: '/', title: 'Build your home theater like a PC', description: SITE_DESCRIPTION })
 
 export default async function Home() {
   const [example, counts] = await Promise.all([getExampleBuild(), getCounts()])
