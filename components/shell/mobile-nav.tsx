@@ -11,6 +11,11 @@ import { CATEGORIES, NAV_LINKS, categoryHref } from './nav'
 import { ThemeSegmented } from './theme'
 import { useViewer } from './use-viewer'
 
+const mobileLinks = [
+  ...NAV_LINKS.filter(({ href }) => href === '/guided'),
+  ...NAV_LINKS.filter(({ href }) => href !== '/guided'),
+]
+
 const rowClass =
   'flex items-center gap-3 rounded-lg px-2.5 py-2.5 text-[15px]/6 font-medium text-fg transition-colors duration-150 hover:bg-raised focus-visible:bg-raised focus-visible:outline-hidden'
 
@@ -41,7 +46,7 @@ export function MobileNav({
         transition
         className="fixed inset-y-0 left-0 flex w-full max-w-[22rem] flex-col bg-panel shadow-pop ring-1 ring-border-strong transition duration-220 ease-out data-closed:-translate-x-full data-leave:duration-180 data-leave:ease-in"
       >
-        <div className="flex h-14 shrink-0 items-center justify-between border-b border-border pr-2 pl-4">
+        <div className="flex h-16 shrink-0 items-center justify-between border-b border-border pr-2 pl-4">
           <Headless.CloseButton as={NextLink} href="/" className="flex items-center rounded-md">
             <Logo />
           </Headless.CloseButton>
@@ -54,6 +59,34 @@ export function MobileNav({
         </div>
 
         <nav aria-label="Main" className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-2 pt-3 pb-6">
+          <ul>
+            {mobileLinks.map(({ label, href, icon: Icon }) => {
+              const current = pathname === href || pathname.startsWith(`${href}/`)
+              return (
+                <li key={href}>
+                  <Headless.CloseButton
+                    as={NextLink}
+                    href={href}
+                    aria-current={current ? 'page' : undefined}
+                    className={cn(rowClass, href === '/guided' ? 'bg-accent-soft text-accent-ink' : current && 'bg-raised')}
+                  >
+                    <Icon aria-hidden="true" strokeWidth={1.75} className={cn('size-[18px] shrink-0', current || href === '/guided' ? 'text-accent-ink' : 'text-fg-subtle')} />
+                    {label}
+                  </Headless.CloseButton>
+                </li>
+              )
+            })}
+          </ul>
+
+          <div className="mx-2.5 my-3 h-px bg-border" />
+
+          <Headless.CloseButton
+            as={NextLink}
+            href="/build"
+            className="mb-3 flex items-center justify-center rounded-lg bg-accent px-3 py-2.5 text-[15px]/6 font-semibold text-accent-fg shadow-card transition-colors duration-150 hover:bg-accent-hover"
+          >
+            Start a build
+          </Headless.CloseButton>
           <p className="px-2.5 pb-1 text-xs/6 font-medium text-fg-subtle">Browse parts</p>
           <ul>
             {CATEGORIES.map((c) => {
@@ -69,27 +102,6 @@ export function MobileNav({
                   >
                     <CategoryIcon name={c.icon} className={cn('size-[18px] shrink-0', current ? 'text-accent-ink' : 'text-fg-subtle')} />
                     {c.plural}
-                  </Headless.CloseButton>
-                </li>
-              )
-            })}
-          </ul>
-
-          <div className="mx-2.5 my-3 h-px bg-border" />
-
-          <ul>
-            {NAV_LINKS.map(({ label, href, icon: Icon }) => {
-              const current = pathname === href || pathname.startsWith(`${href}/`)
-              return (
-                <li key={href}>
-                  <Headless.CloseButton
-                    as={NextLink}
-                    href={href}
-                    aria-current={current ? 'page' : undefined}
-                    className={cn(rowClass, current && 'bg-raised')}
-                  >
-                    <Icon aria-hidden="true" strokeWidth={1.75} className={cn('size-[18px] shrink-0', current ? 'text-accent-ink' : 'text-fg-subtle')} />
-                    {label}
                   </Headless.CloseButton>
                 </li>
               )

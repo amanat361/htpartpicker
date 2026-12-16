@@ -22,6 +22,7 @@ import { parseLayout, speakerSlotQty, DEFAULT_LAYOUT } from '@/lib/catalog/layou
 import { isSlot, SLOTS, slotsForProduct, type Slot } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 import { BuildToastPortal, errorMessage, showBuildToast } from './build-toast'
+import { announceAdded, NextPartHost } from './next-part'
 import { SOUNDBAR_LAYOUT, type BuildWithLines } from './model'
 
 /** What the button needs from a product row (lean or full rows both fit). */
@@ -196,7 +197,7 @@ export function AddToBuildButton({
           },
         })
       } else {
-        showBuildToast({ message: `Added to ${meta.label}`, action: { label: 'View build', href: '/build' } })
+        announceAdded({ slot: target, productName: product.name })
       }
     } catch (e) {
       showBuildToast({ message: errorMessage(e, 'Couldn’t add that part. Try again.'), tone: 'err' })
@@ -243,6 +244,7 @@ export function AddToBuildButton({
           {size === 'sm' ? 'Add' : 'Add to build'}
         </button>
         <BuildToastPortal />
+        <NextPartHost />
       </>
     )
   }
@@ -296,6 +298,7 @@ export function AddToBuildButton({
         </DropdownMenu>
       </Headless.Menu>
       <BuildToastPortal />
+      <NextPartHost />
     </>
   )
 }
