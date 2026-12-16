@@ -8,10 +8,10 @@ import { Tooltip } from '@/components/ui/tooltip'
 import { THEME_COLORS, THEME_STORAGE_KEY as STORAGE_KEY } from './theme-script'
 
 /**
- * Theme: dark by default (a theater room), light, or follow the system.
+ * Theme: light by default (airy white and slate), dark (deep navy), or follow the system.
  *
  * The preference lives in localStorage under "theme". The resolved theme is written to
- * <html data-theme="dark|light"> by THEME_SCRIPT, which runs in <head> before first paint, so the
+ * <html data-theme="light|dark"> by THEME_SCRIPT, which runs in <head> before first paint, so the
  * page never flashes the wrong theme. The CSS tokens in app/globals.css key off data-theme.
  */
 
@@ -22,14 +22,14 @@ const EVENT = 'ht-themechange'
 function readPreference(): ThemePreference {
   try {
     const value = localStorage.getItem(STORAGE_KEY)
-    return value === 'light' || value === 'system' ? value : 'dark'
+    return value === 'dark' || value === 'system' ? value : 'light'
   } catch {
-    return 'dark'
+    return 'light'
   }
 }
 
 function resolve(pref: ThemePreference): 'dark' | 'light' {
-  if (pref === 'system') return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+  if (pref === 'system') return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
   return pref
 }
 
@@ -67,7 +67,7 @@ export function setThemePreference(pref: ThemePreference) {
 }
 
 function subscribe(callback: () => void) {
-  const media = window.matchMedia('(prefers-color-scheme: light)')
+  const media = window.matchMedia('(prefers-color-scheme: dark)')
   const onStorage = (e: StorageEvent) => {
     if (e.key === STORAGE_KEY) {
       apply(readPreference())
@@ -89,7 +89,7 @@ function subscribe(callback: () => void) {
 }
 
 export function useThemePreference(): ThemePreference {
-  return useSyncExternalStore(subscribe, readPreference, () => 'dark')
+  return useSyncExternalStore(subscribe, readPreference, () => 'light')
 }
 
 /**
@@ -105,15 +105,15 @@ export function ThemeSync() {
 }
 
 const OPTIONS: { value: ThemePreference; label: string; icon: LucideIcon }[] = [
-  { value: 'dark', label: 'Dark', icon: Moon },
   { value: 'light', label: 'Light', icon: Sun },
+  { value: 'dark', label: 'Dark', icon: Moon },
   { value: 'system', label: 'System', icon: Monitor },
 ]
 
-/** Icon button in the header that opens a small menu: Dark, Light, System. */
+/** Icon button in the header that opens a small menu: Light, Dark, System. */
 export function ThemeMenu({ className }: { className?: string }) {
   const pref = useThemePreference()
-  const Current = pref === 'light' ? Sun : pref === 'system' ? Monitor : Moon
+  const Current = pref === 'dark' ? Moon : pref === 'system' ? Monitor : Sun
   return (
     <Headless.Menu>
       <Tooltip content="Theme" side="bottom">

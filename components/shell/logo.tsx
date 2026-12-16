@@ -2,7 +2,7 @@ import { cn } from '@/lib/ui/cn'
 
 /**
  * The mark: a screen with a speaker cabinet standing in front of its corner. The woofer ring is
- * the one spot of amber, the light of the room.
+ * the one spot of accent indigo.
  */
 export function LogoMark({ className }: { className?: string }) {
   return (

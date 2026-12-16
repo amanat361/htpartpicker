@@ -42,17 +42,16 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  // The app is dark unless the visitor picks light, so the bar starts dark whatever the OS says.
-  // THEME_SCRIPT and ThemeSync update the meta tag when the light theme is applied.
-  themeColor: THEME_COLORS.dark,
-  colorScheme: 'dark light',
+  // Match the default palette until the inline script applies a saved preference.
+  themeColor: THEME_COLORS.light,
+  colorScheme: 'light dark',
 }
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html
       lang="en"
-      data-theme="dark"
+      data-theme="light"
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >

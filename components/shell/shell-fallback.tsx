@@ -19,12 +19,12 @@ export function ShellFallback() {
  */
 export function HeaderFallback() {
   return (
-    <div className="border-b border-transparent">
-      <div className="mx-auto flex h-14 max-w-7xl items-center gap-2 px-4 sm:px-6 lg:px-8">
+    <div className="border-b border-border bg-panel">
+      <div className="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:px-6 lg:px-8">
         <span className="size-9 lg:hidden" />
-        <Logo compact className="mr-3" />
+        <Logo compact className="mr-4 xl:mr-6" />
         <div className="hidden items-center gap-3 lg:flex">
-          {[92, 96, 104, 132, 48].map((w) => (
+          {[100, 104, 112, 52, 56].map((w) => (
             <Skeleton key={w} className="h-4 rounded" style={{ width: w }} />
           ))}
         </div>

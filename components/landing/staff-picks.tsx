@@ -19,20 +19,23 @@ export function StaffPicks() {
   if (picks !== undefined && picks.length === 0) return null
 
   return (
-    <section aria-labelledby="staff-picks-heading" className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
-      <div className="flex items-end justify-between gap-4">
-        <h2 id="staff-picks-heading" className="text-2xl/8 font-semibold tracking-tight text-fg">
-          Staff picks
-        </h2>
+    <section aria-labelledby="staff-picks-heading" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+        <div className="max-w-2xl">
+          <h2 id="staff-picks-heading" className="text-3xl/9 font-semibold tracking-[-0.025em] text-fg sm:text-4xl/tight">
+            Staff picks
+          </h2>
+          <p className="mt-3 text-base/7 text-fg-muted">Complete builds to clone and make your own.</p>
+        </div>
         <NextLink
           href="/builds"
-          className="inline-flex shrink-0 items-center gap-1 rounded-md text-sm font-medium text-fg-muted transition-colors hover:text-fg"
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-md text-sm/6 font-semibold text-fg-muted transition-colors hover:text-fg"
         >
           All community builds
           <ArrowRight aria-hidden="true" className="size-4" />
         </NextLink>
       </div>
-      <ul className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+      <ul className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
         {picks === undefined
           ? Array.from({ length: SHOWN }, (_, i) => (
               <li key={i} className={i === 2 ? 'sm:max-lg:hidden' : undefined}>

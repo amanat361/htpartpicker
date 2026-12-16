@@ -2,7 +2,7 @@ import NextLink from 'next/link'
 import { Logo } from './logo'
 import { CATEGORIES, NAV_LINKS, categoryHref } from './nav'
 
-const linkClass = 'text-sm/6 text-fg-muted transition-colors duration-150 hover:text-fg'
+const linkClass = 'rounded-sm text-sm/6 text-fg-muted transition-colors duration-150 hover:text-fg'
 
 export function SiteFooter() {
   const columns: { heading: string; links: { label: string; href: string }[] }[] = [
@@ -19,7 +19,7 @@ export function SiteFooter() {
       ],
     },
     {
-      heading: 'Learn',
+      heading: 'Community',
       links: [
         ...NAV_LINKS.filter((l) => l.href === '/builds' || l.href === '/guides'),
         { label: 'My builds', href: '/account' },
@@ -28,35 +28,48 @@ export function SiteFooter() {
   ]
 
   return (
-    <footer className="mt-auto border-t border-border">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 pt-12 pb-10 sm:px-6 md:grid-cols-[1.4fr_repeat(3,1fr)] lg:px-8">
+    <footer className="mt-auto border-t border-border bg-panel">
+      <div className="mx-auto grid max-w-7xl gap-x-8 gap-y-12 px-4 pt-14 pb-12 sm:px-6 md:grid-cols-[1.5fr_repeat(3,1fr)] lg:px-8 lg:pt-16">
         <div className="max-w-xs">
-          <NextLink href="/" className="inline-flex items-center rounded-md">
+          <NextLink href="/" className="inline-flex items-center rounded-md" aria-label="HT Part Picker home">
             <Logo />
           </NextLink>
-          <p className="mt-3 text-sm/6 text-fg-muted">
+          <p className="mt-4 text-sm/6 text-fg-muted">
             Pick the parts for your home theater, check they work together and see the best price.
           </p>
         </div>
-        {columns.map((col) => (
-          <div key={col.heading}>
-            <h2 className="text-sm/6 font-medium text-fg">{col.heading}</h2>
-            <ul className="mt-2 space-y-1">
-              {col.links.map((l) => (
-                <li key={l.href}>
-                  <NextLink href={l.href} className={linkClass}>
-                    {l.label}
-                  </NextLink>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
+        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:contents">
+          {columns.map((col) => (
+            <div key={col.heading}>
+              <h2 className="text-sm/6 font-semibold text-fg">{col.heading}</h2>
+              <ul className="mt-3 space-y-2">
+                {col.links.map((l) => (
+                  <li key={l.href}>
+                    <NextLink href={l.href} className={linkClass}>
+                      {l.label}
+                    </NextLink>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
       </div>
-      <div className="border-t border-border">
-        <div className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-5 text-xs/5 text-fg-subtle sm:flex-row sm:justify-between sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col gap-2 border-t border-border py-6 text-sm/6 text-fg-subtle md:flex-row md:items-center md:justify-between">
           <p>Prices are snapshots from retailers and change often. Check the store before you buy.</p>
-          <p className="tabular-nums">© 2026 HT Part Picker</p>
+          <p className="tabular-nums">
+            © 2026 HT Part Picker. Made by{' '}
+            <a
+              href="https://www.firewave.dev"
+              target="_blank"
+              rel="noreferrer noopener"
+              className="rounded-sm font-medium text-fg-muted transition-colors hover:text-fg"
+            >
+              Firewave
+            </a>
+            .
+          </p>
         </div>
       </div>
     </footer>
