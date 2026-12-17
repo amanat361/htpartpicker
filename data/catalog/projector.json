@@ -13,6 +13,11 @@
         "retailer": "ProjectorScreen.com",
         "price": 5999,
         "url": "https://www.projectorscreen.com/products/epson-ls12000-4k-home-theater-laser-projector-with-2700-lumens-black"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 5999,
+        "url": "https://www.audioadvice.com/products/epson-pro-cinema-ls12000-4k-pro-uhd-laser-projector-new?variant=42320309256276"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -271,10 +276,15 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 5999.95,
-        "url": "https://www.projectorscreen.com/products/jvc-dla-nz500-d-ila-4k-laser-projector-for-home-theaters-with-2000-lumens-same-as-rs1200"
+        "url": "https://www.projectorscreen.com/products/jvc-dla-nz500-d-ila-4k-laser-projector-for-home-theaters-with-2000-lumens-same-as-rs1200?variant=46493366780078"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 5999.95,
+        "url": "https://www.audioadvice.com/products/jvc-dla-nz500-d-ila-laser-projector?variant=42542297907284"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.jvc.com/usa/projectors/procision/dla-nz500/",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/JVC_DLANZ500.png",
     "summary": "The entry point to JVC's native 4K D-ILA laser line. It is the pick for dark rooms where black level matters more than brightness.",
@@ -324,6 +334,11 @@
         "retailer": "ProjectorScreen.com",
         "price": 7999.95,
         "url": "https://www.projectorscreen.com/products/jvc-dla-nz700-4k-home-theater-laser-projector-with-2300-lumens-and-hdr10-same-as-rs2200"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 7999.95,
+        "url": "https://www.audioadvice.com/products/jvc-dla-nz700-d-ila-laser-projector?variant=42613493235796"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -375,10 +390,15 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 18999.95,
-        "url": "https://www.projectorscreen.com/products/jvc-dla-nz800-d-ila-8k-laser-projector-for-home-theaters-with-2700-lumens-same-as-rs3200"
+        "url": "https://www.projectorscreen.com/products/jvc-dla-nz800-d-ila-8k-laser-projector-for-home-theaters-with-2700-lumens-same-as-rs3200?variant=46493097590958"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 18999.95,
+        "url": "https://www.audioadvice.com/products/jvc-dla-nz800-8k-home-theater-projector?variant=42305316061268"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.jvc.com/usa/projectors/procision/dla-nz800/",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/NZ-Main_797c0f1c-4391-4b72-96eb-3b9d3f0001bc.jpg",
     "summary": "JVC's 8K e-shift laser projector for high-end rooms and large screens. It takes 8K60 and 4K120 input.",
@@ -427,10 +447,20 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 5998,
-        "url": "https://www.projectorscreen.com/products/sony-vplxw5000es-4k-uhd-laser-home-theater-projector-with-native-4k-sxrd-panel-124-2000-lumens-black"
+        "url": "https://www.projectorscreen.com/products/sony-vplxw5000es-4k-uhd-laser-home-theater-projector-with-native-4k-sxrd-panel-124-2000-lumens-black?variant=46492871655598"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 5998,
+        "url": "https://www.audioadvice.com/products/sony-vpl-xw5000es-native-4k-sxrd-laser-projector-black?variant=41288663269460"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 5998,
+        "url": "https://listenup.com/products/sony-vplxw5000es-4k-hdr-laser-home-theater-projector-with-native-4k-sxrd-panel?variant=42136350720159"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.sony.ca/en/electronics/projector/vpl-xw5000es/specifications",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/VPLXW5000ES-B.png",
     "summary": "Sony's entry native 4K laser projector, with a manual zoom lens and no lens shift to fuss over. Easy to set up for a first dedicated theater.",
@@ -579,11 +609,21 @@
     "prices": [
       {
         "retailer": "ProjectorScreen.com",
-        "price": 15998,
-        "url": "https://www.projectorscreen.com/products/sony-vpl-xw6100es-bravia-8-4k-hdr-laser-projector-for-home-theaters-with-native-4k-sxrd-panel-124-2700-lumens-black"
+        "price": 11998,
+        "url": "https://www.projectorscreen.com/products/sony-vpl-xw6100es-w-bravia-8-4k-hdr-laser-projector-for-home-theaters-with-native-4k-sxrd-panel-124-2700-lumens-white?variant=46493367959726"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 11998,
+        "url": "https://www.audioadvice.com/products/sony-bravia-projector-8-4k-hdr-laser-home-theater-projector?variant=41587102253140"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 11998,
+        "url": "https://listenup.com/products/sony-vpl-xw6100w-bravia-projector-8-4k-hdr-laser-home-theater-projector-with-native-4k-sxrd-panel?variant=46696637857951"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://electronics.sony.ca/tv-video/projectors/all-projectors/p/vplxw6100es-w",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/VPL-XW6100ES-B.webp",
     "summary": "The newer replacement for the XW6000ES, with a brighter laser and Sony's XR processor.",
@@ -631,7 +671,7 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 2199,
-        "url": "https://www.projectorscreen.com/products/benq-tk710sti-4k-laser-hdr-gaming-short-throw-projector-with-3200-lumens"
+        "url": "https://www.projectorscreen.com/products/benq-tk710sti-4k-laser-hdr-gaming-short-throw-projector-with-3200-lumens?variant=46493341712558"
       },
       {
         "retailer": "AVI-SPL",
@@ -687,10 +727,10 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 6999,
-        "url": "https://www.projectorscreen.com/products/benq-w5850-4k-laser-home-cinema-projector-with-hdr-pro-2600-lumens"
+        "url": "https://www.projectorscreen.com/products/benq-w5850-4k-laser-home-cinema-projector-with-hdr-pro-2600-lumens?variant=47576604115118"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.benq.com/en-us/projector/cinema/w5850.html",
     "imageUrl": "https://image.benq.com/is/image/benqco/w5850-right30?fmt=png-alpha&wid=1000",
     "summary": "A 4K laser DLP home cinema projector with a shorter throw than its predecessor, so it fits smaller rooms. A 200 in image needs about 14.5 ft.",
@@ -781,7 +821,7 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 1299,
-        "url": "https://www.projectorscreen.com/products/optoma-uhd35stx-4k-uhd-short-throw-home-and-gaming-projector-3600-lumens-124-240hz-refresh-rate-124-4-2ms-lag-time"
+        "url": "https://www.projectorscreen.com/products/optoma-uhd35stx-4k-uhd-short-throw-home-and-gaming-projector-3600-lumens-124-240hz-refresh-rate-124-4-2ms-lag-time?variant=46492871590062"
       },
       {
         "retailer": "AVI-SPL",
@@ -842,7 +882,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.optomausa.com/product/cinemax-d2",
-    "imageUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0567/9779/0374/files/CinemaX-D2_angle_right_425.jpg?v=1699067964",
     "summary": "A 4K ultra short throw laser projector with three HDMI inputs and eARC. Optoma and ProjectorCentral list it as discontinued.",
     "highlights": [
       "3,000 lumens, laser light source",
@@ -888,10 +928,10 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 2349,
-        "url": "https://www.projectorscreen.com/products/hisense-px3-pro-dolby-vision-3d-triple-laser-4k-ultra-short-throw-ust-projector-3000-lumens"
+        "url": "https://www.projectorscreen.com/products/hisense-px3-pro-dolby-vision-3d-triple-laser-4k-ultra-short-throw-ust-projector-3000-lumens?variant=46493097492654"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://hisense-canada.com/-/px3-pro",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/hisense-px3-pro.jpg",
     "summary": "A triple-laser ultra short throw projector with Dolby Vision, 4K120 gaming and 50 W Harman Kardon speakers. A good living room TV replacement.",
@@ -992,10 +1032,10 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 2999,
-        "url": "https://www.projectorscreen.com/products/xgimi-horizon-30-max"
+        "url": "https://www.projectorscreen.com/products/xgimi-horizon-30-max?variant=67681552400558"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://us.xgimi.com/products/horizon-30-max",
     "imageUrl": "https://us.xgimi.com/cdn/shop/files/HORIZON30Max_1460d89a-66e8-4391-81bc-d0f31de47703_1200x1200.png",
     "summary": "A bright RGB triple-laser projector with a dual iris, replacing the older Horizon S Max. It is a standard-throw model that works as a living room or theater projector.",
@@ -1042,10 +1082,10 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 1699,
-        "url": "https://www.projectorscreen.com/products/xgimi-aura-2-ultra-short-throw-4k-laser-projector-2300-lumens-imax-enhanced-google-tv-black"
+        "url": "https://www.projectorscreen.com/products/xgimi-aura-2-ultra-short-throw-4k-laser-projector-2300-lumens-imax-enhanced-google-tv-black?variant=47036814753966"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/aura2gtvblack.jpg",
     "summary": "A 4K ultra short throw laser projector with Google TV and IMAX Enhanced support. It is capped at 60 Hz, so it is a movie projector more than a gaming one.",

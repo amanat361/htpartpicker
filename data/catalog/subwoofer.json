@@ -12,10 +12,25 @@
       {
         "retailer": "Manufacturer",
         "price": 599.99,
-        "url": "https://www.svsound.com/products/sb-1000-pro-subwoofer"
+        "url": "https://www.svsound.com/products/sb-1000-pro-subwoofer?variant=38064755212477"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 599,
+        "url": "https://www.audioadvice.com/products/svs-sb-1000-pro-subwoofer-black-ash?variant=41288392900692"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 599,
+        "url": "https://listenup.com/products/sb1000pro-subwoofer-1?variant=41924906156191"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 599.99,
+        "url": "https://www.projectorscreen.com/products/svs-sb-1000-pro-12-powered-subwoofer-with-digital-processing-and-parametric-equalization-controls-black-ash?variant=46493288399022"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.svsound.com/products/sb-1000-pro-subwoofer",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/sb-1000-pro-ba.png?v=1612802282",
     "summary": "The smallest sealed sub in SVS's Pro line. A good first real subwoofer for a small to mid-size room where tight, musical bass matters more than chest-rattling output.",
@@ -53,10 +68,30 @@
       {
         "retailer": "Manufacturer",
         "price": 899.99,
-        "url": "https://www.svsound.com/products/sb-2000-pro"
+        "url": "https://www.svsound.com/products/sb-2000-pro?variant=31456365936749"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 899,
+        "url": "https://www.audioadvice.com/products/svs-sb-2000-pro-subwoofer-black-ash?variant=41288101068884"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 899,
+        "url": "https://listenup.com/products/sb2000pro-subwoofer?variant=41710033076383"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 899.99,
+        "url": "https://www.projectorscreen.com/products/svs-sb-2000-pro-powered-subwoofer-with-app-control-black-ash?variant=46493288988846"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 899,
+        "url": "https://www.worldwidestereo.com/products/svs-sb-2000-pro-550-watt-dsp-controlled-12-sealed-subwoofer-black-ash?variant=47082967990583"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.svsound.com/products/sb-2000-pro",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/sb-2000-pro-ba.png?v=1575925287",
     "summary": "A compact sealed sub with a lot more amplifier than the 1000 Pro. Fits a small cabinet footprint and goes properly low for movies.",
@@ -94,10 +129,20 @@
       {
         "retailer": "Manufacturer",
         "price": 849.99,
-        "url": "https://www.svsound.com/products/pb-1000-pro-subwoofer"
+        "url": "https://www.svsound.com/products/pb-1000-pro-subwoofer?variant=44853008892093"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 849,
+        "url": "https://listenup.com/products/subwoofer-12-ported-black?variant=41848402378911"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 849.99,
+        "url": "https://www.projectorscreen.com/products/svs-pb-1000-pro-ported-box-powered-subwoofer-12-black-ash?variant=46493382312110"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.svsound.com/products/pb-1000-pro-subwoofer",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/pb-1000-pro-ba.png?v=1614310984",
     "summary": "Ported version of the entry Pro sub. Digs lower and plays louder than the sealed SB-1000 Pro for movies, at the cost of a bigger cabinet.",
@@ -135,10 +180,30 @@
       {
         "retailer": "Manufacturer",
         "price": 1199.99,
-        "url": "https://www.svsound.com/products/pb-2000-pro"
+        "url": "https://www.svsound.com/products/pb-2000-pro?variant=44828452421821"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1199,
+        "url": "https://www.audioadvice.com/products/svs-pb-2000-pro-subwoofer?variant=41289408708692"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1199,
+        "url": "https://listenup.com/products/12inported-subwoofer-black-ash?variant=41843037503647"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1199.99,
+        "url": "https://www.projectorscreen.com/products/svs-pb-2000-pro-ported-box-powered-subwoofer-with-app-control-black-ash?variant=46493382279342"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1199,
+        "url": "https://www.worldwidestereo.com/products/svs-pb-2000-pro-12-ported-subwoofer-premium-black-ash?variant=46685476651319"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.svsound.com/products/pb-2000-pro",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/pb-2000-pro.png?v=1738707106",
     "summary": "The popular home theater workhorse from SVS: ported, 550W, and deep enough for explosive movie bass in medium to large rooms.",
@@ -176,10 +241,10 @@
       {
         "retailer": "Manufacturer",
         "price": 699.99,
-        "url": "https://www.svsound.com/products/3000-micro-subwoofer"
+        "url": "https://www.svsound.com/products/3000-micro-subwoofer?variant=39300459364541"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.svsound.com/products/3000-micro-subwoofer",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/3kmicro-wg.png?v=1766155926",
     "summary": "A small cube sub with two opposing drivers to cancel cabinet vibration. For people who want strong bass but not a big black box in the room.",
@@ -218,6 +283,11 @@
         "retailer": "Manufacturer",
         "price": 999.99,
         "url": "https://www.svsound.com/products/3000-micro-revolution-subwoofer"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 999,
+        "url": "https://listenup.com/products/svs-3000-micro-r-evolution-subwoofer?variant=62746968129695"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -259,6 +329,11 @@
         "retailer": "Manufacturer",
         "price": 1299.99,
         "url": "https://www.svsound.com/products/sb-3000-revolution-subwoofer"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1299.99,
+        "url": "https://www.projectorscreen.com/products/svs-sb-3000r-evolution-powered-subwoofer-with-app-control-black-ash?variant=47388534800558"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -341,6 +416,11 @@
         "retailer": "Manufacturer",
         "price": 1999.99,
         "url": "https://www.svsound.com/products/sb-5000-revolution-subwoofer"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1999.99,
+        "url": "https://www.projectorscreen.com/products/svs-sb-5000r-powered-subwoofer-with-app-control-black-ash?variant=46493415276718"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -504,10 +584,10 @@
       {
         "retailer": "Manufacturer",
         "price": 729,
-        "url": "https://www.hsuresearch.com/products/vtf-2-mk5-subwoofer"
+        "url": "https://www.hsuresearch.com/products/vtf-2-mk5-subwoofer?variant=44946789400873"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.hsuresearch.com/products/vtf-2-mk5-subwoofer",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/8849/4889/files/low-resvtf2-c.jpg?v=1710881850",
     "summary": "The cheapest HSU and one of the best-value 12-inch subs for the money. Variable port tuning lets you trade depth for output, or run it sealed.",
@@ -545,10 +625,10 @@
       {
         "retailer": "Manufacturer",
         "price": 1049,
-        "url": "https://www.hsuresearch.com/products/vtf-3-mk5-hp-subwoofer"
+        "url": "https://www.hsuresearch.com/products/vtf-3-mk5-hp-subwoofer?variant=44946181030185"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.hsuresearch.com/products/vtf-3-mk5-hp-subwoofer",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/8849/4889/files/307A7562-Edit-Edit.jpg?v=1710877595",
     "summary": "A long-time home theater favorite: a 15-inch ported sub with a 600W amp at a price that undercuts most rivals. Big, plain cabinet and strong output.",
@@ -586,10 +666,10 @@
       {
         "retailer": "Manufacturer",
         "price": 949,
-        "url": "https://www.hsuresearch.com/products/uls-15-mk2-subwoofer"
+        "url": "https://www.hsuresearch.com/products/uls-15-mk2-subwoofer?variant=44946747097385"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.hsuresearch.com/products/uls-15-mk2-subwoofer",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/8849/4889/files/307A7486-Edit-Edit.jpg?v=1710875258",
     "summary": "HSU's sealed 15-inch sub, popular for music and in recording studios. Compact for a 15, with balanced XLR inputs.",
@@ -627,10 +707,10 @@
       {
         "retailer": "Manufacturer",
         "price": 1249,
-        "url": "https://www.hsuresearch.com/products/vtf-tn1"
+        "url": "https://www.hsuresearch.com/products/vtf-tn1?variant=47553916371241"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.hsuresearch.com/products/vtf-tn1",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/8849/4889/files/tn-1anglesquare_ec708d08-21a6-4a57-9ae8-dd430d3a8607.jpg?v=1710430553",
     "summary": "HSU's top sub and the replacement for the VTF-15H MK2. A tall 15-inch ported cabinet with down-firing ports, tuned to go below 15Hz.",
@@ -791,10 +871,25 @@
       {
         "retailer": "Manufacturer",
         "price": 699,
-        "url": "https://www.rel.net/products/ht-1003-mkii"
+        "url": "https://www.rel.net/products/ht-1003-mkii?variant=50056536588504"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 699,
+        "url": "https://www.audioadvice.com/products/rel-acoustics-ht-1003-mkii-subwoofer?variant=41669119344724"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 699,
+        "url": "https://listenup.com/products/rel-ht-1003-mkii-subwoofer?variant=62859313086623"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 699,
+        "url": "https://www.audioadvisor.com/products/rel-acoustics-ht-1003-mkii-subwoofer-black?variant=45983088705709"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.rel.net/products/ht-1003-mkii",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0702/9293/0776/files/1003_MKII.png?v=1763409114",
     "summary": "REL's entry home theater sub, sealed with a 10-inch driver and a 300W amp. Small footprint, built for small and mid-sized rooms.",
@@ -832,10 +927,25 @@
       {
         "retailer": "Manufacturer",
         "price": 999,
-        "url": "https://www.rel.net/products/ht-1205-mkii"
+        "url": "https://www.rel.net/products/ht-1205-mkii?variant=50056537800920"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 999,
+        "url": "https://www.audioadvice.com/products/rel-acoustics-ht-1205-mkii-subwoofer?variant=41669330927700"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 999,
+        "url": "https://listenup.com/products/rel-ht-1205-mkii-subwoofer?variant=62859309940895"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 999,
+        "url": "https://www.audioadvisor.com/products/rel-acoustics-ht-1205-mkii-subwoofer-black?variant=45981547364525"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.rel.net/products/ht-1205-mkii",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0702/9293/0776/files/1205-MKII-WHITE-1.png?v=1762274548",
     "summary": "A compact 12-inch sealed theater sub with 500W. A solid middle choice for people who want REL speed in a movie system.",
@@ -915,6 +1025,11 @@
         "retailer": "Abt",
         "price": 449.99,
         "url": "https://www.abt.com/Klipsch-R-121SW-Subwoofer-1070408/p/186795.html"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 449.99,
+        "url": "https://www.audioadvisor.com/products/klipsch-r-121sw-subwoofer?variant=45981997072557"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -956,6 +1071,16 @@
         "retailer": "Abt",
         "price": 899.99,
         "url": "https://www.abt.com/Klipsch-Reference-Premiere-12-High-Excursion-Subwoofer-1070646/p/190489.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 899.99,
+        "url": "https://listenup.com/products/klipsch-rp-1200sw-12-high-excursion-subwoofer?variant=42991178809503"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 899.99,
+        "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-1200sw-subwoofer?variant=45980513992877"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -996,12 +1121,17 @@
       {
         "retailer": "Audio Advisor",
         "price": 1249.99,
-        "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-1400sw-subwoofer"
+        "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-1400sw-subwoofer?variant=45982938202285"
       },
       {
         "retailer": "Audiolab",
         "price": 1249.99,
         "url": "https://audiolab.com/collections/subwoofers-sale/products/klipsch-rp-1400sw-14-high-excursion-subwoofer"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1549.99,
+        "url": "https://listenup.com/products/klipsch-reference-premiere-rp-1400sw-14-high-excursion-subwoofer?variant=42993305452703"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1043,6 +1173,11 @@
         "retailer": "Abt",
         "price": 1099.99,
         "url": "https://www.abt.com/Klipsch-Reference-Premiere-Compact-14-Inch-Powered-Subwoofer-in-Ebony-Vinyl-Each-1080555/p/253179.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1099.99,
+        "url": "https://www.audioadvice.com/products/klipsch-rp-1400csw-reference-premiere-compact-subwoofer-ebony-each?variant=47738690797652"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1330,6 +1465,11 @@
         "retailer": "Abt",
         "price": 349,
         "url": "https://www.abt.com/Polk-Audio-Subwoofer-10-Inch-Powered-High-performance-in-Black-3006480100101/p/202701.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 349,
+        "url": "https://listenup.com/products/polk-monitor-xt10-powered-subwoofer?variant=45218355183775"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1370,10 +1510,20 @@
       {
         "retailer": "Manufacturer",
         "price": 1699.99,
-        "url": "https://us.kef.com/products/kc62-subwoofer"
+        "url": "https://us.kef.com/products/kc62-subwoofer?variant=67817952706809"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1699.99,
+        "url": "https://www.audioadvice.com/products/kef-kc62-subwoofer-carbon-black?variant=41288711340116"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1699.99,
+        "url": "https://listenup.com/products/kef-kc62-subwoofer?variant=44955165950111"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://us.kef.com/products/kc62-subwoofer",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/kc62-subwoofer_sp3949h_product__front-side.png?v=1787120376",
     "summary": "A tiny cube with two opposing 6.5-inch drivers and 1,000W of amp, built for people who want deep bass out of a box the size of a football. Expensive for its size, but reaches very low.",
@@ -1411,10 +1561,20 @@
       {
         "retailer": "Manufacturer",
         "price": 699.99,
-        "url": "https://us.kef.com/products/kube-10-mie-subwoofer"
+        "url": "https://us.kef.com/products/kube-10-mie-subwoofer?variant=67817939140857"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 699.99,
+        "url": "https://www.audioadvice.com/products/kef-kube-10-mie-subwoofer-black?variant=41289947578452"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 699.99,
+        "url": "https://listenup.com/products/kef-kube-10-10-inch-powered-subwoofer?variant=44999560986783"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://us.kef.com/products/kube-10-mie-subwoofer",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/kube-10-mie-subwoofer_sp4074b0_product__front-side.png?v=1787053907",
     "summary": "A sealed 10-inch sub with KEF's DSP tuning. A tidy, good-looking pick for small to mid-size rooms; KEF's own price shows a discount from $899.99 right now.",
@@ -1453,6 +1613,21 @@
         "retailer": "Manufacturer",
         "price": 2900,
         "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/db4s"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 2900,
+        "url": "https://listenup.com/products/db4s-10-subwoofer?variant=42021040816287"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2900,
+        "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-db4s-satin-white-fp39675?variant=46493032415406"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 2900,
+        "url": "https://www.audioadvisor.com/products/bowers-wilkins-db4s-powered-subwoofer?variant=47539964477613"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1494,6 +1669,16 @@
         "retailer": "Paragon Sight & Sound",
         "price": 1200,
         "url": "https://www.paragonsns.com/products/jl-audio-d110"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1200,
+        "url": "https://www.audioadvice.com/products/jl-audio-d110-ash-10-subwoofer-sealed-enclosure-750w-rms-amplifier?variant=41288979480660"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1200,
+        "url": "https://listenup.com/products/jl-audio-dominion-d110-ash-10-powered-subwoofer-black-ash?variant=44816464838815"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1535,6 +1720,11 @@
         "retailer": "Paragon Sight & Sound",
         "price": 899,
         "url": "https://www.paragonsns.com/products/jl-audio-d108"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1000,
+        "url": "https://listenup.com/products/jl-audio-dominion-d108-ash-8-inch-powered-subwoofer-black-ash?variant=44816461103263"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1681,6 +1871,16 @@
         "retailer": "Abt",
         "price": 349.99,
         "url": "https://www.abt.com/Kanto-8-Vinyl-Black-Updated-SUB8-Powered-Subwoofer-2022-SUB8VMB/p/184870.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 349.99,
+        "url": "https://listenup.com/products/sub8-2022-sealed-powered-subwoofer-300w-peak-power-8-woofer?variant=41999892643999"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 349.99,
+        "url": "https://www.projectorscreen.com/products/kanto-living-sub8-8-300w-subwoofer-matte-white?variant=46493151854766"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1721,10 +1921,10 @@
       {
         "retailer": "ProjectorScreen.com",
         "price": 279,
-        "url": "https://projectorscreen.com/elac-debut-2-0-s10-2-10-in-200w-subwoofer"
+        "url": "https://www.projectorscreen.com/products/elac-debut-2-0-s10-2-10-200w-subwoofer-matte-black?variant=47558040191150"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://m.media-amazon.com/images/I/71qPzDbmhAL._AC_SL1500_.jpg",
     "summary": "Andrew Jones' budget 10-inch sub and the current model after the discontinued Debut S10EQ. Does the basics for a small room or an entry-level surround system.",
@@ -1762,7 +1962,7 @@
       {
         "retailer": "Worldwide Stereo",
         "price": 248,
-        "url": "https://www.worldwidestereo.com/products/sony-sa-cs9m2-10-inch-active-subwoofer"
+        "url": "https://www.worldwidestereo.com/products/sony-sa-cs9m2-10-inch-active-subwoofer?variant=53540563353911"
       },
       {
         "retailer": "Datavision",
@@ -1909,7 +2109,33 @@
     "family": "svs-3000",
     "releaseYear": 2018,
     "msrp": 1499.99,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 1799.99,
+        "url": "https://www.audioadvice.com/products/svs-pb-3000-r-evolution-13-subwoofer-black-ash?variant=42831525118036"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1799,
+        "url": "https://listenup.com/products/svs-pb3000r-evolution-13-ported-subwoofer-black?variant=62652868427935"
+      },
+      {
+        "retailer": "Manufacturer",
+        "price": 1799.99,
+        "url": "https://www.svsound.com/products/pb-3000-revolution-subwoofer?variant=46278378782909"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1799.99,
+        "url": "https://www.projectorscreen.com/products/svs-pb-3000-revolution-ported-powered-subwoofer-black-ash?variant=50533898191022"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1799,
+        "url": "https://www.worldwidestereo.com/products/svs-pb-3000-r-evolution-13-ported-subwoofer-black-ash?variant=51596063080759"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.svsound.com/products/pb-3000",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/pb-3000_1.png?v=1578510803",
@@ -1944,7 +2170,28 @@
     "family": "svs-3000",
     "releaseYear": 2018,
     "msrp": 999.99,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 1299,
+        "url": "https://www.audioadvice.com/products/svs-sb-3000-r-evolution-13-subwoofer?variant=42831571746900"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1299,
+        "url": "https://listenup.com/products/svs-sb3000r-evolution-13-sealed-subwoofer?variant=62652868395167"
+      },
+      {
+        "retailer": "Manufacturer",
+        "price": 1299.99,
+        "url": "https://www.svsound.com/products/sb-3000-revolution-subwoofer?variant=46271531090109"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1299,
+        "url": "https://www.worldwidestereo.com/products/svs-sb-3000-r-evolution-13-powered-subwoofer-black-ash?variant=51596063113527"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.svsound.com/products/sb-3000",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0921/3560/products/sb-3000_1.png?v=1767117791",
@@ -2403,7 +2650,7 @@
       {
         "retailer": "Manufacturer",
         "price": 1399.99,
-        "url": "https://www.svsound.com/products/pb12-plus"
+        "url": "https://www.svsound.com/products/pb12-plus?variant=9532232707"
       }
     ],
     "priceCheckedAt": "2026-12-16",

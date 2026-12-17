@@ -147,16 +147,21 @@
   "releaseYear": 2021,
   "msrp": 599.99,
   "prices": [
-   {
-    "retailer": "Sweetwater",
-    "price": 419.99,
-    "url": "https://www.sweetwater.com/store/detail/RP5000FIIEb"
-   },
-   {
-    "retailer": "Abt",
-    "price": 599.99,
-    "url": "https://www.abt.com/Klipsch-RP-5000F-II-Reference-Premiere-Ebony-Floorstanding-Speaker-Each-1070015/p/176012.html"
-   }
+    {
+      "retailer": "Sweetwater",
+      "price": 419.99,
+      "url": "https://www.sweetwater.com/store/detail/RP5000FIIEb"
+    },
+    {
+      "retailer": "Abt",
+      "price": 599.99,
+      "url": "https://www.abt.com/Klipsch-RP-5000F-II-Reference-Premiere-Ebony-Floorstanding-Speaker-Each-1070015/p/176012.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 599.99,
+      "url": "https://listenup.com/products/klipsch-rp-5000f-ii-reference-premiere-ii-floorstanding-speaker?variant=42186524754079"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.klipsch.com/products/rp-5000f-ii-floorstanding-speaker/",
@@ -313,21 +318,26 @@
   "releaseYear": 2021,
   "msrp": 699.99,
   "prices": [
-   {
-    "retailer": "Sweetwater",
-    "price": 489.99,
-    "url": "https://www.sweetwater.com/store/detail/RP600MIIWal"
-   },
-   {
-    "retailer": "Target",
-    "price": 649.0,
-    "url": "https://www.target.com/p/-/A-86792486"
-   },
-   {
-    "retailer": "Best Buy",
-    "price": 699.99,
-    "url": "https://www.bestbuy.com/product/klipsch-rp-600m-ii-reference-premiere-dual-6-5-400-watt-passive-2-way-bookshelf-speaker-pair-walnut/JX44FCKVSJ"
-   }
+    {
+      "retailer": "Sweetwater",
+      "price": 489.99,
+      "url": "https://www.sweetwater.com/store/detail/RP600MIIWal"
+    },
+    {
+      "retailer": "Target",
+      "price": 649,
+      "url": "https://www.target.com/p/-/A-86792486"
+    },
+    {
+      "retailer": "Best Buy",
+      "price": 699.99,
+      "url": "https://www.bestbuy.com/product/klipsch-rp-600m-ii-reference-premiere-dual-6-5-400-watt-passive-2-way-bookshelf-speaker-pair-walnut/JX44FCKVSJ"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 699.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-600m-ii-bookshelf-speakers-ebony-pair?variant=45983051645101"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.klipsch.com/products/rp-600m-ii-bookshelf-speakers/",
@@ -370,21 +380,21 @@
   "releaseYear": 2026,
   "msrp": 549.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 549.99,
-    "url": "https://www.klipsch.com/products/rp-5103m-horn-loaded-two-way-monitor/"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 549.99,
-    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-5103m-bookshelf-monitors-pair"
-   },
-   {
-    "retailer": "Audio Advisor",
-    "price": 549.99,
-    "url": "https://www.audioadvisor.com/products/klipsch-rp-5103m-reference-premiere-iii-bookshelf-speakers"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 549.99,
+      "url": "https://www.klipsch.com/products/rp-5103m-horn-loaded-two-way-monitor/"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 549.99,
+      "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-5103m-bookshelf-monitors-pair?variant=47481334464596"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 549.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-rp-5103m-reference-premiere-iii-bookshelf-speakers?variant=68062700863661"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.klipsch.com/products/rp-5103m-horn-loaded-two-way-monitor/",
@@ -427,21 +437,21 @@
   "releaseYear": 2026,
   "msrp": 699.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 699.99,
-    "url": "https://www.klipsch.com/products/rp-6103m-horn-loaded-two-way-monitor/"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 699.99,
-    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-6103m-bookshelf-monitors-pair"
-   },
-   {
-    "retailer": "Audio Advisor",
-    "price": 699.99,
-    "url": "https://www.audioadvisor.com/products/klipsch-rp-6103m-reference-premiere-iii-bookshelf-speakers"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 699.99,
+      "url": "https://www.klipsch.com/products/rp-6103m-horn-loaded-two-way-monitor/"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 699.99,
+      "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-6103m-bookshelf-monitors-pair?variant=47481554370644"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 699.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-rp-6103m-reference-premiere-iii-bookshelf-speakers?variant=68062696833197"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.klipsch.com/products/rp-6103m-horn-loaded-two-way-monitor/",
@@ -484,21 +494,26 @@
   "releaseYear": 2026,
   "msrp": 699.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 699.99,
-    "url": "https://www.klipsch.com/products/rp-6203f-horn-loaded-two-way-floorstanding-speaker/"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 699.99,
-    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-6203f-floor-standing-loudspeaker-each"
-   },
-   {
-    "retailer": "Audio Advisor",
-    "price": 699.99,
-    "url": "https://www.audioadvisor.com/products/klipsch-rp-6203f-reference-premiere-iii-floorstanding-speaker"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 699.99,
+      "url": "https://www.klipsch.com/products/rp-6203f-horn-loaded-two-way-floorstanding-speaker/"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 699.99,
+      "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-6203f-floor-standing-loudspeaker-each?variant=47481485951060"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 699.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-rp-6203f-reference-premiere-iii-floorstanding-speaker"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 699.99,
+      "url": "https://listenup.com/products/klipsch-rp-6203f-floorstanding-speaker?variant=62905484673183"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.klipsch.com/products/rp-6203f-horn-loaded-two-way-floorstanding-speaker/",
@@ -541,16 +556,21 @@
   "releaseYear": 2026,
   "msrp": 799.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 799.99,
-    "url": "https://www.klipsch.com/products/rp-8203f-horn-loaded-two-way-floorstanding-speaker/"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 799.99,
-    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-8203f-floorstanding-loudspeaker-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 799.99,
+      "url": "https://www.klipsch.com/products/rp-8203f-horn-loaded-two-way-floorstanding-speaker/"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 799.99,
+      "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-8203f-floorstanding-loudspeaker-each?variant=47481457639508"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 799.99,
+      "url": "https://listenup.com/products/klipsch-rp-8203f-floorstanding-speaker?variant=62905484378271"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.klipsch.com/products/rp-8203f-horn-loaded-two-way-floorstanding-speaker/",
@@ -593,21 +613,26 @@
   "releaseYear": 2026,
   "msrp": 1299.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 1299.99,
-    "url": "https://www.klipsch.com/products/rp-8263fa-horn-loaded-two-way-dolby-atmos-floorstanding-speaker/"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 1299.99,
-    "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-8263fa-dolby-atmos-floorstanding-loudspeaker-each"
-   },
-   {
-    "retailer": "Audio Advisor",
-    "price": 1299.99,
-    "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-iii-floorstanding-speaker"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 1299.99,
+      "url": "https://www.klipsch.com/products/rp-8263fa-horn-loaded-two-way-dolby-atmos-floorstanding-speaker/"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1299.99,
+      "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-8263fa-dolby-atmos-floorstanding-loudspeaker-each"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 1299.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-iii-floorstanding-speaker"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1299.99,
+      "url": "https://listenup.com/products/klipsch-rp-8263fa-dolby-atmos-floorstanding-speakers?variant=62905509281951"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.klipsch.com/products/rp-8263fa-horn-loaded-two-way-dolby-atmos-floorstanding-speaker/",
@@ -650,18 +675,28 @@
   "releaseYear": 2018,
   "msrp": 699.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 699.99,
-    "url": "https://www.svsound.com/products/prime-tower"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 599.0,
-    "url": "https://www.audioadvice.com/products/svs-prime-tower-speaker"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 599.99,
+      "url": "https://www.svsound.com/products/prime-tower?variant=68136887910589"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 599,
+      "url": "https://www.audioadvice.com/products/svs-prime-tower-speaker?variant=41288117157972"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 699,
+      "url": "https://listenup.com/products/svs-prime-tower-speaker?variant=44405436186783"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 599,
+      "url": "https://www.worldwidestereo.com/products/svs-prime-tower-speaker-each-premium-black-ash?variant=47082946036023"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.svsound.com/products/prime-tower",
   "imageUrl": "https://www.svsound.com/cdn/shop/files/translucent_canvased_prime-tower.png",
   "summary": "A slim 2.5-way tower with a dedicated midrange driver. One of the better towers under $1,500 a pair for movies and music.",
@@ -702,13 +737,13 @@
   "releaseYear": 2018,
   "msrp": 349.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 349.99,
-    "url": "https://www.svsound.com/products/prime-bookshelf"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 349.99,
+      "url": "https://www.svsound.com/products/prime-bookshelf?variant=9533414787"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.svsound.com/products/prime-bookshelf",
   "imageUrl": "https://www.svsound.com/cdn/shop/files/prime-bookshelf-ba.png",
   "summary": "A 6.5 inch bookshelf with real bass for its size. Works as a front speaker on stands or as a surround.",
@@ -749,18 +784,33 @@
   "releaseYear": 2018,
   "msrp": 999.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 999.99,
-    "url": "https://www.svsound.com/products/prime-pinnacle"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 999.0,
-    "url": "https://www.audioadvice.com/products/svs-prime-pinnacle-speaker-black-ash"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 999.99,
+      "url": "https://www.svsound.com/products/prime-pinnacle?variant=14597435949165"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 999,
+      "url": "https://www.audioadvice.com/products/svs-prime-pinnacle-speaker-black-ash?variant=41288116994132"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 999,
+      "url": "https://listenup.com/products/svs-prime-pinnacle-speaker?variant=44405436907679"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 999.99,
+      "url": "https://www.projectorscreen.com/products/svs-prime-pinnacle-floor-standing-speaker-black-ash?variant=50533897830574"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 999,
+      "url": "https://www.worldwidestereo.com/products/svs-prime-pinnacle-floorstanding-speaker-each-black-ash?variant=47082961994039"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.svsound.com/products/prime-pinnacle",
   "imageUrl": "https://www.svsound.com/cdn/shop/files/prime-pinnacle-BA.png",
   "summary": "The large Prime tower, with three 6.5 inch woofers and a 5 inch midrange. Fills a big room and goes down to 29 Hz.",
@@ -801,13 +851,13 @@
   "releaseYear": 2024,
   "msrp": 599.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 599.99,
-    "url": "https://www.svsound.com/products/ultra-evolution-bookshelf"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 599.99,
+      "url": "https://www.svsound.com/products/ultra-evolution-bookshelf?variant=43439332294845"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.svsound.com/products/ultra-evolution-bookshelf",
   "imageUrl": "https://www.svsound.com/cdn/shop/files/ultra-evolution-bookshelf-pair-black_gloss.png",
   "summary": "A premium bookshelf with a diamond-coated tweeter and a 6.5 inch woofer. A top pick for high-end fronts or a stereo pair.",
@@ -849,18 +899,23 @@
   "releaseYear": 2024,
   "msrp": 1499.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 1499.99,
-    "url": "https://www.svsound.com/products/ultra-evolution-tower"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 1499.0,
-    "url": "https://www.audioadvice.com/products/svs-ultra-evolution-tower-floorstanding-loudspeaker-black-oak-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 1499.99,
+      "url": "https://www.svsound.com/products/ultra-evolution-tower?variant=43589046960317"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1499,
+      "url": "https://www.audioadvice.com/products/svs-ultra-evolution-tower-floorstanding-loudspeaker-black-oak-each?variant=41289088434260"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1499,
+      "url": "https://listenup.com/products/svs-ultra-evolution-tower-floor-standing-speakers?variant=62693274517663"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.svsound.com/products/ultra-evolution-tower",
   "imageUrl": "https://www.svsound.com/cdn/shop/files/ultra-evolution-tower-pair-black_gloss.png",
   "summary": "A slim high-end tower with a force-balanced woofer array. Dips to 6 ohms, so pair it with a receiver that handles low impedance.",
@@ -902,18 +957,33 @@
   "releaseYear": 2024,
   "msrp": 2499.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 2499.99,
-    "url": "https://www.svsound.com/products/ultra-evolution-pinnacle"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 2499.0,
-    "url": "https://www.audioadvice.com/products/svs-ultra-evolution-pinnacle-floorstanding-loudspeaker-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 2499.99,
+      "url": "https://www.svsound.com/products/ultra-evolution-pinnacle?variant=43439329804477"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 2499,
+      "url": "https://www.audioadvice.com/products/svs-ultra-evolution-pinnacle-floorstanding-loudspeaker-each?variant=41289092595796"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 2499,
+      "url": "https://listenup.com/products/svs-ultra-evolution-pinnacle-floor-standing-speakers?variant=62693303746719"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 2499.99,
+      "url": "https://www.projectorscreen.com/products/svs-ultra-evolution-pinnacle-floor-standing-speaker-piano-gloss-black?variant=50533898059950"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 2499,
+      "url": "https://www.worldwidestereo.com/products/svs-ultra-evolution-pinnacle-tower-speaker-with-quad-8-woofers-each-piano-gloss-white?variant=48396250775863"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.svsound.com/products/ultra-evolution-pinnacle",
   "imageUrl": "https://www.svsound.com/cdn/shop/files/ultra-evolution-pinnacle-pair-black_gloss.png",
   "summary": "SVS's flagship tower: quad 8 inch woofers and dual 5.25 inch mids, rated to 24 Hz. A high-end front stage that needs real amplifier power.",
@@ -955,16 +1025,16 @@
   "releaseYear": 2024,
   "msrp": 899.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 899.99,
-    "url": "https://us.kef.com/products/q3-meta"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 899.99,
-    "url": "https://www.audioadvice.com/products/kef-q3-meta-bookshelf-speakers-pair"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 899.99,
+      "url": "https://us.kef.com/products/q3-meta"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 899.99,
+      "url": "https://www.audioadvice.com/products/kef-q3-meta-bookshelf-speakers-pair?variant=41605845844052"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://us.kef.com/products/q3-meta",
@@ -1008,18 +1078,28 @@
   "releaseYear": 2024,
   "msrp": 999.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 999.99,
-    "url": "https://us.kef.com/products/q7-meta"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 999.99,
-    "url": "https://www.audioadvice.com/products/kef-q7-meta-floorstanding-loudspeakers-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 999.99,
+      "url": "https://us.kef.com/products/q7-meta?variant=67817937731833"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 999.99,
+      "url": "https://www.audioadvice.com/products/kef-q7-meta-floorstanding-loudspeakers-each?variant=41605955256404"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 999.99,
+      "url": "https://listenup.com/products/kef-q7-meta-floorstanding-speakers?variant=46712189124767"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 999.99,
+      "url": "https://www.worldwidestereo.com/products/kef-q7-meta-3-way-floorstanding-speaker-each-white?variant=50640962617655"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://us.kef.com/products/q7-meta",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q7-meta_sp4092b0_product__front-side.png?v=1787052074",
   "summary": "A three-way tower with two 6.5 inch woofers and a Uni-Q mid/tweeter. Dips to 3.2 ohms, so use a receiver rated for 4 ohms.",
@@ -1061,18 +1141,28 @@
   "releaseYear": 2024,
   "msrp": 1249.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 999.99,
-    "url": "https://us.kef.com/products/q11-meta"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 999.99,
-    "url": "https://www.audioadvice.com/products/kef-q11-meta-floorstanding-loudspeaker-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 999.99,
+      "url": "https://us.kef.com/products/q11-meta?variant=67817937109241"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 999.99,
+      "url": "https://www.audioadvice.com/products/kef-q11-meta-floorstanding-loudspeaker-each?variant=41604251156564"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 999.99,
+      "url": "https://listenup.com/products/kef-q11-meta-floorstanding-speakers?variant=46712188436639"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 999.99,
+      "url": "https://www.worldwidestereo.com/products/kef-q11-meta-3-way-floorstanding-speaker-each-white?variant=50641072619831"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://us.kef.com/products/q11-meta",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q11-meta_sp4093b0_product__front-side.png?v=1787104256",
   "summary": "The largest Q Meta tower: three 6.5 inch woofers behind a Uni-Q driver, with the deepest bass of the Q range. Needs solid amplifier power and a 4 ohm capable receiver.",
@@ -1114,16 +1204,16 @@
   "releaseYear": 2023,
   "msrp": 2499.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 2499.99,
-    "url": "https://us.kef.com/products/r3-meta"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 2499.99,
-    "url": "https://www.audioadvice.com/products/kef-r3-meta-bookshelf-speakers-gloss-black-pair"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 2499.99,
+      "url": "https://us.kef.com/products/r3-meta"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 2499.99,
+      "url": "https://www.audioadvice.com/products/kef-r3-meta-bookshelf-speakers-gloss-black-pair?variant=41288846934100"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://us.kef.com/products/r3-meta",
@@ -1168,18 +1258,23 @@
   "releaseYear": 2023,
   "msrp": 2999.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 2999.99,
-    "url": "https://us.kef.com/products/r7-meta"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 2999.99,
-    "url": "https://www.audioadvice.com/products/kef-r7-meta-tower-speaker-gloss-black-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 2999.99,
+      "url": "https://us.kef.com/products/r7-meta?variant=67817944449273"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 2999.99,
+      "url": "https://www.audioadvice.com/products/kef-r7-meta-tower-speaker-gloss-black-each?variant=41288842477652"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 2999.99,
+      "url": "https://listenup.com/products/kef-r7-meta-floorstanding-speakers?variant=44985620136095"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://us.kef.com/products/r7-meta",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r7-meta_sp4055b1_product__front-side.png?v=1786948210",
   "summary": "A high-end three-way tower with dual 6.5 inch woofers. Smooth and accurate, and needs a receiver with real current for its 4 ohm load.",
@@ -1222,18 +1317,28 @@
   "releaseYear": 2023,
   "msrp": 3499.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 3499.99,
-    "url": "https://us.kef.com/products/r11-meta"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 3499.99,
-    "url": "https://www.audioadvice.com/products/kef-r11-meta-tower-speaker-gloss-black-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 3499.99,
+      "url": "https://us.kef.com/products/r11-meta?variant=67817941631225"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 3499.99,
+      "url": "https://www.audioadvice.com/products/kef-r11-meta-tower-speaker-gloss-black-each?variant=41288841789524"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 3499.99,
+      "url": "https://listenup.com/products/kef-r11-meta-floorstanding-speakers?variant=44983724048543"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 3499.99,
+      "url": "https://www.worldwidestereo.com/products/kef-r11-meta-floorstanding-speaker-each-gloss-black?variant=50623147475255"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://us.kef.com/products/r11-meta",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r11-meta_sp4056b1_product__front-side.png?v=1786947989",
   "summary": "KEF's largest R Series tower: four 6.5 inch woofers and a 90 dB sensitivity. A statement front speaker for large rooms.",
@@ -1275,16 +1380,21 @@
   "releaseYear": 2021,
   "msrp": 1599.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 1199.99,
-    "url": "https://us.kef.com/products/ls50-meta"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 1199.99,
-    "url": "https://www.audioadvice.com/products/kef-ls50-meta-monitor-bookshelf-speakers-pair"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 1199.99,
+      "url": "https://us.kef.com/products/ls50-meta"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1199.99,
+      "url": "https://www.audioadvice.com/products/kef-ls50-meta-monitor-bookshelf-speakers-pair?variant=47865213354068"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1199.99,
+      "url": "https://listenup.com/products/kef-ls50-meta-bookshelf-speakers-sandshell-pair?variant=62448886579359"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://us.kef.com/products/ls50-meta",
@@ -1329,16 +1439,16 @@
   "releaseYear": 2021,
   "msrp": 229,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 229,
-    "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/monitor-xt60/300146.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 229.0,
-    "url": "https://www.projectorscreen.com/products/polk-monitor-xt60-floor-standing-speaker"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 229,
+      "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/monitor-xt60/300146.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 229,
+      "url": "https://www.projectorscreen.com/products/polk-monitor-xt60-floor-standing-speaker?variant=46493244424366"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/monitor-xt60/300146.html",
@@ -1380,16 +1490,21 @@
   "releaseYear": 2021,
   "msrp": 279,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 279,
-    "url": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/monitor-xt20/300151.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 279.0,
-    "url": "https://www.projectorscreen.com/products/polk-monitor-xt20-bookshelf-speakers"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 279,
+      "url": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/monitor-xt20/300151.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 279,
+      "url": "https://www.projectorscreen.com/products/polk-monitor-xt20-bookshelf-speakers"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 279,
+      "url": "https://listenup.com/products/monitor-xt20-bookshelf-loudspeakers?variant=41921999241375"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/monitor-xt20/300151.html",
@@ -1431,16 +1546,16 @@
   "releaseYear": 2021,
   "msrp": 449,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 449,
-    "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es55/300368.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 449.0,
-    "url": "https://www.projectorscreen.com/products/polk-signature-elite-es55-floor-standing-speaker-black"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 449,
+      "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es55/300368.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 449,
+      "url": "https://www.projectorscreen.com/products/polk-signature-elite-es55-floor-standing-speaker-black?variant=46493244260526"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es55/300368.html",
@@ -1484,16 +1599,21 @@
   "releaseYear": 2021,
   "msrp": 399,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 399,
-    "url": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/signature-elite-es20/300364.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 399.0,
-    "url": "https://www.projectorscreen.com/products/polk-signature-elite-es20-bookshelf-speakers-pair-black"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 399,
+      "url": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/signature-elite-es20/300364.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 399,
+      "url": "https://www.projectorscreen.com/products/polk-signature-elite-es20-bookshelf-speakers-pair-walnut?variant=68192355221678"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 399,
+      "url": "https://listenup.com/products/signature-elite-es20-high-resolution-bookshelf-loudspeakers-for-hi-fi-listening-home-theater?variant=41811519602847"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/bookshelf/signature-elite-es20/300364.html",
@@ -1537,16 +1657,16 @@
   "releaseYear": 2021,
   "msrp": 599,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 599,
-    "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es60/300369.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 599.0,
-    "url": "https://www.projectorscreen.com/products/polk-signature-elite-es60-floor-standing-speaker-black"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 599,
+      "url": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es60/300369.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 599,
+      "url": "https://www.projectorscreen.com/products/polk-signature-elite-es60-floor-standing-speaker-black?variant=46493244293294"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.polkaudio.com/en-us/product/home-speakers/floor-standing/signature-elite-es60/300369.html",
@@ -1762,18 +1882,18 @@
   "releaseYear": 2022,
   "msrp": 549,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 549.0,
-    "url": "https://www.audioadvice.com/products/elac-debut-3-0-df53-floorstanding-loudspeaker-each"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 549.0,
-    "url": "https://www.projectorscreen.com/products/elac-debut-3-0-5-25-floor-speaker-black-df53-bk"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 549,
+      "url": "https://www.audioadvice.com/products/elac-debut-3-0-df53-floorstanding-loudspeaker-each?variant=41780893843540"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 549,
+      "url": "https://www.projectorscreen.com/products/elac-debut-3-0-5-25-floor-speaker-walnut-df53-wn?variant=46493405741230"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/df53",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/elac_-_debut_3.0_df53-bk_-_4-24_-3.jpg",
   "summary": "A slim three-way tower from ELAC's budget Debut 3.0 line. Good bass for the money in a small to mid-size room.",
@@ -1814,13 +1934,18 @@
   "releaseYear": 2022,
   "msrp": 649,
   "prices": [
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 649.0,
-    "url": "https://www.projectorscreen.com/products/elac-debut-3-0-6-5-floor-speaker-black-df63-bk"
-   }
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 649,
+      "url": "https://www.projectorscreen.com/products/elac-debut-3-0-6-5-floor-speaker-walnut-df63-wn?variant=46493406363822"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 649,
+      "url": "https://www.worldwidestereo.com/products/elac-df63-debut-3-0-6-5-inch-floorstanding-speaker-each-black?variant=50731230789943"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/df63",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/elac_-_debut_3.0_df63-bk_-_4-24_-3.jpg",
   "summary": "The larger Debut 3.0 tower with 6.5 inch drivers and bass down to 31 Hz at -6 dB. Suits a bigger room.",
@@ -1861,18 +1986,18 @@
   "releaseYear": 2022,
   "msrp": 399,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 399.0,
-    "url": "https://www.audioadvice.com/products/elac-debut-3-0-db53-bookshelf-speakers-pair"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 399.0,
-    "url": "https://www.projectorscreen.com/products/elac-debut-3-0-5-25-bookshelf-speakers-black-db53-bk-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 399,
+      "url": "https://www.audioadvice.com/products/elac-debut-3-0-db53-bookshelf-speakers-pair?variant=41780728102996"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 399,
+      "url": "https://www.projectorscreen.com/products/elac-debut-3-0-5-25-bookshelf-speakers-white-db53-wh-pair?variant=47073355006126"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/db53",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/elac_-_debut_3.0_db53-bk_-_4-24_-3.jpg",
   "summary": "A small, cheap bookshelf with a 5.25 inch woofer. Fine for a small room, or as surrounds for Debut towers.",
@@ -1913,18 +2038,18 @@
   "releaseYear": 2022,
   "msrp": 499,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 499.0,
-    "url": "https://www.audioadvice.com/products/elac-debut-3-0-db63-bookshelf-speakers-pair"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 499.0,
-    "url": "https://www.projectorscreen.com/products/elac-debut-3-0-6-5-bookshelf-speakers-black-db63-bk-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 499,
+      "url": "https://www.audioadvice.com/products/elac-debut-3-0-db63-bookshelf-speakers-pair?variant=41780783972436"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 499,
+      "url": "https://www.projectorscreen.com/products/elac-debut-3-0-6-5-bookshelf-speakers-white-db63-wh-pair?variant=47073363230894"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/db63",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/elac_-_debut_3.0_db63-bk_-_4-24_-3.jpg",
   "summary": "The bigger Debut bookshelf, with a 6.5 inch woofer for more bass and output. A good main speaker for a small stereo or home theater.",
@@ -1965,18 +2090,23 @@
   "releaseYear": 2022,
   "msrp": 1299,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 1299.0,
-    "url": "https://www.audioadvice.com/products/elac-uni-fi-reference-ufr52-tower-speaker-black"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 1299.0,
-    "url": "https://www.projectorscreen.com/products/elac-unifi-reference-ufr52-3-way-floorstanding-speaker-satin-white-with-oak-sides"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 1299,
+      "url": "https://www.audioadvice.com/products/elac-uni-fi-reference-ufr52-tower-speaker-black?variant=41288513093716"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 1299,
+      "url": "https://www.projectorscreen.com/products/elac-unifi-reference-ufr52-3-way-floorstanding-speaker-satin-white-with-oak-sides?variant=67596925567150"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 1299,
+      "url": "https://www.audioadvisor.com/products/elac-uni-fi-reference-ufr52-floorstanding-speaker-oak-each?variant=45981177282733"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/ufr52",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ufr52-bk_right_no_grill.jpg",
   "summary": "A three-way tower with a concentric midrange and tweeter, from ELAC's step-up line. A good fit for music-first systems that also do movies.",
@@ -2017,18 +2147,28 @@
   "releaseYear": 2022,
   "msrp": 1299,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 1299.0,
-    "url": "https://www.audioadvice.com/products/elac-uni-fi-reference-ubr62-3-way-bookshelf-speaker-black-pair"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 1299.0,
-    "url": "https://www.projectorscreen.com/products/elac-unifi-reference-ubr62-3-way-bookshelf-speakers-satin-black-with-walnut-sides-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 1299,
+      "url": "https://www.audioadvice.com/products/elac-uni-fi-reference-ubr62-3-way-bookshelf-speaker-black-pair?variant=41288508276820"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 1299,
+      "url": "https://www.projectorscreen.com/products/elac-unifi-reference-ubr62-3-way-bookshelf-speakers-satin-black-with-walnut-sides-pair?variant=67596926648494"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 1299,
+      "url": "https://www.worldwidestereo.com/products/elac-ubr62-6-5-inch-bookshelf-speakers-pair-oak-white?variant=50731271782711"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 1299,
+      "url": "https://www.audioadvisor.com/products/elac-uni-fi-reference-ubr62-bookshelf-speakers-walnut-pair?variant=45983290491053"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/ubr62",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ubr62-bk_right_no_grill.jpg",
   "summary": "A three-way bookshelf with a 6.5 inch woofer and a separate midrange. A strong stereo or front-stage speaker for a mid-size room.",
@@ -2069,11 +2209,21 @@
   "releaseYear": 2023,
   "msrp": 2700,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 2700,
-    "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/603-s3/300659.html"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 2700,
+      "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/603-s3/300659.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 2700,
+      "url": "https://listenup.com/products/b-w-603-s3-floor-standing-speakers?variant=44458567565471"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 2700,
+      "url": "https://www.worldwidestereo.com/products/bowers-wilkins-603-s3-floorstanding-speaker-pair-oak?variant=46882186527031"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/603-s3/300659.html",
@@ -2117,16 +2267,26 @@
   "releaseYear": 2023,
   "msrp": 1000,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 1000,
-    "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/607-s3/300661.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 1000.0,
-    "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-607-s3-matte-black-fp43958-pair"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 1000,
+      "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/607-s3/300661.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 1000,
+      "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-607-s3-oak-fp43974-pair?variant=46493046472878"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1000,
+      "url": "https://www.audioadvice.com/products/bowers-wilkins-606-s3-stand-mount-loudspeaker-oak?variant=41288962867284"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 1000,
+      "url": "https://www.audioadvisor.com/products/bowers-wilkins-607-s3-bookshelf-speakers-oak-pair?variant=45980518121645"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/607-s3/300661.html",
@@ -2170,11 +2330,16 @@
   "releaseYear": 2022,
   "msrp": 7900,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 7900,
-    "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/702-s3/300518.html"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 7900,
+      "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/702-s3/300518.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 7900,
+      "url": "https://listenup.com/products/bowers-wilkins-702-s3-tower-speakers-pair?variant=62746714570911"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/702-s3/300518.html",
@@ -2218,16 +2383,16 @@
   "releaseYear": 2022,
   "msrp": 3800,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 3800,
-    "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/705-s3/300522.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 3800.0,
-    "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-705-s3-gloss-black-fp43087-pair"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 3800,
+      "url": "https://www.bowerswilkins.com/en-us/product/loudspeakers/705-s3/300522.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 3800,
+      "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-705-s3-satin-white-fp43389-pair?variant=46493046046894"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.bowerswilkins.com/en-us/product/loudspeakers/705-s3/300522.html",
@@ -2271,16 +2436,26 @@
   "releaseYear": 2023,
   "msrp": 1098,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 998.0,
-    "url": "https://www.audioadvice.com/products/focal-theva-no1-bookshelf-speakers-black-pair"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 1098.0,
-    "url": "https://www.projectorscreen.com/products/focal-theva-deg-1-bookshelf-speakers-black-pair-fthevan1bk"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 998,
+      "url": "https://www.audioadvice.com/products/focal-theva-no1-bookshelf-speakers-black-pair?variant=41288874066004"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 1098,
+      "url": "https://www.projectorscreen.com/products/focal-theva-deg-1-bookshelf-speakers-black-pair-fthevan1bk"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1098,
+      "url": "https://listenup.com/products/focal-theva-n-1-bookshelf-speakers-pair?variant=43069197615263"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 998,
+      "url": "https://www.audioadvisor.com/products/focal-theva-n1-bookshelf-speakers-light-wood-pair?variant=45983257755821"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.focal.com/products/theva-n1",
@@ -2324,16 +2499,26 @@
   "releaseYear": 2023,
   "msrp": 999,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 899.0,
-    "url": "https://www.audioadvice.com/products/focal-theva-no2-floorstanding-speaker-black-each"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 999.0,
-    "url": "https://www.projectorscreen.com/products/focal-theva-deg-2-floor-standing-speaker-black-fthevan2bk"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 899,
+      "url": "https://www.audioadvice.com/products/focal-theva-no2-floorstanding-speaker-black-each?variant=41288882683988"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 999,
+      "url": "https://www.projectorscreen.com/products/focal-theva-deg-2-floor-standing-speaker-black-fthevan2bk"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 899,
+      "url": "https://listenup.com/products/focal-theva-n-2-three-way-floorstanding-speakers?variant=43069197025439"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 899,
+      "url": "https://www.audioadvisor.com/products/focal-theva-n2-floorstanding-speaker?variant=45981157425325"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.focal.com/products/theva-n2",
@@ -2377,16 +2562,26 @@
   "releaseYear": 2023,
   "msrp": 1299,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 1169.0,
-    "url": "https://www.audioadvice.com/products/focal-theva-no3-floorstanding-speaker-black-each"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 1299.0,
-    "url": "https://www.projectorscreen.com/products/focal-theva-deg-3-floor-standing-speaker-black-fthevan3bk"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 1169,
+      "url": "https://www.audioadvice.com/products/focal-theva-no3-floorstanding-speaker-black-each?variant=41288881045588"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 1299,
+      "url": "https://www.projectorscreen.com/products/focal-theva-deg-3-floor-standing-speaker-black-fthevan3bk"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1169,
+      "url": "https://listenup.com/products/focal-theva-n-3-three-way-floorstanding-loudspeaker?variant=43069197222047"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 1169,
+      "url": "https://www.audioadvisor.com/products/focal-theva-n?variant=45981236887725"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.focal.com/products/theva-n3",
@@ -2883,13 +3078,18 @@
   "releaseYear": 2024,
   "msrp": 659.95,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 449.95,
-    "url": "https://www.audioadvice.com/products/jbl-stage-2-280f-2-5-way-dual-8-inch-floorstanding-loudspeaker-each"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 449.95,
+      "url": "https://www.audioadvice.com/products/jbl-stage-2-280f-2-5-way-dual-8-inch-floorstanding-loudspeaker-each?variant=41587093471316"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 549.95,
+      "url": "https://www.worldwidestereo.com/products/jbl-stage-280f-dual-8-floorstanding-speaker-each-white?variant=49828735942967"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": null,
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ls_jbl_stage2_280f_front_qtrleft_without_grille_blk_d4.jpg",
   "summary": "A big, low-priced tower with two 8 inch woofers and a horn waveguide tweeter. Plays loud and deep for the money. Works with the 240H Atmos height module.",
@@ -2930,13 +3130,18 @@
   "releaseYear": 2024,
   "msrp": 549.95,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 379.95,
-    "url": "https://www.audioadvice.com/products/jbl-stage-2-260f-2-5-way-dual-6-5-inch-floorstanding-loudspeaker-each"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 379.95,
+      "url": "https://www.audioadvice.com/products/jbl-stage-2-260f-2-5-way-dual-6-5-inch-floorstanding-loudspeaker-each?variant=41587093209172"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 379.95,
+      "url": "https://www.worldwidestereo.com/products/jbl-stage-260f-dual-6-5-floorstanding-speaker-each-white?variant=49828698947895"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://global.jbl.com/floor-standing-speakers/260F.html",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ls_jbl_stage2_260f_front_qtrleft_without_grille_2_blk_d3.jpg",
   "summary": "The smaller Stage 2 tower with two 6.5 inch woofers. Cheap, sensitive and easy to place.",
@@ -2977,13 +3182,13 @@
   "releaseYear": 2024,
   "msrp": 439.95,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 299.95,
-    "url": "https://www.audioadvice.com/products/jbl-stage-2-250b-2-way-5-25-inch-bookshelf-loudspeaker-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 299.95,
+      "url": "https://www.audioadvice.com/products/jbl-stage-2-250b-2-way-5-25-inch-bookshelf-loudspeaker-pair?variant=41587092914260"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://global.jbl.com/bookshelf-speakers/250B.html",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ls_jbl_stage2_250b_front_qtrleft_without_grille_2_blk_d3.jpg",
   "summary": "A budget bookshelf with a 5.25 inch woofer. A simple pick for fronts in a small room or surrounds.",
@@ -3024,13 +3229,18 @@
   "releaseYear": 2024,
   "msrp": 329.95,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 229.95,
-    "url": "https://www.audioadvice.com/products/jbl-stage-2-240b-2-way-4-5-inch-bookshelf-loudspeaker-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 229.95,
+      "url": "https://www.audioadvice.com/products/jbl-stage-2-240b-2-way-4-5-inch-bookshelf-loudspeaker-pair?variant=41587092586580"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 229.95,
+      "url": "https://www.worldwidestereo.com/products/jbl-stage-240b-4-5-bookshelf-speakers-pair-white?variant=49827745988919"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://global.jbl.com/bookshelf-speakers/240B.html",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ls_jbl_stage2_240b_front_qtrleft_without_grille_2_blk_d3.jpg",
   "summary": "The smallest Stage 2 bookshelf, with a 4.5 inch woofer. Best as a surround or for a very small room.",
@@ -3071,13 +3281,13 @@
   "releaseYear": 2025,
   "msrp": 499,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 419.0,
-    "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-1i-2-way-bookshelf-speakers-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 419,
+      "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-1i-2-way-bookshelf-speakers-pair?variant=42931215466580"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://wharfedale.co.uk/products/diamond-12-1i",
   "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/Diamond12.1iStandardBlack_1__I.jpg",
   "summary": "A cheap, efficient 5 inch bookshelf. Easy to drive and a fair front or surround for a small room.",
@@ -3119,13 +3329,13 @@
   "releaseYear": 2025,
   "msrp": 649,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 549.0,
-    "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-2i-2-way-bookshelf-speakers-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 549,
+      "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-2i-2-way-bookshelf-speakers-pair?variant=42931217989716"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://wharfedale.co.uk/products/diamond-12-2i",
   "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/Diamond12.2iStandardBlack_1__I.jpg",
   "summary": "A 6.5 inch bookshelf with more bass than the 12.1i. A solid value front pair for a mid-size room.",
@@ -3167,13 +3377,13 @@
   "releaseYear": 2025,
   "msrp": 1198,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 998.0,
-    "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-3i-2-5-way-floorstanding-speakers-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 998,
+      "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-3i-2-5-way-floorstanding-speakers-pair?variant=42931283460180"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://wharfedale.co.uk/products/diamond-12-3i",
   "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/Diamond12.3iStandardBlack_1__I.jpg",
   "summary": "A slim, efficient 2.5-way tower with 5 inch drivers. A budget front pair for a small to mid-size room.",
@@ -3215,13 +3425,13 @@
   "releaseYear": 2025,
   "msrp": 1498,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 1198.0,
-    "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-4i-2-5-way-floorstanding-speakers-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 1198,
+      "url": "https://www.audioadvice.com/products/wharfedale-diamond-12-4i-2-5-way-floorstanding-speakers-pair?variant=42931285229652"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://wharfedale.co.uk/products/diamond-12-4i",
   "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/Diamond12.4iStandardBlack_1__I.jpg",
   "summary": "The largest Diamond tower, with two 6.5 inch woofers and bass to 40 Hz. A value pick for bigger rooms.",
@@ -3312,13 +3522,13 @@
   "releaseYear": 2025,
   "msrp": 1899,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 1899.0,
-    "url": "https://www.audioadvice.com/products/wharfedale-evo-5-3-dual-5-inch-3-way-floorstanding-speakers-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 1899,
+      "url": "https://www.audioadvice.com/products/wharfedale-evo-5-3-dual-5-inch-3-way-floorstanding-speakers-pair?variant=42252095979604"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://wharfedale.co.uk/products/evo-5-3",
   "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/EVO5.3StandardBlack1_I_7f382269-15ea-40d3-ad7c-260043f0cb8a.jpg",
   "summary": "A three-way tower with a dedicated soft-dome midrange and an AMT tweeter. A strong main speaker for a mid-size room.",
@@ -3361,13 +3571,13 @@
   "releaseYear": 2025,
   "msrp": 2199,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 2199.0,
-    "url": "https://www.audioadvice.com/products/wharfedale-evo-5-4-dual-6-inch-3-way-floorstanding-speakers-pair"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 2199,
+      "url": "https://www.audioadvice.com/products/wharfedale-evo-5-4-dual-6-inch-3-way-floorstanding-speakers-pair?variant=42252177899604"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://wharfedale.co.uk/products/evo-5-4",
   "imageUrl": "http://www.wharfedale.co.uk/cdn/shop/files/EVO5.4StandardBlack_R1_facfec27-549c-41d6-bcb6-6ab8b74f8d26.jpg",
   "summary": "The big Evo 5 tower: two 6.5 inch woofers, a dedicated midrange and an AMT tweeter. For larger rooms and louder levels.",
@@ -3410,13 +3620,13 @@
   "releaseYear": 2019,
   "msrp": 399.98,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 299.99,
-    "url": "https://www.audioadvice.com/products/paradigm-monitor-se-atom-gloss-white"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 299.99,
+      "url": "https://www.audioadvice.com/products/paradigm-monitor-se-atom-gloss-white?variant=41287777681492"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.paradigm.com/en/monitor-se-atom",
   "imageUrl": "https://www.paradigm.com/2518-large_default/monitor-se-atom.jpg",
   "summary": "A small, cheap and efficient bookshelf with a 5.5 inch driver and a metal-dome tweeter. A good surround or small-room front.",
@@ -3457,13 +3667,13 @@
   "releaseYear": 2019,
   "msrp": 429.99,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 322.49,
-    "url": "https://www.audioadvice.com/products/paradigm-monitor-se-3000f-gloss-white"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 322.49,
+      "url": "https://www.audioadvice.com/products/paradigm-monitor-se-3000f-gloss-white?variant=41287781056596"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.paradigm.com/en/monitor-se-3000f",
   "imageUrl": "https://www.paradigm.com/2498-large_default/monitor-se-3000f.jpg",
   "summary": "A slim, low-priced tower with three 5.5 inch bass and midrange drivers. Easy to drive and easy to place.",
@@ -3504,13 +3714,13 @@
   "releaseYear": 2019,
   "msrp": 599.99,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 449.99,
-    "url": "https://www.audioadvice.com/products/paradigm-monitor-se-6000f-gloss-white"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 449.99,
+      "url": "https://www.audioadvice.com/products/paradigm-monitor-se-6000f-gloss-white?variant=41287779975252"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.paradigm.com/en/monitor-se-6000f",
   "imageUrl": "https://www.paradigm.com/2485-large_default/monitor-se-6000f.jpg",
   "summary": "A mid-size Monitor SE tower with four 5.5 inch drivers. Rated down to 53 Hz on axis and 90 dB sensitive (anechoic).",
@@ -3551,13 +3761,13 @@
   "releaseYear": 2019,
   "msrp": 999.99,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 749.99,
-    "url": "https://www.audioadvice.com/products/paradigm-monitor-se-8000f-floorstanding-speaker-each-gloss-white"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 749.99,
+      "url": "https://www.audioadvice.com/products/paradigm-monitor-se-8000f-floorstanding-speaker-each-gloss-white?variant=41288393949268"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.paradigm.com/en/home-theater-stereo/monitor-se-8000f",
   "imageUrl": "https://www.paradigm.com/2686-large_default/monitor-se-8000f.jpg",
   "summary": "The largest Monitor SE tower, with three 8 inch woofers. Big bass for the price in a large room.",
@@ -3598,13 +3808,13 @@
   "releaseYear": 2025,
   "msrp": 399.99,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 339.99,
-    "url": "https://www.audioadvice.com/products/paradigm-premier-120b-v2-bookshelf-speaker-each"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 339.99,
+      "url": "https://www.audioadvice.com/products/paradigm-premier-120b-v2-bookshelf-speaker-each?variant=45317328470100"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.paradigm.com/en/bookshelf/premier-120b-v2",
   "imageUrl": "https://www.paradigm.com/4176-large_default/premier-120b-v2.jpg",
   "summary": "A compact ported bookshelf with a ceramic dome tweeter. Paradigm sells it per speaker, so buy two for a pair.",
@@ -3647,13 +3857,13 @@
   "releaseYear": 2025,
   "msrp": 549.99,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 467.49,
-    "url": "https://www.audioadvice.com/products/paradigm-premier-220b-v2-bookshelf-speaker-each"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 467.49,
+      "url": "https://www.audioadvice.com/products/paradigm-premier-220b-v2-bookshelf-speaker-each?variant=45317338693716"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.paradigm.com/en/bookshelf/premier-220b-v2",
   "imageUrl": "https://www.paradigm.com/4096-large_default/premier-220b-v2.jpg",
   "summary": "A 6 inch ported bookshelf with more bass and output than the 120B. Sold per speaker.",
@@ -3695,13 +3905,13 @@
   "releaseYear": 2025,
   "msrp": 999.99,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 849.99,
-    "url": "https://www.audioadvice.com/products/paradigm-premier-720f-v2-floorstanding-speaker-each"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 849.99,
+      "url": "https://www.audioadvice.com/products/paradigm-premier-720f-v2-floorstanding-speaker-each?variant=45317353799764"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.paradigm.com/en/floorstanding/premier-720f-v2",
   "imageUrl": "https://www.paradigm.com/4019-large_default/premier-720f-v2.jpg",
   "summary": "A three-way tower with Carbon-X bass drivers and a ceramic dome tweeter. Efficient at 89 dB anechoic and rated 15 to 220 W.",
@@ -3743,13 +3953,13 @@
   "releaseYear": 2025,
   "msrp": 1299.99,
   "prices": [
-   {
-    "retailer": "Audio Advice",
-    "price": 1104.99,
-    "url": "https://www.audioadvice.com/products/paradigm-premier-820f-v2-floorstanding-speaker-each"
-   }
+    {
+      "retailer": "Audio Advice",
+      "price": 1104.99,
+      "url": "https://www.audioadvice.com/products/paradigm-premier-820f-v2-floorstanding-speaker-each?variant=45317365039188"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.paradigm.com/en/floorstanding/premier-820f-v2",
   "imageUrl": "https://www.paradigm.com/3996-large_default/premier-820f-v2.jpg",
   "summary": "The big Premier tower with two 7 inch Carbon-X bass drivers and bass rated to 21 Hz (DIN). A serious main speaker for a large room.",
@@ -3791,16 +4001,16 @@
   "releaseYear": 2023,
   "msrp": 849,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 849,
-    "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm40/300567.html"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 799.0,
-    "url": "https://www.audioadvice.com/products/definitive-technology-dymension-dm40-slim-bipolar-tower-speaker-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 849,
+      "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm40/300567.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 799,
+      "url": "https://www.audioadvice.com/products/definitive-technology-dymension-dm40-slim-bipolar-tower-speaker-each?variant=41852567617620"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm40/300567.html",
@@ -3842,16 +4052,16 @@
   "releaseYear": 2023,
   "msrp": 1299,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 1299,
-    "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm60/300568.html"
-   },
-   {
-    "retailer": "Audio Advice",
-    "price": 1199.0,
-    "url": "https://www.audioadvice.com/products/definitive-technology-dymension-dm60-mid-size-bipolar-tower-speaker-with-8-powered-subwoofer-each"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 1299,
+      "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm60/300568.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1199,
+      "url": "https://www.audioadvice.com/products/definitive-technology-dymension-dm60-mid-size-bipolar-tower-speaker-with-8-powered-subwoofer-each?variant=41852579250260"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm60/300568.html",
@@ -3893,16 +4103,16 @@
   "releaseYear": 2023,
   "msrp": 1699,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 1699,
-    "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm70/300569.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 1699.0,
-    "url": "https://www.projectorscreen.com/products/definitive-technology-dymension-dm70-large-bipolar-tower-speaker-with-10-powered-class-d-subwoofer"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 1699,
+      "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm70/300569.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 1699,
+      "url": "https://www.projectorscreen.com/products/definitive-technology-dymension-dm70-large-bipolar-tower-speaker-with-10-powered-class-d-subwoofer?variant=46492867821742"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm70/300569.html",
@@ -3944,16 +4154,16 @@
   "releaseYear": 2023,
   "msrp": 1999,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 1999,
-    "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm80/300570.html"
-   },
-   {
-    "retailer": "ProjectorScreen.com",
-    "price": 1999.0,
-    "url": "https://www.projectorscreen.com/products/definitive-technology-dymension-dm80-flagship-bipolar-tower-speaker-with-integrated-12-powered-subwoofer"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 1999,
+      "url": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm80/300570.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 1999,
+      "url": "https://www.projectorscreen.com/products/definitive-technology-dymension-dm80-flagship-bipolar-tower-speaker-with-integrated-12-powered-subwoofer?variant=46492868214958"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.definitivetechnology.com/en-us/product/floor-standing/dymension-dm80/300570.html",
@@ -4969,7 +5179,13 @@
   "family": "klipsch-reference-premiere-ii",
   "releaseYear": 2021,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "Audio Advice",
+      "price": 1299.99,
+      "url": "https://www.audioadvice.com/products/klipsch-rp-8060fa-ii-dolby-atmos-floorstanding-speaker-ebony?variant=41288675197012"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.klipsch.com/products/rp-8060fa-ii-dolby-atmos-floorstanding-speaker/",
   "imageUrl": "https://klipsch.imgix.net/product-images/RP-8060FA-II-Black-Hero-Grille-Off.png",
@@ -5330,7 +5546,13 @@
   "family": "klipsch-reference-2018",
   "releaseYear": 2018,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "Audio Advisor",
+      "price": 829,
+      "url": "https://www.audioadvisor.com/products/klipsch-reference-r-625fa-atmos-floor-standing-speaker-black-each?variant=45983255462061"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.klipsch.com/products/r-625fa-dolby-atmos-floorstanding-speaker/",
   "imageUrl": "https://klipsch.imgix.net/product-images/R-625FA_Top_180705_204343.jpg",
@@ -5531,7 +5753,23 @@
   "family": "klipsch-reference-iii",
   "releaseYear": 2017,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "Audio Advice",
+      "price": 2449,
+      "url": "https://www.audioadvice.com/products/klipsch-rf-7-floor-standing-speaker-black-ash?variant=41287803207764"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 2449.99,
+      "url": "https://listenup.com/products/rf-7-iii-floorstanding-speakers?variant=42149810110623"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 2449.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-reference-rf-7-iii-floorstanding-speaker-black-ash-each?variant=45982843469997"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.klipsch.com/products/rf-7-iii-floorstanding-speaker/",
   "imageUrl": "https://klipsch.imgix.net/product-images/RF-7-III_Black_Angle_2024-07-15-231031_lzoo.jpg",
@@ -5874,7 +6112,7 @@
   "prices": [],
   "priceCheckedAt": "2026-12-16",
   "productUrl": null,
-  "imageUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/1e707081-aa7c-47a9-8c70-937813d5946e.jpg?v=1709143086",
   "summary": "Slim tower from KEF's 2017 Q Series with a 5.25\" Uni-Q, a woofer and two bass radiators. Replaced by the Meta models.",
   "highlights": [
    "5.25\" Uni-Q plus woofer",
@@ -5958,7 +6196,7 @@
   "prices": [],
   "priceCheckedAt": "2026-12-16",
   "productUrl": null,
-  "imageUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/90418b83-b6a6-42df-8c7c-2e47b593ac1b.jpg?v=1709159541",
   "summary": "Flagship 8\" tower of KEF's 2017 Q Series with a 1.5\" tweeter in the Uni-Q. Replaced by the Q11 Meta.",
   "highlights": [
    "8\" Uni-Q with 1.5\" tweeter",
@@ -6569,7 +6807,13 @@
   "family": "elac-uni-fi-2",
   "releaseYear": 2020,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 799,
+      "url": "https://www.projectorscreen.com/products/elac-unifi-2-0-ub52-3-way-bookshelf-speakers-black-pair?variant=67596927074478"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/ub52",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ub52-bk_front_no_grill_1.jpg",
@@ -6609,10 +6853,16 @@
   "family": "elac-uni-fi-2",
   "releaseYear": 2020,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 799,
+      "url": "https://www.projectorscreen.com/products/elac-unifi-2-0-uf52-3-way-floorstanding-speaker-black?variant=67596927107246"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/uf52",
-  "imageUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/69572a469b36cfefd15aec7df03200fe_32e2258e-9d1d-418a-b22b-e0bf5478fa96.jpg?v=1790641048",
   "summary": "Three-way tower from ELAC's 2020 Uni-Fi 2.0 line with three 5.25\" aluminum woofers and a concentric midrange. Discontinued.",
   "highlights": [
    "Three 5.25\" aluminum woofers",
@@ -6649,7 +6899,13 @@
   "family": "elac-debut-reference",
   "releaseYear": null,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "Audio Advisor",
+      "price": 799,
+      "url": "https://www.audioadvisor.com/products/elac-dbr62-debut?variant=45983058002093"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/dbr62",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Elac-DBR62-6-5-Inch-Bookshelf-Speakers-Pair-Walnut-Black-Image-03.jpg",

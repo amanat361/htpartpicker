@@ -13,6 +13,11 @@
         "retailer": "Manufacturer",
         "price": 1299.99,
         "url": "https://www.lg.com/us/tvs/lg-oled55c6pua-oled-4k-tv"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1299.99,
+        "url": "https://listenup.com/products/55-oled55c6pua-evo-ai-2026?variant=62778347225247"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -65,7 +70,12 @@
       {
         "retailer": "World Wide Stereo",
         "price": 1399.99,
-        "url": "https://www.worldwidestereo.com/products/lg-oled65c6pua-65-oled-evo-ai-c6-4k-smart-tv"
+        "url": "https://www.worldwidestereo.com/products/lg-oled65c6pua-65-oled-evo-ai-c6-4k-smart-tv?variant=51925319352631"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 2099.99,
+        "url": "https://listenup.com/products/lg-65-oled65c6pua-evo-ai-2026?variant=62778347290783"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -167,6 +177,11 @@
         "retailer": "Manufacturer",
         "price": 1999.99,
         "url": "https://www.lg.com/us/tvs/lg-oled65g6wua-oled-4k-tv"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 2499,
+        "url": "https://listenup.com/products/lg-65-oled65g6wua-evo-2026?variant=62824479654047"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -215,6 +230,11 @@
         "retailer": "Manufacturer",
         "price": 3499.99,
         "url": "https://www.lg.com/us/tvs/lg-oled77g6wua-oled-4k-tv"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 3699.99,
+        "url": "https://listenup.com/products/lg-77-oled77g6wua-4k-smart-tv?variant=62826091937951"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -396,8 +416,14 @@
     "family": "lg-c5-oled",
     "releaseYear": 2025,
     "msrp": 3699.99,
-    "prices": [],
-    "priceCheckedAt": "2026-12-14",
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 2199.99,
+        "url": "https://listenup.com/products/lg-class-oled-evo-ai-c5-4k-smart-tv-2025-model-1?variant=62031088091295"
+      }
+    ],
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled77c5pua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/de8f6954-3bce-41d4-a1f1-f9af120d6d4a/TV_OLED77C5PUA_gallery_02_3000x3000",
     "summary": "Last year's LG mainstream OLED, now the better deal while stock lasts. Four HDMI 2.1 ports and a bright, accurate picture.",
@@ -438,8 +464,14 @@
     "family": "lg-g5-oled",
     "releaseYear": 2025,
     "msrp": 3399.99,
-    "prices": [],
-    "priceCheckedAt": "2026-12-14",
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 3299.99,
+        "url": "https://listenup.com/products/lg-class-oled-evo-ai-g5-4k-smart-tv-2025?variant=62031099232415"
+      }
+    ],
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled65g5wua-oled-4k-tv-b",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/b0f385dd-b340-4b51-90a7-7e1b4bea5b56/TVs_OLED65G5WUA_gallery_02_3000x3000",
     "summary": "2025 flagship LG OLED with a brighter panel than the C5 and a flush wall-mount design.",
@@ -480,8 +512,14 @@
     "family": "lg-g5-oled",
     "releaseYear": 2025,
     "msrp": 4499.99,
-    "prices": [],
-    "priceCheckedAt": "2026-12-14",
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 4499.99,
+        "url": "https://listenup.com/products/lg-class-oled-evo-ai-g5-4k-smart-tv-2025?variant=62031099265183"
+      }
+    ],
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled77g5wua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/5a6b2068-d0cf-4b2f-bcb4-b45c8489a869/TVs_OLED77G5WUA_gallery_02_3000x3000",
     "summary": "2025 flagship LG OLED with a brighter panel than the C5 and a flush wall-mount design.",
@@ -1010,7 +1048,12 @@
       {
         "retailer": "Audio Advice",
         "price": 1998,
-        "url": "https://www.audioadvice.com/products/sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025"
+        "url": "https://www.audioadvice.com/products/sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025?variant=42439660142676"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1998,
+        "url": "https://listenup.com/products/sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025?variant=62037251522719"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1063,7 +1106,12 @@
       {
         "retailer": "Audio Advice",
         "price": 2398,
-        "url": "https://www.audioadvice.com/products/sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025"
+        "url": "https://www.audioadvice.com/products/sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025?variant=42439660175444"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 2398,
+        "url": "https://listenup.com/products/sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025?variant=62037251489951"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1111,12 +1159,12 @@
       {
         "retailer": "Audio Advice",
         "price": 2798,
-        "url": "https://www.audioadvice.com/products/sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-65"
+        "url": "https://www.audioadvice.com/products/sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-65?variant=41289097347156"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image.jpg?v=1718141966",
     "summary": "Sony's 2024 flagship Mini-LED, still one of the brightest LCD TVs you can buy. Two HDMI 2.1 ports only.",
     "highlights": [
       "Mini-LED, very high brightness",
@@ -1159,12 +1207,12 @@
       {
         "retailer": "Audio Advice",
         "price": 3398,
-        "url": "https://www.audioadvice.com/products/sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-65"
+        "url": "https://www.audioadvice.com/products/sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-65?variant=41289097412692"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image.jpg?v=1718141966",
     "summary": "Sony's 2024 flagship Mini-LED, still one of the brightest LCD TVs you can buy. Two HDMI 2.1 ports only.",
     "highlights": [
       "Mini-LED, very high brightness",
@@ -1254,12 +1302,17 @@
       {
         "retailer": "World Wide Stereo",
         "price": 3298,
-        "url": "https://www.worldwidestereo.com/products/sony-k65xr90m2-bravia-9-ii-65-inch-4k-true-rgb-tv"
+        "url": "https://www.worldwidestereo.com/products/sony-k65xr90m2-bravia-9-ii-65-inch-4k-true-rgb-tv?variant=52216121983287"
       },
       {
         "retailer": "Audio Advice",
         "price": 3298,
-        "url": "https://www.audioadvice.com/products/sony-bravia-9-ii-true-rgb-4k-hdr-google-tv-with-gemini"
+        "url": "https://www.audioadvice.com/products/sony-bravia-9-ii-true-rgb-4k-hdr-google-tv-with-gemini?variant=46901859156052"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 3298,
+        "url": "https://listenup.com/products/sony-bravia-9-ii-65-class-true-rgb-4k-hdr-google-tv-with-gemini-2026?variant=62803685703839"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1312,7 +1365,17 @@
       {
         "retailer": "Audio Advice",
         "price": 3998,
-        "url": "https://www.audioadvice.com/products/sony-bravia-9-ii-true-rgb-4k-hdr-google-tv-with-gemini"
+        "url": "https://www.audioadvice.com/products/sony-bravia-9-ii-true-rgb-4k-hdr-google-tv-with-gemini?variant=46901859188820"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 3998,
+        "url": "https://listenup.com/products/sony-bravia-9-ii-75-class-true-rgb-4k-hdr-google-tv-with-gemini-2026?variant=62803684589727"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3998,
+        "url": "https://www.projectorscreen.com/products/sony-k75xr90m2-bravia-9-ii-75-class-true-rgb-4k-hdr-google-tv-with-gemini-2026?variant=47965529997486"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1365,12 +1428,22 @@
       {
         "retailer": "World Wide Stereo",
         "price": 1498,
-        "url": "https://www.worldwidestereo.com/products/sony-k65xr70m2-bravia-7-ii-65-inch-4k-true-rgb-tv"
+        "url": "https://www.worldwidestereo.com/products/sony-k65xr70m2-bravia-7-ii-65-inch-4k-true-rgb-tv?variant=52216016896311"
       },
       {
         "retailer": "Audio Advice",
         "price": 1498,
-        "url": "https://www.audioadvice.com/products/sony-bravia-7-ii-true-rgb-4k-hdr-google-tv-with-gemini"
+        "url": "https://www.audioadvice.com/products/sony-bravia-7-ii-true-rgb-4k-hdr-google-tv-with-gemini?variant=46901719859284"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1498,
+        "url": "https://listenup.com/products/sony-65in-rgb-bravia-7-m2-2026?variant=62803041943711"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1498,
+        "url": "https://www.projectorscreen.com/products/sony-k65xr70m2-bravia-7-ii-65-class-true-rgb-4k-hdr-google-tv-with-gemini-2026?variant=47965529735342"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1423,7 +1496,17 @@
       {
         "retailer": "Audio Advice",
         "price": 1998,
-        "url": "https://www.audioadvice.com/products/sony-bravia-7-ii-true-rgb-4k-hdr-google-tv-with-gemini"
+        "url": "https://www.audioadvice.com/products/sony-bravia-7-ii-true-rgb-4k-hdr-google-tv-with-gemini?variant=46901719892052"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1998,
+        "url": "https://listenup.com/products/sony-bravia-7-ii-75-class-true-rgb-4k-hdr-google-tv-with-gemini-2026?variant=62803687768223"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1998,
+        "url": "https://www.projectorscreen.com/products/sony-k75xr70m2-bravia-7-ii-75-class-true-rgb-4k-hdr-google-tv-with-gemini-2026?variant=47965529702574"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1476,7 +1559,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-4k-smart-tv-K-65XR30M2-front.jpg",
     "summary": "Sony's entry Bravia: a standard LED with 120Hz and HDMI 2.1 on all four ports, which is rare at this price.",
     "highlights": [
       "All 4 HDMI ports are 2.1",
@@ -1524,7 +1607,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/sony-4k-smart-tv-K-65XR30M2-front.jpg",
     "summary": "Sony's entry Bravia: a standard LED with 120Hz and HDMI 2.1 on all four ports, which is rare at this price.",
     "highlights": [
       "All 4 HDMI ports are 2.1",
@@ -2090,7 +2173,7 @@
     "prices": [],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.hisense-usa.com/product-page/televisions-65-class-u7-series-miniled-uled-4k-google-tv-65u75qg",
-    "imageUrl": null,
+    "imageUrl": "https://www.hisense.com/us/en/tv/u75-series/media_17418a90b490e72c5ecd36d5f00cffe3cf7d44198.png?width=1200&format=pjpg&optimize=medium",
     "summary": "Hisense's 2025 mid-range Mini-LED with four HDMI 2.1 ports and a 165Hz panel, a rare combination at this price.",
     "highlights": [
       "All 4 HDMI ports are 2.1",
@@ -2133,7 +2216,7 @@
     "prices": [],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.hisense-usa.com/product-page/televisions-75-class-u7-series-miniled-uled-4k-google-tv-75u75qg",
-    "imageUrl": null,
+    "imageUrl": "https://www.hisense.com/us/en/tv/u75-series/media_17418a90b490e72c5ecd36d5f00cffe3cf7d44198.png?width=1200&format=pjpg&optimize=medium",
     "summary": "Hisense's 2025 mid-range Mini-LED with four HDMI 2.1 ports and a 165Hz panel, a rare combination at this price.",
     "highlights": [
       "All 4 HDMI ports are 2.1",
@@ -2176,7 +2259,7 @@
     "prices": [],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.hisense-usa.com/product-page/televisions-65-class-u7-series-uled-miniled-4k-google-tv-65u7sg",
-    "imageUrl": null,
+    "imageUrl": "https://www.hisense.com/us/en/tv/u7-series/media_1db6c1c80715adf1e0797ec8c2b05774d7afd237e.png?width=1200&format=pjpg&optimize=medium",
     "summary": "Hisense's 2026 mid-range Mini-LED with four HDMI 2.1 ports and a 165Hz panel.",
     "highlights": [
       "All 4 HDMI ports are 2.1",
@@ -2225,7 +2308,7 @@
     ],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.hisense-usa.com/product-page/televisions-75-class-u7-series-uled-miniled-4k-google-tv-75u7sg",
-    "imageUrl": null,
+    "imageUrl": "https://www.hisense.com/us/en/tv/u7-series/media_1db6c1c80715adf1e0797ec8c2b05774d7afd237e.png?width=1200&format=pjpg&optimize=medium",
     "summary": "Hisense's 2026 mid-range Mini-LED with four HDMI 2.1 ports and a 165Hz panel.",
     "highlights": [
       "All 4 HDMI ports are 2.1",
@@ -2308,18 +2391,7 @@
     "family": "roku-pro-series",
     "releaseYear": 2025,
     "msrp": null,
-    "prices": [
-      {
-        "retailer": "Macy's (seen Dec 1, 2026 via ShopSavvy)",
-        "price": 599.99,
-        "url": "https://shopsavvy.com/products/roku-65-inch-pro-series-smart-tv"
-      },
-      {
-        "retailer": "Electronic Express (seen Dec 8, 2026 via ShopSavvy)",
-        "price": 699.99,
-        "url": "https://shopsavvy.com/products/roku-65-inch-pro-series-smart-tv"
-      }
-    ],
+    "prices": [],
     "priceCheckedAt": "2026-12-14",
     "productUrl": "https://www.roku.com/products/roku-tv/roku-made-tvs/pro-series",
     "imageUrl": null,
@@ -2619,7 +2691,7 @@
       }
     ],
     "productUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/samsung-4k-mini-led-tv-QN65QN90HAFXZA-front.jpg",
     "summary": "Samsung's Mini-LED Neo QLED with a glare-free screen and 144Hz, for bright rooms. Skips Dolby Vision.",
     "highlights": [
       "Mini-LED Neo QLED",
@@ -2667,7 +2739,7 @@
       }
     ],
     "productUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/samsung-4k-mini-led-tv-QN65QN90HAFXZA-front.jpg",
     "summary": "The 75-inch size of Samsung's glare-free Mini-LED Neo QLED, 144Hz, HDR10+ only.",
     "highlights": [
       "Mini-LED Neo QLED",
@@ -3814,7 +3886,13 @@
     "family": "lg-qned80t",
     "releaseYear": 2024,
     "msrp": null,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2299,
+        "url": "https://www.projectorscreen.com/products/lg-86qned80tuc-86-quot-4k-uhd-led-smart-tv-qned-big-screen-television-2024?variant=46493097459886"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-86qned80tuc-qned-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/58a966f3-4ab1-4b6c-9630-2031a57f59d9/TV_86QNED80TUC_gallery-01_3000x3000",
@@ -5130,7 +5208,13 @@
     "family": "lg-g4-oled",
     "releaseYear": 2024,
     "msrp": null,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3399,
+        "url": "https://www.projectorscreen.com/products/lg-oled65g4sub-oled-evo-g4-65-quot-4k-hdr-smart-tv-2024?variant=46493086285998"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled65g4sub-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/f60d0f0a-2246-49c6-ac3c-19c8b3013206/TV-OLED65G4SUB-gallery-01_5000x5000",
@@ -5376,7 +5460,13 @@
     "family": "lg-c4-oled",
     "releaseYear": 2024,
     "msrp": 3699,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3699,
+        "url": "https://www.projectorscreen.com/products/lg-oled77c4pua-c4-77-quot-evo-oled-television-4k-hdr-smart-tv-2024?variant=46493086351534"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled77c4pua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/f9ce7d90-e05d-40c0-ae0b-a34495135b60/TV_OLED77C4PUA_gallery-01_3000x3000",
@@ -5500,7 +5590,13 @@
     "family": "lg-g3-oled",
     "releaseYear": 2023,
     "msrp": 4499,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 4499,
+        "url": "https://www.projectorscreen.com/products/lg-oled77g3pua-77-inch-television-evo-g3-4k-oled-smart-tv?variant=46493086777518"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled77g3pua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/0233d58b-4cc7-489d-be4b-f46c39503816/TV-OLED77G3PUA-gallery-01_5000x5000",
@@ -5542,7 +5638,13 @@
     "family": "lg-g4-oled",
     "releaseYear": 2024,
     "msrp": 4599,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 4599,
+        "url": "https://www.projectorscreen.com/products/lg-oled77g4wua-g4-oled-77-in-4k-hdr-evo-smart-tv-2024?variant=46493086810286"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled77g4wua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/941ebddd-45b7-48a2-a2f2-b55dc87a329d/TV-OLED77G4WUA-gallery-01_5000x5000",
@@ -5583,7 +5685,13 @@
     "family": "lg-m3-oled",
     "releaseYear": 2023,
     "msrp": null,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 4999,
+        "url": "https://www.projectorscreen.com/products/lg-oled77m3pua-77-quot-oled-evo-m3-4k-television-smart-big-screen-tv?variant=46493086843054"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled77m3pua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/8850c7ac-1787-4e93-bb93-3ec7b8f4a26c/TV_OLED77M3PUA_gallery_01_5000x5000",
@@ -5789,7 +5897,13 @@
     "family": "lg-c4-oled",
     "releaseYear": 2024,
     "msrp": 5399,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 5399,
+        "url": "https://www.projectorscreen.com/products/lg-oled83c4pua-c4-83-quot-evo-oled-television-4k-hdr-smart-tv-2024?variant=46493086941358"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled83c4pua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/5baca759-7766-466c-b695-c9c692bfe9b5/TV_OLED83C4PUA_gallery-01_3000x3000",
@@ -5872,7 +5986,13 @@
     "family": "lg-g3-oled",
     "releaseYear": 2023,
     "msrp": 6499,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 6499,
+        "url": "https://www.projectorscreen.com/products/lg-oled83g3pua-83-inch-television-evo-g3-4k-oled-smart-tv?variant=46493088481454"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled83g3pua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/5547ca8e-d765-460b-a244-98811cc87b8c/TV-OLED83G3PUA-gallery-01_5000x5000",
@@ -5914,7 +6034,13 @@
     "family": "lg-g4-oled",
     "releaseYear": 2024,
     "msrp": 6499,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 6499,
+        "url": "https://www.projectorscreen.com/products/lg-oled83g4wua-g4-oled-83-in-4k-hdr-evo-smart-tv-2024?variant=46493088514222"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled83g4wua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/e39a96a6-4156-434c-9c65-daa70f69f042/TV-OLED83G4WUA-gallery-01_5000x5000",
@@ -5955,7 +6081,13 @@
     "family": "lg-m3-oled",
     "releaseYear": 2023,
     "msrp": null,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 7999,
+        "url": "https://www.projectorscreen.com/products/lg-oled83m3pua-83-quot-oled-evo-m3-4k-television-smart-big-screen-tv?variant=46493088579758"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.lg.com/us/tvs/lg-oled83m3pua-oled-4k-tv",
     "imageUrl": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/8f0e1d0a-f32a-4d54-847b-5e10eaaeeff5/TV_OLED83M3PUA_gallery_01_5000x5000",
@@ -6942,7 +7074,13 @@
     "family": "samsung-s95d-oled",
     "releaseYear": 2024,
     "msrp": null,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 4599.99,
+        "url": "https://www.projectorscreen.com/products/samsung-qn77s95dafxza-s95d-4k-uhd-oled-tv-77-inch-smart-hdr-television-2024?variant=46493092479150"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.samsung.com/ca/tvs/oled-tv/s95d-77-inch-oled-4k-tizen-os-smart-tv-qn77s95dafxzc/",
     "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/ca/qn77s95dafxzc/gallery/ca-oled-tv-qn77s95dafxzc-front-black-541480882?$720_576_PNG$",

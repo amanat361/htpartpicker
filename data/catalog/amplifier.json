@@ -88,10 +88,10 @@
       {
         "retailer": "Manufacturer",
         "price": 2249,
-        "url": "https://emotiva.com/products/xpa-5-gen3"
+        "url": "https://emotiva.com/products/xpa-5-gen3?variant=6293388623915"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://emotiva.com/products/xpa-5-gen3",
     "imageUrl": "https://cdn.shopify.com/s/files/1/2572/6926/products/xpag3_5_front.png?v=1680152558",
     "summary": "Emotiva's high-power five-channel amp, rated 250 W per channel with all five driven. Class A/B outputs with a high-efficiency switching supply.",
@@ -126,10 +126,10 @@
       {
         "retailer": "Manufacturer",
         "price": 2749,
-        "url": "https://emotiva.com/products/xpa-7-gen3"
+        "url": "https://emotiva.com/products/xpa-7-gen3?variant=6289080942635"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://emotiva.com/products/xpa-7-gen3",
     "imageUrl": "https://cdn.shopify.com/s/files/1/2572/6926/products/xpag3_7_front.png?v=1680152830",
     "summary": "Seven channels at 200 W each with all driven. A big, heavy amp for a full 7.1 or 5.1.2 layout.",
@@ -236,6 +236,11 @@
         "retailer": "Manufacturer",
         "price": 3229.99,
         "url": "https://anthemav.com/mca-525-gen-2"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3229.99,
+        "url": "https://www.audioadvice.com/products/anthem-mca525-5-channel-power-amp-gen-2?variant=42420513701972"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -273,10 +278,30 @@
       {
         "retailer": "Audio Advisor",
         "price": 4000,
-        "url": "https://www.audioadvisor.com/products/marantz-amp-30-reference-6-channel-200-watt-amplifier"
+        "url": "https://www.audioadvisor.com/products/marantz-amp-30-reference-6-channel-200-watt-amplifier?variant=45983040962733"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 4000,
+        "url": "https://www.audioadvice.com/products/marantz-amp-30-6-channel-power-amplifier?variant=42818823848020"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 4000,
+        "url": "https://listenup.com/products/marantz-amp-30-slim-6-channel-class-d-power-amplifier?variant=62641924210847"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 4000,
+        "url": "https://www.projectorscreen.com/products/marantz-amp-30-6-channel-power-amplifier-with-200-watts-and-exclusive-hdam?variant=67942749438126"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 4000,
+        "url": "https://www.worldwidestereo.com/products/marantz-amp-30-6-channel-power-amplifier?variant=51552704758071"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MAAMP30_02_front_2025__12705.1769438602.1280.1280_7329942c-8c55-4328-a2c8-6743c9ddf3fa.jpg?v=1778165829",
     "summary": "A six-channel Class D amp that fits 200 W per channel into a 4.4 inch chassis, built to pair with the AV 30 and AV 20 processors. The 200 W figure is measured at 1 kHz.",
@@ -313,6 +338,31 @@
         "retailer": "Best Buy",
         "price": 8000,
         "url": "https://www.bestbuy.com/site/marantz-amp-10-200w-16-ch-power-amplifier-black/6522067.p"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 8000,
+        "url": "https://www.audioadvice.com/products/marantz-reference-16-channel-200-watt-per-channel-amplifier-amp10?variant=41289778561108"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 8000,
+        "url": "https://listenup.com/products/marantz-amp-10-16-channel-home-theater-amplifier?variant=42921836740767"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 8000,
+        "url": "https://www.projectorscreen.com/products/marantz-amp-10-reference-16-channel-amplifier-with-200w-and-custom-hdam?variant=46493053026478"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 8000,
+        "url": "https://www.worldwidestereo.com/products/marantz-amp-10-reference-16-channel-home-theater-amplifier?variant=46849438187831"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 8000,
+        "url": "https://www.audioadvisor.com/products/marantz-amp-10-reference-16-channel-power-amplifier?variant=47433072476333"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -351,10 +401,15 @@
       {
         "retailer": "Audio Advisor",
         "price": 4599,
-        "url": "https://www.audioadvisor.com/products/rotel-rmb-1585-mkii-five-channel-amplifier-black"
+        "url": "https://www.audioadvisor.com/products/rotel-rmb-1585-mkii-five-channel-amplifier-black?variant=45981503652013"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 4599,
+        "url": "https://www.audioadvice.com/products/rotel-rmb-1585-5-channel-home-theater-amplifier-black-1?variant=41288970371156"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/layer_2_159_2.jpg?v=1718141519",
     "summary": "Five channels of Class AB power from Rotel, rated 210 W into 8 ohms with all channels driven.",
@@ -389,10 +444,20 @@
       {
         "retailer": "Audio Advisor",
         "price": 4799,
-        "url": "https://www.audioadvisor.com/products/rotel-rmb-1587-mkii-seven-channel-amplifier-black"
+        "url": "https://www.audioadvisor.com/products/rotel-rmb-1587-mkii-seven-channel-amplifier-silver?variant=45982730125485"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 4799,
+        "url": "https://www.audioadvice.com/products/rotel-rmb-1587-7-channel-home-theater-amplifier-black?variant=41288972697684"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 4799,
+        "url": "https://listenup.com/products/rotel-rmb1587mk2-7-channel-amplifier?variant=62137645498527"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/rmb-1587mkii_black.jpg?v=1718141525",
     "summary": "Seven channels of Class AB power from Rotel, 155 W per channel into 8 ohms with all seven driven.",
@@ -427,10 +492,15 @@
       {
         "retailer": "Audio Advisor",
         "price": 1699,
-        "url": "https://www.audioadvisor.com/products/rotel-rmb-1506-six-channel-power-amplifier-black"
+        "url": "https://www.audioadvisor.com/products/rotel-rmb-1506-six-channel-power-amplifier-black?variant=45981474128045"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1699,
+        "url": "https://listenup.com/products/rotel-6-channel-amplifier?variant=42111930531999"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": null,
     "summary": "A six-channel 50 W amp aimed at distributed audio and efficient small rooms. Not a match for demanding speakers; 4 ohm minimum.",
@@ -526,7 +596,28 @@
     "family": "marantz-mm",
     "releaseYear": null,
     "msrp": null,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 1500,
+        "url": "https://www.audioadvice.com/products/marantz-mm7055-5-channel-power-amplifier?variant=41289191850068"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1500,
+        "url": "https://listenup.com/products/mm7055-5-channel-power-amplifier?variant=41766087786655"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1500,
+        "url": "https://www.projectorscreen.com/products/marantz-mm7055-5-channel-power-amplifier?variant=46491645477038"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 1500,
+        "url": "https://www.audioadvisor.com/products/marantz-mm7055-five-channel-power-amplifier?variant=45983499878573"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.marantz.com/en-us/product/power-amplifiers/mm7055/136931.html",
     "imageUrl": "https://www.marantz.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw894cab7b/marantz/PDP_Images/MM7055/MM7055_Image_studio-front-on.png",

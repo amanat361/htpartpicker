@@ -17,7 +17,22 @@
       {
         "retailer": "Audio Advisor",
         "price": 949,
-        "url": "https://www.audioadvisor.com/products/denon-avr-s980h-full-8k-reciver-7-2-channel-with-heos"
+        "url": "https://www.audioadvisor.com/products/denon-avr-s980h-full-8k-reciver-7-2-channel-with-heos?variant=45983158403245"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 949,
+        "url": "https://www.audioadvice.com/products/denon-avr-s980h-av-receiver?variant=45318055264340"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 799,
+        "url": "https://listenup.com/products/denon-avr-s980h-7-2-channel-8k-av-receiver-with-heos-built-in?variant=62773671100575"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 799,
+        "url": "https://www.worldwidestereo.com/products/denon-avr-s980h-7-2-channel-8k-home-theater-receiver-with-dolby-atmos-heos-built-in?variant=51977083748663"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -80,6 +95,21 @@
         "retailer": "Audio Advisor",
         "price": 849,
         "url": "https://www.audioadvisor.com/products/denon-avr-x1800h-7-2-channel-8k-av-receiver-w-hdmi"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 849,
+        "url": "https://www.audioadvice.com/products/denon-avr-x1800h-7-2-channel-av-receiver?variant=41289885122644"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 849,
+        "url": "https://listenup.com/products/denon-avr-x1800h-7-2-ch-8k-av-receiver?variant=44478301372575"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 849,
+        "url": "https://www.projectorscreen.com/products/denon-avr-x1800h-7-2-channel-home-theater-receiver-with-wi-fi-bluetooth-apple-airplay-2-and-amazon-alexa-compatibility-avrx1800hbke3?variant=46493176561838"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -203,7 +233,27 @@
       {
         "retailer": "Audio Advisor",
         "price": 1349,
-        "url": "https://www.audioadvisor.com/products/denon-avr-x2900h-8k-7-2-channel-av-receiver"
+        "url": "https://www.audioadvisor.com/products/denon-avr-x2900h-8k-7-2-channel-av-receiver?variant=47175011172525"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1349,
+        "url": "https://www.audioadvice.com/products/denon-avr-x2900h-7-2-channel-av-receiver?variant=46844564602964"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1149,
+        "url": "https://listenup.com/products/denon-avr-x2900h-7-2-channel-8k-av-receiver?variant=62792680669343"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1149,
+        "url": "https://www.projectorscreen.com/products/denon-avr-x2900h-7-2-ch-95w-4k-8k-dolby-atmos-av-receiver-powered-by-heos?variant=47915909218478"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1149,
+        "url": "https://www.worldwidestereo.com/products/denon-avr-x2900h-7-2-channel-8k-home-theater-receiver-with-dolby-atmos-heos-built-in?variant=52137067249975"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -321,7 +371,27 @@
       {
         "retailer": "Audio Advisor",
         "price": 1849,
-        "url": "https://www.audioadvisor.com/products/denon-avr-x3900h-8k-9-4-channel-av-receiver"
+        "url": "https://www.audioadvisor.com/products/denon-avr-x3900h-8k-9-4-channel-av-receiver?variant=46008038588589"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1849,
+        "url": "https://www.audioadvice.com/products/denon-avr-x3900h-9-4-channel-av-receiver?variant=46844564701268"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1599,
+        "url": "https://listenup.com/products/denon-avr-x3900h-9-4-channel-8k-av-receiver?variant=62792683913375"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1599,
+        "url": "https://www.projectorscreen.com/products/denon-avr-x3900h-9-4-ch-105w-4k-8k-dolby-atmos-av-receiver-powered-by-heos?variant=47938601484462"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1599,
+        "url": "https://www.worldwidestereo.com/products/denon-avr-x3900h-9-4-channel-8k-home-theater-receiver-with-dolby-atmos-heos-built-in?variant=52137067282743"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -378,6 +448,26 @@
         "retailer": "Manufacturer",
         "price": 2799,
         "url": "https://www.denon.com/en-us/product/av-receivers/avr-x4800h/300608.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 2799,
+        "url": "https://www.audioadvice.com/products/denon-avrx4800h-receiver-9-2-channel-av-receiver?variant=41289774956628"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 2799,
+        "url": "https://listenup.com/products/denon-avr-x4800h-9-4-ch-8k-av-receiver?variant=42639378776223"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2799,
+        "url": "https://www.projectorscreen.com/products/denon-avr-x4800h-9-4-channel-network-8k-a-v-receiver?variant=46492865986734"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 2799,
+        "url": "https://www.worldwidestereo.com/products/denon-avr-x4800h-9-4-channel-8k-home-theater-receiver-imax-enhanced-with-dolby-atmos-dts-x-and-heos-built-in?variant=46691324133687"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -439,7 +529,27 @@
       {
         "retailer": "Audio Advisor",
         "price": 3799,
-        "url": "https://www.audioadvisor.com/products/denon-avr-x6800h-11-4-channel-av-receiver"
+        "url": "https://www.audioadvisor.com/products/denon-avr-x6800h-11-4-channel-av-receiver?variant=45982949146797"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3799,
+        "url": "https://www.audioadvice.com/products/denon-avr-x6800h-11-4ch-4k-ultra-hd-av-receiver?variant=41290003382356"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 3799,
+        "url": "https://listenup.com/products/denon-avr-x6800h-8k-video-and-3d-audio-experience-from-an-11-4-channel-receiver?variant=44727537369247"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3799,
+        "url": "https://www.projectorscreen.com/products/denon-avr-x6800h-11-4-channel-network-8k-and-3d-audio-a-v-receiver?variant=46492938338478"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 3799,
+        "url": "https://www.worldwidestereo.com/products/denon-avr-x6800h-11-4-channel-8k-home-theater-receiver-with-heos-built-in?variant=47795863257399"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -497,6 +607,26 @@
         "retailer": "Manufacturer",
         "price": 7199,
         "url": "https://www.denon.com/en-us/product/av-receivers/avr-a1h/300585.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 7199,
+        "url": "https://www.audioadvice.com/products/denon-avr-a1h?variant=41289794912340"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 7199,
+        "url": "https://listenup.com/products/denon-avr-a1h-15-4-ch-8k-av-receiver?variant=42607361818783"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 7199,
+        "url": "https://www.projectorscreen.com/products/denon-avr-a1h-15-4-channel-network-8k-a-v-receiver-with-heos-built-in?variant=46492876079278"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 7199,
+        "url": "https://www.worldwidestereo.com/products/denon-avr-a1h-15-4-channel-8k-home-theater-receiver-imax-enhanced-with-dolby-atmos-dts-x-and-heos-built-in?variant=46683815018807"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -554,6 +684,21 @@
         "retailer": "Manufacturer",
         "price": 5199,
         "url": "https://www.denon.com/en-us/product/av-receivers/avr-a10h/300996.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 5199,
+        "url": "https://www.audioadvice.com/products/denon-avr-a10h-13-4-channel-8k-av-amplifier?variant=41587089506388"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 5199,
+        "url": "https://listenup.com/products/denon-avr-a10h-13-4-ch-8k-av-receiver-with-heos?variant=46648617762975"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 5199,
+        "url": "https://www.projectorscreen.com/products/denon-avr-a10h-13-4-channel-150w-8k-a-v-receiver-with-heos-built-in?variant=46493370253486"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -612,6 +757,16 @@
         "retailer": "Audio Advisor",
         "price": 1500,
         "url": "https://www.audioadvisor.com/products/marantz-cinema-70-series-2-a-v-receiver"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1500,
+        "url": "https://www.audioadvice.com/products/marantz-cinema-70s-series-2-av-receiver-each?variant=47474952732756"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1500,
+        "url": "https://www.projectorscreen.com/products/marantz-cinema-70s-series-2-7-2-channel-slimline-av-receiver-with-dolby-atmos-support-and-powered-by-heos?variant=67942749634734"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -672,7 +827,22 @@
       {
         "retailer": "Audio Advisor",
         "price": 2000,
-        "url": "https://www.audioadvisor.com/products/marantz-cinema-60-series-2-a-v-receiver"
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-60-series-2-a-v-receiver?variant=47540278722733"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 2000,
+        "url": "https://www.audioadvice.com/products/marantz-cinema-60-series-2-av-receiver-each?variant=47474931957844"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 2000,
+        "url": "https://listenup.com/products/marantz-cinema-60-series-2-av-receiver?variant=62846020452511"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2000,
+        "url": "https://www.projectorscreen.com/products/marantz-cinema-60-series-2-7-2-channel-av-receiver-with-dolby-atmos-and-powered-by-heos?variant=67942749274286"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -733,7 +903,22 @@
       {
         "retailer": "Audio Advisor",
         "price": 3000,
-        "url": "https://www.audioadvisor.com/products/marantz-cinema-50-series-2-a-v-receiver-black"
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-50-series-2-a-v-receiver-black?variant=67114648961197"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3000,
+        "url": "https://www.audioadvice.com/products/marantz-cinema-50-series-2-av-receiver-each?variant=47474905940052"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 3000,
+        "url": "https://listenup.com/products/marantz-cinema-50-series-2-av-receiver?variant=62846020485279"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3000,
+        "url": "https://www.projectorscreen.com/products/marantz-cinema-50-series-2-9-4-channel-av-receiver-with-dolby-atmos-dirac-live-and-powered-by-heos?variant=67942749700270"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -796,7 +981,22 @@
       {
         "retailer": "Audio Advisor",
         "price": 3800,
-        "url": "https://www.audioadvisor.com/products/marantz-cinema-40-a-v-receiver-black"
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-40-a-v-receiver?variant=45983410094253"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3800,
+        "url": "https://www.audioadvice.com/products/marantz-cinema-40-home-theater-receiver?variant=41569607516244"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 3800,
+        "url": "https://listenup.com/products/marantz-cinema-40-premium-9-4-ch-av-receiver-1?variant=44528348627103"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 3800,
+        "url": "https://www.projectorscreen.com/products/marantz-cinema-40-reference-9-4-channel-av-receiver-powered-by-heos-with-dolby-atmos-125w-8k-and-7-hdmi-inputs-silver-gold?variant=67942749175982"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -853,10 +1053,30 @@
       {
         "retailer": "Audio Advisor",
         "price": 4800,
-        "url": "https://www.audioadvisor.com/products/marantz-cinema-30-a-v-receiver-black"
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-30-a-v-receiver-black?variant=45981459939501"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 4800,
+        "url": "https://www.audioadvice.com/products/marantz-cinema-30-11-4-channel-home-theater-receiver-black?variant=41288772845652"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 4800,
+        "url": "https://listenup.com/products/marantz-cinema-30-reference-11-4-ch-av-receiver?variant=44873433710751"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 4800,
+        "url": "https://www.projectorscreen.com/products/marantz-cinema-30-reference-11-4-channel-av-receiver-powered-by-heos-with-dolby-atmos-140w-8k-and-7-hdmi-inputs-silver-gold?variant=67942749601966"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 4800,
+        "url": "https://www.worldwidestereo.com/products/marantz-cinema-30-11-4-channel-8k-home-theater-receiver-with-dolby-atmos-imax-enhanced-audio-silver-gold?variant=48030443274551"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MACIN30_BLK_01_2024__17782.1730919350.1280.1280_7aa89a3d-98ec-40e1-bc39-490a5be3df8d.jpg?v=1778150602",
     "summary": "The top of Marantz's Cinema receivers: 11 built-in amp channels at 140 W and 13.4 processing, with Audyssey XT32 and Dirac Live both on offer.",
@@ -909,10 +1129,25 @@
       {
         "retailer": "Audio Advisor",
         "price": 8000,
-        "url": "https://www.audioadvisor.com/products/marantz-av-10-home-theater-preamplifier-processor"
+        "url": "https://www.audioadvisor.com/products/marantz-av-10-home-theater-preamplifier-processor?variant=45981473407149"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 8000,
+        "url": "https://www.audioadvice.com/products/marantz-av10-reference-15-4-channel-home-theater-pre-amplifier-processor?variant=41289777348692"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 8000,
+        "url": "https://listenup.com/products/marantz-av-10-av-pre-amplifier-processor?variant=42914447851679"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 8000,
+        "url": "https://www.projectorscreen.com/products/marantz-av-10-reference-15-4-channel-pre-amplifier-and-processor-with-heos-built-in?variant=46493052993710"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MAAV10_02-Large__47963.1725666715.1280.1280.jpg?v=1778113348",
     "summary": "Reference 15.4 processor with balanced XLR and RCA outputs on every channel and a phono input. Pair with the AMP 10 or other power amps.",
@@ -965,10 +1200,25 @@
       {
         "retailer": "Audio Advisor",
         "price": 6000,
-        "url": "https://www.audioadvisor.com/products/marantz-av-20-home-theater-preamplifier-processor"
+        "url": "https://www.audioadvisor.com/products/marantz-av-20-home-theater-preamplifier-processor?variant=45981765435565"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 6000,
+        "url": "https://www.audioadvice.com/products/marantz-av20-home-theater-processor?variant=42093949648980"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 6000,
+        "url": "https://listenup.com/products/marantz-av-20-13-4-channel-preamplifier?variant=62171583414431"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 6000,
+        "url": "https://www.projectorscreen.com/products/marantz-av-20-reference-13-4-channel-balanced-av-preamplifier-powered-by-heos?variant=67942749241518"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MAAV20_01_angle_2025__62948.1750770572.1280.1280_27df8f9c-e5ce-42a6-9ebb-2f374a0058a8.jpg?v=1778162788",
     "summary": "The AV 10's preamp design with 13.4 processing channels instead of 15.4, for a smaller price and a shallower chassis.",
@@ -1021,10 +1271,25 @@
       {
         "retailer": "Audio Advisor",
         "price": 4000,
-        "url": "https://www.audioadvisor.com/products/marantz-av-30-8k-reference-grade-11-4-channel-home-theater-preamplifier-processor"
+        "url": "https://www.audioadvisor.com/products/marantz-av-30-8k-reference-grade-11-4-channel-home-theater-preamplifier-processor?variant=45983303598253"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 4000,
+        "url": "https://www.audioadvice.com/products/marantz-av-30-heos-reference-11-4-channel-balanced-av-preamplifier?variant=42818823454804"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 4000,
+        "url": "https://listenup.com/products/marantz-av-30-high-performance-home-theater-preamp-processor?variant=62641922310303"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 4000,
+        "url": "https://www.projectorscreen.com/products/marantz-av-30-11-4-channel-balanced-av-preamplifier-powered-by-heos?variant=67942749208750"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/3708/1773/files/MAAV30_03_front_2026__13640.1769437358.1280.1280_b6ffb514-c915-4694-b258-395324afbf59.jpg?v=1778165852",
     "summary": "The entry to Marantz separates: an 11.4 processor with XLR and RCA outputs on every channel and Roon Ready streaming.",
@@ -1078,10 +1343,20 @@
       {
         "retailer": "Audio Advice",
         "price": 649.95,
-        "url": "https://www.audioadvice.com/products/yamaha-rx-v4a-5-2-channel-av-receiver"
+        "url": "https://www.audioadvice.com/products/yamaha-rx-v4a-5-2-channel-av-receiver?variant=41289716367444"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 649.95,
+        "url": "https://listenup.com/products/rx-v4a-5-2-channel-av-receiver-with-8k-hdmi-and-musiccast?variant=42042929315999"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 649.95,
+        "url": "https://www.projectorscreen.com/products/yamaha-rx-v4a-5-2-channel-a-v-receiver-with-100-w-output-8k-hdmi-and-musiccast?variant=46493098999982"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-v4a/index.html",
     "imageUrl": "https://m.media-amazon.com/images/I/51HFd4gjkzL._AC_SL1200_.jpg",
     "summary": "Yamaha's entry 5.2 receiver with HDMI 2.1 passthrough. Fine for a TV-and-soundbar-upgrade 5.1 setup; there is no true Atmos decoding or phono input.",
@@ -1134,10 +1409,15 @@
       {
         "retailer": "Audio Advice",
         "price": 849.95,
-        "url": "https://www.audioadvice.com/products/yamaha-rx-v6a-7-2-channel-av-receiver"
+        "url": "https://www.audioadvice.com/products/yamaha-rx-v6a-7-2-channel-av-receiver?variant=42459150909524"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 849.95,
+        "url": "https://listenup.com/products/yamaha-rx-v6a-7-2-channel-av-receiver-with-8k-hdmi-and-musiccast?variant=42139082457247"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-v6a/index.html",
     "imageUrl": "https://m.media-amazon.com/images/I/715CgIDSyBL._AC_SL1500_.jpg",
     "summary": "A 7.2 receiver with Atmos, DTS:X and Yamaha's Cinema DSP 3D. Stronger on music modes than on room-correction depth.",
@@ -1190,12 +1470,22 @@
       {
         "retailer": "Audio Advice",
         "price": 1199.95,
-        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a2a-7-2-channel-a-v-receiver"
+        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a2a-7-2-channel-a-v-receiver?variant=41289609969748"
       },
       {
         "retailer": "Abt",
         "price": 1199.95,
         "url": "https://www.abt.com/Yamaha-AVENTAGE-7.2-Channel-Black-4K-Network-AV-Receiver-RXA2ABL/p/155598.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1199.95,
+        "url": "https://listenup.com/products/rx-a2a-aventage-7-2-channel-av-receiver-with-8k-hdmi-and-musiccast?variant=42043073364127"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 1199.95,
+        "url": "https://www.worldwidestereo.com/products/yamaha-rx-a2a-aventage-7-2-channel-av-receiver-with-8k-hdmi-and-musiccast?variant=46694229377335"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1251,10 +1541,15 @@
       {
         "retailer": "Audio Advice",
         "price": 1599.95,
-        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a4a-7-2-channel-a-v-receiver"
+        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a4a-7-2-channel-a-v-receiver?variant=41289611149396"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 1599.95,
+        "url": "https://www.projectorscreen.com/products/yamaha-rx-a4a-aventage-7-2-channel-8k-home-theater-receiver-with-110-w-output-musiccast?variant=46493098901678"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-a4a/index.html",
     "imageUrl": "https://m.media-amazon.com/images/I/51iZ06qg60S._AC_SL1200_.jpg",
     "summary": "Mid Aventage with 110 W, three HDMI outputs and full 7.2 pre-outs. A good base to add outboard amps for height channels.",
@@ -1307,10 +1602,20 @@
       {
         "retailer": "Audio Advice",
         "price": 2999.95,
-        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a6a-9-2-channel-a-v-receiver"
+        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a6a-9-2-channel-a-v-receiver?variant=41289614786644"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 2999.95,
+        "url": "https://listenup.com/products/yamaha-aventage-rx-a6a-9-2-channel-av-receiver?variant=42389310537887"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 2999.95,
+        "url": "https://www.projectorscreen.com/products/yamaha-rx-a6a-aventage-9-2-channel-8k-home-cinema-receiver-with-150-w-output-musiccast?variant=46493098148014"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-a6a/index.html",
     "imageUrl": "https://m.media-amazon.com/images/I/51926wd45sS._AC_SL1200_.jpg",
     "summary": "Nine amplified channels at 150 W, XLR outputs and Auro-3D. Aimed at 5.2.4 and 7.2.2 systems without extra amps.",
@@ -1363,10 +1668,15 @@
       {
         "retailer": "Audio Advice",
         "price": 3499.95,
-        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a8a-11-2-channel-a-v-receiver"
+        "url": "https://www.audioadvice.com/products/yamaha-aventage-rx-a8a-11-2-channel-a-v-receiver?variant=41289614590036"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 3499.95,
+        "url": "https://listenup.com/products/yamaha-rx-a8a-11-2-channel-av-receiver?variant=42617004163231"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://usa.yamaha.com/products/audio_visual/av_receivers_amps/rx-a8a/index.html",
     "imageUrl": "https://m.media-amazon.com/images/I/51nwueL0-bS._AC_SL1200_.jpg",
     "summary": "Yamaha's flagship receiver: 11 amplified channels, dual ESS DACs and balanced outputs for a 7.2.4 system in one box.",
@@ -1476,10 +1786,15 @@
       {
         "retailer": "Audio Advice",
         "price": 1099.99,
-        "url": "https://www.audioadvice.com/products/onkyo-tx-rz30-9-2-channel-av-receiver"
+        "url": "https://www.audioadvice.com/products/onkyo-tx-rz30-9-2-channel-av-receiver?variant=41713130766420"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1099.99,
+        "url": "https://listenup.com/products/onkyo-tx-rz30-9-2-channel-surround-sound-receiver?variant=62642952765599"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://onkyo.com/receivers/av-receivers/tx-rz30",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/ONKYO-TX-RZ30-Hero-MDC_2000x2000_18178f42-f81a-4e8a-80ac-048135e0a23e.jpg?v=1732030215",
     "summary": "9.2 receiver with the full Dirac Live license included, THX Certified and IMAX Enhanced. Rated power into 8 ohms is not given on the spec sheet.",
@@ -1596,6 +1911,11 @@
         "retailer": "Audiolab",
         "price": 2299.99,
         "url": "https://audiolab.com/collections/2000-4000/products/onkyo-tx-rz70-11-2-channel-av-receiver"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 2299,
+        "url": "https://listenup.com/products/onkyo-tx-rz70-11-2-channel-av-receiver?variant=44878815592607"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1760,6 +2080,11 @@
         "retailer": "Audio Advice",
         "price": 1599.95,
         "url": "https://www.audioadvice.com/products/integra-drx-3-4-9-2-channel-network-home-theater-receiver"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1600,
+        "url": "https://listenup.com/products/drx-3-4-9-2-channel-network-av-receiver?variant=41848295850143"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1870,6 +2195,21 @@
         "retailer": "Abt",
         "price": 948,
         "url": "https://www.abt.com/Sony-7.2-Channel-8K-AV-Receiver-STRAN1000/p/189649.html"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 948,
+        "url": "https://www.audioadvice.com/products/sony-stran1000-home-theater-receiver?variant=41289803530324"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 948,
+        "url": "https://listenup.com/products/sony-str-an1000-7-2-channel-8k-a-v-receiver?variant=42923737841823"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 948,
+        "url": "https://www.projectorscreen.com/products/sony-str-an1000-7-2-channel-8k-home-theater-receiver?variant=46492873228462"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1922,6 +2262,11 @@
         "retailer": "Manufacturer",
         "price": 1899.99,
         "url": "https://anthemav.com/mrx-540-8k"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1899.99,
+        "url": "https://www.audioadvice.com/products/anthem-mrx540-8k-5-2-pre-amplifier?variant=42469951045716"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1979,6 +2324,11 @@
         "retailer": "Manufacturer",
         "price": 2634.99,
         "url": "https://anthemav.com/mrx-740-8k"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 2634.99,
+        "url": "https://www.audioadvice.com/products/anthem-mrx740-8k-7-2-pre-amplifier?variant=42305208844372"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -2036,6 +2386,11 @@
         "retailer": "Manufacturer",
         "price": 3569.99,
         "url": "https://anthemav.com/mrx-1140-8k"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3569.99,
+        "url": "https://www.audioadvice.com/products/anthem-mrx1140-8k-11-2-pre-amplifier?variant=42469950914644"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -2093,6 +2448,11 @@
         "retailer": "Manufacturer",
         "price": 3399.99,
         "url": "https://anthemav.com/avm-70-8k"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 3399.99,
+        "url": "https://www.audioadvice.com/products/anthem-avm70-15-2-av-pre-amplifier-processor-8k?variant=42399061114964"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -2150,6 +2510,11 @@
         "retailer": "Manufacturer",
         "price": 6374.99,
         "url": "https://anthemav.com/avm-90"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 6374.99,
+        "url": "https://www.audioadvice.com/products/anthem-avm-90-surround-sound-processor?variant=42305208582228"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -2258,10 +2623,10 @@
       {
         "retailer": "Audio Advice",
         "price": 4700,
-        "url": "https://www.audioadvice.com/products/arcam-avr21-av-receiver"
+        "url": "https://www.audioadvice.com/products/arcam-avr21-av-receiver?variant=41289697394772"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": null,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/arcam-avr21-front-top.jpg?v=1718144200",
     "summary": "Middle Arcam, 110 W across seven channels with up to 16 channels of decoding via the pre-outs.",
@@ -4062,7 +4427,23 @@
     "family": "denon-avr-s",
     "releaseYear": 2023,
     "msrp": 649,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "Audio Advice",
+        "price": 749,
+        "url": "https://www.audioadvice.com/products/denon-avr-s770h-7-2-channel-av-receiver?variant=41289885548628"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 749,
+        "url": "https://listenup.com/products/denon-avr-s770h-7-2-ch-8k-av-receiver?variant=44426826907807"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 749,
+        "url": "https://www.projectorscreen.com/products/denon-avr-s770h-7-2-channel-home-theater-receiver-with-dolby-atmos-bluetooth-apple-airplay-2-and-amazon-alexa-compatibility-avrs770hbke3?variant=46493178101934"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.denon.com/en-us/product/av-receivers/avr-s770h/300777.html",
     "imageUrl": "https://www.denon.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw33c0532b/denon/PDP_images/AVReceivers/AVR-S770H-NA/AVR-S770H_Image_Right_Buystack3.png",
@@ -5138,7 +5519,7 @@
     "prices": [],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.marantz.com/en-us/product/archive-av-receivers/nr1711/NR1711.html",
-    "imageUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/layer_2_135_5.jpg?v=1718143549",
     "summary": "2020 slimline 7.2 receiver with 8K and 4K120 HDMI and eARC in a 4.1 inch tall chassis. 50 W per channel.",
     "highlights": [
       "50 W x 7 (8 ohms, 2ch driven)",
@@ -5289,7 +5670,23 @@
     "family": "marantz-cinema-50",
     "releaseYear": 2022,
     "msrp": null,
-    "prices": [],
+    "prices": [
+      {
+        "retailer": "ListenUp",
+        "price": 2499,
+        "url": "https://listenup.com/products/marantz-cinema-50-9-4-ch-8k-av-receiver?variant=44626659639455"
+      },
+      {
+        "retailer": "World Wide Stereo",
+        "price": 2499,
+        "url": "https://www.worldwidestereo.com/products/marantz-cinema-50-9-4-channel-8k-home-theater-receiver-with-dolby-atmos-dts-x-and-heos-built-in?variant=47083065999671"
+      },
+      {
+        "retailer": "Audio Advisor",
+        "price": 2499,
+        "url": "https://www.audioadvisor.com/products/marantz-cinema-50-a-v-receiver-black?variant=45981604774061"
+      }
+    ],
     "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.marantz.com/en-us/product/av-receivers/cinema-50/300616.html",
     "imageUrl": "https://www.marantz.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwdb60ad42/marantz/PDP_Images/CINEMA50/CINEMA50-Black/CINEMA50-Black_Image_studio-front-on.png",

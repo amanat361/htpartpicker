@@ -388,6 +388,11 @@
         "retailer": "Abt",
         "price": 797.99,
         "url": "https://www.abt.com/Samsung-Q-Series-7.1.2-Channel-All-In-One-Soundbar-HWQS90HZA/p/239529.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 999.99,
+        "url": "https://listenup.com/products/samsung-hw-qs90h-q-series-7-1-2-channel-all-in-one-soundbar?variant=62805289599135"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -433,6 +438,11 @@
         "retailer": "Abt",
         "price": 397.99,
         "url": "https://www.abt.com/Samsung-Q-Series-Soundbar-3.1.2-Channel-with-Subwoofer-HWQ600FZA/p/221672.html"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 699.99,
+        "url": "https://listenup.com/products/samsung-q-series-3-1-2-channel-soundbar-with-subwoofer-hw-q600f?variant=62757902844063"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -477,7 +487,12 @@
       {
         "retailer": "ListenUp",
         "price": 1498,
-        "url": "https://listenup.com/products/sony-bravia-theater-bar-9-with-13-speakers-dolby-atmos®-dts-x®"
+        "url": "https://listenup.com/products/sony-bravia-theater-bar-9-with-13-speakers-dolby-atmos®-dts-x®?variant=45258967253151"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1498,
+        "url": "https://www.audioadvice.com/products/sony-ht-a9000-bravia-theater-bar-9-soundbar?variant=41290025369684"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -522,7 +537,12 @@
       {
         "retailer": "ListenUp",
         "price": 998,
-        "url": "https://listenup.com/products/sony-bravia-theater-bar-8-with-11-speakers-dolby-atmos®-dts-x®"
+        "url": "https://listenup.com/products/sony-bravia-theater-bar-8-with-11-speakers-dolby-atmos®-dts-x®?variant=45258957684895"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 998,
+        "url": "https://www.audioadvice.com/products/sony-ht-a8000-bravia-theater-bar-8-soundbar?variant=41290025140308"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -567,7 +587,12 @@
       {
         "retailer": "ListenUp",
         "price": 618,
-        "url": "https://listenup.com/products/sony-bravia-theater-bar-7"
+        "url": "https://listenup.com/products/sony-bravia-theater-bar-7?variant=62794547953823"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 618,
+        "url": "https://www.audioadvice.com/products/sony-bravia-theater-bar-7-soundbar?variant=44674586738772"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -612,7 +637,12 @@
       {
         "retailer": "ListenUp",
         "price": 248,
-        "url": "https://listenup.com/products/sony-bravia-theater-bar-5-ht-b500"
+        "url": "https://listenup.com/products/sony-bravia-theater-bar-5-ht-b500?variant=62794549526687"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 248,
+        "url": "https://www.audioadvice.com/products/sony-bravia-theater-bar-5-soundbar?variant=44674589032532"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1000,10 +1030,15 @@
       {
         "retailer": "ListenUp",
         "price": 899.99,
-        "url": "https://listenup.com/products/klipsch-flexus-core-300-5-1-2-channel-dolby-atmos-sound-bar"
+        "url": "https://listenup.com/products/klipsch-flexus-core-300-5-1-2-channel-dolby-atmos-sound-bar?variant=45696957055135"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 899.99,
+        "url": "https://www.audioadvice.com/products/klipsch-flexus-core-300-5-1-2-channel-dobly-atmos-soundbar?variant=44326838239316"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.klipsch.com/products/flexus-core-300",
     "imageUrl": "https://m.media-amazon.com/images/I/61mPmswGcmL._AC_SL1500_.jpg",
     "summary": "A 54 inch bar with four built-in 4 inch woofers and Dirac Live room correction, the first soundbar to include it. Pair it with Flexus surrounds and a Flexus sub if you want more.",
@@ -1040,12 +1075,17 @@
       {
         "retailer": "ListenUp",
         "price": 474.99,
-        "url": "https://listenup.com/products/klipsch-flexus-core-200-3-1-2-channel-powered-sound-bar-with-dolby-atmos"
+        "url": "https://listenup.com/products/klipsch-flexus-core-200-3-1-2-channel-powered-sound-bar-with-dolby-atmos?variant=45233068507295"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 474.99,
+        "url": "https://www.audioadvice.com/products/klipsch-flexus-core-200-3-1-2-channel-dolby-atmos-soundbar?variant=44327687782484"
       }
     ],
-    "priceCheckedAt": "2026-12-14",
+    "priceCheckedAt": "2026-12-16",
     "productUrl": "https://www.klipsch.com/products/flexus-core-200",
-    "imageUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/3b33ab70-50b7-447b-b00b-1145854b22de.jpg?v=1769187713",
     "summary": "A 44 inch bar with built-in subwoofers that works without a separate sub. It has an eARC input only and no HDMI inputs.",
     "highlights": [
       "3.1.2 with two built-in 4 inch woofers",
@@ -1296,6 +1336,11 @@
         "retailer": "ListenUp",
         "price": 699,
         "url": "https://listenup.com/products/home-sound-bar-550-3d-surround-sound-from-a-compact-sound-bar"
+      },
+      {
+        "retailer": "ProjectorScreen.com",
+        "price": 699,
+        "url": "https://www.projectorscreen.com/products/denon-home-sound-bar-550-powered-4-channel-sound-bar-with-dolby-atmos-dts-x-bluetooth-amazon-alexa-apple-airplay-2-and-heos-built-in-denonhomesb550?variant=46493171744942"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -1664,7 +1709,7 @@
     "prices": [],
     "priceCheckedAt": "2026-12-16",
     "productUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/httpswww.audioadvice.compubmediacatalogproductsosony-ht-st5000.jpg?v=1718142293",
     "summary": "A big 7.1.2 Sony Atmos bar with a wireless sub. A used option for large TVs.",
     "highlights": [
       "7.1.2 with wireless sub",
@@ -1927,7 +1972,7 @@
     "prices": [],
     "priceCheckedAt": "2026-12-16",
     "productUrl": null,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/9.1.jpg?v=1718143250",
     "summary": "The bar that started JBL's detachable battery rears. A 5.1.4 Atmos kit with a wireless sub.",
     "highlights": [
       "Detachable battery-powered rears",

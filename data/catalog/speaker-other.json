@@ -55,11 +55,26 @@
   "releaseYear": 2026,
   "msrp": 449.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 449.99,
-    "url": "https://www.abt.com/Klipsch-Reference-Premiere-Series-III-Dual-5.25-Center-Speaker-in-Ebony-1080659/p/253165.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 449.99,
+      "url": "https://www.abt.com/Klipsch-Reference-Premiere-Series-III-Dual-5.25-Center-Speaker-in-Ebony-1080659/p/253165.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 449.99,
+      "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-5203c-center-speaker-each?variant=47481610731604"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 449.99,
+      "url": "https://listenup.com/products/klipsch-rp-5203c-center-speaker?variant=62905485197471"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 449.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-rp-5203c-center-channel-speaker?variant=68062936498349"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -102,11 +117,21 @@
   "releaseYear": 2026,
   "msrp": 749.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 749.99,
-    "url": "https://www.abt.com/Klipsch-Reference-Premiere-Series-III-Quad-5.25-Center-Speaker-in-Ebony-1080653/p/253166.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 749.99,
+      "url": "https://www.abt.com/Klipsch-Reference-Premiere-Series-III-Quad-5.25-Center-Speaker-in-Ebony-1080653/p/253166.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 749.99,
+      "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-5403c-center-speaker-each?variant=47481648906324"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 749.99,
+      "url": "https://listenup.com/products/klipsch-rp-5403c-center-channel-speaker?variant=62905484869791"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -148,11 +173,21 @@
   "releaseYear": 2025,
   "msrp": 179,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 179.0,
-    "url": "https://www.abt.com/Polk-Audio-Monitor-XT30-Center-Channel-Speaker-in-Black-Each-3001500100005/p/253627.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 179,
+      "url": "https://www.abt.com/Polk-Audio-Monitor-XT30-Center-Channel-Speaker-in-Black-Each-3001500100005/p/253627.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 179,
+      "url": "https://listenup.com/products/monitor-xt30-high-resolution-center-channel-speaker?variant=41922119729311"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 179,
+      "url": "https://www.projectorscreen.com/products/polk-monitor-xt30-center-channel-speaker?variant=46493244391598"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -194,11 +229,21 @@
   "releaseYear": 2025,
   "msrp": 279,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 279.0,
-    "url": "https://www.abt.com/Polk-Audio-Monitor-XT35-Slim-Center-Channel-Speaker-in-Black-Each-3001490100005/p/253632.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 279,
+      "url": "https://www.abt.com/Polk-Audio-Monitor-XT35-Slim-Center-Channel-Speaker-in-Black-Each-3001490100005/p/253632.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 279,
+      "url": "https://listenup.com/products/monitor-xt35-slim-low-profile-center-channel-loudspeaker?variant=41811482706079"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 279,
+      "url": "https://www.projectorscreen.com/products/polk-monitor-xt35-low-profile-center-channel-speaker?variant=46493240623278"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -240,11 +285,21 @@
   "releaseYear": 2022,
   "msrp": 399,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 399.0,
-    "url": "https://www.abt.com/Polk-Audio-Signature-Elite-ES35-Black-Slim-Center-Channel-Loudspeaker-Each-3003660100005/p/169510.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 399,
+      "url": "https://www.abt.com/Polk-Audio-Signature-Elite-ES35-Black-Slim-Center-Channel-Loudspeaker-Each-3003660100005/p/169510.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 399,
+      "url": "https://listenup.com/products/polk-signature-elite-es30-dedicated-center-channel-loudspeaker-for-high-resolution-home-theater-sound?variant=41222851035295"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 399,
+      "url": "https://www.projectorscreen.com/products/polk-signature-elite-es35-low-profile-center-channel-speaker-black?variant=46493240557742"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -335,16 +390,36 @@
   "releaseYear": 2019,
   "msrp": 449.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 449.0,
-    "url": "https://www.abt.com/SVS-Premium-Black-Ash-Prime-Center-Speaker-PRIMECENTERBA/p/130138.html"
-   },
-   {
-    "retailer": "Manufacturer",
-    "price": 449.99,
-    "url": "https://www.svsound.com/products/prime-center"
-   }
+    {
+      "retailer": "Abt",
+      "price": 449,
+      "url": "https://www.abt.com/SVS-Premium-Black-Ash-Prime-Center-Speaker-PRIMECENTERBA/p/130138.html"
+    },
+    {
+      "retailer": "Manufacturer",
+      "price": 449.99,
+      "url": "https://www.svsound.com/products/prime-center?variant=9532387459"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 449,
+      "url": "https://www.audioadvice.com/products/svs-prime-center-speaker-black-ash?variant=41288147337300"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 449,
+      "url": "https://listenup.com/products/prime-center-speaker?variant=41956938907807"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 449.99,
+      "url": "https://www.projectorscreen.com/products/svs-prime-center-channel-speaker-black-ash?variant=46493288169646"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 449,
+      "url": "https://www.worldwidestereo.com/products/svs-prime-center-speaker-premium-black-ash?variant=47082945839415"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.svsound.com/products/prime-center",
@@ -387,16 +462,31 @@
   "releaseYear": 2024,
   "msrp": 799.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 799.0,
-    "url": "https://www.abt.com/SVS-Ultra-Evolution-Center-Speaker-in-Black-Oak-Veneer-Each-ULTRAEVOCENTERBA/p/206100.html"
-   },
-   {
-    "retailer": "Manufacturer",
-    "price": 799.99,
-    "url": "https://www.svsound.com/products/ultra-evolution-center"
-   }
+    {
+      "retailer": "Abt",
+      "price": 799,
+      "url": "https://www.abt.com/SVS-Ultra-Evolution-Center-Speaker-in-Black-Oak-Veneer-Each-ULTRAEVOCENTERBA/p/206100.html"
+    },
+    {
+      "retailer": "Manufacturer",
+      "price": 799.99,
+      "url": "https://www.svsound.com/products/ultra-evolution-center?variant=43439332786365"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 799,
+      "url": "https://www.audioadvice.com/products/svs-ultra-evolution-center-channel-loudspeaker-black-oak?variant=41289087352916"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 799,
+      "url": "https://listenup.com/products/svs-ultra-evolution-center-channel-speaker?variant=45149302980767"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 799.99,
+      "url": "https://www.projectorscreen.com/products/svs-ultra-evolution-center-channel-speaker-piano-gloss-white?variant=46493289676974"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.svsound.com/products/ultra-evolution-center",
@@ -440,11 +530,26 @@
   "releaseYear": 2024,
   "msrp": 349,
   "prices": [
-   {
-    "retailer": "TMR Audio",
-    "price": 349.0,
-    "url": "https://tmraudio.com/products/elac-debut-3-0-dc53-center-speaker"
-   }
+    {
+      "retailer": "TMR Audio",
+      "price": 349,
+      "url": "https://tmraudio.com/products/elac-debut-3-0-dc53-center-speaker"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 349,
+      "url": "https://www.audioadvice.com/products/debut-3-0-dc53-center-speaker-each?variant=41780831977556"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 349,
+      "url": "https://www.projectorscreen.com/products/elac-debut-3-0-5-25-center-speaker-walnut-dc53-wn?variant=46493405642926"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 349,
+      "url": "https://www.worldwidestereo.com/products/elac-dc53-debut-3-0-5-25-inch-center-channel-speaker-each-walnut?variant=50685402579255"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -487,16 +592,26 @@
   "releaseYear": 2025,
   "msrp": 849.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 849.99,
-    "url": "https://www.abt.com/KEF-Q6-Meta-3-Way-Center-Channel-Speaker-in-Black-SP4091B0AA/p/212701.html"
-   },
-   {
-    "retailer": "Manufacturer",
-    "price": 849.99,
-    "url": "https://us.kef.com/products/q6-meta"
-   }
+    {
+      "retailer": "Abt",
+      "price": 849.99,
+      "url": "https://www.abt.com/KEF-Q6-Meta-3-Way-Center-Channel-Speaker-in-Black-SP4091B0AA/p/212701.html"
+    },
+    {
+      "retailer": "Manufacturer",
+      "price": 849.99,
+      "url": "https://us.kef.com/products/q6-meta?variant=67817937010937"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 849.99,
+      "url": "https://www.audioadvice.com/products/kef-q6-meta-lcr-speakers-each?variant=41605942607956"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 849.99,
+      "url": "https://listenup.com/products/kef-q6-meta-center-channel-speaker?variant=46712188829855"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://us.kef.com/products/q6-meta",
@@ -540,16 +655,26 @@
   "releaseYear": 2023,
   "msrp": 1599.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 1599.99,
-    "url": "https://www.abt.com/KEF-R2-Meta-3-way-Centre-Channel-Speaker-in-Gloss-Black-Each-R2METAGB/p/209185.html"
-   },
-   {
-    "retailer": "Manufacturer",
-    "price": 1599.99,
-    "url": "https://us.kef.com/products/r2-meta"
-   }
+    {
+      "retailer": "Abt",
+      "price": 1599.99,
+      "url": "https://www.abt.com/KEF-R2-Meta-3-way-Centre-Channel-Speaker-in-Gloss-Black-Each-R2METAGB/p/209185.html"
+    },
+    {
+      "retailer": "Manufacturer",
+      "price": 1599.99,
+      "url": "https://us.kef.com/products/r2-meta?variant=67817941958905"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1599.99,
+      "url": "https://www.audioadvice.com/products/kef-r2-meta-lcr-speaker-gloss-black-each?variant=41288847130708"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1599.99,
+      "url": "https://listenup.com/products/kef-r2-meta-center-channel-speaker?variant=44983748100255"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://us.kef.com/products/r2-meta",
@@ -593,11 +718,31 @@
   "releaseYear": 2024,
   "msrp": 900,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 900.0,
-    "url": "https://www.abt.com/Bowers-Wilkins-600-Series-HTM6-S3-Center-Channel-Loudspeaker-System-in-Black-Each-FP43990/p/196898.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 900,
+      "url": "https://www.abt.com/Bowers-Wilkins-600-Series-HTM6-S3-Center-Channel-Loudspeaker-System-in-Black-Each-FP43990/p/196898.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 900,
+      "url": "https://www.audioadvice.com/products/bowers-wilkins-htm6-s3-center-channel-speaker-black?variant=41288974008404"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 900,
+      "url": "https://listenup.com/products/b-w-htm6-s3-center-channel-speaker?variant=44458567762079"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 900,
+      "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-htm6-s3-oak-fp44016?variant=46493038346414"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 900,
+      "url": "https://www.audioadvisor.com/products/bowers-wilkins-htm6-s3-center-channel-speaker?variant=47369414181037"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -641,11 +786,36 @@
   "releaseYear": 2023,
   "msrp": 2800,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 2800.0,
-    "url": "https://www.abt.com/Bowers-Wilkins-700-Series-Gloss-Black-3-Way-Center-Channel-Speaker-FP43214/p/182082.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 2800,
+      "url": "https://www.abt.com/Bowers-Wilkins-700-Series-Gloss-Black-3-Way-Center-Channel-Speaker-FP43214/p/182082.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 2800,
+      "url": "https://www.audioadvice.com/products/bowers-wilkins-htm71-s3-3-way-center-channel-loudspeaker-gloss-black?variant=41288762884180"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 2800,
+      "url": "https://listenup.com/products/bowers-wilkins-htm71-s3-center-channel-speaker-1?variant=62137107513503"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 2800,
+      "url": "https://www.projectorscreen.com/products/bowers-38-wilkins-htm71-s3-satin-white-fp43419?variant=46493034348718"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 2800,
+      "url": "https://www.worldwidestereo.com/products/bowers-wilkins-htm71-s3-3-way-center-channel-speaker-gloss-black?variant=47083061641527"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 2800,
+      "url": "https://www.audioadvisor.com/products/bowers-wilkins-htm71-s3-center-channel-speaker?variant=47234452258989"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -735,11 +905,16 @@
   "releaseYear": 2024,
   "msrp": 229.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 168.0,
-    "url": "https://www.abt.com/Sony-Center-Channel-Speaker-in-Black-Each-SSCS8M2/p/225613.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 168,
+      "url": "https://www.abt.com/Sony-Center-Channel-Speaker-in-Black-Each-SSCS8M2/p/225613.html"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 198,
+      "url": "https://www.worldwidestereo.com/products/sony-ss-cs8m2-center-channel-speaker-each?variant=53540598874423"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -781,11 +956,31 @@
   "releaseYear": 2025,
   "msrp": 699,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 428.0,
-    "url": "https://www.abt.com/Focal-Omada-Center-2-Way-Center-Channel-Speaker-in-Black-Each-FOAESFOMCT0B000/p/232503.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 428,
+      "url": "https://www.abt.com/Focal-Omada-Center-2-Way-Center-Channel-Speaker-in-Black-Each-FOAESFOMCT0B000/p/232503.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 699,
+      "url": "https://www.audioadvice.com/products/focal-omada-center-channel-speaker-black-high-gloss-each?variant=42549711994964"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 699,
+      "url": "https://listenup.com/products/omada-center-speaker-gloss-blk?variant=62534433013919"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 699,
+      "url": "https://www.projectorscreen.com/products/focal-omada-center?variant=50524285894830"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 699,
+      "url": "https://www.audioadvisor.com/products/focal-omada-center-channel-speaker-gloss-black?variant=47175464911021"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -928,11 +1123,16 @@
   "releaseYear": 2018,
   "msrp": 374.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 374.99,
-    "url": "https://www.abt.com/Klipsch-Reference-Premiere-Matte-Black-On-Wall-Speaker-Each-RP240D/p/133333.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 374.99,
+      "url": "https://www.abt.com/Klipsch-Reference-Premiere-Matte-Black-On-Wall-Speaker-Each-RP240D/p/133333.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 374.99,
+      "url": "https://listenup.com/products/klipsch-rp-240d-on-wall-speaker-reference-premiere-designer-on-wall?variant=45251508306079"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -974,11 +1174,21 @@
   "releaseYear": 2019,
   "msrp": 399.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 399.0,
-    "url": "https://www.abt.com/SVS-Piano-Gloss-Black-Prime-Satellite-Speakers-Pair-PRIMESATELLITEGB/p/100364.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 399,
+      "url": "https://www.abt.com/SVS-Piano-Gloss-Black-Prime-Satellite-Speakers-Pair-PRIMESATELLITEGB/p/100364.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 399,
+      "url": "https://www.audioadvice.com/products/svs-prime-satellite-surround-speaker-black-ash-pair?variant=41288109555796"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 399,
+      "url": "https://www.worldwidestereo.com/products/svs-prime-satellite-speakers-pair-piano-gloss-white?variant=47082945937719"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.svsound.com/products/prime-satellite",
@@ -1022,13 +1232,23 @@
   "releaseYear": 2025,
   "msrp": 399.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 399.99,
-    "url": "https://us.kef.com/products/q4-meta"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 399.99,
+      "url": "https://us.kef.com/products/q4-meta?variant=67817936584953"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 399.99,
+      "url": "https://www.audioadvice.com/products/kef-q4-meta-on-wall-speakers-each?variant=41605917933652"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 399.99,
+      "url": "https://listenup.com/products/kef-q4-meta-on-wall-speakers?variant=46712188633247"
+    }
   ],
-  "priceCheckedAt": "2026-12-14",
+  "priceCheckedAt": "2026-12-16",
   "productUrl": "https://us.kef.com/products/q4-meta",
   "imageUrl": "https://us.kef.com/cdn/shop/files/q4-meta_sp4088b0_product__front-side.png?v=1787127511",
   "summary": "Slim on-wall that can be a left/center/right speaker or a surround. Sold singly.",
@@ -1070,11 +1290,16 @@
   "releaseYear": 2022,
   "msrp": 649,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 649.0,
-    "url": "https://www.abt.com/Definitive-Technology-Dymension-DM95-On-Wall-Surround-Speakers-Pair-DYMENSIONDM95/p/190525.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 649,
+      "url": "https://www.abt.com/Definitive-Technology-Dymension-DM95-On-Wall-Surround-Speakers-Pair-DYMENSIONDM95/p/190525.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 649,
+      "url": "https://www.projectorscreen.com/products/definitive-technology-dymension-dm95-passive-on-wall-surround-speaker-pair?variant=46492868346030"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1163,11 +1388,21 @@
   "releaseYear": 2026,
   "msrp": 649.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 649.99,
-    "url": "https://www.abt.com/Klipsch-RP-5103SA-Reference-Premiere-Series-III-Dolby-Atmos-Surround-Speakers-in-Ebony-Pair-1080671/p/253168.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 649.99,
+      "url": "https://www.abt.com/Klipsch-RP-5103SA-Reference-Premiere-Series-III-Dolby-Atmos-Surround-Speakers-in-Ebony-Pair-1080671/p/253168.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 649.99,
+      "url": "https://www.audioadvice.com/products/klipsch-reference-premiere-iii-rp-5103sa-dolby-atmos-surround-speaker-pair?variant=47481654345812"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 649.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-rp-5103sa-reference-premiere-iii-dolby-atmos-surround-speakers?variant=68064472367277"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1256,11 +1491,16 @@
   "releaseYear": 2025,
   "msrp": 119,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 119.0,
-    "url": "https://www.abt.com/Polk-Audio-Monitor-XT90-Dolby-Atmos-Height-Speakers-in-Black-Pair-3001480100005/p/253636.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 119,
+      "url": "https://www.abt.com/Polk-Audio-Monitor-XT90-Dolby-Atmos-Height-Speakers-in-Black-Pair-3001480100005/p/253636.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 119,
+      "url": "https://listenup.com/products/monitor-xt90-height-speakers-for-dolby-atmos?variant=41922144141471"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1302,11 +1542,16 @@
   "releaseYear": 2023,
   "msrp": 449,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 449.0,
-    "url": "https://www.abt.com/Polk-Audio-Signature-Elite-ES90-Dolby-Atmos-Height-Speakers-in-Black-Pair-3008490100005/p/253689.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 449,
+      "url": "https://www.abt.com/Polk-Audio-Signature-Elite-ES90-Dolby-Atmos-Height-Speakers-in-Black-Pair-3008490100005/p/253689.html"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 449,
+      "url": "https://www.projectorscreen.com/products/polk-signature-elite-es90-dolby-atmos-enabled-add-on-height-module-speakers-pair-black?variant=46493236822190"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1396,11 +1641,21 @@
   "releaseYear": 2019,
   "msrp": 649.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 649.0,
-    "url": "https://www.abt.com/SVS-Gloss-White-Prime-Elevation-Speakers-Pair-PRIMEELEVATIONWH/p/135547.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 649,
+      "url": "https://www.abt.com/SVS-Gloss-White-Prime-Elevation-Speakers-Pair-PRIMEELEVATIONWH/p/135547.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 549,
+      "url": "https://www.audioadvice.com/products/svs-prime-elevation-surround-speakers-pair-black-ash?variant=41288108605524"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 549,
+      "url": "https://www.worldwidestereo.com/products/svs-prime-elevation-speakers-pair-premium-black-ash?variant=47082946396471"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.svsound.com/products/prime-elevation",
@@ -1444,11 +1699,16 @@
   "releaseYear": 2024,
   "msrp": 899.98,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 899.0,
-    "url": "https://www.abt.com/SVS-Ultra-Elevation-Speaker-in-Black-Oak-Veneer-Pair-ULTRAELEVATIONBA/p/206097.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 899,
+      "url": "https://www.abt.com/SVS-Ultra-Elevation-Speaker-in-Black-Oak-Veneer-Pair-ULTRAELEVATIONBA/p/206097.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 899,
+      "url": "https://www.audioadvice.com/products/svs-ultra-elevation-surround-speaker-black-oak-pair?variant=41289086337108"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://www.svsound.com/products/ultra-elevation",
@@ -1492,11 +1752,16 @@
   "releaseYear": 2024,
   "msrp": 279.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 198.0,
-    "url": "https://www.abt.com/Sony-Dolby-Atmos-Enabled-Upfiring-Height-Speakers-in-Black-Pair-SSCSEM2/p/225614.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 198,
+      "url": "https://www.abt.com/Sony-Dolby-Atmos-Enabled-Upfiring-Height-Speakers-in-Black-Pair-SSCSEM2/p/225614.html"
+    },
+    {
+      "retailer": "World Wide Stereo",
+      "price": 198,
+      "url": "https://www.worldwidestereo.com/products/sony-ss-csem2-dolby-atmos-enabled-upfiring-height-speakers-pair?variant=53540668604727"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1538,11 +1803,21 @@
   "releaseYear": 2024,
   "msrp": 599,
   "prices": [
-   {
-    "retailer": "TMR Audio",
-    "price": 599.0,
-    "url": "https://tmraudio.com/products/elac-debut-3-0-da43-atmos-enabled-speakers-pair"
-   }
+    {
+      "retailer": "TMR Audio",
+      "price": 599,
+      "url": "https://tmraudio.com/products/elac-debut-3-0-da43-atmos-enabled-speakers-pair"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 599,
+      "url": "https://www.audioadvice.com/products/elac-debut-3-0-da43-atmos-enabled-speakers-pair?variant=41780716798036"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 599,
+      "url": "https://www.projectorscreen.com/products/elac-debut-3-0-4-atmos-enabled-speakers-walnut-da43-wn-pair?variant=46493406396590"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1585,11 +1860,16 @@
   "releaseYear": 2025,
   "msrp": 899.99,
   "prices": [
-   {
-    "retailer": "Manufacturer",
-    "price": 899.99,
-    "url": "https://us.kef.com/products/q8-meta"
-   }
+    {
+      "retailer": "Manufacturer",
+      "price": 899.99,
+      "url": "https://us.kef.com/products/q8-meta"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 899.99,
+      "url": "https://www.audioadvice.com/products/kef-q8-meta-atmos-speakers-pair?variant=41605964660820"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://us.kef.com/products/q8-meta",
@@ -1633,16 +1913,21 @@
   "releaseYear": 2023,
   "msrp": 1799.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 1800.0,
-    "url": "https://www.abt.com/KEF-R8-Meta-Dolby-Atmos-Surround-Speakers-in-Walnut-Pair-SP4059WA/p/241462.html"
-   },
-   {
-    "retailer": "Manufacturer",
-    "price": 1799.99,
-    "url": "https://us.kef.com/products/r8-meta"
-   }
+    {
+      "retailer": "Abt",
+      "price": 1800,
+      "url": "https://www.abt.com/KEF-R8-Meta-Dolby-Atmos-Surround-Speakers-in-Walnut-Pair-SP4059WA/p/241462.html"
+    },
+    {
+      "retailer": "Manufacturer",
+      "price": 1799.99,
+      "url": "https://us.kef.com/products/r8-meta"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1799.99,
+      "url": "https://www.audioadvice.com/products/kef-r8-meta-surround-speakers-gloss-black-pair?variant=41288852963412"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://us.kef.com/products/r8-meta",
@@ -1686,11 +1971,16 @@
   "releaseYear": 2012,
   "msrp": null,
   "prices": [
-   {
-    "retailer": "Worldwide Stereo",
-    "price": 249.0,
-    "url": "https://www.worldwidestereo.com/products/polk-audio-rc80i-8-in-ceiling-2-way-speakers-pair"
-   }
+    {
+      "retailer": "Worldwide Stereo",
+      "price": 249,
+      "url": "https://www.worldwidestereo.com/products/polk-audio-rc80i-8-in-ceiling-2-way-speakers-pair"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 249,
+      "url": "https://listenup.com/products/rc80i-rci-series-round-in-ceiling-speaker?variant=41977573474463"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1829,11 +2119,26 @@
   "releaseYear": 2018,
   "msrp": 1199.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 1199.99,
-    "url": "https://www.abt.com/KEF-Ci200RR-THX-In-Ceiling-Speaker-Each-SP3836AA/p/183155.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 1199.99,
+      "url": "https://www.abt.com/KEF-Ci200RR-THX-In-Ceiling-Speaker-Each-SP3836AA/p/183155.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1199.99,
+      "url": "https://www.audioadvice.com/products/kef-ci200rr-thx-extreme-in-ceiling-thx-ultra2-speaker-white-each?variant=41289746907220"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1199.99,
+      "url": "https://listenup.com/products/kef-ci200rr-thx-in-ceiling-thx-speaker?variant=45010509299871"
+    },
+    {
+      "retailer": "Manufacturer",
+      "price": 1199.99,
+      "url": "https://us.kef.com/products/ci200rr?variant=48814250885369"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1875,16 +2180,26 @@
   "releaseYear": 2022,
   "msrp": 499.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 499.99,
-    "url": "https://www.abt.com/KEF-In-Ceiling-Speaker-in-White-Each-CI160QR/p/201816.html"
-   },
-   {
-    "retailer": "Manufacturer",
-    "price": 499.99,
-    "url": "https://us.kef.com/products/ci160qr"
-   }
+    {
+      "retailer": "Abt",
+      "price": 499.99,
+      "url": "https://www.abt.com/KEF-In-Ceiling-Speaker-in-White-Each-CI160QR/p/201816.html"
+    },
+    {
+      "retailer": "Manufacturer",
+      "price": 499.99,
+      "url": "https://us.kef.com/products/ci160qr?variant=48814253932793"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 499.99,
+      "url": "https://www.audioadvice.com/products/kef-ci160qr-uni-q-round-white-each?variant=42690211643476"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 499.99,
+      "url": "https://listenup.com/products/kef-ci160qr-ci-q-series-in-ceiling-speaker?variant=45200826663071"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": "https://us.kef.com/products/ci160qr",
@@ -1926,11 +2241,21 @@
   "releaseYear": 2021,
   "msrp": 1250,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 1250.0,
-    "url": "https://www.abt.com/Bowers-Wilkins-CCM7.5-S2-White-In-Ceiling-Loudspeaker-Each-FP41114/p/143354.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 1250,
+      "url": "https://www.abt.com/Bowers-Wilkins-CCM7.5-S2-White-In-Ceiling-Loudspeaker-Each-FP41114/p/143354.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1250,
+      "url": "https://www.audioadvice.com/products/bowers-wilkins-ccm-7-5-s2-in-ceiling-speakers?variant=42430359437396"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1250,
+      "url": "https://listenup.com/products/ccm7-5-s2-in-ceiling-speaker?variant=42018798108831"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -1972,11 +2297,21 @@
   "releaseYear": 2020,
   "msrp": 399,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 329.0,
-    "url": "https://www.abt.com/Focal-100ICW6-White-In-Wall-In-Ceiling-2-Way-Coaxial-Loudspeaker-Each-F100ICW6/p/164705.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 329,
+      "url": "https://www.abt.com/Focal-100ICW6-White-In-Wall-In-Ceiling-2-Way-Coaxial-Loudspeaker-Each-F100ICW6/p/164705.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 399,
+      "url": "https://listenup.com/products/focal-100-icw-6-in-wall-in-ceiling-speaker?variant=43077916459167"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 329,
+      "url": "https://www.projectorscreen.com/products/focal-100-icw6-6-5-2-way-in-wall-in-ceiling-speaker-single?variant=46493123903662"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -2064,11 +2399,21 @@
   "releaseYear": 2018,
   "msrp": 499.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 499.99,
-    "url": "https://www.abt.com/MartinLogan-Motion-MC6-White-In-Ceiling-Speaker-Each-MC6/p/160812.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 499.99,
+      "url": "https://www.abt.com/MartinLogan-Motion-MC6-White-In-Ceiling-Speaker-Each-MC6/p/160812.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 549.99,
+      "url": "https://www.audioadvice.com/products/martinlogan-motion-mc6-ht-in-ceiling-speaker?variant=41289573171284"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 549.99,
+      "url": "https://www.audioadvisor.com/products/martinlogan-motion-mc6-ht-in-ceiling-w-fmt-tweeter?variant=45980587065517"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -2154,11 +2499,16 @@
   "releaseYear": 2021,
   "msrp": 1209.95,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 1209.95,
-    "url": "https://www.abt.com/JBL-Synthesis-2-Way-5.25-In-Ceiling-Loudspeaker-Each-SCL8/p/169980.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 1209.95,
+      "url": "https://www.abt.com/JBL-Synthesis-2-Way-5.25-In-Ceiling-Loudspeaker-Each-SCL8/p/169980.html"
+    },
+    {
+      "retailer": "Audio Advice",
+      "price": 1209.95,
+      "url": "https://www.audioadvice.com/products/jbl-synthesis-scl-8-2-way-5-25-inch-in-ceiling-speaker?variant=42305313341524"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -2200,11 +2550,16 @@
   "releaseYear": 2016,
   "msrp": 689.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 689.99,
-    "url": "https://www.abt.com/Klipsch-PRO-250RPW-Professional-Series-Dual-5.25-In-Wall-LCR-Speaker-Each-1063965A/p/126936.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 689.99,
+      "url": "https://www.abt.com/Klipsch-PRO-250RPW-Professional-Series-Dual-5.25-In-Wall-LCR-Speaker-Each-1063965A/p/126936.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 689.99,
+      "url": "https://listenup.com/products/klipsch-pro-250rpw-lcr-reference-premiere-in-wall-speaker?variant=45253993201823"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -2246,11 +2601,21 @@
   "releaseYear": 2022,
   "msrp": 599.99,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 600.0,
-    "url": "https://www.abt.com/KEF-Ci200QL-In-Wall-Speaker-Each-SP3777AA/p/224874.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 600,
+      "url": "https://www.abt.com/KEF-Ci200QL-In-Wall-Speaker-Each-SP3777AA/p/224874.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 599.99,
+      "url": "https://listenup.com/products/kef-ci200ql-in-wall-speaker?variant=45144729649311"
+    },
+    {
+      "retailer": "Manufacturer",
+      "price": 599.99,
+      "url": "https://us.kef.com/products/ci200ql?variant=48814257438969"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -2338,11 +2703,16 @@
   "releaseYear": 2020,
   "msrp": 849,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 849.0,
-    "url": "https://www.abt.com/Focal-300IW6-White-2-Way-In-Wall-Loudspeaker-Each-F300IW6/p/164723.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 849,
+      "url": "https://www.abt.com/Focal-300IW6-White-2-Way-In-Wall-Loudspeaker-Each-F300IW6/p/164723.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 849,
+      "url": "https://listenup.com/products/focal-300-iw6-2-way-in-wall-loudspeaker?variant=44748932645023"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -2384,11 +2754,21 @@
   "releaseYear": 2020,
   "msrp": 1299,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 1299.0,
-    "url": "https://www.abt.com/Focal-300IWLCR6-White-3-Way-In-Wall-Loudspeaker-Each-F300IWLCR6/p/164724.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 1299,
+      "url": "https://www.abt.com/Focal-300IWLCR6-White-3-Way-In-Wall-Loudspeaker-Each-F300IWLCR6/p/164724.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 1299,
+      "url": "https://listenup.com/products/focal-300-iwlcr6-3-way-in-wall-loudspeaker?variant=43078098747551"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 1299,
+      "url": "https://www.projectorscreen.com/products/focal-300iwlcr6-white-3-way-in-wall-loudspeaker-f300iwlcr6?variant=46493201236142"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -2438,7 +2818,7 @@
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
-  "imageUrl": null,
+  "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/jbl-in-wall-speaker-JBLC62-1.jpg",
   "summary": "Nearly invisible in-wall speaker: the baffle is a paintable glass panel, so there is no visible grille.",
   "highlights": [
    "FidelityGlass panel, paintable",
@@ -2522,11 +2902,21 @@
   "releaseYear": 2022,
   "msrp": 479,
   "prices": [
-   {
-    "retailer": "Abt",
-    "price": 479.0,
-    "url": "https://www.abt.com/Definitive-Technology-In-Wall-Speaker-Dymension-Series-6.5-Inch-Each-DW65MAX/p/206401.html"
-   }
+    {
+      "retailer": "Abt",
+      "price": 479,
+      "url": "https://www.abt.com/Definitive-Technology-In-Wall-Speaker-Dymension-Series-6.5-Inch-Each-DW65MAX/p/206401.html"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 479,
+      "url": "https://listenup.com/products/definitive-technology-dw-65-max-in-wall-6-5-speaker?variant=62748925493407"
+    },
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 479,
+      "url": "https://www.projectorscreen.com/products/definitive-technology-dymension-dw-65-max?variant=46493078978734"
+    }
   ],
   "priceCheckedAt": "2026-12-14",
   "productUrl": null,
@@ -3444,7 +3834,13 @@
   "family": "klipsch-reference-premiere",
   "releaseYear": 2017,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "ListenUp",
+      "price": 249.99,
+      "url": "https://listenup.com/products/klipsch-rp-140d-on-wall-speaker-reference-premiere-designer-on-wall?variant=45251511943327"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.klipsch.com/products/rp-140d-on-wall-speaker/",
   "imageUrl": "https://klipsch.imgix.net/product-images/RP-140D_Vertical_Angle.jpg",
@@ -3484,7 +3880,18 @@
   "family": "klipsch-reference-premiere",
   "releaseYear": 2017,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "Audio Advice",
+      "price": 449.99,
+      "url": "https://www.audioadvice.com/products/klipsch-rp-640d-on-wall-speaker?variant=41289259417684"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 649.99,
+      "url": "https://listenup.com/products/klipsch-rp-640d-on-wall-speaker-reference-premiere-designer-series?variant=45251495493791"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.klipsch.com/products/rp-640d-on-wall-speaker/",
   "imageUrl": "https://klipsch.imgix.net/product-images/RP-640D_Vertical_Angle.jpg",
@@ -3524,7 +3931,13 @@
   "family": "klipsch-reference-premiere-ii",
   "releaseYear": 2021,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "Audio Advisor",
+      "price": 474.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-500c-ii-center-speaker-ebony-each?variant=45982961107117"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.klipsch.com/products/rp-500c-ii-center-channel-speaker/",
   "imageUrl": "https://klipsch.imgix.net/product-images/RP-500C-II-Black-Hero-Grille-Off.png",
@@ -3606,7 +4019,13 @@
   "family": "klipsch-reference-premiere-ii",
   "releaseYear": 2021,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "ListenUp",
+      "price": 499.99,
+      "url": "https://listenup.com/products/klipsch-rp-504c-ii-reference-premiere-ii-center-channel-speaker?variant=42186578264223"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.klipsch.com/products/rp-504c-ii-center-channel-speaker/",
   "imageUrl": "https://klipsch.imgix.net/product-images/RP-504C-II-Black-Hero-Grille-Off.png",
@@ -3848,7 +4267,23 @@
   "family": "klipsch-reference-iii",
   "releaseYear": 2017,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "Audio Advice",
+      "price": 2049,
+      "url": "https://www.audioadvice.com/products/klipsch-rc-64-iii-center-channel-speaker-black-ash?variant=41287804387412"
+    },
+    {
+      "retailer": "ListenUp",
+      "price": 2049.99,
+      "url": "https://listenup.com/products/rc-64-iii-center-channel-speaker?variant=41970969346207"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 2049.99,
+      "url": "https://www.audioadvisor.com/products/klipsch-reference-rc-64-iii-center-channel-speaker-walnut?variant=45982199316653"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://www.klipsch.com/products/rc-64-iii-center-channel-speaker/",
   "imageUrl": "https://klipsch.imgix.net/product-images/RC-64-III_Black_Angle_2024-07-15-232942_xyhg.jpg",
@@ -4466,10 +4901,21 @@
   "family": "elac-uni-fi-2",
   "releaseYear": 2020,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "ProjectorScreen.com",
+      "price": 549,
+      "url": "https://www.projectorscreen.com/products/elac-unifi-2-0-uc52-3-way-center-channel-speaker-black?variant=67596924682414"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 459.98,
+      "url": "https://www.audioadvisor.com/products/elac-uni-fi-uc52-center-speaker-black?variant=45983075926189"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/uc52",
-  "imageUrl": null,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/5693/8670/files/07bac809cdd20a947587088cbac5f847.jpg?v=1790627674",
   "summary": "Three-way center from ELAC's 2020 Uni-Fi 2.0 line with a concentric midrange between two 5.25\" woofers. Discontinued.",
   "highlights": [
    "Three-way with concentric midrange",
@@ -4506,7 +4952,18 @@
   "family": "elac-debut-reference",
   "releaseYear": null,
   "msrp": null,
-  "prices": [],
+  "prices": [
+    {
+      "retailer": "Audio Advice",
+      "price": 499,
+      "url": "https://www.audioadvice.com/products/elac-dcr-52-center-channel-speaker-black?variant=41288054702164"
+    },
+    {
+      "retailer": "Audio Advisor",
+      "price": 499,
+      "url": "https://www.audioadvisor.com/products/elac-debut-2-0-dcr52-reference-center?variant=45982192140461"
+    }
+  ],
   "priceCheckedAt": "2026-12-16",
   "productUrl": "https://elac.com/dcr52",
   "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Elac-DCR52-5-25-Inch-Center-Channel-Speaker-Each-Walnut-Black-Image-04.jpg",

@@ -478,6 +478,11 @@
         "retailer": "ListenUp",
         "price": 1299.99,
         "url": "https://listenup.com/products/panasonic-dp-ub9000p1k-4k-ultra-hd-blu-ray-player"
+      },
+      {
+        "retailer": "Audio Advice",
+        "price": 1299.99,
+        "url": "https://www.audioadvice.com/products/panasonic-dp-ub9000-k-blu-ray?variant=42305345486932"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -669,12 +674,17 @@
       {
         "retailer": "Audio Advice",
         "price": 1899,
-        "url": "https://www.audioadvice.com/products/magnetar-udp800-mkii-4k-uhd-universal-media-player"
+        "url": "https://www.audioadvice.com/products/magnetar-udp800-mkii-4k-uhd-universal-media-player?variant=42607870378068"
       },
       {
         "retailer": "World Wide Stereo",
         "price": 1899.99,
-        "url": "https://worldwidestereo.com/products/magnetar-audio-udp800mkii-4k-universal-blu-ray-media-player"
+        "url": "https://www.worldwidestereo.com/products/magnetar-audio-udp800mkii-4k-universal-blu-ray-media-player?variant=53597558931767"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 1899,
+        "url": "https://listenup.com/products/magnetar-udp800-mkii-4k-blu-ray-player?variant=62734842560671"
       }
     ],
     "priceCheckedAt": "2026-12-14",
@@ -723,12 +733,17 @@
       {
         "retailer": "Audio Advice",
         "price": 3399,
-        "url": "https://www.audioadvice.com/products/magnetar-udp900-mkii-4k-blu-ray-ultra-hd-player"
+        "url": "https://www.audioadvice.com/products/magnetar-udp900-mkii-4k-blu-ray-ultra-hd-player?variant=42607870410836"
       },
       {
         "retailer": "World Wide Stereo",
         "price": 3399.99,
-        "url": "https://worldwidestereo.com/products/magnetar-audio-udp900mkii-4k-7-2-channel-universal-blu-ray-media-player"
+        "url": "https://www.worldwidestereo.com/products/magnetar-audio-udp900mkii-4k-7-2-channel-universal-blu-ray-media-player?variant=53597559390519"
+      },
+      {
+        "retailer": "ListenUp",
+        "price": 3399,
+        "url": "https://listenup.com/products/magnetar-udp900-mkii-4k-blue-ray-player?variant=62734842036383"
       }
     ],
     "priceCheckedAt": "2026-12-14",
