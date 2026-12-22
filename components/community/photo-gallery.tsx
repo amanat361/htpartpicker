@@ -7,7 +7,6 @@
  */
 import * as Headless from '@headlessui/react'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Skeleton } from '@/components/ui/skeleton'
 import { cn } from '@/lib/ui/cn'
@@ -92,11 +91,12 @@ function Lightbox({
   onIndex: (i: number | null) => void
   alt: (i: number) => string
 }) {
-  const reduce = useReducedMotion()
   const [dir, setDir] = useState(0)
   const last = useRef(index ?? 0)
   if (index !== null) last.current = index
   const shown = index ?? last.current
+  // Reopening fades the photo in without the last slide direction.
+  if (index === null && dir !== 0) setDir(0)
   const count = photos.length
 
   const go = useCallback(
@@ -155,20 +155,20 @@ function Lightbox({
             </LightboxButton>
           </div>
           <div className="relative flex min-h-0 flex-1 items-center justify-center px-2 pb-[max(env(safe-area-inset-bottom),1rem)] sm:px-16">
-            <AnimatePresence initial={false} mode="popLayout" custom={dir}>
-              <motion.img
-                key={photo.key}
-                src={photo.url}
-                alt={alt(shown)}
-                custom={dir}
-                initial={{ opacity: 0, x: reduce ? 0 : dir * 24 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: reduce ? 0 : dir * -24 }}
-                transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-                className="max-h-full max-w-full rounded-md object-contain shadow-pop select-none"
-                draggable={false}
-              />
-            </AnimatePresence>
+            {/* Keyed by photo, so each new one remounts and slides in from the side it came from. */}
+            {/* eslint-disable-next-line @next/next/no-img-element -- Convex storage URLs */}
+            <img
+              key={photo.key}
+              src={photo.url}
+              alt={alt(shown)}
+              className={cn(
+                'max-h-full max-w-full rounded-md object-contain shadow-pop select-none',
+                'transition-[opacity,translate] duration-200 ease-out-quint starting:opacity-0',
+                dir > 0 && 'motion-safe:starting:translate-x-6',
+                dir < 0 && 'motion-safe:starting:-translate-x-6'
+              )}
+              draggable={false}
+            />
             {count > 1 && (
               <>
                 <LightboxButton label="Previous photo" onClick={() => go(-1)} className="absolute top-1/2 left-3 -translate-y-1/2 max-sm:hidden">

@@ -109,8 +109,8 @@ describe('helpers', () => {
     expect(chooseHref('display', 'projector')).toBe('/products/projectors?slot=display')
   })
   test('layout descriptions', () => {
-    expect(layoutDescription('7.2.4')).toBe('7 ear-level, 2 subs, 4 heights')
-    expect(layoutDescription('2.0')).toBe('2 ear-level, no sub')
+    expect(layoutDescription('7.2.4')).toBe('7 around you, 4 overhead, 2 subwoofers')
+    expect(layoutDescription('2.0')).toBe('2 speakers, no subwoofer')
   })
   test('key specs pick three facts', () => {
     expect(keySpecs(product('tv', { sizeIn: 65, panel: 'OLED', refreshHz: 120 }))).toEqual([

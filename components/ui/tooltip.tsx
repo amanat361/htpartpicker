@@ -1,6 +1,5 @@
 'use client'
 
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { cloneElement, isValidElement, useCallback, useEffect, useId, useRef, useState } from 'react'
 import { cn } from '@/lib/ui/cn'
 
@@ -32,7 +31,6 @@ export function Tooltip({
   const id = useId()
   const [open, setOpen] = useState(false)
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
-  const reduce = useReducedMotion()
 
   const clear = () => {
     if (timer.current) clearTimeout(timer.current)
@@ -90,33 +88,28 @@ export function Tooltip({
     },
   } as React.HTMLAttributes<HTMLElement>)
 
-  const y = side === 'top' ? 3 : -3
-
   return (
     <span className="relative inline-flex">
       {trigger}
-      <AnimatePresence>
-        {open && (
-          <motion.span
-            id={id}
-            role="tooltip"
-            initial={{ opacity: 0, y: reduce ? 0 : y, scale: reduce ? 1 : 0.98 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, transition: { duration: 0.08 } }}
-            transition={{ duration: 0.14, ease: [0.22, 1, 0.36, 1] }}
-            className={cn(
-              'pointer-events-none absolute z-50 w-max max-w-64 rounded-md bg-fg px-2 py-1 text-xs/5 font-medium text-pretty text-bg shadow-pop',
-              side === 'top' ? 'bottom-full mb-1.5' : 'top-full mt-1.5',
-              align === 'center' && 'left-1/2 -translate-x-1/2',
-              align === 'start' && 'left-0',
-              align === 'end' && 'right-0',
-              className
-            )}
-          >
-            {content}
-          </motion.span>
-        )}
-      </AnimatePresence>
+      {open && (
+        <span
+          id={id}
+          role="tooltip"
+          className={cn(
+            'pointer-events-none absolute z-50 w-max max-w-64 rounded-md bg-fg px-2 py-1 text-xs/5 font-medium text-pretty text-bg shadow-pop',
+            'transition-[opacity,translate,scale] duration-140 ease-out-quint starting:opacity-0 motion-safe:starting:scale-98',
+            side === 'top'
+              ? 'bottom-full mb-1.5 motion-safe:starting:translate-y-[3px]'
+              : 'top-full mt-1.5 motion-safe:starting:-translate-y-[3px]',
+            align === 'center' && 'left-1/2 -translate-x-1/2',
+            align === 'start' && 'left-0',
+            align === 'end' && 'right-0',
+            className
+          )}
+        >
+          {content}
+        </span>
+      )}
     </span>
   )
 }

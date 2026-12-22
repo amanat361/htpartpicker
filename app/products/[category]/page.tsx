@@ -4,10 +4,12 @@ import type { Metadata } from 'next'
 import NextLink from 'next/link'
 import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
+import { preload } from 'react-dom'
 import { CategoryBrowser, CategoryBrowserSkeleton, CategoryBrowserStatic } from '@/components/browse/category-browser'
 import { Skeleton } from '@/components/ui/skeleton'
 import { CATEGORIES, categoryBySlug, type Category } from '@/lib/catalog'
-import { getCategoryRows } from '../data'
+import { catalogUrl } from '@/lib/catalog/url'
+import { getFirstRows } from '../data'
 
 export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ category: c.slug }))
@@ -83,7 +85,9 @@ async function CategoryView({ params }: Pick<PageProps<'/products/[category]'>, 
  * A failed server read falls back to the client query and its skeleton.
  */
 async function ServerRows({ category }: { category: Category }) {
-  const rows = await getCategoryRows(category).catch(() => undefined)
+  // The browser needs the whole category to filter; start that download with the page.
+  preload(catalogUrl(category), { as: 'fetch', crossOrigin: 'anonymous' })
+  const rows = await getFirstRows(category).catch(() => undefined)
   return (
     <Suspense fallback={rows ? <CategoryBrowserStatic category={category} rows={rows} /> : <CategoryBrowserSkeleton category={category} />}>
       <CategoryBrowser category={category} initialRows={rows} />

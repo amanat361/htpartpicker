@@ -20,7 +20,7 @@ import {
 import { RangeFilter } from './range-filter'
 
 /** Facets open by default; the rest start collapsed unless they hold an active filter. */
-const OPEN_BY_DEFAULT = 4
+const OPEN_BY_DEFAULT = 2
 const ENUM_PREVIEW = 6
 
 export type FilterRailProps = {
@@ -121,7 +121,7 @@ export function FilterRail({ category, facets, allRows, rowsExcept, state, setSt
       {bools.length > 0 && (
         <FacetSection
           facet={{ id: 'features', kind: 'boolean', key: '', label: 'Features', checkboxLabel: '' }}
-          defaultOpen
+          defaultOpen={bools.some((f) => isActive(f, state))}
           active={bools.some((f) => isActive(f, state))}
           onClear={() =>
             setState((s) => {
@@ -215,9 +215,13 @@ function EnumFilter({
   setState: FilterRailProps['setState']
 }) {
   const selected = state.enums[facet.id] ?? []
-  const options = useMemo(() => enumOptions(rows, allRows, facet, selected), [rows, allRows, facet, selected])
+  // Values the other filters rule out are left off: a list of zeros is nothing to choose from.
+  const options = useMemo(
+    () => enumOptions(rows, allRows, facet, selected).filter((o) => o.count > 0 || selected.includes(o.value)),
+    [rows, allRows, facet, selected],
+  )
   const [expanded, setExpanded] = useState(false)
-  if (options.length === 0) return <p className="text-sm/5 text-fg-subtle">No values yet</p>
+  if (options.length === 0) return <p className="text-sm/5 text-fg-subtle">Nothing to filter</p>
 
   const long = options.length > ENUM_PREVIEW + 2
   // Selected options always stay visible when collapsed.
@@ -235,12 +239,11 @@ function EnumFilter({
       <div className="space-y-2">
         {visible.map((o) => {
           const on = selected.includes(o.value)
-          const dead = o.count === 0 && !on
           return (
             <CheckboxField key={o.value} className="items-center">
-              <Checkbox checked={on} onChange={(v) => toggle(o.value, v)} disabled={dead} />
+              <Checkbox checked={on} onChange={(v) => toggle(o.value, v)} />
               <Headless.Label data-slot="label" className="flex min-w-0 items-baseline justify-between gap-3 text-sm/5 select-none">
-                <span className={cn('truncate', on ? 'text-fg' : dead ? 'text-fg-subtle' : 'text-fg-muted')}>{o.label}</span>
+                <span className={cn('truncate', on ? 'text-fg' : 'text-fg-muted')}>{o.label}</span>
                 <span className="shrink-0 text-xs text-fg-subtle tabular-nums">{formatNumber(o.count, 0)}</span>
               </Headless.Label>
             </CheckboxField>

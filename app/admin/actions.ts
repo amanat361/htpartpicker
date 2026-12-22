@@ -3,7 +3,7 @@
 import { fetchQuery } from 'convex/nextjs'
 import { revalidateTag, updateTag } from 'next/cache'
 import { api } from '@/convex/_generated/api'
-import { SLUG_RE } from '@/lib/catalog/types'
+import { SLUG_RE } from '@/lib/catalog/schemas'
 
 /**
  * After an admin edit, expire the cached product pages (app/product/[slug]/data.ts tags each

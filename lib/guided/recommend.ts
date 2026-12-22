@@ -419,7 +419,7 @@ function projectorPicks<P extends GuidedProduct>(env: Env<P>) {
   const wallIn = room.widthFt * 12;
   const ceilingIn = room.heightFt * 12;
   const projectors = env.ownedDisplay ? [env.ownedDisplay] : products(env, "projector").filter((p) => projectorOk(p, pr));
-  const screens = products(env, "screen").filter((s) => str(s, "aspect") === "16:9" && num(s, "diagonalIn") !== null);
+  const screens = products(env, "screen").filter((s) => str(s, "type") !== "Portable" && str(s, "aspect") === "16:9" && num(s, "diagonalIn") !== null);
   const out: { lines: RawLine<P>[]; bonus: number }[] = [];
   for (const p of projectors) {
     const ust = bool(p, "ust") === true;

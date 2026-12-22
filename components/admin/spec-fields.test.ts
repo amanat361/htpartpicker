@@ -1,5 +1,6 @@
 import { describe, expect, test } from 'bun:test'
-import { SPEC_SCHEMAS, CATEGORY_KEYS, REQUIRED_SPEC_KEYS, catalogProductSchema } from '@/lib/catalog/types'
+import { SPEC_SCHEMAS, REQUIRED_SPEC_KEYS, catalogProductSchema } from '@/lib/catalog/schemas'
+import { CATEGORY_KEYS } from '@/lib/catalog/types'
 import { draftFromSpecs, plainIssue, specFields, specSections, specsFromDraft } from './spec-fields'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'

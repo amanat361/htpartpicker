@@ -15,12 +15,8 @@
 import { ConvexError, v } from "convex/values";
 import type { Doc } from "./_generated/dataModel";
 import { mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
-import {
-  catalogProductSchema,
-  computeBestPrice,
-  computeSearchText,
-  type CatalogProduct,
-} from "../lib/catalog/types";
+import { catalogProductSchema } from "../lib/catalog/schemas";
+import { computeBestPrice, computeSearchText, type CatalogProduct } from "../lib/catalog/types";
 import { productImageUrl } from "./lib/productImage";
 import { requireAdmin, viewerId } from "./lib/session";
 import { productFields, vCategory, vTier } from "./schema";

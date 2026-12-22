@@ -1,16 +1,15 @@
 'use client'
 
 import * as Headless from '@headlessui/react'
-import { useQuery } from 'convex/react'
-import type { FunctionReturnType } from 'convex/server'
 import { Search, SearchX, SlidersHorizontal, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Button } from '@/components/catalyst/button'
 import { Select } from '@/components/catalyst/select'
+import { Switch } from '@/components/catalyst/switch'
 import { EmptyState } from '@/components/ui/empty-state'
 import { Kbd } from '@/components/ui/kbd'
 import { Skeleton } from '@/components/ui/skeleton'
-import { api } from '@/convex/_generated/api'
+import { useCatalog } from '@/hooks/useCatalog'
 import {
   CATEGORY_BY_KEY,
   columnsFor,
@@ -29,10 +28,10 @@ import {
   activeFilterCount,
   applyFilters,
   isPriced,
-  type Avail,
   categoryNoun,
   clearFilters,
   firstDir,
+  groupRows,
   loosenSuggestions,
   parseState,
   sortableColumns,
@@ -42,12 +41,12 @@ import {
   type LeanProduct,
   type SortState,
 } from './model'
-import { AvailTabs } from './avail-tabs'
 import { RoleTabs } from './role-tabs'
 import { useBrowseState } from './use-browse-state'
 import { useCompat } from './use-compat'
 
-type Rows = FunctionReturnType<typeof api.products.listByCategory>
+/** The first screenful from the server and the full count, shown until the whole category loads. */
+export type InitialRows = { rows: LeanProduct[]; models: number }
 type UrlState = ReturnType<typeof useBrowseState>
 
 /**
@@ -56,7 +55,7 @@ type UrlState = ReturnType<typeof useBrowseState>
  * `initialRows` (fetched on the server) render until the live query answers, so the server HTML
  * lists real products and nothing pops in.
  */
-export function CategoryBrowser({ category, initialRows }: { category: Category; initialRows?: Rows }) {
+export function CategoryBrowser({ category, initialRows }: { category: Category; initialRows?: InitialRows }) {
   return (
     <LoadErrorBoundary>
       <UrlBrowser category={category} initialRows={initialRows} />
@@ -64,7 +63,7 @@ export function CategoryBrowser({ category, initialRows }: { category: Category;
   )
 }
 
-function UrlBrowser({ category, initialRows }: { category: Category; initialRows?: Rows }) {
+function UrlBrowser({ category, initialRows }: { category: Category; initialRows?: InitialRows }) {
   const url = useBrowseState(category)
   return <Browser category={category} initialRows={initialRows} url={url} />
 }
@@ -76,7 +75,7 @@ const noop = () => {}
  * the URL. It is the Suspense fallback, so it is what the static shell holds; the URL-aware browser
  * replaces it as soon as the request's search params are known.
  */
-export function CategoryBrowserStatic({ category, rows }: { category: Category; rows: Rows }) {
+export function CategoryBrowserStatic({ category, rows }: { category: Category; rows: InitialRows }) {
   const url = useMemo<UrlState>(() => [parseState(category, new URLSearchParams()), noop, undefined], [category])
   return (
     <LoadErrorBoundary>
@@ -85,11 +84,13 @@ export function CategoryBrowserStatic({ category, rows }: { category: Category; 
   )
 }
 
-function Browser({ category, initialRows, url }: { category: Category; initialRows?: Rows; url: UrlState }) {
+function Browser({ category, initialRows, url }: { category: Category; initialRows?: InitialRows; url: UrlState }) {
   const meta = CATEGORY_BY_KEY[category]
-  const live = useQuery(api.products.listByCategory, { category })
-  const allRows = live ?? initialRows
+  const full = useCatalog(category)
   const [state, setState, slot] = url
+  // A filtered view needs every row, so the first screenful only stands in for the plain list.
+  const plain = activeFilterCount(state) === 0 && state.sort === null
+  const allRows = full ?? (plain ? initialRows?.rows : undefined)
   const compat = useCompat(allRows, slot)
   const compare = useCompare(category)
   const [sheetOpen, setSheetOpen] = useState(false)
@@ -103,7 +104,14 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
     () => (allRows ? applyFilters(allRows, category, state, { extra }) : undefined),
     [allRows, category, state, extra]
   )
-  const sorted = useMemo(() => (filtered ? sortRows(filtered, category, state.sort) : undefined), [filtered, category, state.sort])
+  const sorted = useMemo(
+    () => (filtered ? groupRows(sortRows(filtered, category, state.sort), category) : undefined),
+    [filtered, category, state.sort]
+  )
+  const [limit, setLimit] = useState(PAGE)
+  // A new question starts from the top of its answer.
+  useEffect(() => setLimit(PAGE), [state])
+  const more = useCallback(() => setLimit((n) => n + PAGE), [])
 
   // Rows under every filter but one facet, memoized per facet for this state.
   const rowsExcept = useMemo(() => {
@@ -119,13 +127,7 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
     }
   }, [allRows, category, state, extra])
 
-  const availCounts = useMemo(() => {
-    const base = rowsExcept('avail')
-    let priced = 0
-    for (const p of base) if (isPriced(p)) priced++
-    return { all: base.length, priced, unpriced: base.length - priced }
-  }, [rowsExcept])
-  const unpricedTotal = useMemo(() => (allRows ? allRows.filter((p) => !isPriced(p)).length : 0), [allRows])
+  const pricedCount = useMemo(() => rowsExcept('avail').filter(isPriced).length, [rowsExcept])
 
   const compatCount = useMemo(
     () => (allRows && compat.active ? applyFilters(allRows, category, state, { extra: compat.isOk }).length : 0),
@@ -159,7 +161,9 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
     )
   }
 
-  const rail = (
+  const rail = !full ? (
+    <RailSkeleton />
+  ) : (
     <FilterRail
       category={category}
       facets={facets}
@@ -172,8 +176,9 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
     />
   )
 
-  const resultLabel = `${formatNumber(sorted.length, 0)} ${categoryNoun(meta, sorted.length)}`
-  const setAvail = (avail: Avail) => setState((s) => ({ ...s, avail }))
+  const count = full ? sorted.length : (initialRows?.models ?? sorted.length)
+  const resultLabel = `${formatNumber(count, 0)} ${categoryNoun(meta, count)}`
+  const shown = sorted.slice(0, limit)
 
   return (
     <div>
@@ -216,16 +221,16 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
             onOpenFilters={() => setSheetOpen(true)}
           />
           <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
-            {unpricedTotal > 0 && <AvailTabs value={state.avail} counts={availCounts} onChange={setAvail} />}
-            <p className="text-sm/5 font-semibold text-fg tabular-nums sm:order-first" aria-live="polite">
+            <p className="text-sm/5 font-semibold text-fg tabular-nums" aria-live="polite">
               {resultLabel}
             </p>
+            {full && pricedCount > 0 && pricedCount < full.length && (
+              <Headless.Field className="flex items-center gap-2.5">
+                <Headless.Label className="text-sm/5 text-fg-muted">In stores now</Headless.Label>
+                <Switch checked={state.avail === 'priced'} onChange={(on) => setState((s) => ({ ...s, avail: on ? 'priced' : 'all' }))} />
+              </Headless.Field>
+            )}
           </div>
-          {state.avail === 'unpriced' && sorted.length > 0 && (
-            <p className="mt-3 max-w-2xl text-sm/6 text-pretty text-fg-muted">
-              These models have no current store price. Add one to plan around gear you already own.
-            </p>
-          )}
           <ActiveChips category={category} facets={facets} state={state} compatOn={compatOn} setState={setState} />
 
           {sorted.length === 0 ? (
@@ -240,7 +245,7 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
             <div className="mt-4">
               <BrowseTable
                 category={category}
-                rows={sorted}
+                rows={shown}
                 sort={state.sort}
                 onSort={onSort}
                 compat={compat.active ? compat.results : null}
@@ -251,7 +256,7 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
               />
               <BrowseList
                 category={category}
-                rows={sorted}
+                rows={shown}
                 sort={state.sort}
                 onSort={onSort}
                 compat={compat.active ? compat.results : null}
@@ -260,6 +265,7 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
                 onToggleCompare={toggleCompare}
                 slot={slot}
               />
+              {limit < count && <LoadMore left={count - limit} onMore={more} />}
             </div>
           )}
           <CompareTray category={category} />
@@ -275,6 +281,43 @@ function Browser({ category, initialRows, url }: { category: Category; initialRo
       >
         {rail}
       </FilterSheet>
+    </div>
+  )
+}
+
+/** Rows drawn at a time; more arrive as the end of the list comes into view. */
+const PAGE = 40
+
+function LoadMore({ left, onMore }: { left: number; onMore: () => void }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const seen = new IntersectionObserver((entries) => entries.some((e) => e.isIntersecting) && onMore(), { rootMargin: '900px' })
+    seen.observe(el)
+    return () => seen.disconnect()
+    // Re-observed per page: a list still in view after growing needs the next page too.
+  }, [left, onMore])
+  return (
+    <div ref={ref} className="flex justify-center py-6">
+      <Button plain onClick={onMore}>
+        Show {formatNumber(left, 0)} more
+      </Button>
+    </div>
+  )
+}
+
+function RailSkeleton() {
+  return (
+    <div className="divide-y divide-border" aria-hidden="true">
+      {[0, 1, 2, 3, 4].map((s) => (
+        <div key={s} className="space-y-2.5 py-4">
+          <Skeleton className="h-3.5 w-24" />
+          <Skeleton className="h-3 w-full" />
+          <Skeleton className="h-3 w-4/5" />
+          {s % 2 === 0 && <Skeleton className="h-3 w-3/5" />}
+        </div>
+      ))}
     </div>
   )
 }
@@ -631,15 +674,8 @@ export function CategoryBrowserSkeleton({ category }: { category: Category }) {
           <div className="flex h-10 items-center">
             <Skeleton className="h-4 w-14" />
           </div>
-          <div className="mt-2 divide-y divide-border border-t border-border">
-            {[0, 1, 2, 3, 4].map((s) => (
-              <div key={s} className="space-y-2.5 py-4">
-                <Skeleton className="h-3.5 w-24" />
-                <Skeleton className="h-3 w-full" />
-                <Skeleton className="h-3 w-4/5" />
-                {s % 2 === 0 && <Skeleton className="h-3 w-3/5" />}
-              </div>
-            ))}
+          <div className="mt-2 border-t border-border">
+            <RailSkeleton />
           </div>
         </div>
         <div className="min-w-0">

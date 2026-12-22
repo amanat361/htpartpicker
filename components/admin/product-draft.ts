@@ -3,7 +3,8 @@
  * builds the row the server validates (convex/admin.ts saveProduct) and `validateDraft` runs the
  * same zod schema on the client first, so issues show next to their fields before a round trip.
  */
-import { catalogProductSchema, type Category, type Tier } from '@/lib/catalog/types'
+import { catalogProductSchema } from '@/lib/catalog/schemas'
+import { type Category, type Tier } from '@/lib/catalog/types'
 import { draftFromSpecs, plainIssue, specsFromDraft, type SpecDraft } from './spec-fields'
 
 export type PriceDraft = { key: number; retailer: string; price: string; url: string }

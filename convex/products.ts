@@ -131,6 +131,25 @@ export const getBySlug = query({
   },
 });
 
+/** Lean rows for a known set of slugs (homepage starter builds); missing or hidden ones are left out. */
+export const bySlugs = query({
+  args: { slugs: v.array(v.string()) },
+  returns: v.array(vLeanProduct),
+  handler: async (ctx, { slugs }) => {
+    if (slugs.length > 200) throw new Error("Too many slugs");
+    const rows = await Promise.all(
+      slugs.map((slug) =>
+        ctx.db
+          .query("products")
+          .withIndex("by_slug", (q) => q.eq("slug", slug))
+          .unique(),
+      ),
+    );
+    const visible = rows.filter((p) => p !== null).filter((p) => !p.hidden);
+    return await Promise.all(visible.map((p) => toLean(ctx, p)));
+  },
+});
+
 /** Sizes/finishes of one model line, smallest first. */
 export const getFamily = query({
   args: { family: v.string() },

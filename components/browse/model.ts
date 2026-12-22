@@ -388,7 +388,10 @@ export function sortRows(rows: readonly LeanProduct[], category: Category, sort:
   const key = col ? sortKeyOf(col) : 'bestPrice'
   const sign = sort?.dir === 'desc' ? -1 : 1
   const nameKey = (p: LeanProduct) => `${p.brand} ${p.name}`
+  // By price, parts you can buy today come first: a list price from 2019 isn't a price to compare.
+  const buyableFirst = key === 'bestPrice'
   return [...rows].sort((a, b) => {
+    if (buyableFirst && isPriced(a) !== isPriced(b)) return isPriced(a) ? -1 : 1
     const va = col?.id === 'name' ? nameKey(a) : fieldValue(a, key)
     const vb = col?.id === 'name' ? nameKey(b) : fieldValue(b, key)
     const ea = isEmpty(va)
@@ -407,6 +410,45 @@ export function sortRows(rows: readonly LeanProduct[], category: Category, sort:
     }
     return a.name.localeCompare(b.name)
   })
+}
+
+// ---------------------------------------------------------------------------
+// One row per model
+// ---------------------------------------------------------------------------
+
+/** Categories sold in sizes, where a model's sizes share one row. */
+const SIZE_KEY: Partial<Record<Category, string>> = { tv: 'sizeIn', screen: 'diagonalIn' }
+
+/** A table row: one part, or every matching size of one model. `sizes` holds two or more. */
+export type BrowseRow = { key: string; lead: LeanProduct; sizes: LeanProduct[] }
+
+export function sizeOf(p: LeanProduct): number {
+  return numberOf(p.specs[SIZE_KEY[p.category] ?? '']) ?? 0
+}
+
+/** Collapse sizes of a model into the place of its first match in the sorted rows. */
+export function groupRows(rows: readonly LeanProduct[], category: Category): BrowseRow[] {
+  if (!SIZE_KEY[category]) return rows.map((p) => ({ key: p._id, lead: p, sizes: [] }))
+  const byFamily = new Map<string, BrowseRow>()
+  const out: BrowseRow[] = []
+  for (const p of rows) {
+    const hit = p.family ? byFamily.get(p.family) : undefined
+    if (hit) {
+      if (hit.sizes.length === 0) hit.sizes.push(hit.lead)
+      hit.sizes.push(p)
+      continue
+    }
+    const row: BrowseRow = { key: p.family ?? p._id, lead: p, sizes: [] }
+    if (p.family) byFamily.set(p.family, row)
+    out.push(row)
+  }
+  for (const r of out) r.sizes.sort((a, b) => sizeOf(a) - sizeOf(b) || a.name.localeCompare(b.name))
+  return out
+}
+
+/** The name without its size: "LG C5 OLED 65\"" is "LG C5 OLED" on a row that lists sizes. */
+export function modelName(name: string): string {
+  return name.replace(/[\s,]+\d{2,3}(\.\d+)?\s*("|”|″|-inch|in\b)/i, '').trim() || name
 }
 
 // ---------------------------------------------------------------------------

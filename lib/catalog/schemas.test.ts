@@ -1,16 +1,8 @@
 import { describe, expect, test } from "bun:test";
 import { parseLayout, speakerSlotQty } from "./layout";
 import { normalizeRow } from "./normalize";
-import {
-  COMPAT_SPEC_KEYS,
-  SPEC_SCHEMAS,
-  catalogProductSchema,
-  computeBestPrice,
-  computeSearchText,
-  productFitsSlot,
-  slotsForProduct,
-  unitsToBuy,
-} from "./types";
+import { COMPAT_SPEC_KEYS, SPEC_SCHEMAS, catalogProductSchema } from "./schemas";
+import { computeBestPrice, computeSearchText, productFitsSlot, slotsForProduct, unitsToBuy } from "./types";
 import { prepareCatalog, validateRow } from "./validate";
 
 const tv = {

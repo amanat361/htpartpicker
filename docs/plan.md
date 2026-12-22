@@ -18,7 +18,7 @@ Make the hobby reachable for people who can't hire an installer.
 
 ## Stack
 
-- Next.js 16 (App Router, React 19), TypeScript strict, Tailwind v4, Catalyst UI kit (from `~/scratch/catalyst-src/catalyst-ui-kit/typescript`), Headless UI, lucide-react, motion.
+- Next.js 16 (App Router, React 19), TypeScript strict, Tailwind v4, Catalyst UI kit (from `~/scratch/catalyst-src/catalyst-ui-kit/typescript`), Headless UI, lucide-react.
 - Convex (new project `htpartpicker`, team firewave) + `@convex-dev/auth` (Anonymous + email code; Google later).
 - bun. Gate: `bunx convex codegen`, `bunx tsc --noEmit`, `bun lint` (oxlint), `bun test` (compat engine), `bun run build`.
 

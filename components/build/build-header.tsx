@@ -27,7 +27,7 @@ import { setCurrentBuildId, type CurrentBuild } from '@/hooks/useCurrentBuild'
 import { formatPrice, formatRelative } from '@/lib/ui/format'
 import { cn } from '@/lib/ui/cn'
 import { errorMessage, showBuildToast } from './build-toast'
-import { setFreshStart } from './first-run'
+import { setFreshStart } from './start-empty'
 import { copyName, LAYOUT_OPTIONS, layoutDescription, layoutLabel, type BuildWithLines, type Totals } from './model'
 import { ShareDialog } from './share-dialog'
 import { PublishBuildButton } from '@/components/community'
@@ -251,7 +251,9 @@ export function BuildHeader({
       <div className="min-w-0 flex-1">
         <BuildName name={build.name} onRename={current.rename} />
         <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm/6 text-fg-muted">
-          <LayoutSelect value={build.layout} onChange={(l) => void changeLayout(l)} className="w-40" />
+          <div className="w-96 max-w-full">
+            <LayoutSelect value={build.layout} onChange={(l) => void changeLayout(l)} />
+          </div>
           <span className="text-fg-subtle max-sm:hidden">Edited {formatRelative(build.updatedAt)}</span>
         </div>
       </div>

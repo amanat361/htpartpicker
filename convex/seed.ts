@@ -5,11 +5,8 @@
 import { v } from "convex/values";
 import { internalMutation, internalQuery } from "./_generated/server";
 import { productFields } from "./schema";
-import {
-  catalogProductSchema,
-  computeBestPrice,
-  computeSearchText,
-} from "../lib/catalog/types";
+import { catalogProductSchema } from "../lib/catalog/schemas";
+import { computeBestPrice, computeSearchText } from "../lib/catalog/types";
 
 const MAX_BATCH = 100;
 

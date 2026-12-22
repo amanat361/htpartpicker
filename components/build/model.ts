@@ -47,8 +47,9 @@ export function layoutDescription(layout: string): string {
   if (layout === SOUNDBAR_LAYOUT) return 'Soundbar, optional sub'
   const p = parseLayout(layout)
   if (p === null) return ''
-  const parts = [`${p.bed} ear-level`, p.subs === 0 ? 'no sub' : p.subs === 1 ? '1 sub' : `${p.subs} subs`]
-  if (p.heights > 0) parts.push(`${p.heights} heights`)
+  const parts = [`${p.bed} ${p.heights > 0 ? 'around you' : 'speakers'}`]
+  if (p.heights > 0) parts.push(`${p.heights} overhead`)
+  parts.push(p.subs === 0 ? 'no subwoofer' : p.subs === 1 ? '1 subwoofer' : `${p.subs} subwoofers`)
   return parts.join(', ')
 }
 

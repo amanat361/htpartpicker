@@ -178,7 +178,7 @@ export function WithYourBuild({ product }: { product: PageProduct }) {
               <>
                 {' '}
                 <NextLink href="/guided" className="rounded-sm font-medium text-fg underline-offset-2 hover:underline">
-                  Or pick a full set with the guided builder.
+                  Or get a full build for your budget.
                 </NextLink>
               </>
             )}

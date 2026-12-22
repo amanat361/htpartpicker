@@ -15,7 +15,7 @@ import type { Slot } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 import { formatPrice, pluralize } from '@/lib/ui/format'
 import { CellValue } from './cell'
-import { displayPrice, firstDir, priceUnit, unitPrice, type LeanProduct, type SortState } from './model'
+import { displayPrice, firstDir, isPriced, modelName, priceUnit, sizeOf, unitPrice, type BrowseRow, type LeanProduct, type SortState } from './model'
 import { ProductImage } from './product-image'
 import type { CompatResult } from './use-compat'
 
@@ -100,7 +100,7 @@ export function splitName(p: Pick<LeanProduct, 'brand' | 'name'>): { brand: stri
 
 export type TableProps = {
   category: Category
-  rows: readonly LeanProduct[]
+  rows: readonly BrowseRow[]
   sort: SortState | null
   onSort: (next: SortState | null) => void
   compat: Map<string, CompatResult> | null
@@ -252,8 +252,39 @@ function PriceCell({ p, align = 'right' }: { p: LeanProduct; align?: 'right' | '
   )
 }
 
-function NameCell({ p }: { p: LeanProduct }) {
-  const { brand, rest } = splitName(p)
+/** The sizes of a model as small buttons; picking one swaps the row to that size. */
+function Sizes({ row, current, onPick }: { row: BrowseRow; current: LeanProduct; onPick: (id: string) => void }) {
+  return (
+    <span className="relative z-10 mt-1 flex flex-wrap gap-1" role="group" aria-label="Size">
+      {row.sizes.map((s) => {
+        const on = s._id === current._id
+        return (
+          <button
+            key={s._id}
+            type="button"
+            aria-pressed={on}
+            onClick={() => onPick(s._id)}
+            className={cn(
+              'h-6 min-w-7 rounded-md px-1.5 text-xs/5 font-medium tabular-nums transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-accent max-lg:h-8 max-lg:min-w-9 max-lg:text-[13px]/5',
+              on ? 'bg-accent-soft text-accent-ink' : isPriced(s) ? 'text-fg-muted hover:bg-raised hover:text-fg' : 'text-fg-subtle hover:bg-raised hover:text-fg'
+            )}
+          >
+            {sizeOf(s)}″
+          </button>
+        )
+      })}
+    </span>
+  )
+}
+
+/** The size a row shows: the visitor's pick while it still matches the filters, else the first match. */
+function usePicked(row: BrowseRow) {
+  const [picked, setPicked] = useState<string | null>(null)
+  return [row.sizes.find((s) => s._id === picked) ?? row.lead, setPicked] as const
+}
+
+function NameCell({ p, row, onPick }: { p: LeanProduct; row: BrowseRow; onPick: (id: string) => void }) {
+  const { brand, rest } = splitName(row.sizes.length > 0 ? { brand: p.brand, name: modelName(p.name) } : p)
   return (
     <div className="flex min-w-0 items-center gap-3">
       <ProductImage src={p.imageUrl} alt="" category={p.category} specs={p.specs} size="xs" />
@@ -265,7 +296,11 @@ function NameCell({ p }: { p: LeanProduct }) {
         >
           <span className="font-normal text-fg-muted">{brand}</span> {rest}
         </NextLink>
-        <span className="block truncate font-mono text-[11px]/4 text-fg-subtle">{p.model}</span>
+        {row.sizes.length > 0 ? (
+          <Sizes row={row} current={p} onPick={onPick} />
+        ) : (
+          <span className="block truncate font-mono text-[11px]/4 text-fg-subtle">{p.model}</span>
+        )}
       </div>
     </div>
   )
@@ -291,27 +326,30 @@ function CompareBox({ p, checked, disabled, onToggle }: { p: LeanProduct; checke
 }
 
 const Row = memo(function Row({
-  p,
+  row,
   category,
   specCols,
-  compat,
+  compat: results,
   showCompat,
-  inCompare,
+  compareIds,
   compareFull,
   onToggleCompare,
   slot,
 }: {
   slot: Slot | undefined
-  p: LeanProduct
+  row: BrowseRow
   category: Category
   specCols: readonly Column[]
-  compat: CompatResult | undefined
+  compat: Map<string, CompatResult> | null
   showCompat: boolean
-  inCompare: boolean
+  compareIds: ReadonlySet<string>
   compareFull: boolean
   onToggleCompare: (p: LeanProduct) => void
 }) {
   const prominent = PROMINENT[category]
+  const [p, pick] = usePicked(row)
+  const compat = results?.get(p._id)
+  const inCompare = compareIds.has(p._id)
   return (
     <tr className={cn('transition-colors duration-150', inCompare ? 'bg-accent-soft/50 hover:bg-accent-soft/70' : 'hover:bg-fg/[0.025]')}>
       <td className="w-9 border-b border-border py-2.5 pr-1 pl-2 align-middle">
@@ -325,7 +363,7 @@ const Row = memo(function Row({
         </td>
       )}
       <td className="relative w-full max-w-0 border-b border-border py-2.5 pr-3 pl-2 align-middle">
-        <NameCell p={p} />
+        <NameCell p={p} row={row} onPick={pick} />
       </td>
       {specCols.map((c) => (
         <td
@@ -381,15 +419,15 @@ export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, 
           </tr>
         </thead>
         <tbody>
-          {rows.map((p) => (
+          {rows.map((row) => (
             <Row
-              key={p._id}
-              p={p}
+              key={row.key}
+              row={row}
               category={category}
               specCols={specCols}
-              compat={compat?.get(p._id)}
+              compat={compat}
               showCompat={showCompat}
-              inCompare={compareIds.has(p._id)}
+              compareIds={compareIds}
               compareFull={compareFull}
               onToggleCompare={onToggleCompare}
               slot={slot}
@@ -406,72 +444,95 @@ export function BrowseTable({ category, rows, sort, onSort, compat, compareIds, 
 // ---------------------------------------------------------------------------
 
 export function BrowseList({ category, rows, compat, compareIds, compareFull, onToggleCompare, slot }: TableProps) {
-  const mobileCols = COLUMNS[category].filter((c) => c.mobile).slice(0, 3)
-  const prominent = PROMINENT[category]
   return (
     <ul className="-mx-4 divide-y divide-border border-y border-border sm:mx-0 lg:hidden">
-      {rows.map((p) => {
-        const { brand, rest } = splitName(p)
-        const inCompare = compareIds.has(p._id)
-        const result = compat?.get(p._id)
-        return (
-          <li key={p._id} className={cn('relative flex gap-3.5 px-4 py-4 transition-colors sm:px-2', inCompare && 'bg-accent-soft/50')}>
-            <div className="relative">
-              <ProductImage src={p.imageUrl} alt="" category={p.category} specs={p.specs} size="md" />
-              {compat && result && (
-                <span className="absolute -top-1 -left-1 z-10 rounded-full bg-bg p-0.5">
-                  <CompatDot result={result} />
-                </span>
-              )}
-            </div>
-            <div className="flex min-w-0 flex-1 flex-col">
-              <div className="flex items-start gap-3">
-                <div className="min-w-0 flex-1">
-                  <NextLink
-                    href={productHref(p)}
-                    className="line-clamp-2 text-[15px]/5 font-semibold text-fg after:absolute after:inset-0"
-                  >
-                    <span className="font-normal text-fg-muted">{brand}</span> {rest}
-                  </NextLink>
-                </div>
-                <div className="shrink-0 pt-px">
-                  <PriceCell p={p} />
-                </div>
-              </div>
-              <dl className="mt-1 flex flex-wrap gap-y-0.5 text-[13px]/5 text-fg-muted">
-                {mobileCols.map((c, i) => (
-                  <div key={c.id} className="flex min-w-0 items-baseline">
-                    {i > 0 && (
-                      <span aria-hidden="true" className="px-1.5 text-fg-subtle">
-                        ·
-                      </span>
-                    )}
-                    <dt className="sr-only">{c.label}</dt>
-                    <dd className={cn('truncate', c.id === prominent && 'font-medium text-fg')}>
-                      <CellValue product={p} column={c} />
-                      {c.format === 'bool' && <span className="ml-1">{c.label}</span>}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-              <div className="relative z-10 mt-3 flex items-center justify-between gap-3">
-                <Headless.Field className="flex items-center gap-2">
-                  <Checkbox
-                    checked={inCompare}
-                    disabled={!inCompare && compareFull}
-                    onChange={() => onToggleCompare(p)}
-                  />
-                  <Headless.Label className="text-[13px]/5 text-fg-muted select-none data-disabled:opacity-50">Compare</Headless.Label>
-                </Headless.Field>
-                <AddToBuildButton product={p} slot={slot} size="sm" />
-              </div>
-            </div>
-          </li>
-        )
-      })}
+      {rows.map((row) => (
+        <ListItem
+          key={row.key}
+          row={row}
+          category={category}
+          compat={compat}
+          compareIds={compareIds}
+          compareFull={compareFull}
+          onToggleCompare={onToggleCompare}
+          slot={slot}
+        />
+      ))}
     </ul>
   )
 }
+
+const ListItem = memo(function ListItem({
+  row,
+  category,
+  compat,
+  compareIds,
+  compareFull,
+  onToggleCompare,
+  slot,
+}: Omit<TableProps, 'rows' | 'sort' | 'onSort'> & { row: BrowseRow }) {
+  const mobileCols = COLUMNS[category].filter((c) => c.mobile).slice(0, 3)
+  const prominent = PROMINENT[category]
+  const [p, pick] = usePicked(row)
+  const { brand, rest } = splitName(row.sizes.length > 0 ? { brand: p.brand, name: modelName(p.name) } : p)
+  const inCompare = compareIds.has(p._id)
+  const result = compat?.get(p._id)
+  return (
+    <li className={cn('relative flex gap-3.5 px-4 py-4 transition-colors sm:px-2', inCompare && 'bg-accent-soft/50')}>
+      <div className="relative">
+        <ProductImage src={p.imageUrl} alt="" category={p.category} specs={p.specs} size="md" />
+        {compat && result && (
+          <span className="absolute -top-1 -left-1 z-10 rounded-full bg-bg p-0.5">
+            <CompatDot result={result} />
+          </span>
+        )}
+      </div>
+      <div className="flex min-w-0 flex-1 flex-col">
+        <div className="flex items-start gap-3">
+          <div className="min-w-0 flex-1">
+            <NextLink
+              href={productHref(p)}
+              className="line-clamp-2 text-[15px]/5 font-semibold text-fg after:absolute after:inset-0"
+            >
+              <span className="font-normal text-fg-muted">{brand}</span> {rest}
+            </NextLink>
+          </div>
+          <div className="shrink-0 pt-px">
+            <PriceCell p={p} />
+          </div>
+        </div>
+        {row.sizes.length > 0 && <Sizes row={row} current={p} onPick={pick} />}
+        <dl className="mt-1 flex flex-wrap gap-y-0.5 text-[13px]/5 text-fg-muted">
+          {mobileCols.map((c, i) => (
+            <div key={c.id} className="flex min-w-0 items-baseline">
+              {i > 0 && (
+                <span aria-hidden="true" className="px-1.5 text-fg-subtle">
+                  ·
+                </span>
+              )}
+              <dt className="sr-only">{c.label}</dt>
+              <dd className={cn('truncate', c.id === prominent && 'font-medium text-fg')}>
+                <CellValue product={p} column={c} />
+                {c.format === 'bool' && <span className="ml-1">{c.label}</span>}
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <div className="relative z-10 mt-3 flex items-center justify-between gap-3">
+          <Headless.Field className="flex items-center gap-2">
+            <Checkbox
+              checked={inCompare}
+              disabled={!inCompare && compareFull}
+              onChange={() => onToggleCompare(p)}
+            />
+            <Headless.Label className="text-[13px]/5 text-fg-muted select-none data-disabled:opacity-50">Compare</Headless.Label>
+          </Headless.Field>
+          <AddToBuildButton product={p} slot={slot} size="sm" />
+        </div>
+      </div>
+    </li>
+  )
+})
 
 // ---------------------------------------------------------------------------
 // Skeletons (same structure as the real thing)

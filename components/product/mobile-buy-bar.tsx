@@ -1,10 +1,10 @@
 'use client'
 
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useEffect, useState } from 'react'
 import { AddToBuildButton } from '@/components/build/add-to-build'
 import { RetailerMark } from '@/components/retailer/retailer-mark'
 import { retailerInfo } from '@/components/retailer/retailer'
+import { cn } from '@/lib/ui/cn'
 import { formatPrice } from '@/lib/ui/format'
 import { asAddableProduct, soldAsOf, type PageProduct } from './types'
 
@@ -15,7 +15,9 @@ import { asAddableProduct, soldAsOf, type PageProduct } from './types'
  */
 export function MobileBuyBar({ product }: { product: PageProduct }) {
   const [show, setShow] = useState(false)
-  const reduce = useReducedMotion()
+  // Not rendered until first needed; after that it stays, hidden and inert, so it can slide out.
+  const [seen, setSeen] = useState(false)
+  if (show && !seen) setSeen(true)
 
   useEffect(() => {
     const el = document.getElementById('buy-box')
@@ -44,42 +46,41 @@ export function MobileBuyBar({ product }: { product: PageProduct }) {
   const price = product.bestPrice ?? product.msrp
   const soldAs = soldAsOf(product)
 
+  if (!seen) return null
+
   return (
-    <AnimatePresence>
-      {show && (
-        <motion.div
-          initial={reduce ? { opacity: 0 } : { opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={reduce ? { opacity: 0 } : { opacity: 0, y: 24, transition: { duration: 0.14 } }}
-          transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-overlay/95 pb-[env(safe-area-inset-bottom)] shadow-pop backdrop-blur-xl lg:hidden"
-        >
-          <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6">
-            <div className="min-w-0 flex-1">
-              <p className="truncate text-sm/5 font-medium text-fg">{product.name}</p>
-              <p className="flex items-center gap-1.5 text-xs/5 text-fg-muted tabular-nums">
-                {price !== null ? (
+    <div
+      inert={!show}
+      className={cn(
+        'fixed inset-x-0 bottom-0 z-40 border-t border-border bg-overlay/95 pb-[env(safe-area-inset-bottom)] shadow-pop backdrop-blur-xl lg:hidden',
+        'transition-[opacity,translate,visibility] ease-out-quint starting:opacity-0 motion-safe:starting:translate-y-6',
+        show ? 'duration-200' : 'invisible opacity-0 duration-140 motion-safe:translate-y-6'
+      )}
+    >
+      <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6">
+        <div className="min-w-0 flex-1">
+          <p className="truncate text-sm/5 font-medium text-fg">{product.name}</p>
+          <p className="flex items-center gap-1.5 text-xs/5 text-fg-muted tabular-nums">
+            {price !== null ? (
+              <>
+                <span className="font-semibold text-fg">{formatPrice(price, 'whole')}</span>
+                {soldAs === 'pair' && <span>per pair</span>}
+                {store ? (
                   <>
-                    <span className="font-semibold text-fg">{formatPrice(price, 'whole')}</span>
-                    {soldAs === 'pair' && <span>per pair</span>}
-                    {store ? (
-                      <>
-                        <RetailerMark info={store} size="xs" />
-                        <span className="truncate">{store.name}</span>
-                      </>
-                    ) : (
-                      <span>MSRP</span>
-                    )}
+                    <RetailerMark info={store} size="xs" />
+                    <span className="truncate">{store.name}</span>
                   </>
                 ) : (
-                  'No store price'
+                  <span>MSRP</span>
                 )}
-              </p>
-            </div>
-            <AddToBuildButton product={asAddableProduct(product)} size="md" />
-          </div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+              </>
+            ) : (
+              'No store price'
+            )}
+          </p>
+        </div>
+        <AddToBuildButton product={asAddableProduct(product)} size="md" />
+      </div>
+    </div>
   )
 }

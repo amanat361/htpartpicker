@@ -64,7 +64,7 @@ export const CATEGORIES: readonly CategoryMeta[] = [
     plural: "TVs",
     slug: "tvs",
     icon: "Tv",
-    description: "OLED, Mini-LED and LED TVs, one row per screen size.",
+    description: "OLED, Mini-LED and LED TVs, new and discontinued.",
   },
   {
     key: "projector",

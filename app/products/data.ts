@@ -7,6 +7,7 @@
 import { fetchQuery } from 'convex/nextjs'
 import { cacheLife, cacheTag } from 'next/cache'
 import { api } from '@/convex/_generated/api'
+import { groupRows, sortRows } from '@/components/browse/model'
 import type { Category } from '@/lib/catalog'
 
 /** Every visible product in a category, cheapest first: the browse table's first render. */
@@ -24,4 +25,12 @@ export async function getCategoryCounts(): Promise<Partial<Record<Category, numb
   cacheTag('products')
   const rows = await fetchQuery(api.catalogStats.categoryCounts, {})
   return Object.fromEntries(rows.map((r) => [r.category, r.count]))
+}
+
+const FIRST_ROWS = 24
+
+/** The first models of the default list and how many there are, for the page's HTML. */
+export async function getFirstRows(category: Category) {
+  const models = groupRows(sortRows(await getCategoryRows(category), category, null), category)
+  return { rows: models.slice(0, FIRST_ROWS).flatMap((m) => (m.sizes.length > 0 ? m.sizes : [m.lead])), models: models.length }
 }

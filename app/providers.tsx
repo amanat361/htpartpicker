@@ -1,6 +1,5 @@
 'use client'
 
-import { MotionConfig } from 'motion/react'
 import { ThemeSync } from '@/components/shell/theme'
 import { AccountSync } from '@/lib/auth/client'
 
@@ -14,10 +13,10 @@ import { AccountSync } from '@/lib/auth/client'
  */
 export function Providers({ children }: { children: React.ReactNode }) {
   return (
-    <MotionConfig reducedMotion="user">
+    <>
       <ThemeSync />
       <AccountSync />
       {children}
-    </MotionConfig>
+    </>
   )
 }

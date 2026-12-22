@@ -13,7 +13,7 @@ import { BrowseMenu } from './browse-menu'
 import { Logo } from './logo'
 import { MobileNav } from './mobile-nav'
 import { MyBuildButton } from './my-build-button'
-import { NAV_LINKS } from './nav'
+import { HEADER_LINKS } from './nav'
 import { ThemeMenu } from './theme'
 
 function isCurrent(pathname: string, href: string) {
@@ -62,7 +62,7 @@ export function SiteHeader() {
 
         <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex">
           <BrowseMenu current={pathname.startsWith('/products') || pathname.startsWith('/product/')} />
-          {NAV_LINKS.map(({ label, short, href }) => {
+          {HEADER_LINKS.map(({ label, href }) => {
             const current = isCurrent(pathname, href)
             return (
               <NextLink
@@ -74,7 +74,7 @@ export function SiteHeader() {
                   current ? 'text-fg' : 'text-fg-muted'
                 )}
               >
-                {short ?? label}
+                {label}
                 {current && (
                   <span aria-hidden="true" className="absolute inset-x-2.5 -bottom-[13px] h-0.5 rounded-full bg-accent xl:inset-x-3" />
                 )}

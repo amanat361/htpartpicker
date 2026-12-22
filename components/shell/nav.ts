@@ -1,15 +1,17 @@
 import { BookOpen, Ruler, Users, Route, type LucideIcon } from 'lucide-react'
 import { CATEGORIES } from '@/lib/catalog/categories'
 
-export type NavLink = { label: string; href: string; icon: LucideIcon; description: string; /** Header label, when the full one is long. */ short?: string }
+export type NavLink = { label: string; href: string; icon: LucideIcon; description: string; }
 
-/** Top-level destinations after "Browse parts". Order is the order in the header. */
+/** Everything outside the catalog. The header shows HEADER_LINKS; the rest live in the footer and search. */
 export const NAV_LINKS: NavLink[] = [
-  { label: 'Room planner', href: '/planner', icon: Ruler, description: 'Size the screen and place speakers for your room.' },
-  { label: 'Guided builder', href: '/guided', icon: Route, description: 'Answer a few questions, get a complete build.' },
-  { label: 'Community builds', short: 'Builds', href: '/builds', icon: Users, description: 'Real theaters, upvoted and ready to clone.' },
+  { label: 'Builds', href: '/builds', icon: Users, description: 'Finished systems to copy.' },
   { label: 'Guides', href: '/guides', icon: BookOpen, description: 'Layouts, power, placement and calibration.' },
+  { label: 'Build for my budget', href: '/guided', icon: Route, description: 'Set a budget and room, get a complete build.' },
+  { label: 'Room planner', href: '/planner', icon: Ruler, description: 'Size the screen and place speakers for your room.' },
 ]
+
+export const HEADER_LINKS = NAV_LINKS.slice(0, 2)
 
 export function categoryHref(slug: string): string {
   return `/products/${slug}`

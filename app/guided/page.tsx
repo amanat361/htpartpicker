@@ -4,8 +4,8 @@ import { GuidedBuilder } from '@/components/guided/guided-builder'
 
 export const metadata: Metadata = pageMetadata({
   path: '/guided',
-  title: 'Guided builder',
-  description: 'Answer six questions about your budget, room and priorities and get three complete, compatible home theater builds.',
+  title: 'Build for your budget',
+  description: 'Set a budget and your room size and get a complete, compatible home theater build to change however you like.',
 })
 
 export default function Page() {

@@ -359,7 +359,7 @@ export const GUIDE_STATS: Record<string, { words: number; minutes: number; secti
     ]
   },
   "start-here": {
-    "words": 1069,
+    "words": 1064,
     "minutes": 5,
     "sections": [
       {

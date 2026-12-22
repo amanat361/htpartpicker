@@ -9,7 +9,8 @@
  * reject.
  */
 import type { z } from "zod";
-import { SPEC_SCHEMAS, TIERS, isCategory } from "./types";
+import { SPEC_SCHEMAS } from "./schemas";
+import { TIERS, isCategory } from "./types";
 
 export type NormalizeNote = { path: string; from: unknown; to: unknown };
 

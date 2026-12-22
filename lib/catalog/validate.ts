@@ -4,13 +4,8 @@
  * APIs) so the seed script, the admin editor and tests share it.
  */
 import { normalizeRow, type NormalizeNote } from "./normalize";
-import {
-  COMPAT_SPEC_KEYS,
-  SPEC_SCHEMAS,
-  catalogProductSchema,
-  isCategory,
-  type CatalogProduct,
-} from "./types";
+import { COMPAT_SPEC_KEYS, SPEC_SCHEMAS, catalogProductSchema } from "./schemas";
+import { isCategory, type CatalogProduct } from "./types";
 
 export type RowIssue = { path: string; message: string };
 

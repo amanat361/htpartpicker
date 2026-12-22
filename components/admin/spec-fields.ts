@@ -10,7 +10,8 @@
  */
 import { z } from 'zod'
 import { SPEC_SECTIONS, type SpecRow } from '@/components/product/spec-sections'
-import { SPEC_SCHEMAS, type Category } from '@/lib/catalog/types'
+import { SPEC_SCHEMAS } from '@/lib/catalog/schemas'
+import { type Category } from '@/lib/catalog/types'
 
 export type SpecField =
   | (FieldBase & { kind: 'number'; integer: boolean; min: number | null; exclusiveMin: boolean })

@@ -1,0 +1,876 @@
+{
+ "plans": [
+  {
+   "budget": 1500,
+   "display": "tv",
+   "layout": "soundbar",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "sony-bravia-3-ii-75",
+     "qty": 1
+    },
+    {
+     "slot": "soundbar",
+     "slug": "hisense-ax5140q",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 2500,
+   "display": "tv",
+   "layout": "5.1",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "lg-qned85b-65",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-nr6100",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "jbl-stage-2-240b",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "jbl-stage-245c",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "jbl-stage-2-240b",
+     "qty": 2
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "sony-sa-cs9m2",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 4000,
+   "display": "tv",
+   "layout": "5.1.2",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "sony-bravia-3-ii-75",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "yamaha-rx-v6a",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "elac-debut-3-db53",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "elac-debut-3-dc53",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "elac-debut-3-db53",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "elac-debut-3-da43",
+     "qty": 2
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "polk-monitor-xt-mxt10",
+     "qty": 1
+    },
+    {
+     "slot": "source",
+     "slug": "amazon-fire-tv-stick-4k-max-2nd-gen",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 6000,
+   "display": "tv",
+   "layout": "5.1.4",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "lg-qned85b-75",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-rz50",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "elac-debut-3-db53",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "elac-debut-3-dc53",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "elac-debut-3-db53",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "elac-debut-3-da43",
+     "qty": 4
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "klipsch-rp-1200sw",
+     "qty": 1
+    },
+    {
+     "slot": "source",
+     "slug": "panasonic-dp-ub420",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 10000,
+   "display": "tv",
+   "layout": "7.1.4",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "lg-b6-oled-77",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-rz50",
+     "qty": 1
+    },
+    {
+     "slot": "amplifier",
+     "slug": "emotiva-basx-a5-plus",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "elac-debut-3-df53",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "elac-debut-3-dc53",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "elac-debut-3-db63",
+     "qty": 2
+    },
+    {
+     "slot": "rear",
+     "slug": "elac-debut-3-db63",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "elac-debut-3-da43",
+     "qty": 4
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "svs-sb-3000-revolution",
+     "qty": 1
+    },
+    {
+     "slot": "source",
+     "slug": "panasonic-dp-ub420",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 15000,
+   "display": "tv",
+   "layout": "7.1.4",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "lg-c4-oled-83",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-rz50",
+     "qty": 1
+    },
+    {
+     "slot": "amplifier",
+     "slug": "emotiva-basx-a5-plus",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "klipsch-reference-premiere-rp-8203f",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "klipsch-rp-5403c",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "klipsch-reference-premiere-rp-6103m",
+     "qty": 2
+    },
+    {
+     "slot": "rear",
+     "slug": "klipsch-reference-premiere-rp-6103m",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "klipsch-rp-5103sa-iii",
+     "qty": 4
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "svs-pb-3000-revolution",
+     "qty": 1
+    },
+    {
+     "slot": "source",
+     "slug": "panasonic-dp-ub420",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 25000,
+   "display": "tv",
+   "layout": "7.2.4",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "lg-m3-oled-83",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-rz50",
+     "qty": 1
+    },
+    {
+     "slot": "amplifier",
+     "slug": "emotiva-xpa-5-gen3",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "klipsch-reference-premiere-rp-8263fa",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "klipsch-rp-5403c",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "klipsch-reference-premiere-rp-6103m",
+     "qty": 2
+    },
+    {
+     "slot": "rear",
+     "slug": "klipsch-reference-premiere-rp-6103m",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "klipsch-rp-5103sa-iii",
+     "qty": 4
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "svs-pb17-ultra-revolution",
+     "qty": 2
+    },
+    {
+     "slot": "source",
+     "slug": "panasonic-dp-ub9000",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 2500,
+   "display": "projector",
+   "layout": "soundbar",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "optoma-uhd35stx",
+     "qty": 1
+    },
+    {
+     "slot": "screen",
+     "slug": "elite-oms110h2",
+     "qty": 1
+    },
+    {
+     "slot": "soundbar",
+     "slug": "lg-s90tr",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 4000,
+   "display": "projector",
+   "layout": "5.1.2",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "optoma-uhd35stx",
+     "qty": 1
+    },
+    {
+     "slot": "screen",
+     "slug": "silver-ticket-str-169110",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-nr6100",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "polk-monitor-xt60",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "sony-ss-cs8m2",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "polk-monitor-xt20",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "polk-70rt",
+     "qty": 2
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "polk-monitor-xt-mxt10",
+     "qty": 1
+    },
+    {
+     "slot": "source",
+     "slug": "roku-ultra-4850r",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 6000,
+   "display": "projector",
+   "layout": "5.1.4",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "optoma-uhd35stx",
+     "qty": 1
+    },
+    {
+     "slot": "screen",
+     "slug": "elite-er115wh2",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-rz50",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "elac-debut-3-db53",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "elac-debut-3-dc53",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "elac-debut-3-db53",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "elac-debut-3-da43",
+     "qty": 4
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "sony-sa-cs9m2",
+     "qty": 1
+    },
+    {
+     "slot": "source",
+     "slug": "panasonic-dp-ub420",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 10000,
+   "display": "projector",
+   "layout": "7.1.4",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "benq-tk710sti",
+     "qty": 1
+    },
+    {
+     "slot": "screen",
+     "slug": "elite-er120dhd3",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-rz50",
+     "qty": 1
+    },
+    {
+     "slot": "amplifier",
+     "slug": "emotiva-basx-a5-plus",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "elac-debut-3-df53",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "elac-debut-3-dc53",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "elac-debut-3-db53",
+     "qty": 2
+    },
+    {
+     "slot": "rear",
+     "slug": "elac-debut-3-db53",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "elac-debut-3-da43",
+     "qty": 4
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "klipsch-rp-1400csw",
+     "qty": 1
+    },
+    {
+     "slot": "source",
+     "slug": "panasonic-dp-ub420",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 15000,
+   "display": "projector",
+   "layout": "7.1.4",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "xgimi-horizon-30-max",
+     "qty": 1
+    },
+    {
+     "slot": "screen",
+     "slug": "elite-eb110hw3-e12",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "onkyo-tx-rz50",
+     "qty": 1
+    },
+    {
+     "slot": "amplifier",
+     "slug": "emotiva-basx-a5-plus",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "klipsch-reference-premiere-rp-8263fa",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "klipsch-rp-5403c",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "klipsch-reference-premiere-rp-6103m",
+     "qty": 2
+    },
+    {
+     "slot": "rear",
+     "slug": "klipsch-reference-premiere-rp-6103m",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "klipsch-rp-5103sa-iii",
+     "qty": 4
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "svs-sb-5000-revolution",
+     "qty": 1
+    },
+    {
+     "slot": "source",
+     "slug": "panasonic-dp-ub420",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "budget": 25000,
+   "display": "projector",
+   "layout": "7.2.4",
+   "lines": [
+    {
+     "slot": "display",
+     "slug": "jvc-dla-nz700",
+     "qty": 1
+    },
+    {
+     "slot": "screen",
+     "slug": "elite-etb120hw3-e8",
+     "qty": 1
+    },
+    {
+     "slot": "receiver",
+     "slug": "denon-avr-x6800h",
+     "qty": 1
+    },
+    {
+     "slot": "front",
+     "slug": "klipsch-reference-premiere-rp-8263fa",
+     "qty": 2
+    },
+    {
+     "slot": "center",
+     "slug": "klipsch-rp-5403c",
+     "qty": 1
+    },
+    {
+     "slot": "surround",
+     "slug": "klipsch-reference-premiere-rp-6103m",
+     "qty": 2
+    },
+    {
+     "slot": "rear",
+     "slug": "klipsch-reference-premiere-rp-6103m",
+     "qty": 2
+    },
+    {
+     "slot": "height",
+     "slug": "klipsch-rp-5103sa-iii",
+     "qty": 4
+    },
+    {
+     "slot": "subwoofer",
+     "slug": "svs-pb-5000-revolution",
+     "qty": 2
+    },
+    {
+     "slot": "source",
+     "slug": "panasonic-dp-ub420",
+     "qty": 1
+    }
+   ]
+  }
+ ],
+ "photos": {
+  "sony-bravia-3-ii-75": {
+   "w": 900,
+   "h": 573,
+   "wIn": 65.8,
+   "hIn": 38.1
+  },
+  "hisense-ax5140q": {
+   "w": 560,
+   "h": 243,
+   "wIn": 42.9,
+   "hIn": null
+  },
+  "lg-qned85b-65": {
+   "w": 704,
+   "h": 575,
+   "wIn": 57.3,
+   "hIn": 33.1
+  },
+  "onkyo-tx-nr6100": {
+   "w": 560,
+   "h": 228,
+   "wIn": 17.1,
+   "hIn": 6.8
+  },
+  "jbl-stage-2-240b": {
+   "w": 422,
+   "h": 560,
+   "wIn": 6.9,
+   "hIn": 10.7
+  },
+  "jbl-stage-245c": {
+   "w": 560,
+   "h": 119,
+   "wIn": 29.1,
+   "hIn": 6.1
+  },
+  "sony-sa-cs9m2": {
+   "w": 513,
+   "h": 560,
+   "wIn": 11.625,
+   "hIn": 13.625
+  },
+  "yamaha-rx-v6a": {
+   "w": 560,
+   "h": 287,
+   "wIn": 17.1,
+   "hIn": 6.75
+  },
+  "elac-debut-3-db53": {
+   "w": 375,
+   "h": 560,
+   "wIn": 6.8,
+   "hIn": 12.2
+  },
+  "elac-debut-3-dc53": {
+   "w": 560,
+   "h": 231,
+   "wIn": 19,
+   "hIn": 6.8
+  },
+  "polk-monitor-xt-mxt10": {
+   "w": 513,
+   "h": 560,
+   "wIn": 11.9,
+   "hIn": 15.7
+  },
+  "lg-qned85b-75": {
+   "w": 704,
+   "h": 571,
+   "wIn": 65.6,
+   "hIn": 38
+  },
+  "onkyo-tx-rz50": {
+   "w": 560,
+   "h": 264,
+   "wIn": 17.1,
+   "hIn": 7.9
+  },
+  "klipsch-rp-1200sw": {
+   "w": 515,
+   "h": 560,
+   "wIn": 17,
+   "hIn": 18.89
+  },
+  "lg-b6-oled-77": {
+   "w": 704,
+   "h": 573,
+   "wIn": 67.7,
+   "hIn": 38.9
+  },
+  "elac-debut-3-df53": {
+   "w": 152,
+   "h": 560,
+   "wIn": 6.8,
+   "hIn": 40.6
+  },
+  "svs-sb-3000-revolution": {
+   "w": 560,
+   "h": 539,
+   "wIn": 15.2,
+   "hIn": 15.6
+  },
+  "lg-c4-oled-83": {
+   "w": 681,
+   "h": 403,
+   "wIn": 72.9,
+   "hIn": 41.8
+  },
+  "klipsch-reference-premiere-rp-8203f": {
+   "w": 268,
+   "h": 560,
+   "wIn": 10.84,
+   "hIn": 43.1
+  },
+  "klipsch-rp-5403c": {
+   "w": 560,
+   "h": 120,
+   "wIn": 32.06,
+   "hIn": null
+  },
+  "svs-pb-3000-revolution": {
+   "w": 539,
+   "h": 560,
+   "wIn": 18.3,
+   "hIn": 21.9
+  },
+  "lg-m3-oled-83": {
+   "w": 694,
+   "h": 397,
+   "wIn": 72.7,
+   "hIn": 42
+  },
+  "klipsch-reference-premiere-rp-8263fa": {
+   "w": 290,
+   "h": 560,
+   "wIn": 10.84,
+   "hIn": 43.11
+  },
+  "svs-pb17-ultra-revolution": {
+   "w": 532,
+   "h": 560,
+   "wIn": 21.7,
+   "hIn": 25
+  },
+  "lg-s90tr": {
+   "w": 560,
+   "h": 340,
+   "wIn": 49.2,
+   "hIn": null
+  },
+  "polk-monitor-xt60": {
+   "w": 172,
+   "h": 560,
+   "wIn": 7.5,
+   "hIn": 36.4
+  },
+  "sony-ss-cs8m2": {
+   "w": 560,
+   "h": 215,
+   "wIn": 17,
+   "hIn": 5.75
+  },
+  "klipsch-rp-1400csw": {
+   "w": 541,
+   "h": 560,
+   "wIn": 16.6,
+   "hIn": 17.48
+  },
+  "svs-sb-5000-revolution": {
+   "w": 560,
+   "h": 543,
+   "wIn": 17.8,
+   "hIn": 18.3
+  },
+  "denon-avr-x6800h": {
+   "w": 560,
+   "h": 297,
+   "wIn": 17.1,
+   "hIn": 6.6
+  },
+  "svs-pb-5000-revolution": {
+   "w": 553,
+   "h": 560,
+   "wIn": 20.5,
+   "hIn": 23.4
+  }
+ },
+ "tiles": {
+  "tv": {
+   "w": 420,
+   "h": 329
+  },
+  "projector": {
+   "w": 420,
+   "h": 179
+  },
+  "screen": {
+   "w": 420,
+   "h": 267
+  },
+  "receiver": {
+   "w": 420,
+   "h": 248
+  },
+  "amplifier": {
+   "w": 420,
+   "h": 112
+  },
+  "speaker": {
+   "w": 198,
+   "h": 420
+  },
+  "subwoofer": {
+   "w": 420,
+   "h": 404
+  },
+  "soundbar": {
+   "w": 420,
+   "h": 279
+  },
+  "source": {
+   "w": 372,
+   "h": 420
+  }
+ },
+ "catches": [
+  {
+   "id": "receiver-processing",
+   "severity": "error",
+   "title": "Receiver processes 7 of 9 channels",
+   "detail": "The Denon AVR-X1800H 7.2 processes 7 channels; your 5.1.4 layout needs 9. An external amplifier adds power, not channels, so choose a receiver with 9-channel processing, or drop to 5.1.2 or 5.1."
+  },
+  {
+   "id": "display-wall-width",
+   "severity": "warning",
+   "title": "Tight fit on a 13 ft wall",
+   "detail": "The 150\" screen is 131 in wide, leaving 25 in of wall, not enough for the Focal Theva N°2 on either side. Go smaller, or use an acoustically transparent screen with the speakers behind it."
+  },
+  {
+   "id": "dolby-vision",
+   "severity": "note",
+   "title": "Display doesn't support Dolby Vision",
+   "detail": "The Xbox Series X (1TB, disc) plays Dolby Vision, but the Epson Pro Cinema LS12000 doesn't, so that content falls back to HDR10."
+  }
+ ]
+}

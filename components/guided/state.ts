@@ -1,32 +1,26 @@
 'use client'
 
 /**
- * Wizard state: the answers, which room preset is chosen, and the step.
- * Kept in sessionStorage so leaving for a product page and coming back keeps
- * the answers (every access wrapped: blocked storage just means a fresh start).
+ * The budget builder's answers. Every one has a default, so a build shows straight away. Kept in
+ * sessionStorage so opening a product page and coming back keeps them (blocked storage just means a
+ * fresh start). `?budget=` and `?display=` from the homepage win over saved answers.
  */
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { BUDGET_MAX, BUDGET_MIN, defaultAnswers, ROOM_PRESETS, type RoomPresetKey } from '@/lib/guided/presets'
 import type { GuidedAnswers, GuidedRoom } from '@/lib/guided/types'
 
-export const STEPS = ['budget', 'room', 'display', 'layout', 'priorities', 'owned'] as const
-export type StepKey = (typeof STEPS)[number]
-/** STEPS.length means the results screen. */
-export type StepIndex = number
-
 export type RoomChoice = RoomPresetKey | 'build' | 'exact'
 
-export type WizardState = {
+export type BuilderState = {
   answers: GuidedAnswers
   roomChoice: RoomChoice
   /** Exact dimensions as typed (strings, so a half-typed "1" isn't clamped). */
   exact: Record<'widthFt' | 'lengthFt' | 'heightFt' | 'seatDistanceFt', string>
-  step: StepIndex
 }
 
-const STORAGE_KEY = 'ht-guided'
+const STORAGE_KEY = 'ht-guided-2'
 
-function exactFrom(room: GuidedRoom): WizardState['exact'] {
+export function exactFrom(room: GuidedRoom): BuilderState['exact'] {
   return {
     widthFt: String(room.widthFt),
     lengthFt: String(room.lengthFt),
@@ -35,16 +29,15 @@ function exactFrom(room: GuidedRoom): WizardState['exact'] {
   }
 }
 
-export function initialState(): WizardState {
-  const answers = defaultAnswers(ROOM_PRESETS.medium.room)
-  return { answers, roomChoice: 'medium', exact: exactFrom(answers.room), step: 0 }
+export function initialState(): BuilderState {
+  const answers = { ...defaultAnswers(ROOM_PRESETS.medium.room), budget: 6000 }
+  return { answers, roomChoice: 'medium', exact: exactFrom(answers.room) }
 }
 
-function isState(x: unknown): x is WizardState {
+function isState(x: unknown): x is BuilderState {
   if (typeof x !== 'object' || x === null) return false
-  const s = x as Partial<WizardState>
+  const s = x as Partial<BuilderState>
   return (
-    typeof s.step === 'number' &&
     typeof s.roomChoice === 'string' &&
     typeof s.exact === 'object' &&
     typeof s.answers === 'object' &&
@@ -56,21 +49,16 @@ function isState(x: unknown): x is WizardState {
   )
 }
 
-function load(): WizardState | null {
+function load(): BuilderState | null {
   try {
-    const raw = window.sessionStorage.getItem(STORAGE_KEY)
-    if (!raw) return null
-    const parsed: unknown = JSON.parse(raw)
-    if (!isState(parsed)) return null
-    parsed.answers.budget = Math.min(Math.max(parsed.answers.budget, BUDGET_MIN), BUDGET_MAX)
-    parsed.step = Math.min(Math.max(Math.floor(parsed.step), 0), STEPS.length)
-    return parsed
+    const parsed: unknown = JSON.parse(window.sessionStorage.getItem(STORAGE_KEY) ?? 'null')
+    return isState(parsed) ? parsed : null
   } catch {
     return null
   }
 }
 
-function save(state: WizardState) {
+function save(state: BuilderState) {
   try {
     window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify(state))
   } catch {
@@ -79,7 +67,7 @@ function save(state: WizardState) {
 }
 
 /** Parsed exact room, or the problem with it in plain words. */
-export function parseExact(exact: WizardState['exact'], base: GuidedRoom): { room: GuidedRoom } | { error: string } {
+export function parseExact(exact: BuilderState['exact'], base: GuidedRoom): { room: GuidedRoom } | { error: string } {
   const n = (s: string) => Number(s.trim())
   const room = {
     ...base,
@@ -98,38 +86,47 @@ export function parseExact(exact: WizardState['exact'], base: GuidedRoom): { roo
   return { room }
 }
 
-export function useWizardState(buildRoom: GuidedRoom | null | undefined) {
-  const [state, setState] = useState<WizardState>(initialState)
-  const restored = useRef(false)
-  const prefilled = useRef(false)
+export function useBuilderState(buildRoom: GuidedRoom | null) {
+  const [state, setState] = useState<BuilderState>(initialState)
+  /** False until saved answers are read, so results aren't computed twice. */
+  const [ready, setReady] = useState(false)
+  const roomTouched = useRef(false)
 
-  // Restore after mount so the server render and the first client render match.
+  // After mount, so the server render and the first client render match.
   useEffect(() => {
-    if (restored.current) return
-    restored.current = true
     const saved = load()
-    if (saved) {
-      prefilled.current = true
-      setState(saved)
-    }
+    const params = new URLSearchParams(window.location.search)
+    const budget = Number(params.get('budget'))
+    const display = params.get('display')
+    if (saved) roomTouched.current = true
+    setState(() => {
+      const base = saved ?? initialState()
+      return {
+        ...base,
+        answers: {
+          ...base.answers,
+          budget: Math.min(Math.max(budget > 0 ? budget : base.answers.budget, BUDGET_MIN), BUDGET_MAX),
+          display: display === 'tv' || display === 'projector' ? display : base.answers.display,
+        },
+      }
+    })
+    setReady(true)
   }, [])
 
-  // Prefill the room from the current build once it loads (unless restored answers exist).
+  // Use the current build's room once it loads, unless the visitor already chose one.
   useEffect(() => {
-    if (prefilled.current || !buildRoom) return
-    prefilled.current = true
-    // Only while the visitor hasn't touched the room yet.
-    setState((s) =>
-      s.roomChoice !== 'medium' || s.step > 1
-        ? s
-        : { ...s, roomChoice: 'build', exact: exactFrom(buildRoom), answers: { ...s.answers, room: buildRoom } }
-    )
-  }, [buildRoom])
+    if (!ready || roomTouched.current || !buildRoom) return
+    roomTouched.current = true
+    setState((s) => ({ ...s, roomChoice: 'build', exact: exactFrom(buildRoom), answers: { ...s.answers, room: buildRoom } }))
+  }, [ready, buildRoom])
 
   useEffect(() => {
-    if (restored.current) save(state)
-  }, [state])
+    if (ready) save(state)
+  }, [ready, state])
 
-  const update = useCallback((patch: (s: WizardState) => WizardState) => setState(patch), [])
-  return [state, update] as const
+  const update = useCallback((patch: (s: BuilderState) => BuilderState) => setState(patch), [])
+  const touchRoom = useCallback(() => {
+    roomTouched.current = true
+  }, [])
+  return { state, update, ready, touchRoom }
 }

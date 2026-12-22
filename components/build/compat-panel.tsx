@@ -6,7 +6,6 @@
  * and a guide link, and what was checked (collapsed).
  */
 import { BookOpen, ChevronDown, CircleCheck, CircleX, Info, TriangleAlert, type LucideIcon } from 'lucide-react'
-import { AnimatePresence, motion } from 'motion/react'
 import NextLink from 'next/link'
 import { useId, useState } from 'react'
 import { isCompleteness, type Issue, type Severity } from '@/lib/compat'
@@ -123,16 +122,16 @@ export function CompatPanel({
         )}
       </button>
 
-      <AnimatePresence initial={false}>
-        {isOpen && (
-          <motion.div
-            id={listId}
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden"
-          >
+      {/* Always mounted: the grid row animates between 0fr and the content's height. */}
+      <div
+        id={listId}
+        inert={!isOpen}
+        className={cn(
+          'grid transition-[grid-template-rows,opacity,visibility] duration-200 ease-out-quint',
+          isOpen ? 'grid-rows-[1fr]' : 'invisible grid-rows-[0fr] opacity-0'
+        )}
+      >
+        <div className="min-h-0 overflow-hidden">
             {open.length > 0 && (
               <ul className="divide-y divide-border border-t border-border">
                 {open.map((issue) => (
@@ -171,9 +170,8 @@ export function CompatPanel({
                 )}
               </div>
             )}
-          </motion.div>
-        )}
-      </AnimatePresence>
+        </div>
+      </div>
     </section>
   )
 }

@@ -24,7 +24,7 @@ export function HeaderFallback() {
         <span className="size-9 lg:hidden" />
         <Logo compact className="mr-4 xl:mr-6" />
         <div className="hidden items-center gap-3 lg:flex">
-          {[100, 104, 112, 52, 56].map((w) => (
+          {[72, 48, 52].map((w) => (
             <Skeleton key={w} className="h-4 rounded" style={{ width: w }} />
           ))}
         </div>
