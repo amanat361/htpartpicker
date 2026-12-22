@@ -26,7 +26,7 @@ for (const plan of landing.plans) {
   for (const look of ["day", "night"]) {
     const png = sharp(`${FROM}/${key}-${look}.png`).removeAlpha();
     const big = await png.clone().webp({ quality: 80, smartSubsample: true, effort: 6 }).toFile(`${OUT}/${key}-${look}.webp`);
-    await png.clone().resize(960).webp({ quality: 78, smartSubsample: true, effort: 6 }).toFile(`${OUT}/${key}-${look}-sm.webp`);
+    await png.clone().resize(1280).webp({ quality: 72, smartSubsample: true, effort: 6 }).toFile(`${OUT}/${key}-${look}-sm.webp`);
     bytes += big.size;
   }
   spots[key] = await file.json();

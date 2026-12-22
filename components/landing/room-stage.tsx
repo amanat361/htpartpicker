@@ -1,7 +1,7 @@
 'use client'
 
 import NextLink from 'next/link'
-import { useId, useState } from 'react'
+import { useEffect, useId, useState } from 'react'
 import type { Slot } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 import type { Spot, Starter } from './data'
@@ -10,7 +10,15 @@ import type { Spot, Starter } from './data'
 const W = 2050
 const H = 1000
 
-const src = (scene: string, look: 'day' | 'night', w: 1920 | 960) => `/landing/scene/${scene}-${look}${w === 960 ? '-sm' : ''}.webp`
+const src = (scene: string, look: 'day' | 'night', small: boolean) => `/landing/scene/${scene}-${look}${small ? '-sm' : ''}.webp`
+
+/** Fetch the one file this theme and screen width will show. */
+function load(scene: string): Promise<void> {
+  const img = new Image()
+  const look = document.documentElement.dataset.theme === 'dark' ? 'night' : 'day'
+  img.src = src(scene, look, !window.matchMedia('(min-width: 40rem)').matches)
+  return img.decode()
+}
 
 /**
  * The build in a room, path-traced ahead of time from models at the products' real sizes
@@ -24,7 +32,7 @@ export function RoomStage({
   onActive,
 }: {
   starter: Starter
-  /** The builds one step either way on the slider, fetched early so a drag never waits. */
+  /** The builds one step either way on the slider. */
   neighbors: (Starter | undefined)[]
   active: Slot | null
   onActive: (slot: Slot | null) => void
@@ -33,6 +41,19 @@ export function RoomStage({
   const [shown, setShown] = useState(starter.scene)
   const [ready, setReady] = useState(starter.scene)
   const [warm, setWarm] = useState(false)
+  useEffect(() => {
+    let live = true
+    const done = () => live && setReady(starter.scene)
+    load(starter.scene).then(done, done)
+    return () => {
+      live = false
+    }
+  }, [starter.scene])
+  // Once someone reaches for the slider, get the next stops too, so a drag never waits.
+  const ahead = neighbors.map((n) => n?.scene).join(' ')
+  useEffect(() => {
+    if (warm) for (const scene of ahead.split(' ').filter(Boolean)) load(scene).catch(() => {})
+  }, [warm, ahead])
   const scenes = [...new Set([shown, starter.scene])]
   const line = starter.lines.find((l) => l.slot === active)
   const lit = (active && starter.spots[active]) || []
@@ -49,7 +70,7 @@ export function RoomStage({
       {/* Phones see the middle of the picture, larger. */}
       <div className="absolute inset-y-0 left-1/2 aspect-[2.05] h-full -translate-x-[47%] sm:-translate-x-1/2">
         {scenes.map((scene) => (
-          <Room key={scene} scene={scene} visible={scene === shown || scene === ready} onReady={() => setReady(scene)} onShown={() => scene === starter.scene && setShown(scene)} />
+          <Room key={scene} scene={scene} visible={scene === shown || scene === ready} onShown={() => scene === starter.scene && setShown(scene)} />
         ))}
         <Dim spots={lit} />
         {spots.map(({ slot, s }, i) => {
@@ -75,10 +96,6 @@ export function RoomStage({
           {line.name}
         </p>
       )}
-      {warm &&
-        neighbors.map(
-          (n) => n && <Room key={n.scene} scene={n.scene} visible={false} /> // keeps the next stops in cache
-        )}
     </div>
   )
 }
@@ -86,23 +103,15 @@ export function RoomStage({
 const pct = (n: number) => `${(n * 100).toFixed(2)}%`
 const area = (s: Spot) => (s[2] - s[0]) * (s[3] - s[1])
 
-function Room({ scene, visible, onReady, onShown }: { scene: string; visible: boolean; onReady?: () => void; onShown?: () => void }) {
+/** Backgrounds, not <img>: the browser skips the file for the theme or width that isn't showing. */
+function Room({ scene, visible, onShown }: { scene: string; visible: boolean; onShown: () => void }) {
   return (['day', 'night'] as const).map((look) => (
-    // eslint-disable-next-line @next/next/no-img-element -- pre-sized renders; lazy so only the current theme's file is fetched
-    <img
+    <div
       key={look}
-      src={src(scene, look, 1920)}
-      srcSet={`${src(scene, look, 960)} 960w, ${src(scene, look, 1920)} 1920w`}
-      sizes="(min-width: 1280px) 1216px, (min-width: 640px) 100vw, 155vw"
-      width={W}
-      height={H}
-      alt=""
-      loading="lazy"
-      fetchPriority={visible ? 'high' : 'low'}
-      onLoad={onReady}
       onTransitionEnd={onShown}
+      style={{ '--sm': `url(${src(scene, look, true)})`, '--lg': `url(${src(scene, look, false)})` } as React.CSSProperties}
       className={cn(
-        'absolute inset-0 size-full max-w-none object-cover transition-opacity duration-300 ease-out motion-reduce:duration-1',
+        'absolute inset-0 bg-(image:--sm) bg-cover transition-opacity duration-300 ease-out motion-reduce:duration-1 sm:bg-(image:--lg)',
         look === 'day' ? 'dark:hidden' : 'hidden dark:block',
         !visible && 'opacity-0'
       )}
