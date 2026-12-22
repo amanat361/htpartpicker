@@ -2,7 +2,6 @@ import { defineApp } from "convex/server";
 import { v } from "convex/values";
 import auth from "@convex-dev/auth/convex.config.js";
 import authGoogle from "@convex-dev/auth/components/google/convex.config.js";
-import authUsername from "@convex-dev/auth/components/username/convex.config.js";
 import rateLimiter from "@convex-dev/rate-limiter/convex.config.js";
 import authAnonymous from "./components/authAnonymous/convex.config";
 import authEmailCode from "./components/authEmailCode/convex.config";
@@ -31,8 +30,6 @@ app.use(authGoogle, {
 app.use(authEmailCode);
 // Local stand-in for Convex Auth's (not yet public) anonymous component.
 app.use(authAnonymous);
-// Read once by users.migrateUsernames, then removed.
-app.use(authUsername);
 // Limits on sign-in emails (convex/auth.ts).
 app.use(rateLimiter);
 

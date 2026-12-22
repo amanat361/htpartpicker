@@ -1,9 +1,8 @@
 import { vGoogleProfile } from "@convex-dev/auth/methods/google/server";
 import { ConvexError, v } from "convex/values";
-import { components } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
 import { internalMutation, internalQuery, mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
-import { isEmail, normalizeEmail } from "./lib/email";
+import { normalizeEmail } from "./lib/email";
 import { isReservedName } from "./lib/names";
 import { randomId, requireViewer, viewerId } from "./lib/session";
 
@@ -295,31 +294,5 @@ export const setRole = internalMutation({
     if (id === null) throw new ConvexError(`No account for ${email}`);
     await ctx.db.patch("users", id, { role: role ?? undefined });
     return id;
-  },
-});
-
-/**
- * One-off: accounts from when the email was a username get it as their email, so
- * Google or a code for that address opens them. Whoever can read the inbox gets
- * the account, which is who it belongs to.
- */
-export const migrateUsernames = internalMutation({
-  args: {},
-  returns: v.object({ moved: v.number(), skipped: v.number() }),
-  handler: async (ctx) => {
-    let moved = 0;
-    let skipped = 0;
-    for await (const user of ctx.db.query("users")) {
-      if (user.isAnonymous === true || user.email !== undefined) continue;
-      const username = await ctx.runQuery(components.authUsername.public.getUsername, { userId: user._id });
-      const email = username === null ? null : normalizeEmail(username);
-      if (email === null || !isEmail(email) || (await accountByEmail(ctx, email)) !== null) {
-        skipped++;
-        continue;
-      }
-      await ctx.db.patch("users", user._id, { email });
-      moved++;
-    }
-    return { moved, skipped };
   },
 });

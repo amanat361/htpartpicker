@@ -12,7 +12,7 @@ Make the hobby reachable for people who can't hire an installer.
 ## Sam's decisions (dec 14th, 2026)
 
 - Catalog: researched real catalog (~400-600 products) with accurate specs and price snapshots, plus an admin editor. Live price scraping later.
-- Accounts: anonymous first; optional sign-in to save many builds, publish, vote and comment.
+- Accounts: anonymous first; optional sign-in (Google or an emailed code, no passwords) to save many builds, publish, vote and comment.
 - Ship: same repo (`amanat361/htpartpicker`), branch `rebuild`, to htpartpicker.com (Vercel project `firewave/htpartpicker`) once QA passes.
 - v1 extras: room planner, guided builder, community builds, guides.
 

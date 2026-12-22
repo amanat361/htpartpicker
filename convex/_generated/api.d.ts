@@ -93,6 +93,5 @@ export declare const components: {
   authGoogle: import("@convex-dev/auth/components/google/_generated/component.js").ComponentApi<"authGoogle">;
   authEmailCode: import("../components/authEmailCode/_generated/component.js").ComponentApi<"authEmailCode">;
   authAnonymous: import("../components/authAnonymous/_generated/component.js").ComponentApi<"authAnonymous">;
-  authUsername: import("@convex-dev/auth/components/username/_generated/component.js").ComponentApi<"authUsername">;
   rateLimiter: import("@convex-dev/rate-limiter/_generated/component.js").ComponentApi<"rateLimiter">;
 };
