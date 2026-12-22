@@ -4,7 +4,7 @@
  * "Matches the KEF Q Meta front stage").
  */
 import { sentenceCase } from "../catalog/categories";
-import { parseLayout } from "../catalog/layout";
+import { builtInHeightLines, builtInHeights, hasBuiltInHeight, parseLayout } from "../catalog/layout";
 import { bool, list, num, str } from "../compat/context";
 import type { Product } from "../compat/types";
 import {
@@ -116,8 +116,38 @@ function speakerMatch(p: Product, front: Product | undefined, noun: string): str
   return null;
 }
 
-function heightPlacement(heights: number): string {
+/** Speakers as the front, surround and rear slots are called mid-sentence. */
+const EAR_NOUN: Partial<Record<PlanLine["slot"], string>> = { front: "fronts", surround: "surrounds", rear: "rears" };
+
+function joinAnd(xs: string[]): string {
+  return xs.length <= 1 ? (xs[0] ?? "") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`;
+}
+
+/** "2 to buy, not 4: the fronts have up-firing drivers built in", when some heights are built in. */
+function builtInReason(line: PlanLine, ctx: ExplainContext, heights: number): string | null {
+  const built = builtInHeightLines(ctx.lines);
+  if (built.length === 0 || line.qty >= heights) return null;
+  const where = joinAnd(built.map((l) => EAR_NOUN[l.slot] ?? "speakers"));
+  return `Only ${line.qty} needed, not ${heights}: the ${where} have up-firing drivers built in`;
+}
+
+/**
+ * Where up-firing modules go: on the fronts for two, on the fronts and the rears (or the surrounds,
+ * without rears) for four, on all three for six. Speakers with built-in drivers are already done.
+ */
+function modulePlacement(qty: number, ctx: ExplainContext): string {
+  const hasRears = ctx.lines.some((l) => l.slot === "rear");
+  const total = qty + builtInHeights(ctx.lines);
+  const spots: PlanLine["slot"][] = total >= 6 && hasRears ? ["front", "surround", "rear"] : ["front", hasRears ? "rear" : "surround"];
+  const done = new Set(builtInHeightLines(ctx.lines).map((l) => l.slot));
+  const open = spots.filter((s) => !done.has(s)).slice(0, Math.max(1, Math.ceil(qty / 2)));
+  return `Sit on top of the ${joinAnd(open.map((s) => EAR_NOUN[s]!))}`;
+}
+
+function heightPlacement(heights: number, ctx: ExplainContext): string {
   // Dolby Atmos speaker placement: top middle 65-100 degrees elevation; top front and top rear 30-55 degrees.
+  // Built-in drivers in the fronts are the top front pair, so the pair to place is the top rear one.
+  if (heights === 2 && builtInHeightLines(ctx.lines).some((l) => l.slot === "front")) return "Top rear, 30 to 55° up, behind the seats";
   return heights >= 4 ? "Top front and top rear, 30 to 55° up from the seats" : "Top middle, 65 to 100° up, above the seats";
 }
 
@@ -204,6 +234,9 @@ export function explainLine(line: PlanLine, ctx: ExplainContext): string[] {
       const role = str(p, "role");
       if (role === "tower") out.push(ctx.priorities.music ? "Towers: full range for music" : "Towers: deeper bass, bigger front stage");
       else out.push("Bookshelf pair, the sub carries the low end");
+      if (parsed && parsed.heights > 0 && hasBuiltInHeight(p)) {
+        out.push(`Up-firing Atmos drivers built in: ${Math.min(line.qty, parsed.heights)} of the ${parsed.heights} heights`);
+      }
       out.push(`${seriesName(p)} series`);
       const sens = num(p, "sensitivityDb");
       if (sens !== null) out.push(`${fmt(sens)} dB sensitivity`);
@@ -224,13 +257,14 @@ export function explainLine(line: PlanLine, ctx: ExplainContext): string[] {
     }
     case "height": {
       const role = str(p, "role");
+      if (parsed) out.push(builtInReason(line, ctx, parsed.heights));
       out.push(speakerMatch(p, front, "fronts"));
       if (role === "atmos-module") {
+        out.push(modulePlacement(line.qty, ctx));
         out.push("Upfiring modules, no ceiling work");
-        out.push(line.qty >= 4 ? "Sit on the front and surround speakers" : "Sit on the front speakers");
       } else {
         if (role === "in-ceiling") out.push("In-ceiling, flush and out of sight");
-        out.push(heightPlacement(line.qty));
+        out.push(heightPlacement(line.qty, ctx));
       }
       break;
     }

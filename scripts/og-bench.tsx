@@ -12,12 +12,13 @@
 import { ConvexHttpClient } from 'convex/browser'
 import type { ReactElement } from 'react'
 import { BuildCard, CategoryCard, GuideCard, HomeCard, MessageCard, ProductCard } from '@/components/og/cards'
-import { buildCardData, categoryCardData, categoryPicks, HOME_PARTS, homeRows, PHOTO_BOX, productCardData } from '@/components/og/model'
+import { totalsOf, type BuildLine } from '@/components/build/model'
+import { buildCardData, buildPhotos, categoryCardData, categoryPicks, HOME_PARTS, homeRows, PHOTO_BOX, productCardData, rankParts } from '@/components/og/model'
 import { OG_CACHE, ogResponse, renderPhoto } from '@/components/og/og'
 import type { FullProduct } from '@/components/product/types'
 import { api } from '@/convex/_generated/api'
 import { CATEGORY_BY_KEY } from '@/lib/catalog/categories'
-import type { Category } from '@/lib/catalog/types'
+import type { Category, Slot } from '@/lib/catalog/types'
 
 const outDir = process.argv[2]
 const convex = new ConvexHttpClient(process.env.NEXT_PUBLIC_CONVEX_URL!)
@@ -64,13 +65,71 @@ for (const cat of ['tv', 'speaker', 'receiver'] as Category[]) {
   log(`category ${cat}`, ph.ms, await render(`category-${cat}`, <CategoryCard {...categoryCardData(CATEGORY_BY_KEY[cat], list, picks, ph.out)} />))
 }
 
-const lines = found.flatMap((p, i) => (p ? [{ slot: (['display', 'receiver', 'front', 'subwoofer'] as const)[i], qty: i === 2 ? 2 : 1, product: p }] : []))
-const bp = await photos(lines.map((l) => l.product.imageUrl), PHOTO_BOX.cell)
-log(
-  'build (4 parts)',
-  bp.ms,
-  await render('build', <BuildCard {...buildCardData({ title: 'Living room 5.1', layout: '5.1', total: 3459, unpriced: 0, parts: 5, tiles: lines as never }, bp.out)} />)
-)
+/** Build cards from catalog slugs: the common sizes and the ones that break layouts. */
+type Case = { file: string; title: string; layout: string; parts: [Slot, string, number?, string?][]; noPhotos?: boolean }
+const FULL: Case['parts'] = [
+  ['display', 'sony-vpl-xw7000es'],
+  ['screen', 'stewart-wsdq135hst13g4ezx'],
+  ['receiver', 'marantz-av-10'],
+  ['amplifier', 'marantz-amp-10'],
+  ['front', 'kef-r11-meta', 2],
+  ['center', 'kef-r2-meta'],
+  ['surround', 'kef-r3-meta', 4],
+  ['rear', 'kef-r3-meta', 2],
+  ['height', 'kef-ci200rr-thx', 6],
+  ['subwoofer', 'svs-sb17-ultra-revolution', 4],
+  ['source', 'magnetar-udp900-mkii'],
+  ['source', 'apple-tv-4k-4th-gen-128gb'],
+]
+const NINE: Case['parts'] = [
+  ['display', 'lg-c6-oled-65'],
+  ['receiver', 'denon-avr-x3800h'],
+  ['front', 'kef-q350', 2],
+  ['center', 'polk-es35'],
+  ['surround', 'polk-signature-elite-es20', 2],
+  ['height', 'polk-es90', 2],
+  ['subwoofer', 'svs-pb-1000-pro'],
+  ['source', 'sony-playstation-5-pro'],
+  ['source', 'microsoft-xbox-series-x'],
+]
+const LONG: Case['parts'] = [
+  ['display', 'tcl-qm6k-65'],
+  ['receiver', 'yamaha-rx-v4a'],
+  ['front', 'klipsch-reference-premiere-rp-6203f', 2],
+  ['center', 'klipsch-rp-5203c'],
+  ['surround', 'definitive-technology-dymension-dm95', 2],
+  ['subwoofer', 'elac-debut-2-s10-2'],
+]
+const CASES: Case[] = [
+  { file: 'build-01', title: 'First part', layout: '2.0', parts: [['front', 'kef-q350', 2]] },
+  { file: 'build-02', title: 'Desk setup', layout: '2.1', parts: [['front', 'kef-q350', 2], ['subwoofer', 'svs-sb-1000-pro']] },
+  {
+    file: 'build-03-soundbar',
+    title: 'Apartment soundbar',
+    layout: 'soundbar',
+    parts: [['display', 'samsung-s90f-oled-65'], ['soundbar', 'samsung-hw-q990f'], ['source', 'apple-tv-4k-4th-gen-128gb']],
+  },
+  { file: 'build-04', title: 'Living room 5.1', layout: '5.1', parts: [NINE[0], NINE[1], NINE[2], NINE[6]] },
+  { file: 'build-05', title: '5.1 build', layout: '5.1', parts: NINE.slice(0, 5) },
+  { file: 'build-09', title: 'Bright living room, movies and games', layout: '5.1.2', parts: NINE },
+  { file: 'build-12', title: 'Dedicated theater', layout: '9.4.6', parts: FULL },
+  { file: 'build-long-names', title: 'The basement theater we have been planning since the house was finished', layout: '7.2.4', parts: LONG },
+  { file: 'build-no-photos', title: 'No photos yet', layout: '5.1.2', parts: NINE, noPhotos: true },
+]
+for (const c of CASES) {
+  const found = await Promise.all(c.parts.map(([, slug]) => convex.query(api.products.getBySlug, { slug })))
+  const lines = c.parts.flatMap(([slot, slug, qty = 1, finish], i): BuildLine[] => {
+    const p = found[i]
+    if (!p) console.warn(`${c.file}: no product ${slug}`)
+    return p ? [{ slot, qty, finish, product: (c.noPhotos ? { ...p, imageUrl: null, finishes: undefined } : p) as unknown as BuildLine['product'] }] : []
+  })
+  const totals = totalsOf(lines)
+  const ranked = rankParts(lines)
+  const t = performance.now()
+  const pics = await Promise.all(buildPhotos(ranked).map((p) => renderPhoto(p.url, p.width, p.height)))
+  const ms = performance.now() - t
+  log(c.file, ms, await render(c.file, <BuildCard {...buildCardData({ title: c.title, layout: c.layout, ...totals, ranked }, pics)} />))
+}
 log('guide', 0, await render('guide', <GuideCard title="Plan your first home theater" description="The order to decide things in." topic="Planning" minutes={5} />))
 log('private or missing build', 0, await render('message', <MessageCard title="A home theater build" subtitle="See the parts, the total and what works together." />))
 

@@ -5,7 +5,8 @@ import { Suspense } from 'react'
 import { PAGE_GRID, PAGE_WRAP } from '@/components/product/layout'
 import { MobileBuyBar } from '@/components/product/mobile-buy-bar'
 import { PricePanel } from '@/components/product/price-panel'
-import { Breadcrumb, ProductHero, ProductIdentity } from '@/components/product/product-overview'
+import { FinishProvider, ProductHero } from '@/components/product/finish'
+import { Breadcrumb, ProductIdentity } from '@/components/product/product-overview'
 import { ProductSkeleton } from '@/components/product/product-skeleton'
 import { SimilarList } from '@/components/product/similar-list'
 import { SpecSheet } from '@/components/product/spec-sheet'
@@ -47,44 +48,46 @@ async function ProductView({ params }: Props) {
   const cat = CATEGORY_BY_KEY[product.category]
 
   return (
-    <article className={PAGE_WRAP}>
-      <JsonLd data={productJsonLd({ ...data.product, categoryLabel: CATEGORY_BY_KEY[data.product.category].label })} />
-      <Breadcrumb product={product} />
+    <FinishProvider product={product}>
+      <article className={PAGE_WRAP}>
+        <JsonLd data={productJsonLd({ ...data.product, categoryLabel: CATEGORY_BY_KEY[data.product.category].label })} />
+        <Breadcrumb product={product} />
 
-      <div className={PAGE_GRID}>
-        <div className="grid grid-cols-[minmax(0,1fr)] gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-8 lg:col-start-1 lg:row-start-1">
-          <ProductHero product={product} />
-          <ProductIdentity product={product} family={data.family} />
+        <div className={PAGE_GRID}>
+          <div className="grid grid-cols-[minmax(0,1fr)] gap-6 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-8 lg:col-start-1 lg:row-start-1">
+            <ProductHero product={product} />
+            <ProductIdentity product={product} family={data.family} />
+          </div>
+
+          <aside
+            aria-label="Price and compatibility"
+            className="space-y-4 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-start"
+          >
+            <PricePanel product={product} />
+            <WithYourBuild product={product} />
+          </aside>
+
+          <section aria-labelledby="specs-heading" className="min-w-0 lg:col-start-1">
+            <h2 id="specs-heading" className="text-xl/8 font-semibold tracking-[-0.02em] text-fg">
+              Specs
+            </h2>
+            <div className="mt-4">
+              <SpecSheet product={data.product} />
+            </div>
+          </section>
+
+          <section aria-labelledby="similar-heading" className="min-w-0 lg:col-start-1">
+            <h2 id="similar-heading" className="text-xl/8 font-semibold tracking-[-0.02em] text-fg">
+              Similar {cat.plural.replace(/^([A-Z])(?=[a-z])/, (c) => c.toLowerCase())}
+            </h2>
+            <div className="mt-3">
+              <SimilarList items={data.similar} />
+            </div>
+          </section>
         </div>
-
-        <aside
-          aria-label="Price and compatibility"
-          className="space-y-4 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:self-start"
-        >
-          <PricePanel product={product} />
-          <WithYourBuild product={product} />
-        </aside>
-
-        <section aria-labelledby="specs-heading" className="min-w-0 lg:col-start-1">
-          <h2 id="specs-heading" className="text-xl/8 font-semibold tracking-[-0.02em] text-fg">
-            Specs
-          </h2>
-          <div className="mt-4">
-            <SpecSheet product={data.product} />
-          </div>
-        </section>
-
-        <section aria-labelledby="similar-heading" className="min-w-0 lg:col-start-1">
-          <h2 id="similar-heading" className="text-xl/8 font-semibold tracking-[-0.02em] text-fg">
-            Similar {cat.plural.replace(/^([A-Z])(?=[a-z])/, (c) => c.toLowerCase())}
-          </h2>
-          <div className="mt-3">
-            <SimilarList items={data.similar} />
-          </div>
-        </section>
-      </div>
-      <MobileBuyBar product={product} />
-    </article>
+        <MobileBuyBar product={product} />
+      </article>
+    </FinishProvider>
   )
 }
 

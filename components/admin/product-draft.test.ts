@@ -17,6 +17,11 @@ describe('product draft', () => {
     }
   })
 
+  test('finishes survive an edit', () => {
+    const finishes = [{ name: 'Black', hex: '#111111', imageUrl: 'https://x.test/a.jpg' }, { name: 'White' }]
+    expect(productFromDraft(draftFromProduct({ ...rows[0]!, finishes, hidden: false })).finishes).toEqual(finishes)
+  })
+
   test('a blank draft starts hidden and reports required fields in plain words', () => {
     const d = blankDraft('tv')
     expect(d.hidden).toBe(true)

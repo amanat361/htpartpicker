@@ -3,13 +3,14 @@
  * `bunx convex run`. Internal only: not callable from clients.
  *
  * Flow: `generateUploadUrls` hands out short-lived upload URLs, the script
- * POSTs each normalized WebP to one, then `setProductImage` points the
- * product at the stored file (deleting the copy it replaces). The daily
+ * POSTs each normalized WebP to one, then `setProductImage` (main photo) or
+ * `setFinishImage` (a finish's photo) points the product at the stored file,
+ * remembering the source URL and deleting the copy it replaces. The daily
  * uploads sweep (convex/uploads.ts) skips files a product points at.
  */
 import { v } from "convex/values";
 import { internalMutation, internalQuery } from "./_generated/server";
-import { productImageUrl } from "./lib/productImage";
+import { mainPhotoIsCurrent, productImageUrl } from "./lib/productImage";
 
 const MAX_URLS = 100;
 
@@ -26,14 +27,14 @@ export const generateUploadUrls = internalMutation({
 });
 
 /**
- * Point product `slug` at an uploaded image. Deletes the previously stored
+ * Point product `slug` at an uploaded image made from `source`. Deletes the previously stored
  * copy when it is replaced. If the product is gone, deletes the new file so
  * it isn't orphaned.
  */
 export const setProductImage = internalMutation({
-  args: { slug: v.string(), storageId: v.id("_storage") },
+  args: { slug: v.string(), source: v.string(), storageId: v.id("_storage") },
   returns: v.union(v.literal("ok"), v.literal("unknown-product"), v.literal("missing-file")),
-  handler: async (ctx, { slug, storageId }) => {
+  handler: async (ctx, { slug, source, storageId }) => {
     if ((await ctx.db.system.get("_storage", storageId)) === null) return "missing-file";
     const product = await ctx.db
       .query("products")
@@ -44,7 +45,7 @@ export const setProductImage = internalMutation({
       return "unknown-product";
     }
     const previous = product.imageStorageId;
-    await ctx.db.patch("products", product._id, { imageStorageId: storageId });
+    await ctx.db.patch("products", product._id, { imageStorageId: storageId, imageSource: source });
     if (previous !== undefined && previous !== storageId && (await ctx.db.system.get("_storage", previous)) !== null) {
       await ctx.storage.delete(previous);
     }
@@ -52,7 +53,44 @@ export const setProductImage = internalMutation({
   },
 });
 
-/** Every product with its source image URL and whether a stored copy exists. */
+/**
+ * Store an uploaded copy of a finish photo, by its source URL. If no finish
+ * of the product uses that URL any more, deletes the new file.
+ */
+export const setFinishImage = internalMutation({
+  args: { slug: v.string(), source: v.string(), storageId: v.id("_storage") },
+  returns: v.union(v.literal("ok"), v.literal("unknown-finish"), v.literal("missing-file")),
+  handler: async (ctx, { slug, source, storageId }) => {
+    if ((await ctx.db.system.get("_storage", storageId)) === null) return "missing-file";
+    const product = await ctx.db
+      .query("products")
+      .withIndex("by_slug", (q) => q.eq("slug", slug))
+      .unique();
+    if (product === null || !product.finishes?.some((f) => f.imageUrl === source)) {
+      await ctx.storage.delete(storageId);
+      return "unknown-finish";
+    }
+    const existing = await ctx.db
+      .query("finishImages")
+      .withIndex("by_product", (q) => q.eq("productId", product._id).eq("source", source))
+      .first();
+    if (existing === null) {
+      await ctx.db.insert("finishImages", { productId: product._id, source, storageId });
+    } else {
+      await ctx.db.patch("finishImages", existing._id, { storageId });
+      if (existing.storageId !== storageId && (await ctx.db.system.get("_storage", existing.storageId)) !== null) {
+        await ctx.storage.delete(existing.storageId);
+      }
+    }
+    return "ok";
+  },
+});
+
+/**
+ * Every product with its source photo URLs and whether an up-to-date stored
+ * copy exists (`hasStored` is false when the copy came from an older URL).
+ * Finish photos that are the main photo, or repeat, are left out.
+ */
 export const listSources = internalQuery({
   args: {},
   returns: v.array(
@@ -60,12 +98,22 @@ export const listSources = internalQuery({
       slug: v.string(),
       imageUrl: v.union(v.string(), v.null()),
       hasStored: v.boolean(),
+      finishes: v.array(v.object({ imageUrl: v.string(), hasStored: v.boolean() })),
     }),
   ),
   handler: async (ctx) => {
+    const stored = new Set<string>();
+    for await (const row of ctx.db.query("finishImages")) stored.add(`${row.productId} ${row.source}`);
     const out = [];
     for await (const p of ctx.db.query("products")) {
-      out.push({ slug: p.slug, imageUrl: p.imageUrl, hasStored: p.imageStorageId !== undefined });
+      const sources = new Set((p.finishes ?? []).flatMap((f) => f.imageUrl ?? []));
+      if (p.imageUrl !== null) sources.delete(p.imageUrl);
+      out.push({
+        slug: p.slug,
+        imageUrl: p.imageUrl,
+        hasStored: mainPhotoIsCurrent(p),
+        finishes: [...sources].map((imageUrl) => ({ imageUrl, hasStored: stored.has(`${p._id} ${imageUrl}`) })),
+      });
     }
     return out.sort((a, b) => a.slug.localeCompare(b.slug));
   },

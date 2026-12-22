@@ -27,6 +27,8 @@ export const vBuildItem = v.object({
   productId: v.id("products"),
   /** Speakers: individual speakers (a pair counts 2). Others: units. */
   qty: v.number(),
+  /** Name of the chosen finish; unset means the default (lib/catalog/finish.ts). */
+  finish: v.optional(v.string()),
 });
 
 export const vRoom = v.object({
@@ -38,6 +40,12 @@ export const vRoom = v.object({
   seatsPerRow: v.number(),
   /** Which wall the display is on ("front", "long", free text from the planner). */
   displayWall: v.optional(v.string()),
+});
+
+export const vFinish = v.object({
+  name: v.string(),
+  hex: v.optional(v.string()),
+  imageUrl: v.optional(v.string()),
 });
 
 /** Catalog fields shared by the table and the seed mutation's args. */
@@ -59,6 +67,8 @@ export const productFields = {
   tier: vTier,
   /** Category-specific; validated by lib/catalog spec schemas on write. */
   specs: v.record(v.string(), v.any()),
+  /** Cabinet finishes, most common first. `imageUrl` is the source photo. */
+  finishes: v.optional(v.array(vFinish)),
 };
 
 export const buildFields = {
@@ -98,6 +108,12 @@ export default defineSchema({
     ...productFields,
     /** Uploaded copy of the image (image pipeline); wins over imageUrl. */
     imageStorageId: v.optional(v.id("_storage")),
+    /**
+     * The URL that copy came from. When it isn't `imageUrl` any more, the
+     * next ingest replaces the copy. Unset on copies made before this field:
+     * those match `imageUrl`.
+     */
+    imageSource: v.optional(v.string()),
     /** min(prices) else msrp else null. */
     bestPrice: v.union(v.number(), v.null()),
     /** brand + model + name (+ family words), lowercased. */
@@ -112,6 +128,20 @@ export default defineSchema({
       searchField: "searchText",
       filterFields: ["category", "hidden"],
     }),
+
+  /**
+   * Uploaded copies of finish photos, one row per product and source URL (the
+   * finish's `imageUrl`), so the daily file sweep can look a file up by index
+   * and a changed URL simply stops matching its old copy. A finish that uses
+   * the product's main photo has no row (convex/lib/productImage.ts).
+   */
+  finishImages: defineTable({
+    productId: v.id("products"),
+    source: v.string(),
+    storageId: v.id("_storage"),
+  })
+    .index("by_product", ["productId", "source"])
+    .index("by_storage", ["storageId"]),
 
   builds: defineTable(buildFields)
     .index("by_owner", ["ownerId", "updatedAt"])

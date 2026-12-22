@@ -32,7 +32,7 @@ import { SLOTS, productFitsSlot, type Category } from "../lib/catalog/types";
 import { randomId, requireViewer, viewerId } from "./lib/session";
 import { claimPhoto, deletePhoto } from "./uploads";
 import { vCategory, vRoom, vSlot } from "./schema";
-import { productImageUrl } from "./lib/productImage";
+import { chosenImageUrl } from "./lib/productImage";
 
 export const STAFF_NAME = "HT Part Picker";
 export const MAX_PHOTOS = 6;
@@ -195,8 +195,10 @@ async function cardOf(
     else total += cost;
   }
 
+  const itemIn = (slot: (typeof PREVIEW_SLOTS)[number]) =>
+    build.items.find((i) => i.slot === slot && byId.has(i.productId));
   const productIn = (slot: (typeof PREVIEW_SLOTS)[number]) => {
-    const item = build.items.find((i) => i.slot === slot && byId.has(i.productId));
+    const item = itemIn(slot);
     return item ? byId.get(item.productId)! : undefined;
   };
   const display = productIn("display");
@@ -210,7 +212,7 @@ async function cardOf(
     if (preview.length >= 4) break;
     const p = productIn(slot);
     if (p === undefined) continue;
-    preview.push({ imageUrl: await productImageUrl(ctx, p), category: p.category as Category, name: p.name, specs: p.specs });
+    preview.push({ imageUrl: await chosenImageUrl(ctx, p, itemIn(slot)?.finish), category: p.category as Category, name: p.name, specs: p.specs });
   }
   // The first part is the big tile: lead with one that has a photo when the display has none.
   const photoAt = preview.findIndex((x) => x.imageUrl !== null);

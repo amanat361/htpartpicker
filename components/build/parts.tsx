@@ -6,18 +6,21 @@ import NextLink from 'next/link'
 import { ProductImage } from '@/components/browse/product-image'
 import { Spec } from '@/components/ui/spec'
 import { Tooltip } from '@/components/ui/tooltip'
+import { resolveFinish } from '@/lib/catalog/finish'
 import { cn } from '@/lib/ui/cn'
 import { keySpecs, type LeanProduct } from './model'
 
-/** The product photo tile, shared with the browse tables (components/browse/product-image). */
+/** The product photo tile in the chosen finish, shared with the browse tables (components/browse/product-image). */
 export function ProductThumb({
   product,
+  finish,
   className,
 }: {
-  product: Pick<LeanProduct, 'imageUrl' | 'category' | 'name' | 'specs'>
+  product: Pick<LeanProduct, 'imageUrl' | 'category' | 'name' | 'specs' | 'finishes'>
+  finish?: string
   className?: string
 }) {
-  return <ProductImage src={product.imageUrl} alt="" category={product.category} specs={product.specs} size="xs" className={className} />
+  return <ProductImage src={resolveFinish(product, finish).imageUrl} alt="" category={product.category} specs={product.specs} size="xs" className={className} />
 }
 
 export function SpecChips({ product, className }: { product: Pick<LeanProduct, 'category' | 'specs'>; className?: string }) {

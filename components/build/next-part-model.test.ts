@@ -63,6 +63,14 @@ describe('nextParts', () => {
     expect(r.missing.find((m) => m.slot === 'center')?.speakers).toBeNull()
   })
 
+  test('heights built into the fronts are filled, or only the rest is asked for', () => {
+    const fronts = line('front', product('speaker', { role: 'tower', dolbyEnabled: true }), 2)
+    const all = nextParts('5.1.2', [fronts])
+    expect(all.missing.some((m) => m.slot === 'height')).toBe(false)
+    expect(all.filled).toBe(2)
+    expect(nextParts('5.1.4', [fronts]).missing.find((m) => m.slot === 'height')?.speakers).toBe(2)
+  })
+
   test('soundbar builds ask for a soundbar, not a receiver or speakers', () => {
     const r = nextParts('soundbar', [line('display', product('tv'))], { justAdded: 'display' })
     expect(r.missing.map((m) => m.slot)).toEqual(['soundbar', 'source'])

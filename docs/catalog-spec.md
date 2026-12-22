@@ -20,6 +20,7 @@ Unknown values are `null`, never guessed. Prices are a snapshot dated by `priceC
 | `priceCheckedAt` | string | ISO date the prices were seen, e.g. "2026-12-14" |
 | `productUrl` | string or null | manufacturer product page |
 | `imageUrl` | string or null | direct URL of a clean product photo (manufacturer or retailer CDN), `.jpg/.png/.webp` |
+| `finishes` | array, optional | `[{ name, hex?, imageUrl? }]`, most common first; the first is the default. Comes from `data/photos/*.json` (docs/photos-brief.md), not from the rows here |
 | `summary` | string | 1-2 sentences in our own words: who it is for and why. No marketing fluff. |
 | `highlights` | string[] | 2-4 short facts ("Dirac Live room correction", "4 HDMI 2.1 inputs") |
 | `tier` | `"budget" | "mid" | "premium" | "flagship"` | relative to its category |

@@ -1,0 +1,5286 @@
+{
+  "samsung-hw-n450": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/04423c4d5a2d7cb89e53ecd0920dc24c3fa4e868.jpg",
+    "dims": {
+      "widthIn": 35.59,
+      "heightIn": 2.17,
+      "depthIn": 3.15
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-r550": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/1da04c4b4d4fc8028eb7e88f3121d1e5f1c72543.jpg",
+    "dims": {
+      "widthIn": 35.59,
+      "heightIn": 2.17,
+      "depthIn": 3.15
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-r650": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/8967764cbf35ea4da474a7c5f48e005d6b2e3b1f.jpg",
+    "dims": {
+      "widthIn": 41.73,
+      "heightIn": 2.32,
+      "depthIn": 3.44,
+      "subDims": {
+        "widthIn": 7.87,
+        "heightIn": 13.9,
+        "depthIn": 11.89
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q60r": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/fda739238af0c3e9392e4d1afb33f24b96353c74.jpg",
+    "dims": {
+      "widthIn": 43.3,
+      "heightIn": 2.3,
+      "depthIn": 3.9,
+      "subDims": {
+        "widthIn": 8.07,
+        "heightIn": 13.9,
+        "depthIn": 11.93
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q70r": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/279b82031d74adc657bb0b0bbfd25d76780dc993.jpg",
+    "dims": {
+      "widthIn": 43.31,
+      "heightIn": 2.32,
+      "depthIn": 3.94
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q80r": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/4fd2d3cf684ff6dbffe4d469ccd31b2c1e80fde9.jpg",
+    "dims": {
+      "widthIn": 48.23,
+      "heightIn": 3.27,
+      "depthIn": 5.39,
+      "subDims": {
+        "widthIn": 8.07,
+        "heightIn": 15.87,
+        "depthIn": 15.87
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-t450": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/b6b971bb6e00a35ad690d5361bf59ae0a50f553e.jpg",
+    "dims": {
+      "widthIn": 33.86,
+      "heightIn": 2.13,
+      "depthIn": 2.91,
+      "subDims": {
+        "widthIn": 7.13,
+        "heightIn": 13.5,
+        "depthIn": 10.71
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-t550": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/f78c4b83fc810ef07a66182667dab6f39fe86765.jpg",
+    "dims": {
+      "widthIn": 33.86,
+      "heightIn": 2.17,
+      "depthIn": 3.35,
+      "subDims": {
+        "widthIn": 7.91,
+        "heightIn": 13.9,
+        "depthIn": 11.42
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-t650": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/679591d5dfbf5e19d6b83ceb711d74c738de36bf.jpg",
+    "dims": {
+      "widthIn": 38.6,
+      "heightIn": 2.3,
+      "depthIn": 3.5,
+      "subDims": {
+        "widthIn": 8.11,
+        "heightIn": 13.9,
+        "depthIn": 11.89
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-s60t": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/28d13f3c759cbd17ff4c9029cf01ca2afc54cef9.jpg",
+    "dims": {
+      "widthIn": 30.08,
+      "heightIn": 2.68,
+      "depthIn": 4.92
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q60t": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/7732b392e6209164bbbd4b31dff6d209f7bc949c.jpg",
+    "dims": {
+      "widthIn": 38.58,
+      "heightIn": 2.28,
+      "depthIn": 4.13,
+      "subDims": {
+        "widthIn": 8.07,
+        "heightIn": 13.9,
+        "depthIn": 11.93
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q70t": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/72cebaa515f9db6a27b5ba8f0c5648a3ca77f14d.jpg",
+    "dims": {
+      "widthIn": 38.58,
+      "heightIn": 2.36,
+      "depthIn": 4.53,
+      "subDims": {
+        "widthIn": 8.07,
+        "heightIn": 13.9,
+        "depthIn": 11.93
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-a450": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/94d1b062a3091315129abaa41419c163b2a1337b.jpg",
+    "dims": {
+      "widthIn": 33.9,
+      "heightIn": 2.1,
+      "depthIn": 2.9,
+      "subDims": {
+        "widthIn": 7.09,
+        "heightIn": 13.5,
+        "depthIn": 10.71
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-a550": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/1f8e3dc29b45983bb08aacc8a9270505b99c6240.jpg",
+    "dims": {
+      "widthIn": 33.9,
+      "heightIn": 2.2,
+      "depthIn": 3.3,
+      "subDims": {
+        "widthIn": 7.91,
+        "heightIn": 13.9,
+        "depthIn": 11.42
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-a650": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/e9b71f4d22dbf5696d7d392f619ce55dd4d23b94.jpg",
+    "dims": {
+      "widthIn": 38.6,
+      "heightIn": 2.3,
+      "depthIn": 4.1,
+      "subDims": {
+        "widthIn": 8.11,
+        "heightIn": 13.9,
+        "depthIn": 11.89
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-s60a": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/4fe4c47659e3419270ad019ace27db6bc1674450.jpg",
+    "dims": {
+      "widthIn": 30.1,
+      "heightIn": 2.7,
+      "depthIn": 4.9
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q850a": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/55b02daa777e9f39909be84ac334060b99c990ac.jpg",
+    "dims": {
+      "widthIn": 38.6,
+      "heightIn": 2.4,
+      "depthIn": 4.5,
+      "subDims": {
+        "widthIn": 8.31,
+        "heightIn": 15.91,
+        "depthIn": 15.91
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q950a": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/1d60783dfe58288eb7a08792ec17f7e9058b7e10.jpg",
+    "dims": {
+      "widthIn": 48.5,
+      "heightIn": 2.7,
+      "depthIn": 5.4,
+      "subDims": {
+        "widthIn": 8.31,
+        "heightIn": 15.91,
+        "depthIn": 15.91
+      },
+      "rearDims": {
+        "widthIn": 4.88,
+        "heightIn": 7.99,
+        "depthIn": 5.59
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-b450": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/2cb5c9d398a3ac07c131bd9be35e8ca8f68535ff.jpg",
+    "dims": {
+      "widthIn": 33.78,
+      "heightIn": 2.28,
+      "depthIn": 2.99,
+      "subDims": {
+        "widthIn": 7.2,
+        "heightIn": 13.5,
+        "depthIn": 11.61
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-b550": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/d2d9321b70c4dd72e025dbc52ad3c364dc247a35.jpg",
+    "dims": {
+      "widthIn": 33.9,
+      "heightIn": 2.28,
+      "depthIn": 2.99,
+      "subDims": {
+        "widthIn": 7.2,
+        "heightIn": 13.58,
+        "depthIn": 11.61
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-b650": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/a1df07d656da1c4c25aff8182c2702ac5571e554.jpg",
+    "dims": {
+      "widthIn": 40.6,
+      "heightIn": 2.3,
+      "depthIn": 4.1,
+      "subDims": {
+        "widthIn": 7.2,
+        "heightIn": 13.6,
+        "depthIn": 11.6
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q60b": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/8c0579db7580e1a8565e36bc17ce3757d5d5e101.jpg",
+    "dims": {
+      "widthIn": 40.59,
+      "heightIn": 2.2,
+      "depthIn": 4.09,
+      "subDims": {
+        "widthIn": 7.2,
+        "heightIn": 13.5,
+        "depthIn": 11.61
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-s800b": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/4b566fb8261f4c42cb715a24bcd4a6d4334f264a.jpg",
+    "dims": {
+      "widthIn": 45.71,
+      "heightIn": 1.5,
+      "depthIn": 1.61,
+      "subDims": {
+        "widthIn": 9.41,
+        "heightIn": 9.49,
+        "depthIn": 9.41
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-s60b": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/ca17e86df8d8e721016a064ed4b9e94872057108.jpg",
+    "dims": {
+      "widthIn": 26.38,
+      "heightIn": 2.44,
+      "depthIn": 4.13
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q800b": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/8f1c8ba7f85061099f6b01d3ec52c1a277741474.jpg",
+    "dims": {
+      "widthIn": 43.73,
+      "heightIn": 2.38,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 8.27,
+        "heightIn": 15.87,
+        "depthIn": 15.87
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q910b": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/9d5f401a6bd00a39b2f18602d926f021fe67cd81.jpg",
+    "dims": {
+      "widthIn": 43.7,
+      "heightIn": 2.4,
+      "depthIn": 4.69,
+      "subDims": {
+        "widthIn": 8.31,
+        "heightIn": 15.91,
+        "depthIn": 15.91
+      },
+      "rearDims": {
+        "widthIn": 3.4,
+        "heightIn": 5.79,
+        "depthIn": 3.4
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q930b": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/4806f2b211082af1be83f4a18dc6121164e04724.jpg",
+    "dims": {
+      "widthIn": 43.73,
+      "heightIn": 2.38,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 8.27,
+        "heightIn": 15.87,
+        "depthIn": 15.87
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q600c": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/25eb8b996b845f1f80130bf3912df15b1dffa5d0.jpg",
+    "dims": {
+      "widthIn": 40.6,
+      "heightIn": 2.2,
+      "depthIn": 4.1,
+      "subDims": {
+        "widthIn": 7.2,
+        "heightIn": 13.5,
+        "depthIn": 11.61
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q60c": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/c81f7b9c030b36995a273aa15de7d6057228d8e0.jpg",
+    "dims": {
+      "widthIn": 40.6,
+      "heightIn": 2.2,
+      "depthIn": 4.1,
+      "subDims": {
+        "widthIn": 7.2,
+        "heightIn": 13.5,
+        "depthIn": 11.6
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q930c": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/052f36da69b68721781f0ad28d9be53471dd801f.jpg",
+    "dims": {
+      "widthIn": 43.7,
+      "heightIn": 2.4,
+      "depthIn": 4.7,
+      "subDims": {
+        "widthIn": 8.31,
+        "heightIn": 15.91,
+        "depthIn": 15.91
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q930d": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/00d6e180c3c30bc5f433c0c74ad07f09054c2e5f.jpg",
+    "dims": {
+      "widthIn": 43.73,
+      "heightIn": 2.38,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 8.27,
+        "heightIn": 15.87,
+        "depthIn": 15.87
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-b750d": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/f069e090ba2cfe1406dd6bca182385e33768b9c9.jpg",
+    "dims": {
+      "widthIn": 40.55,
+      "heightIn": 2.34,
+      "depthIn": 4.13,
+      "subDims": {
+        "widthIn": 7.24,
+        "heightIn": 13.5,
+        "depthIn": 11.61
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q930f": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/00c76832a0592d2561ca55c02ca2e878344238ae.jpg",
+    "dims": {
+      "widthIn": 43.73,
+      "heightIn": 2.38,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 9.8,
+        "heightIn": 9.92,
+        "depthIn": 9.8
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q930h": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/8a56e9b0c0174836d967320c784f562564cc3366.jpg",
+    "dims": {
+      "widthIn": 43.73,
+      "heightIn": 2.38,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 9.8,
+        "heightIn": 9.92,
+        "depthIn": 9.8
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sk1": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/0c601820aa83ba81a83b0178eb26470ec68d1b4d.jpg",
+    "dims": {
+      "widthIn": 25.59,
+      "heightIn": 3.11,
+      "depthIn": 3.7
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sk9y": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/5e41687cde9ac05f3a2a2cfb9312254c444dd96b.jpg",
+    "dims": {
+      "widthIn": 47.24,
+      "heightIn": 2.3,
+      "depthIn": 5.71,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.39,
+        "depthIn": 12.28
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sk10y": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/e244b048147b9cb9ccacc15a9bd986adb25bed45.jpg",
+    "dims": {
+      "widthIn": 56.81,
+      "heightIn": 2.48,
+      "depthIn": 5.75,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.35,
+        "depthIn": 12.32
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sl6y": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/c59d697e6a4b32e07fc5ec9f79d24872adcae222.jpg",
+    "dims": {
+      "widthIn": 41.73,
+      "heightIn": 2.24,
+      "depthIn": 3.35,
+      "subDims": {
+        "widthIn": 6.73,
+        "heightIn": 15.47,
+        "depthIn": 9.8
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sl10yg": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/ebd1ad829dcd439dbe08ea7d034159dd12269e00.jpg",
+    "dims": {
+      "widthIn": 56.8,
+      "heightIn": 2.5,
+      "depthIn": 5.8,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.39,
+        "depthIn": 12.28
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sn6y": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/36a830f838c81e2986784c0bca6fe2de020f38a3.jpg",
+    "dims": {
+      "subDims": {
+        "widthIn": 7.09,
+        "heightIn": 15.39,
+        "depthIn": 11.5
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sn8yg": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/eeb80ed62403579b9b3a15519517738de663e87b.jpg",
+    "dims": {
+      "widthIn": 41.73,
+      "heightIn": 2.2,
+      "depthIn": 4.69,
+      "subDims": {
+        "widthIn": 8.66,
+        "heightIn": 15.39,
+        "depthIn": 12.2
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sn9yg": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/a6540d1052d5a2b3cbf5df85a488ffe7a3fe1cf9.jpg",
+    "dims": {
+      "widthIn": 48.03,
+      "heightIn": 2.24,
+      "depthIn": 5.71,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.35,
+        "depthIn": 12.32
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-gx-soundbar": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/0ca61d7c0e07eb002e687c3ae7146af3ea6415b3.jpg",
+    "dims": {
+      "widthIn": 56.7,
+      "heightIn": 5.9,
+      "depthIn": 1.3,
+      "subDims": {
+        "widthIn": 7.1,
+        "heightIn": 15.5,
+        "depthIn": 11.4
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sp7y": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/daa31039a9cd1299ec70d94458d4f3b5842c49cd.jpg",
+    "dims": {
+      "widthIn": 39.37,
+      "heightIn": 2.48,
+      "depthIn": 4.13,
+      "subDims": {
+        "widthIn": 7.09,
+        "heightIn": 15.51,
+        "depthIn": 11.42
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sp7r": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/c64fa053d0e6eb621187b10ecd6a1be822ce5b73.jpg",
+    "dims": {
+      "widthIn": 39.4,
+      "heightIn": 2.5,
+      "depthIn": 4.1,
+      "subDims": {
+        "widthIn": 7.09,
+        "heightIn": 15.51,
+        "depthIn": 11.42
+      },
+      "rearDims": {
+        "widthIn": 3.5,
+        "heightIn": 4.8,
+        "depthIn": 3.2
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sp8ya": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/c5f24ef6139e83dd7b980bb23a2b6bd8731ee6a1.jpg",
+    "dims": {
+      "widthIn": 41.7,
+      "heightIn": 2.2,
+      "depthIn": 4.7,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.39,
+        "depthIn": 12.28
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sp9ya": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/d2b6d7f0b488620029f2a12b9ff69a739a64e03e.jpg",
+    "dims": {
+      "widthIn": 48.03,
+      "heightIn": 2.24,
+      "depthIn": 5.71,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.35,
+        "depthIn": 12.32
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sp11ra": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/125af816067d6e8784b80841a8a3662304c999d9.jpg",
+    "dims": {
+      "widthIn": 56.81,
+      "heightIn": 2.48,
+      "depthIn": 5.75,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.35,
+        "depthIn": 12.32
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-spd7y": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/89b5ce8e879975bb024676e8a16e68824881533f.jpg",
+    "dims": {
+      "widthIn": 35.04,
+      "heightIn": 2.56,
+      "depthIn": 4.69,
+      "subDims": {
+        "widthIn": 7.09,
+        "heightIn": 15.51,
+        "depthIn": 11.42
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-eclair-qp5": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/de442adc7965c4759fe13be0305a9238c16b4f47.jpg",
+    "dims": {
+      "widthIn": 11.7,
+      "heightIn": 2.4,
+      "depthIn": 5,
+      "subDims": {
+        "widthIn": 11.5,
+        "heightIn": 15.3,
+        "depthIn": 7.3
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s65q": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/8ff97cf530858c59481ea1466c9c0d0486791846.jpg",
+    "dims": {
+      "widthIn": 39.37,
+      "heightIn": 2.48,
+      "depthIn": 4.13
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s75q": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/35b44ed63cf0485767de0d069f39df0ed266d10e.jpg",
+    "dims": {
+      "widthIn": 35,
+      "heightIn": 2.6,
+      "depthIn": 4.7,
+      "subDims": {
+        "widthIn": 7.1,
+        "heightIn": 15.5,
+        "depthIn": 11.4
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s75qr": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/cd5b6de7eef0af36e515b8487a806513d704e72f.jpg",
+    "dims": {
+      "widthIn": 35.04,
+      "heightIn": 2.56,
+      "depthIn": 4.69,
+      "subDims": {
+        "widthIn": 7.09,
+        "heightIn": 15.51,
+        "depthIn": 11.42
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s80qy": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/9bfd8714a42e2045076804e26863b1bb7028fb88.jpg",
+    "dims": {
+      "widthIn": 39.37,
+      "heightIn": 2.48,
+      "depthIn": 5.31,
+      "subDims": {
+        "widthIn": 7.91,
+        "heightIn": 16.02,
+        "depthIn": 15.87
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s80qr": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/c83c345409d14f461db2466cefb1cb6c67b1dbcb.jpg",
+    "dims": {
+      "widthIn": 39.37,
+      "heightIn": 2.48,
+      "depthIn": 5.31,
+      "subDims": {
+        "widthIn": 7.91,
+        "heightIn": 16.02,
+        "depthIn": 15.87
+      },
+      "rearDims": {
+        "widthIn": 3.94,
+        "heightIn": 5.51,
+        "depthIn": 3.94
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s90qy": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/95cf4f2e9884e4ecec32fc10988175b3ade3e632.jpg",
+    "dims": {
+      "widthIn": 47.24,
+      "heightIn": 2.48,
+      "depthIn": 5.31,
+      "subDims": {
+        "widthIn": 7.91,
+        "heightIn": 16.02,
+        "depthIn": 15.87
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s95qr": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/89ffda520c801c87df04626a3ccc1cde8c41a1c8.jpg",
+    "dims": {
+      "widthIn": 47.24,
+      "heightIn": 2.48,
+      "depthIn": 5.31,
+      "subDims": {
+        "widthIn": 7.91,
+        "heightIn": 16.02,
+        "depthIn": 15.87
+      },
+      "rearDims": {
+        "widthIn": 6.26,
+        "heightIn": 8.78,
+        "depthIn": 5.98
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s77s": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/57c5a388a4146aa393a5c62e2c8e86ec26e33425.jpg",
+    "dims": {
+      "widthIn": 35.04,
+      "heightIn": 2.42,
+      "depthIn": 4.96,
+      "subDims": {
+        "widthIn": 7.68,
+        "heightIn": 14.21,
+        "depthIn": 11.02
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sg10ty": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/fed2d42684fb036ab1cd4844bfcbd643b31e7160.jpg",
+    "dims": {
+      "widthIn": 56.93,
+      "heightIn": 5.91,
+      "depthIn": 1.28,
+      "subDims": {
+        "widthIn": 7.09,
+        "heightIn": 15.51,
+        "depthIn": 11.42
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s95ar": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/a0aee51d04cfd88a179d75a73b649a0ee040b10f.jpg",
+    "dims": {
+      "widthIn": 49.21,
+      "heightIn": 2.52,
+      "depthIn": 5.31,
+      "subDims": {
+        "widthIn": 7.91,
+        "heightIn": 15.98,
+        "depthIn": 15.91
+      },
+      "rearDims": {
+        "widthIn": 6.3,
+        "heightIn": 8.82,
+        "depthIn": 5.59
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-bar-5-1-surround": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/37ce1b831e6a1c635c7e2c45fb38c2abb898fc1d.jpg",
+    "dims": {
+      "widthIn": 40.1,
+      "depthIn": 3.9,
+      "subDims": {
+        "widthIn": 12,
+        "heightIn": 17.3,
+        "depthIn": 12
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-bar-5-0-multibeam": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/01b0fbc131978083ae3d2c8a5d8502f043c831ea.jpg",
+    "dims": {
+      "widthIn": 27.9,
+      "depthIn": 4
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-bar-500": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/ae463e1a335308ce2f82e0b9327b5f28997bc501.jpg",
+    "dims": {
+      "widthIn": 40.04,
+      "heightIn": 2.2,
+      "depthIn": 4.07,
+      "subDims": {
+        "widthIn": 12.01,
+        "heightIn": 17.32,
+        "depthIn": 12.01
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-bar-1000": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/f5e8aceaad1a9ce7f860e457875ee23bf40ef9c5.jpg",
+    "dims": {
+      "widthIn": 47.01,
+      "heightIn": 2.2,
+      "depthIn": 4.92,
+      "subDims": {
+        "widthIn": 12.01,
+        "heightIn": 17.32,
+        "depthIn": 12.01
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-bar-1300x": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/842c204faed3afbaa73cf7d77af768685696a626.jpg",
+    "dims": {
+      "widthIn": 54.17,
+      "heightIn": 2.36,
+      "depthIn": 5.47,
+      "subDims": {
+        "widthIn": 14.41,
+        "heightIn": 18.94,
+        "depthIn": 14.41
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-hs214": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/a38e9a2f824ea06d28b55ad8456ccda0c37170c7.jpg",
+    "dims": {
+      "widthIn": 25.59,
+      "heightIn": 2.3,
+      "depthIn": 3.7
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-hs218": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/d5bb4599290604d5bdcbb04f40996fa4493ad94b.jpg",
+    "dims": {
+      "widthIn": 35.43,
+      "heightIn": 2.28,
+      "depthIn": 3.23,
+      "subDims": {
+        "widthIn": 6.69,
+        "heightIn": 13.46,
+        "depthIn": 12.32
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-hs2100": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/efa9d1fff4921aa4554c63be48db28bd0e407065.jpg",
+    "dims": {
+      "widthIn": 31.5,
+      "heightIn": 2.36,
+      "depthIn": 3.54
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-ax5125h": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/bdc9dadce3c2eac0be6f3e4883668085cdac5066.jpg",
+    "dims": {
+      "widthIn": 36.22,
+      "heightIn": 2.36,
+      "depthIn": 3.54,
+      "subDims": {
+        "widthIn": 8.43,
+        "heightIn": 11.57,
+        "depthIn": 11.97
+      },
+      "rearDims": {
+        "widthIn": 2.56,
+        "heightIn": 3.35,
+        "depthIn": 2.56
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-alto-5": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/74eb20a0dc279655ac653d5b08973b97c16ae6c8.jpg",
+    "dims": {
+      "widthIn": 31.5,
+      "heightIn": 2.6,
+      "depthIn": 3.31
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-alto-5-plus": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/a912551db51c1e08808999e55ff9e02c0e049146.jpg",
+    "dims": {
+      "widthIn": 31.5,
+      "heightIn": 2.6,
+      "depthIn": 3.31,
+      "subDims": {
+        "widthIn": 5.91,
+        "heightIn": 12.6,
+        "depthIn": 8.66
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-alto-6": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/62a981183127fcafa52b6add5c1ad3eb755506ea.jpg",
+    "dims": {
+      "widthIn": 31.5,
+      "heightIn": 2.4,
+      "depthIn": 4.2
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-alto-6-plus": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/71926486e59015789fedac29a76b752db4913a1d.jpg",
+    "dims": {
+      "widthIn": 31.5,
+      "heightIn": 2.4,
+      "depthIn": 4.32,
+      "subDims": {
+        "widthIn": 7.91,
+        "heightIn": 12.8,
+        "depthIn": 7.91
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-alto-7-plus": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/78b5b613d1ec35c16eab332bf25931d85d69ad98.jpg",
+    "dims": {
+      "widthIn": 36.22,
+      "heightIn": 2.52,
+      "depthIn": 3.86,
+      "subDims": {
+        "widthIn": 8.27,
+        "heightIn": 12.91,
+        "depthIn": 9.76
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-alto-8i": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/65c3b15ffb05102e10e73bac0a316ec103d57c97.jpg",
+    "dims": {
+      "widthIn": 39.37,
+      "heightIn": 2.56,
+      "depthIn": 5.04
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-alto-9-plus": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/28f3988e5af915a3a3dddb947612db4a8a3eccac.jpg",
+    "dims": {
+      "widthIn": 41.34,
+      "heightIn": 2.28,
+      "depthIn": 4.33,
+      "subDims": {
+        "widthIn": 9.45,
+        "heightIn": 16.14,
+        "depthIn": 9.45
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-s45h": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/a4c1b36cb1cdb92c7d44f75843ee98ab660e33ba.jpg",
+    "dims": {
+      "widthIn": 31.89,
+      "heightIn": 2.36,
+      "depthIn": 3.86
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-s55h": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/d46745e87e6d86f9f6bab9f6872411144b0b8816.jpg",
+    "dims": {
+      "widthIn": 31.89,
+      "heightIn": 2.36,
+      "depthIn": 3.86,
+      "subDims": {
+        "widthIn": 7.68,
+        "heightIn": 12.6,
+        "depthIn": 7.68
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-q85h": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/4717eca8e87d08e45922b69f033d3e9387ef0e10.jpg",
+    "dims": {
+      "widthIn": 41.5,
+      "heightIn": 2.68,
+      "depthIn": 4.86,
+      "subDims": {
+        "widthIn": 8.66,
+        "heightIn": 14.53,
+        "depthIn": 10.67
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "nintendo-switch": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/e7440d8e0f9fd7293958a59becb4636d4bf011b9.jpg",
+    "finishes": [
+      {
+        "name": "Neon Blue/Neon Red",
+        "hex": "#3a3c3f",
+        "imageUrl": "https://images.icecat.biz/img/gallery/e7440d8e0f9fd7293958a59becb4636d4bf011b9.jpg"
+      },
+      {
+        "name": "Gray",
+        "hex": "#3a3c3f",
+        "imageUrl": null
+      }
+    ],
+    "dims": {
+      "widthIn": 9.4,
+      "heightIn": 4,
+      "depthIn": 0.55
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "nintendo-switch-oled": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/4943d68a35bfef304f32e17cead59cd877cd6ac6.jpg",
+    "finishes": [
+      {
+        "name": "White",
+        "hex": "#f2f2f2",
+        "imageUrl": "https://images.icecat.biz/img/gallery/4943d68a35bfef304f32e17cead59cd877cd6ac6.jpg"
+      },
+      {
+        "name": "Neon Blue/Neon Red",
+        "hex": "#2b2c2e",
+        "imageUrl": null
+      }
+    ],
+    "dims": {
+      "widthIn": 9.5,
+      "heightIn": 4,
+      "depthIn": 0.55
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-ubd-k8500": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/ba2c680eade9338a83bfdf9b04e6e203035ccafa.jpg",
+    "dims": {
+      "widthIn": 15.98,
+      "heightIn": 1.77,
+      "depthIn": 9.06
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-ubd-m7500": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/55a7e2f2e306d5a4f976c8e13e8ed1db5281e350.jpg",
+    "dims": {
+      "widthIn": 15.98,
+      "heightIn": 1.76,
+      "depthIn": 9.06
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-ubd-m9500": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/eeba8e83506c56cec03e512ff88c40614c670faa.jpg",
+    "dims": {
+      "widthIn": 15.98,
+      "heightIn": 1.77,
+      "depthIn": 8.88
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-up970": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/5334bbedd57e6f38c2229eed7b15f82de4781cc5.jpg",
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 1.79,
+      "depthIn": 8.07
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-ubk90": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/f08eafc4997086c2b5748175aa83de477150684b.jpg",
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 1.81,
+      "depthIn": 8.07
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-oled65g6p-2016": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/6e1d96429bf68aba04a3807812dd96de85a61f42.jpg",
+    "dims": {
+      "widthIn": 57.52,
+      "depthIn": 2.68,
+      "heightIn": 35.12
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-g7-oled-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/dd0406599fda5b4a5a0c89c9821f7e2b0e446509.jpg",
+    "dims": {
+      "widthIn": 57.5,
+      "depthIn": 2.7,
+      "heightIn": 35.1
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-q70t-qled-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/08c05fe555fc40e3f3e0ee76c363635ff3f43bfc.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-q70t-qled-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/3fbd952d1ffba70ea390a52acf91481e5ba972ea.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-q70t-qled-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/3fbd952d1ffba70ea390a52acf91481e5ba972ea.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-q80t-qled-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/4f57504f8e493b3760cd8994598839a9ff06a43f.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-q80t-qled-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/514b78362366e683e463e003bfcf94156dd019b7.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-q80t-qled-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/dd72798e7ccff4c12da7b4cb6402a7dcf6dac398.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-frame-ls03a-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/af92e58ab92c4630be8d14cb94dd39e90c0f8098.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-frame-ls03a-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/210ce5dbd5ca785d818807c46c2c20982f502b57.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-frame-ls03a-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/8f304bde138eac24c6a60670cb9a50618d283dc1.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-h8f-50": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/6cd2f8a6df0210c39787670da2b90ca13a89d826.jpg",
+    "dims": {
+      "widthIn": 43.8,
+      "heightIn": 25.3,
+      "depthIn": 2.8
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-h8g-50": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/0ce730b74af118f211fd8126a254e898a05039a8.jpg",
+    "dims": {
+      "widthIn": 43.8,
+      "heightIn": 25,
+      "depthIn": 3
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u6g-50": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/ee6e382f3d9125ba75f2810a74efc0ca38906127.jpg",
+    "dims": {
+      "widthIn": 43.78,
+      "heightIn": 25.39,
+      "depthIn": 3.11
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-a6g-43": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/6b224a9f9b06043ca4a569a7745b769f22548c2a.jpg",
+    "dims": {
+      "widthIn": 37.9,
+      "heightIn": 22,
+      "depthIn": 2.9
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-a6g-50": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/6b224a9f9b06043ca4a569a7745b769f22548c2a.jpg",
+    "dims": {
+      "widthIn": 43.98,
+      "heightIn": 25.43,
+      "depthIn": 2.91
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-a6h-43": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/faad33e75b0b722b854b3dd21f70336dcac30ac8.jpg",
+    "dims": {
+      "widthIn": 37.9,
+      "heightIn": 22,
+      "depthIn": 2.9
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-a6h-50": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/c553d1f520d63321f46ad45db61d37660cf5e245.jpg",
+    "dims": {
+      "widthIn": 44.02,
+      "heightIn": 25.39,
+      "depthIn": 2.91
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-a6h-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/c553d1f520d63321f46ad45db61d37660cf5e245.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-a6h-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/c553d1f520d63321f46ad45db61d37660cf5e245.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u6h-50": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/14066b1e83ddb38fe7f076e0ef60c8e7cf676fc0.jpg",
+    "dims": {
+      "widthIn": 43.94,
+      "heightIn": 25.43,
+      "depthIn": 2.99
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u7h-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/077e58cbf8707114ba7963355fc087d7ed0f55d7.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u7h-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/4071a293d38db67807e06c83974cdaa5b603ba0f.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u7h-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/fcc52b7a4899e978ace27a5a25e20af7409ffae0.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8h-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/6461e4029ab87504d007ae89abea2f12bfb252e2.jpg",
+    "dims": {
+      "widthIn": 48.5,
+      "heightIn": 28.2,
+      "depthIn": 3
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8h-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/d3f8d6fe7b1f0c5409f6afaaa5f46cfa3924ed11.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8h-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/6461e4029ab87504d007ae89abea2f12bfb252e2.jpg",
+    "dims": {
+      "widthIn": 65.9,
+      "heightIn": 38.1,
+      "depthIn": 3
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u6k-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/966ec3660a6153d658759ed30bde5c9c1611c76c.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u7k-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/2f5392a18fc84df61d4ebd4f2896318090e774cc.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u7k-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/df693f9f0b952e74b2c0288ffe66548600d95abc.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u7k-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/df693f9f0b952e74b2c0288ffe66548600d95abc.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8k-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/01f15574de1f5e105d70c11304032991613d7719.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8k-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/01f15574de1f5e105d70c11304032991613d7719.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8k-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/01f15574de1f5e105d70c11304032991613d7719.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8n-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/059028e1839f07892acbef0cfbe827c72ea950d2.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-6-series-r655-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/5a0f11e6dd136e73d29ed2b2119a0869fea90ea7.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-6-series-r655-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/5a0f11e6dd136e73d29ed2b2119a0869fea90ea7.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-4-series-s455-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/48faccf06692fdd172d318b73118673b11f5d0d8.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-5-series-s525-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/24e930982e238f61155f4a0893ebe75859ece6f3.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-5-series-s535-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/5a8903eeb81cf89dd8a0a717efe1c16727da6cfa.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-s4-s450g-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/9f54f3d9ea6ea4ccbe2b5710e77d971df0e2d647.jpg",
+    "dims": {
+      "widthIn": 48.3,
+      "heightIn": 28,
+      "depthIn": 3.2
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-s4-s450g-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/9f54f3d9ea6ea4ccbe2b5710e77d971df0e2d647.jpg",
+    "dims": {
+      "widthIn": 56.9,
+      "heightIn": 32.8,
+      "depthIn": 3.2
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-s4-s450g-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/ef8e0ed1c2f685dbd5e4d61839edd3d1667d76a6.jpg",
+    "dims": {
+      "widthIn": 65.7,
+      "heightIn": 37.8,
+      "depthIn": 3.6
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-s5-s551g-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/b4b557b05c20659e2aa7e1702b50cf4f9fa277cc.jpg",
+    "dims": {
+      "widthIn": 48.2,
+      "heightIn": 27.9,
+      "depthIn": 2.7
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-s5-s551g-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/b4b557b05c20659e2aa7e1702b50cf4f9fa277cc.jpg",
+    "dims": {
+      "widthIn": 56.9,
+      "heightIn": 32.7,
+      "depthIn": 2.7
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-s5-s551g-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/b4b557b05c20659e2aa7e1702b50cf4f9fa277cc.jpg",
+    "dims": {
+      "widthIn": 65.6,
+      "heightIn": 37.7,
+      "depthIn": 2.7
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-qm7-qm751g-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/57e403cb2bcbf962d5dd9d3469f482f2975ea360.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-qm7-qm751g-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/57e403cb2bcbf962d5dd9d3469f482f2975ea360.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u7n-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/6ce5b2b4c2c88c9bc99082ce5213921eff3e88be.jpg",
+    "dims": {
+      "widthIn": 57,
+      "heightIn": 33,
+      "depthIn": 3
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u6n-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/b4ef030ce75d42f80f5d989e71bcc96543ea083b.jpg",
+    "dims": {
+      "widthIn": 57.09,
+      "heightIn": 33.07,
+      "depthIn": 3.07
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q950t": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/d903337566476599d14d2a34667145453570bc07.jpg",
+    "dims": {
+      "heightIn": 2.72,
+      "depthIn": 5.39,
+      "subDims": {
+        "widthIn": 8.31,
+        "heightIn": 15.91,
+        "depthIn": 15.91
+      },
+      "rearDims": {
+        "widthIn": 4.69,
+        "heightIn": 8.31,
+        "depthIn": 5.59
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q90r": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/68b2dff5d0c9fed53ba139fc9a8829b7e6d73d76.jpg",
+    "dims": {
+      "heightIn": 3.27,
+      "depthIn": 5.35,
+      "subDims": {
+        "widthIn": 8.07,
+        "heightIn": 15.87,
+        "depthIn": 15.87
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q990b": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/189fba10fadb548bfb7d1b89dd93441068dfca6b.jpg",
+    "dims": {
+      "heightIn": 2.74,
+      "depthIn": 5.43,
+      "subDims": {
+        "widthIn": 8.66,
+        "heightIn": 16.26,
+        "depthIn": 16.14
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q990c": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/6ef242c55908d589833f2045a4abed88f38f5553.jpg",
+    "dims": {
+      "heightIn": 2.7,
+      "depthIn": 5.4,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 16.3,
+        "depthIn": 16.1
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q990d": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/996e3766198ead00736657c0c6aa31ebe9c3507b.jpg",
+    "dims": {
+      "heightIn": 2.7,
+      "subDims": {
+        "widthIn": 8.66,
+        "heightIn": 16.26,
+        "depthIn": 16.14
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q900t": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/58dcda6fd4a07996bb50c6529d8ad64bc256ea19.jpg",
+    "dims": {
+      "heightIn": 2.72,
+      "depthIn": 5.39,
+      "subDims": {
+        "widthIn": 8.31,
+        "heightIn": 15.91,
+        "depthIn": 15.91
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q800t": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/358849425c2c9f6e0d644ebbc793389627139b61.jpg",
+    "dims": {
+      "heightIn": 2.36,
+      "depthIn": 4.53,
+      "subDims": {
+        "widthIn": 8.07,
+        "heightIn": 15.87,
+        "depthIn": 15.87
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-qm6k-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/01498d6e03a3c031a2c95faa2153038fece2d97d.jpg",
+    "dims": {
+      "widthIn": 56.9,
+      "heightIn": 32.7,
+      "depthIn": 2.2
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-qm6k-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/01498d6e03a3c031a2c95faa2153038fece2d97d.jpg",
+    "dims": {
+      "widthIn": 65.8,
+      "heightIn": 37.8,
+      "depthIn": 2.2
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/762ccb098f235473b9aa379ba2a21c7d0a04bc32.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u8-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/762ccb098f235473b9aa379ba2a21c7d0a04bc32.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-qn80f-neo-qled-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/980fd4ccf92e82018217300d6500fd5a818bcc48.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "vizio-m-series-m51ax-j6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6459/6459736_rd.jpg",
+    "dims": {
+      "widthIn": 36,
+      "heightIn": 2.3,
+      "depthIn": 3.5,
+      "subDims": {
+        "widthIn": 8.3,
+        "heightIn": 9.9,
+        "depthIn": 8.3
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6459736.p?skuId=6459736"
+    ]
+  },
+  "vizio-m-series-m21d-h8r": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6416/6416783_sd.jpg",
+    "dims": {
+      "widthIn": 36,
+      "heightIn": 2.2,
+      "depthIn": 5.3
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6416783.p?skuId=6416783"
+    ]
+  },
+  "vizio-m-series-m215a-j6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6480/6480889_rd.jpg",
+    "dims": {
+      "widthIn": 35.9,
+      "heightIn": 2.2,
+      "depthIn": 3.5,
+      "subDims": {
+        "widthIn": 8.3,
+        "heightIn": 9.9,
+        "depthIn": 8.3
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6480889.p?skuId=6480889"
+    ]
+  },
+  "vizio-m-series-m512a-h6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6446/6446231_sd.jpg",
+    "dims": {
+      "widthIn": 40,
+      "heightIn": 2.7,
+      "depthIn": 4.1
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6446231.p?skuId=6446231"
+    ]
+  },
+  "vizio-v-series-v51-h6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6416/6416784_sd.jpg",
+    "dims": {
+      "widthIn": 36,
+      "heightIn": 2.2,
+      "depthIn": 3.2,
+      "subDims": {
+        "widthIn": 8.3,
+        "heightIn": 9.8,
+        "depthIn": 8.3
+      },
+      "rearDims": {
+        "widthIn": 4.8,
+        "heightIn": 2.2,
+        "depthIn": 3.2
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6416784.p?skuId=6416784"
+    ]
+  },
+  "vizio-v-series-v21-h8": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6416/6416782_sd.jpg",
+    "dims": {
+      "widthIn": 36,
+      "heightIn": 2.3,
+      "depthIn": 3.2,
+      "subDims": {
+        "widthIn": 8.3,
+        "heightIn": 9.8,
+        "depthIn": 8.3
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6416782.p?skuId=6416782"
+    ]
+  },
+  "vizio-v-series-v51x-j6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6459/6459737_rd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6459737.p?skuId=6459737"
+    ]
+  },
+  "vizio-v-series-v21x-j8": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6480/6480888_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6480888.p?skuId=6480888"
+    ]
+  },
+  "vizio-sb46514-f6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6315/6315192_sd.jpg",
+    "dims": {
+      "widthIn": 46.1,
+      "heightIn": 2.6,
+      "depthIn": 3.3,
+      "subDims": {
+        "widthIn": 14,
+        "heightIn": 14.4,
+        "depthIn": 14
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6315192.p?skuId=6315192"
+    ]
+  },
+  "vizio-sb36312-g6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6345/6345760_rd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6345760.p?skuId=6345760"
+    ]
+  },
+  "vizio-elevate-p514a-h6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6420/6420000_sd.jpg",
+    "dims": {
+      "widthIn": 48,
+      "heightIn": 2.64,
+      "depthIn": 6.5,
+      "subDims": {
+        "widthIn": 10.83,
+        "heightIn": 15.6,
+        "depthIn": 13.78
+      },
+      "rearDims": {
+        "widthIn": 2.8,
+        "heightIn": 5.91,
+        "depthIn": 3.74
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6420000.p?skuId=6420000"
+    ]
+  },
+  "vizio-sv510x-0806": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6583/6583400_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6583400.p?skuId=6583400"
+    ]
+  },
+  "vizio-elevate-se": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6593/6593829_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6593829.p?skuId=6593829"
+    ]
+  },
+  "vizio-sb2020n-g6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6344/6344253_sd.jpg",
+    "dims": {
+      "widthIn": 20,
+      "heightIn": 2.2,
+      "depthIn": 4.4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6344253.p?skuId=6344253"
+    ]
+  },
+  "vizio-m-series-elevate-m512e-k6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6511/6511277_sd.jpg",
+    "dims": {
+      "widthIn": 41.3,
+      "heightIn": 2.6,
+      "depthIn": 4.7,
+      "subDims": {
+        "widthIn": 7.9,
+        "heightIn": 9.6,
+        "depthIn": 13.8
+      },
+      "rearDims": {
+        "widthIn": 6.3,
+        "heightIn": 2.6,
+        "depthIn": 4.7
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6511277.p?skuId=6511277"
+    ]
+  },
+  "bose-solo-5": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5009/5009300_rd.jpg",
+    "dims": {
+      "widthIn": 21.7,
+      "heightIn": 2.6,
+      "depthIn": 3.2
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5009300.p?skuId=5009300"
+    ]
+  },
+  "bose-solo-soundbar-series-ii": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6597/6597163_rd.jpg",
+    "dims": {
+      "widthIn": 21.7,
+      "heightIn": 2.8,
+      "depthIn": 3.3
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6597163.p?skuId=6597163"
+    ]
+  },
+  "bose-soundbar-500": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6280/6280554_rd.jpg",
+    "dims": {
+      "widthIn": 31.5,
+      "heightIn": 1.7,
+      "depthIn": 4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6280554.p?skuId=6280554"
+    ]
+  },
+  "bose-tv-speaker": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6416/6416849_rd.jpg",
+    "dims": {
+      "widthIn": 23.5,
+      "heightIn": 2.2,
+      "depthIn": 4.1
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6416849.p?skuId=6416849"
+    ]
+  },
+  "bose-smart-soundbar": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6590/6590419_sd.jpg",
+    "dims": {
+      "widthIn": 27.34,
+      "heightIn": 2.21,
+      "depthIn": 4.09
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6590419.p?skuId=6590419"
+    ]
+  },
+  "bose-smart-soundbar-300": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6423/6423428_rd.jpg",
+    "dims": {
+      "widthIn": 27.4,
+      "heightIn": 2.2,
+      "depthIn": 4.1
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6423428.p?skuId=6423428"
+    ]
+  },
+  "bose-smart-soundbar-600": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6517/6517621ld.jpg",
+    "dims": {
+      "widthIn": 27.34,
+      "heightIn": 2.21,
+      "depthIn": 4.09
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6517621.p?skuId=6517621"
+    ]
+  },
+  "bose-soundbar-700": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6280/6280560_rd.jpg",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#353537",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6280/6280560_rd.jpg"
+      },
+      {
+        "name": "Arctic White",
+        "hex": "#e6e6e6",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6280/6280562_rd.jpg"
+      }
+    ],
+    "dims": {
+      "heightIn": 2.2,
+      "depthIn": 4.2
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6280560.p?skuId=6280560"
+    ]
+  },
+  "bose-tv-speaker-2nd-gen": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/1319/13199375_sd.jpg",
+    "dims": {
+      "widthIn": 23.46,
+      "heightIn": 2.24,
+      "depthIn": 4.15
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/13199375.p?skuId=13199375"
+    ]
+  },
+  "sony-ht-a5000": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6467/6467455_sd.jpg",
+    "dims": {
+      "heightIn": 2.64,
+      "depthIn": 5.51
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6467455.p?skuId=6467455"
+    ]
+  },
+  "sony-ht-a7000": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6467/6467425_sd.jpg",
+    "dims": {
+      "heightIn": 3.15,
+      "depthIn": 5.59
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6467425.p?skuId=6467425"
+    ]
+  },
+  "sony-ht-s2000": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6537/6537299_rd.jpg",
+    "dims": {
+      "widthIn": 31.5,
+      "heightIn": 2.52,
+      "depthIn": 4.88
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6537299.p?skuId=6537299"
+    ]
+  },
+  "sony-ht-ct800": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5766/5766600_rd.jpg",
+    "dims": {
+      "widthIn": 40.55,
+      "heightIn": 2.05,
+      "depthIn": 4.96,
+      "subDims": {
+        "widthIn": 7.48,
+        "heightIn": 15.04,
+        "depthIn": 15.2
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5766600.p?skuId=5766600",
+      "https://www.sony.ee/electronics/sound-bars/ht-ct800/specifications"
+    ]
+  },
+  "sony-ht-a9": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6467/6467424cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6467424.p?skuId=6467424"
+    ]
+  },
+  "sony-ht-s200f": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6395/6395199_rd.jpg",
+    "dims": {
+      "widthIn": 22.83,
+      "heightIn": 2.52,
+      "depthIn": 3.74
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6395199.p?skuId=6395199"
+    ]
+  },
+  "sony-ht-s350": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-HTS350.jpg",
+    "dims": {
+      "subDims": {
+        "widthIn": 7.48,
+        "heightIn": 15.04,
+        "depthIn": 15.35
+      },
+      "widthIn": 35.43,
+      "heightIn": 2.52,
+      "depthIn": 3.46
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "sony-ht-x9000f": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-HTX9000F.jpg",
+    "dims": {
+      "widthIn": 36.61,
+      "heightIn": 2.28,
+      "depthIn": 3.35,
+      "subDims": {
+        "widthIn": 7.48,
+        "heightIn": 15.04,
+        "depthIn": 15.24
+      }
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "sony-ht-g700": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-HTG700.jpg",
+    "dims": {
+      "widthIn": 38.58,
+      "heightIn": 2.52,
+      "depthIn": 4.25,
+      "subDims": {
+        "widthIn": 7.56,
+        "heightIn": 15.24,
+        "depthIn": 15.98
+      }
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "sonos-beam-gen-1": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6253/6253409_rd.jpg",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#292929",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6253/6253409_rd.jpg"
+      },
+      {
+        "name": "White",
+        "hex": "#e6e2e1",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6253/6253411_rd.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.bestbuy.com/site/6253409.p?skuId=6253409"
+    ]
+  },
+  "sonos-arc-gen-1": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-ARCG1US1BLK.jpg",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#2b2b2b",
+        "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-ARCG1US1BLK.jpg"
+      },
+      {
+        "name": "White",
+        "hex": "#e6e6e6",
+        "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-ARCG1US1.jpg"
+      }
+    ],
+    "dims": {
+      "heightIn": 3.4,
+      "depthIn": 4.5
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "sonos-playbar": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/8028/8028043_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/8028043.p?skuId=8028043"
+    ]
+  },
+  "yamaha-yas-108": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6294/6294109_sd.jpg",
+    "dims": {
+      "widthIn": 35,
+      "heightIn": 2.12,
+      "depthIn": 5.12
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6294109.p?skuId=6294109"
+    ]
+  },
+  "yamaha-yas-207": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6020/6020508_sd.jpg",
+    "dims": {
+      "widthIn": 36.62,
+      "heightIn": 2.38,
+      "depthIn": 4.25,
+      "subDims": {
+        "widthIn": 7.12,
+        "heightIn": 17.25,
+        "depthIn": 15.75
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6020508.p?skuId=6020508"
+    ]
+  },
+  "yamaha-yas-408": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6311/6311227_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6311227.p?skuId=6311227"
+    ]
+  },
+  "yamaha-yas-109": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-YAS109BL.jpg",
+    "dims": {
+      "widthIn": 35,
+      "heightIn": 2.12,
+      "depthIn": 5.12
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "polk-signa-s2": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-SIGNAS2.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "polk-signa-s4": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6488/6488419_sd.jpg",
+    "dims": {
+      "widthIn": 41.2,
+      "heightIn": 2.4,
+      "depthIn": 3.7,
+      "subDims": {
+        "widthIn": 7.9,
+        "heightIn": 12.9,
+        "depthIn": 11
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6488419.p?skuId=6488419"
+    ]
+  },
+  "polk-magnifi-max-sr": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6426/6426202_sd.jpg",
+    "dims": {
+      "widthIn": 43.03,
+      "heightIn": 2.09,
+      "depthIn": 3.78
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6426202.p?skuId=6426202"
+    ]
+  },
+  "klipsch-bar-48": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-BAR48.jpg",
+    "dims": {
+      "widthIn": 47.69,
+      "heightIn": 2.88,
+      "depthIn": 3.38
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "klipsch-cinema-400": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-CINEMA400.jpg",
+    "dims": {
+      "widthIn": 39.94,
+      "heightIn": 2.88,
+      "depthIn": 3.38,
+      "subDims": {
+        "widthIn": 11.88,
+        "heightIn": 16.12,
+        "depthIn": 16.12
+      }
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "klipsch-cinema-800": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-CINEMA800.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "klipsch-cinema-1200": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-CINEMA1200.jpg",
+    "dims": {
+      "widthIn": 54,
+      "heightIn": 2.94,
+      "depthIn": 6.19,
+      "subDims": {
+        "widthIn": 15.62,
+        "heightIn": 20.38,
+        "depthIn": 15.88
+      }
+    },
+    "sources": [
+      "https://www.abt.com/",
+      "https://soundandvision.com/content/klipsch-cinema-1200-soundbar-system-review-specs"
+    ]
+  },
+  "sennheiser-ambeo-soundbar-plus": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6520/6520427_rd.jpg",
+    "dims": {
+      "widthIn": 41.3,
+      "heightIn": 3,
+      "depthIn": 4.7
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6520427.p?skuId=6520427"
+    ]
+  },
+  "sennheiser-ambeo-soundbar": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6401/6401975cv11d.jpg",
+    "dims": {
+      "heightIn": 5.51,
+      "depthIn": 6.69
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6401975.p?skuId=6401975"
+    ]
+  },
+  "nakamichi-shockwafe-ultra-9-2-4": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6348/6348384_sd.jpg",
+    "dims": {
+      "widthIn": 45.5,
+      "heightIn": 3,
+      "depthIn": 3.6
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6348384.p?skuId=6348384"
+    ]
+  },
+  "nakamichi-shockwafe-ultra-9-2-earc": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6488/6488899_rd.jpg",
+    "dims": {
+      "widthIn": 45.5,
+      "heightIn": 3,
+      "depthIn": 3.6,
+      "subDims": {
+        "widthIn": 12,
+        "heightIn": 20.2,
+        "depthIn": 13.6
+      },
+      "rearDims": {
+        "widthIn": 4.8,
+        "heightIn": 8.1,
+        "depthIn": 5.6
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6488899.p?skuId=6488899"
+    ]
+  },
+  "nakamichi-shockwafe-pro-7-1-sse": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6381/6381742_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6381742.p?skuId=6381742"
+    ]
+  },
+  "marshall-heston-120-soundbar": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6647/6647070_sd.jpg",
+    "dims": {
+      "widthIn": 43.31,
+      "heightIn": 2.99,
+      "depthIn": 5.71
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6647070.p?skuId=6647070"
+    ]
+  },
+  "bowers-wilkins-formation-bar": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-FORMATIONBAR.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "bowers-wilkins-panorama-3": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6498/6498858_sd.jpg",
+    "dims": {
+      "widthIn": 46.6,
+      "heightIn": 2.5,
+      "depthIn": 5.5
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6498858.p?skuId=6498858"
+    ]
+  },
+  "kef-xio": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6639/6639166_rd.jpg",
+    "finishes": [
+      {
+        "name": "Slate Black",
+        "hex": "#45423d",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6639/6639166_rd.jpg"
+      },
+      {
+        "name": "Silver Grey",
+        "hex": "#979691",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6639/6639178_rd.jpg"
+      }
+    ],
+    "dims": {
+      "widthIn": 47.64,
+      "heightIn": 2.76,
+      "depthIn": 6.5
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6639166.p?skuId=6639166"
+    ]
+  },
+  "devialet-dione": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6505/6505720_sd.jpg",
+    "dims": {
+      "widthIn": 47.25,
+      "heightIn": 3.63,
+      "depthIn": 6.56
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6505720.p?skuId=6505720"
+    ]
+  },
+  "samsung-hw-q850t": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6400/6400657_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6400657.p?skuId=6400657"
+    ]
+  },
+  "samsung-hw-q65t": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6454/6454639cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6454639.p?skuId=6454639"
+    ]
+  },
+  "samsung-hw-q600a": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/a2eaa9518c38fb0379592b213467e726c753a4b3.jpg",
+    "dims": {
+      "widthIn": 38.6,
+      "heightIn": 2.3,
+      "depthIn": 4.1,
+      "subDims": {
+        "widthIn": 8.1,
+        "heightIn": 13.9,
+        "depthIn": 11.9
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q700a": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/db4b6c41e7626454792d63662cd6309f2a034429.jpg",
+    "dims": {
+      "widthIn": 38.6,
+      "heightIn": 2.4,
+      "depthIn": 4.5,
+      "subDims": {
+        "widthIn": 8.1,
+        "heightIn": 13.9,
+        "depthIn": 11.9
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q800a": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/eb3d81a4772823b510ae524221d7a3d90f5b4d54.jpg",
+    "dims": {
+      "widthIn": 38.6,
+      "heightIn": 2.4,
+      "depthIn": 4.5,
+      "subDims": {
+        "widthIn": 8.3,
+        "heightIn": 15.9,
+        "depthIn": 15.9
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q900a": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/16d3c56629d5c09bd1a41ef91d3da9a4da8f9078.jpg",
+    "dims": {
+      "widthIn": 48.5,
+      "heightIn": 2.7,
+      "depthIn": 5.4,
+      "subDims": {
+        "widthIn": 8.3,
+        "heightIn": 15.9,
+        "depthIn": 15.9
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sn10yg": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/70dd8c5a5c3ec3d4d50d297fd14534fb4c6e3557.jpg",
+    "dims": {
+      "widthIn": 56.8,
+      "heightIn": 2.5,
+      "depthIn": 5.7,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.4,
+        "depthIn": 12.3
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s90ty": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/498bde8d98808d9b5e95e26facd6562df3f2db2d.jpg",
+    "dims": {
+      "widthIn": 49.2,
+      "heightIn": 2.5,
+      "depthIn": 5.3,
+      "subDims": {
+        "widthIn": 8,
+        "heightIn": 16,
+        "depthIn": 15.9
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-link-bar": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/259e183e125a7d1930dc4598e90e791c30c2cb8d.jpg",
+    "dims": {
+      "widthIn": 40.2,
+      "heightIn": 2.4,
+      "depthIn": 3.7
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-alto-8-plus": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/5e72e0f7fc4606f04ad1ffec536d819308a44c68.jpg",
+    "dims": {
+      "widthIn": 39.4,
+      "heightIn": 2.6,
+      "depthIn": 4.8,
+      "subDims": {
+        "widthIn": 7.9,
+        "heightIn": 12.8,
+        "depthIn": 7.9
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "roku-smart-soundbar": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6366/6366929cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6366929.p?skuId=6366929"
+    ]
+  },
+  "roku-streambar-se": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6577/6577048ld.jpg",
+    "dims": {
+      "widthIn": 9.6,
+      "heightIn": 2.4,
+      "depthIn": 3.5
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6577048.p?skuId=6577048"
+    ]
+  },
+  "lg-c7-oled-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/82be5ef755321b78e2e0eb9cc69ff4782d5e13f0.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-c7-oled-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/2f994259b15508b428cb220fa48fca7eec946be8.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-c9-oled-77": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/ecffefaf1be5ac5c764a9e62117b40e10021e6e5.jpg",
+    "dims": {
+      "widthIn": 67.8,
+      "heightIn": 39.02,
+      "depthIn": 2.2
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-e9-oled-55": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/c9deda7c6e05d7e082ea78d3d8fa724fc825f035.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-e9-oled-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/c9deda7c6e05d7e082ea78d3d8fa724fc825f035.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-oled77g6p-2016": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/10bddfd6858f95c3975ec28e8eda922bf16d1143.jpg",
+    "dims": {
+      "widthIn": 68.27,
+      "heightIn": 42.01,
+      "depthIn": 3.27
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u6gr-roku-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6502/6502597_rd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6502597.p?skuId=6502597"
+    ]
+  },
+  "hisense-u6gr-roku-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6485/6485674_rd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6485674.p?skuId=6485674"
+    ]
+  },
+  "tcl-5-series-s555-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/cfc21caf7ab333470d887e6908b7895f3691e120.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-q6-q650g-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6538/6538125_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6538125.p?skuId=6538125"
+    ]
+  },
+  "tcl-q6-q650g-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6538/6538134_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6538134.p?skuId=6538134"
+    ]
+  },
+  "tcl-q6-q650g-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6538/6538136_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6538136.p?skuId=6538136"
+    ]
+  },
+  "tcl-q7-q750g-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6538/6538130_rd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6538130.p?skuId=6538130"
+    ]
+  },
+  "tcl-q7-q750g-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6538/6538137_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6538137.p?skuId=6538137"
+    ]
+  },
+  "tcl-q7-q750g-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6538/6538137_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6538137.p?skuId=6538137"
+    ]
+  },
+  "tcl-qm8-qm850g-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6538/6538127_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6538127.p?skuId=6538127"
+    ]
+  },
+  "tcl-qm8-qm850g-85": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6538/6538135_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6538135.p?skuId=6538135"
+    ]
+  },
+  "vizio-m6-series-j-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6468/6468030_rd.jpg",
+    "dims": {
+      "widthIn": 48.35,
+      "heightIn": 28.07,
+      "depthIn": 3.19
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6468030.p?skuId=6468030"
+    ]
+  },
+  "vizio-m6-series-j-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6468/6468030_rd.jpg",
+    "dims": {
+      "depthIn": 2.5
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6468030.p?skuId=6468030"
+    ]
+  },
+  "vizio-m6-series-j-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6468/6468030_rd.jpg",
+    "dims": {
+      "widthIn": 65.7,
+      "heightIn": 37.7,
+      "depthIn": 2.9
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6468030.p?skuId=6468030"
+    ]
+  },
+  "vizio-m7-series-j-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6464/6464673_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6464673.p?skuId=6464673"
+    ]
+  },
+  "vizio-m7-series-j-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6464/6464673_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6464673.p?skuId=6464673"
+    ]
+  },
+  "vizio-m7-series-j-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6465/6465451_rd.jpg",
+    "dims": {
+      "widthIn": 65.7,
+      "heightIn": 37.7,
+      "depthIn": 2.9
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6465451.p?skuId=6465451"
+    ]
+  },
+  "vizio-v-series-j-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6459/6459563_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6459563.p?skuId=6459563"
+    ]
+  },
+  "sony-x930e-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5714/5714421_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/5714421.p?skuId=5714421"
+    ]
+  },
+  "sony-x930e-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5714/5714421_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/5714421.p?skuId=5714421"
+    ]
+  },
+  "sony-x940e-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5714/5714425_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/5714425.p?skuId=5714425"
+    ]
+  },
+  "sony-bravia-9-85": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578576_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6578576.p?skuId=6578576"
+    ]
+  },
+  "amazon-fire-tv-omni-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6479/6479716_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6479716.p?skuId=6479716"
+    ]
+  },
+  "amazon-fire-tv-omni-qled-50": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6542/6542171cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6542171.p?skuId=6542171"
+    ]
+  },
+  "amazon-fire-tv-omni-qled-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6542/6542222cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6542222.p?skuId=6542222"
+    ]
+  },
+  "amazon-fire-tv-omni-qled-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6521/6521174_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6521174.p?skuId=6521174"
+    ]
+  },
+  "amazon-fire-tv-omni-qled-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6521/6521170_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6521170.p?skuId=6521170"
+    ]
+  },
+  "roku-plus-series-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6536/6536733_sd.jpg",
+    "dims": {
+      "widthIn": 48.5,
+      "heightIn": 28.4,
+      "depthIn": 4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6536733.p?skuId=6536733"
+    ]
+  },
+  "roku-plus-series-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6536/6536734_sd.jpg",
+    "dims": {
+      "widthIn": 57.1,
+      "heightIn": 33.1,
+      "depthIn": 4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6536734.p?skuId=6536734"
+    ]
+  },
+  "roku-plus-series-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6536/6536735_sd.jpg",
+    "dims": {
+      "widthIn": 65.9,
+      "heightIn": 38.1,
+      "depthIn": 3.9
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6536735.p?skuId=6536735"
+    ]
+  },
+  "roku-pro-series-2024-55": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578068_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6578068.p?skuId=6578068"
+    ]
+  },
+  "roku-pro-series-2024-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578069_sd.jpg",
+    "dims": {
+      "widthIn": 57.2,
+      "heightIn": 33,
+      "depthIn": 1.9
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6578069.p?skuId=6578069"
+    ]
+  },
+  "roku-pro-series-2024-75": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6578/6578070_sd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6578070.p?skuId=6578070"
+    ]
+  },
+  "roku-pro-series-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6625/6625625_sd.jpg",
+    "dims": {
+      "widthIn": 57.2,
+      "heightIn": 33,
+      "depthIn": 1.9
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6625625.p?skuId=6625625",
+      "https://www.hdtvmagazine.com/equipment/tvs/roku/65r8c5/"
+    ]
+  },
+  "roku-4-4400": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4343/4343600cv14d.jpg",
+    "dims": {
+      "widthIn": 6.5,
+      "heightIn": 0.8,
+      "depthIn": 6.5
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/4343600.p"
+    ]
+  },
+  "roku-streaming-stick-3600": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4858/4858200cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/4858200.p?skuId=4858200"
+    ]
+  },
+  "roku-express-3700": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-3700R.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "roku-premiere-4620": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-4620R.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "roku-premiere-plus-4630": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-4630R.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "roku-ultra-4640": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-4640R.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "roku-express-3900": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5947/5947828cv12d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/5947828.p?skuId=5947828"
+    ]
+  },
+  "roku-streaming-stick-3800": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5947/5947832cv12d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/5947832.p?skuId=5947832"
+    ]
+  },
+  "roku-streaming-stick-plus-3810": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5948/5948005ld.jpg",
+    "dims": {
+      "widthIn": 3.7,
+      "heightIn": 0.45,
+      "depthIn": 0.8
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5948005.p?skuId=5948005"
+    ]
+  },
+  "roku-ultra-4660": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5948/5948006cv12d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/5948006.p?skuId=5948006"
+    ]
+  },
+  "roku-ultra-4661": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-4661R.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "roku-ultra-4670": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/1-4661R.jpg",
+    "dims": {
+      "widthIn": 4.9,
+      "heightIn": 0.9,
+      "depthIn": 4.9
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "roku-premiere-3920": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6293/6293217_rd.jpg",
+    "dims": {
+      "widthIn": 3.3,
+      "heightIn": 0.7,
+      "depthIn": 1.4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6293217.p?skuId=6293217"
+    ]
+  },
+  "roku-premiere-plus-3921": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6293/6293217_rd.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6293217.p?skuId=6293217"
+    ]
+  },
+  "roku-express-3930": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6367/6367480cv11d.jpg",
+    "dims": {
+      "widthIn": 3,
+      "heightIn": 0.75,
+      "depthIn": 1.5
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6367480.p?skuId=6367480"
+    ]
+  },
+  "roku-express-plus-3931": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6367/6367480cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6367480.p?skuId=6367480"
+    ]
+  },
+  "roku-express-4k-3940": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6449/6449512cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6449512.p?skuId=6449512"
+    ]
+  },
+  "roku-express-4k-plus-3941": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6449/6449512cv11d.jpg",
+    "dims": {
+      "widthIn": 3.4,
+      "heightIn": 0.8,
+      "depthIn": 1.55
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6449512.p?skuId=6449512"
+    ]
+  },
+  "roku-ultra-4800": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6424/6424781cv11d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6424781.p?skuId=6424781"
+    ]
+  },
+  "roku-streaming-stick-4k-3820": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6479/6479078cv16d.jpg",
+    "dims": {
+      "widthIn": 3.7,
+      "heightIn": 0.45,
+      "depthIn": 0.8
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6479078.p?skuId=6479078"
+    ]
+  },
+  "roku-streaming-stick-4k-plus-3821": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6479/6479078cv16d.jpg",
+    "sources": [
+      "https://www.bestbuy.com/site/6479078.p?skuId=6479078"
+    ]
+  },
+  "roku-ultra-4802": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6499/6499377cv14d.jpg",
+    "dims": {
+      "widthIn": 4.9,
+      "heightIn": 1,
+      "depthIn": 5
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6499377.p?skuId=6499377"
+    ]
+  },
+  "google-chromecast-2nd-gen": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4397/4397400cv11d.jpg",
+    "dims": {
+      "widthIn": 2.04,
+      "heightIn": 0.53,
+      "depthIn": 2.04
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/4397400.p?skuId=4397400"
+    ]
+  },
+  "google-chromecast-3rd-gen": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6288/6288362_sd.jpg",
+    "dims": {
+      "widthIn": 2.04,
+      "heightIn": 0.54,
+      "depthIn": 2.04
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6288362.p?skuId=6288362"
+    ]
+  },
+  "google-chromecast-ultra": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5578/5578628_sd.jpg",
+    "dims": {
+      "widthIn": 2.29,
+      "heightIn": 0.54,
+      "depthIn": 2.29
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5578628.p?skuId=5578628"
+    ]
+  },
+  "google-chromecast-google-tv-4k": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6425/6425976ld.jpg",
+    "dims": {
+      "widthIn": 6.38,
+      "heightIn": 0.49,
+      "depthIn": 2.4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6425976.p?skuId=6425976"
+    ]
+  },
+  "google-chromecast-google-tv-hd": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6517/6517336ld.jpg",
+    "dims": {
+      "widthIn": 6.38,
+      "heightIn": 0.49,
+      "depthIn": 2.4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6517336.p?skuId=6517336"
+    ]
+  },
+  "nvidia-shield-tv-2015": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/8526/8526153cv12d.jpg",
+    "dims": {
+      "widthIn": 8.27,
+      "heightIn": 0.98,
+      "depthIn": 5.12
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/8526153.p?skuId=8526153"
+    ]
+  },
+  "nvidia-shield-tv-pro-2015": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/8526/8526153cv12d.jpg",
+    "dims": {
+      "widthIn": 8.27,
+      "heightIn": 0.98,
+      "depthIn": 5.12
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/8526153.p?skuId=8526153"
+    ]
+  },
+  "amazon-fire-tv-2nd-gen": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4370/4370400cv12d.jpg",
+    "dims": {
+      "widthIn": 4.53,
+      "heightIn": 0.69,
+      "depthIn": 4.53
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/4370400.p?skuId=4370400"
+    ]
+  },
+  "amazon-fire-tv-cube-1st-gen": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6251/6251751cv12d.jpg",
+    "dims": {
+      "widthIn": 3.4,
+      "heightIn": 3,
+      "depthIn": 3.4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6251751.p?skuId=6251751"
+    ]
+  },
+  "amazon-fire-tv-cube-2nd-gen": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6375/6375372_rd.jpg",
+    "dims": {
+      "widthIn": 3.4,
+      "heightIn": 3,
+      "depthIn": 3.4
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6375372.p?skuId=6375372"
+    ]
+  },
+  "amazon-fire-tv-stick-4k-1st-gen": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6480/6480937cv14d.jpg",
+    "dims": {
+      "widthIn": 3.9,
+      "heightIn": 0.55,
+      "depthIn": 1.18
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6480937.p?skuId=6480937"
+    ]
+  },
+  "amazon-fire-tv-stick-4k-max-1st-gen": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6479/6479724cv13d.jpg",
+    "dims": {
+      "widthIn": 3.9,
+      "heightIn": 0.55,
+      "depthIn": 1.18
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6479724.p?skuId=6479724"
+    ]
+  },
+  "apple-tv-hd": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5901/5901531cv11d.jpg",
+    "dims": {
+      "widthIn": 3.9,
+      "heightIn": 1.4,
+      "depthIn": 3.9
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5901531.p?skuId=5901531"
+    ]
+  },
+  "sony-playstation-4": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6509/6509621_sd.jpg",
+    "dims": {
+      "widthIn": 10.83,
+      "heightIn": 2.09,
+      "depthIn": 12.01
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6509621.p?skuId=6509621"
+    ]
+  },
+  "sony-playstation-4-slim": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5850/5850905_sd.jpg",
+    "dims": {
+      "widthIn": 10.43,
+      "heightIn": 1.54,
+      "depthIn": 11.34
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5850905.p?skuId=5850905"
+    ]
+  },
+  "sony-playstation-4-pro": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5388/5388900_sd.jpg",
+    "dims": {
+      "widthIn": 11.61,
+      "heightIn": 2.17,
+      "depthIn": 12.87
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5388900.p?skuId=5388900"
+    ]
+  },
+  "sony-playstation-5": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/ohFgF2tlLf1K6CUf.full",
+    "finishes": [
+      {
+        "name": "White",
+        "hex": "#e8e9ee",
+        "imageUrl": "https://guide-images.cdn.ifixit.com/igi/ohFgF2tlLf1K6CUf.full"
+      }
+    ],
+    "dims": {
+      "widthIn": 4.09,
+      "heightIn": 15.35,
+      "depthIn": 10.24
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/PlayStation_5"
+    ]
+  },
+  "sony-playstation-5-digital": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6430/6430161_rd.jpg",
+    "finishes": [
+      {
+        "name": "White",
+        "hex": "#e8e9ee",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6430/6430161_rd.jpg"
+      }
+    ],
+    "dims": {
+      "widthIn": 3.62,
+      "heightIn": 15.35,
+      "depthIn": 10.24
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6430161.p?skuId=6430161"
+    ]
+  },
+  "microsoft-xbox-360-e": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/kdbWG56AyxgPHrTP.full",
+    "dims": {
+      "widthIn": 10.38,
+      "heightIn": 2.63,
+      "depthIn": 10
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/Xbox_360_E"
+    ]
+  },
+  "microsoft-xbox-one": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4987/4987500_sd.jpg",
+    "dims": {
+      "widthIn": 13.1,
+      "heightIn": 3.1,
+      "depthIn": 10.8
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/4987500.p?skuId=4987500"
+    ]
+  },
+  "microsoft-xbox-one-s": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6415/6415222_sd.jpg",
+    "finishes": [
+      {
+        "name": "White",
+        "hex": "#eceded",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6415/6415222_sd.jpg"
+      }
+    ],
+    "dims": {
+      "widthIn": 11.6,
+      "heightIn": 2.5,
+      "depthIn": 8.9
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6415222.p?skuId=6415222"
+    ]
+  },
+  "microsoft-xbox-one-x": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5919/5919707cv11d.jpg",
+    "dims": {
+      "widthIn": 11.81,
+      "heightIn": 2.36,
+      "depthIn": 9.45
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5919707.p?skuId=5919707"
+    ]
+  },
+  "microsoft-xbox-series-x-digital": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6595/6595697_sd.jpg",
+    "finishes": [
+      {
+        "name": "Robot White",
+        "hex": "#eceded",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6595/6595697_sd.jpg"
+      }
+    ],
+    "dims": {
+      "widthIn": 5.94,
+      "heightIn": 11.85,
+      "depthIn": 5.94
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6595697.p?skuId=6595697"
+    ]
+  },
+  "panasonic-dp-ub150": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6409/6409661_rd.jpg",
+    "dims": {
+      "widthIn": 12.6,
+      "heightIn": 1.81,
+      "depthIn": 7.6
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6409661.p?skuId=6409661"
+    ]
+  },
+  "panasonic-dmp-ub900": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5457/5457202_rd.jpg",
+    "dims": {
+      "widthIn": 17.13,
+      "heightIn": 2.68,
+      "depthIn": 7.83
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5457202.p?skuId=5457202"
+    ]
+  },
+  "sony-ubp-x800": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5748/5748620cv11d.jpg",
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 1.97,
+      "depthIn": 10.43
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5748620.p?skuId=5748620"
+    ]
+  },
+  "sony-ubp-x1000es": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-UBPX1000ES.jpg",
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 2.13,
+      "depthIn": 10.43
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "sony-ubp-x1100es": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6350/6350351cv11d.jpg",
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 2.13,
+      "depthIn": 10.43
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6350351.p?skuId=6350351"
+    ]
+  },
+  "sony-bdp-s3700": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/4743/4743301_sd.jpg",
+    "dims": {
+      "widthIn": 9.06,
+      "heightIn": 1.54,
+      "depthIn": 7.64
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/4743301.p?skuId=4743301"
+    ]
+  },
+  "pioneer-udp-lx500": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-UDP-LX500.jpg",
+    "dims": {
+      "widthIn": 17.13,
+      "heightIn": 4.63,
+      "depthIn": 13.25
+    },
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "lg-up875": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5979/5979504_rd.jpg",
+    "dims": {
+      "widthIn": 16.9,
+      "heightIn": 1.8,
+      "depthIn": 8.1
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/5979504.p?skuId=5979504"
+    ]
+  },
+  "nintendo-wii-u": {
+    "imageUrl": "https://images.icecat.biz/img/gallery_mediums/bb9f6df7330ed1a4475dc16f1f707a5b2f807c7f.jpg",
+    "dims": {
+      "widthIn": 6.8,
+      "heightIn": 1.8,
+      "depthIn": 10.6
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "sony-playstation-3": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/YHimxLG2QHJbKf1S.full",
+    "dims": {
+      "widthIn": 12.8,
+      "heightIn": 3.86,
+      "depthIn": 10.79
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/PlayStation_3"
+    ]
+  },
+  "sony-playstation-3-super-slim": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/ayZpTr4iCQbnxCXC.full",
+    "dims": {
+      "widthIn": 11.42,
+      "heightIn": 2.36,
+      "depthIn": 9.06
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/PlayStation_3_Super_Slim"
+    ]
+  },
+  "sony-playstation-3-slim": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/LXWTmTf1QAi6AiKq.full",
+    "dims": {
+      "widthIn": 11.42,
+      "heightIn": 2.56,
+      "depthIn": 11.42
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/PlayStation_3_Slim"
+    ]
+  },
+  "microsoft-xbox-360": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/5CPJMWiN4wmnM3la.full",
+    "dims": {
+      "widthIn": 12.2,
+      "heightIn": 3.1,
+      "depthIn": 10.6
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/Xbox_360"
+    ]
+  },
+  "microsoft-xbox-360-s": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/ElNxVpLPiAdTMYYi.full",
+    "dims": {
+      "widthIn": 10.63,
+      "heightIn": 2.95,
+      "depthIn": 10.39
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/Xbox_360_S"
+    ]
+  },
+  "google-chromecast-1st-gen": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/iSYS2ULkIVBWiMow.full",
+    "dims": {
+      "widthIn": 2.83,
+      "heightIn": 0.47,
+      "depthIn": 1.38
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/Chromecast"
+    ]
+  },
+  "valve-steam-machine": {
+    "imageUrl": "https://guide-images.cdn.ifixit.com/igi/wWZmBmmrDwlI3B5l.full",
+    "dims": {
+      "widthIn": 6.14,
+      "heightIn": 5.98,
+      "depthIn": 6.39
+    },
+    "sources": [
+      "https://www.ifixit.com/Device/Steam_Machine_(2026)"
+    ]
+  },
+  "vizio-m-series-m213ad-k8": {
+    "imageUrl": "https://www.vizio.com/content/dam/vizio/us/en/images/product/2022/audio/soundbar/m213ad-k8/gallery/2022_M213ad-K8_Hero_Right-Angle.jpg",
+    "sources": [
+      "https://www.vizio.com/"
+    ]
+  },
+  "vizio-v-series-v214x-k6": {
+    "imageUrl": "https://www.vizio.com/content/dam/vizio/us/en/images/product/2022/audio/soundbar/v214x-k6/gallery/2023_V214x-K6_Hero_Right-Angle.jpg",
+    "sources": [
+      "https://www.vizio.com/"
+    ]
+  },
+  "bang-olufsen-beosound-stage": {
+    "imageUrl": "https://images.ctfassets.net/8cd2csgvqd3m/1MPTOsoI77h48sttFOfKYL/32347074be835e51586d724452e3a85c/Packshot-Beosound-Stage-Natural-0003-Perspective-1200x1200px.png",
+    "dims": {
+      "widthIn": 43.3,
+      "heightIn": 3,
+      "depthIn": 6.8
+    },
+    "sources": [
+      "https://www.bang-olufsen.com/"
+    ]
+  },
+  "magnetar-udp800": {
+    "imageUrl": "https://magnetar-audio.com/wp-content/uploads/2023/11/UDP800.png",
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 3.54,
+      "depthIn": 11.81
+    },
+    "sources": [
+      "https://magnetar-audio.com/"
+    ]
+  },
+  "klipsch-cinema-700": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/Cinema700_Carousel-1.png?rect=0,540,2000,810&w=1500&fm=jpg&bg=fff",
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "jbl-bar-1000mk2": {
+    "dims": {
+      "heightIn": 2.05,
+      "depthIn": 5.04,
+      "subDims": {
+        "widthIn": 12.8,
+        "heightIn": 15.75,
+        "depthIn": 12.8
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-bar-1300xmk2": {
+    "dims": {
+      "subDims": {
+        "widthIn": 12.4,
+        "heightIn": 10.91,
+        "depthIn": 10.83
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-bar-500mk2": {
+    "dims": {
+      "heightIn": 1.99,
+      "depthIn": 4.09,
+      "subDims": {
+        "widthIn": 12.8,
+        "heightIn": 15.75,
+        "depthIn": 12.8
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-bar-9-1": {
+    "dims": {
+      "depthIn": 4.7,
+      "subDims": {
+        "widthIn": 12,
+        "heightIn": 17.3,
+        "depthIn": 12
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "jbl-cinema-sb595": {
+    "dims": {
+      "widthIn": 39.37,
+      "heightIn": 2.64,
+      "depthIn": 3.82,
+      "subDims": {
+        "widthIn": 7.87,
+        "heightIn": 15.94,
+        "depthIn": 9.84
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-b7-oled-55": {
+    "dims": {
+      "widthIn": 48.4,
+      "heightIn": 27.9,
+      "depthIn": 1.9
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-b7-oled-65": {
+    "dims": {
+      "widthIn": 57.1,
+      "heightIn": 32.7,
+      "depthIn": 1.9
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s80tr": {
+    "dims": {
+      "heightIn": 2.48,
+      "depthIn": 5.31,
+      "subDims": {
+        "widthIn": 7.95,
+        "heightIn": 15.87,
+        "depthIn": 16.02
+      },
+      "rearDims": {
+        "widthIn": 3.94,
+        "heightIn": 4.72,
+        "depthIn": 6.93
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s90tr": {
+    "dims": {
+      "heightIn": 2.48,
+      "depthIn": 5.31,
+      "subDims": {
+        "widthIn": 7.95,
+        "heightIn": 16.02,
+        "depthIn": 15.87
+      },
+      "rearDims": {
+        "widthIn": 3.94,
+        "heightIn": 6.93,
+        "depthIn": 4.72
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-s95tr": {
+    "dims": {
+      "heightIn": 2.48,
+      "depthIn": 5.31,
+      "subDims": {
+        "widthIn": 7.95,
+        "heightIn": 16.02,
+        "depthIn": 15.87
+      },
+      "rearDims": {
+        "widthIn": 6.26,
+        "heightIn": 8.78,
+        "depthIn": 5.59
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sc9s": {
+    "dims": {
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.35,
+        "depthIn": 12.32
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sn11rg": {
+    "dims": {
+      "heightIn": 2.48,
+      "depthIn": 5.75,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 15.35,
+        "depthIn": 12.32
+      },
+      "rearDims": {
+        "widthIn": 5.12,
+        "heightIn": 8.31,
+        "depthIn": 7.52
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-sound-suite-h7": {
+    "dims": {
+      "heightIn": 2.5,
+      "depthIn": 5.6
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-b750f": {
+    "dims": {
+      "widthIn": 40.55,
+      "heightIn": 2.34,
+      "depthIn": 4.13,
+      "subDims": {
+        "widthIn": 7.24,
+        "heightIn": 13.5,
+        "depthIn": 11.61
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q600b": {
+    "dims": {
+      "widthIn": 40.59,
+      "heightIn": 2.2,
+      "depthIn": 4.09,
+      "subDims": {
+        "widthIn": 7.2,
+        "heightIn": 13.46,
+        "depthIn": 11.61
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q600f": {
+    "dims": {
+      "heightIn": 2.24,
+      "depthIn": 4.13,
+      "subDims": {
+        "widthIn": 7.24,
+        "heightIn": 13.5,
+        "depthIn": 11.61
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q800c": {
+    "dims": {
+      "widthIn": 43.7,
+      "heightIn": 2.4,
+      "depthIn": 4.7,
+      "subDims": {
+        "widthIn": 8.31,
+        "heightIn": 15.91,
+        "depthIn": 15.91
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q800d": {
+    "dims": {
+      "widthIn": 43.73,
+      "heightIn": 2.38,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 8.27,
+        "heightIn": 15.87,
+        "depthIn": 15.87
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q800f": {
+    "dims": {
+      "widthIn": 43.73,
+      "heightIn": 2.38,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 9.8,
+        "heightIn": 9.92,
+        "depthIn": 9.8
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q800h": {
+    "dims": {
+      "heightIn": 2.38,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 9.8,
+        "heightIn": 9.92,
+        "depthIn": 9.8
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q900c": {
+    "dims": {
+      "widthIn": 48.5,
+      "heightIn": 2.7,
+      "depthIn": 5.39,
+      "subDims": {
+        "widthIn": 8.7,
+        "heightIn": 16.1,
+        "depthIn": 16.3
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q900h": {
+    "dims": {
+      "subDims": {
+        "widthIn": 9.8,
+        "heightIn": 9.91,
+        "depthIn": 9.8
+      },
+      "heightIn": 2.8,
+      "depthIn": 5.43
+    },
+    "sources": [
+      "https://static.pcrichard.com/docs/HW-Q900H_Specifications-Sheet_01.pdf"
+    ]
+  },
+  "samsung-hw-q910d": {
+    "dims": {
+      "widthIn": 43.7,
+      "heightIn": 2.4,
+      "depthIn": 4.7,
+      "subDims": {
+        "widthIn": 8.27,
+        "heightIn": 15.87,
+        "depthIn": 15.87
+      },
+      "rearDims": {
+        "widthIn": 3.4,
+        "heightIn": 5.71,
+        "depthIn": 3.4
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q990f": {
+    "dims": {
+      "heightIn": 2.79,
+      "depthIn": 5.43,
+      "subDims": {
+        "widthIn": 9.8,
+        "heightIn": 9.92,
+        "depthIn": 9.8
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-q990h": {
+    "dims": {
+      "heightIn": 2.79,
+      "depthIn": 5.43,
+      "subDims": {
+        "widthIn": 9.8,
+        "heightIn": 9.92,
+        "depthIn": 9.8
+      },
+      "rearDims": {
+        "widthIn": 5.08,
+        "heightIn": 7.91,
+        "depthIn": 5.51
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-qs700f": {
+    "dims": {
+      "widthIn": 45.67,
+      "heightIn": 2.01,
+      "depthIn": 4.72,
+      "subDims": {
+        "widthIn": 9.8,
+        "heightIn": 9.92,
+        "depthIn": 9.8
+      }
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-qs90h": {
+    "dims": {
+      "heightIn": 2.71,
+      "depthIn": 4.92
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-hw-s60d": {
+    "dims": {
+      "widthIn": 26.38,
+      "heightIn": 2.4,
+      "depthIn": 4.13
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-qn80h-neo-qled-65": {
+    "dims": {
+      "widthIn": 56.81,
+      "heightIn": 32.72,
+      "depthIn": 2.05
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-qn80h-neo-qled-75": {
+    "dims": {
+      "widthIn": 65.63,
+      "heightIn": 37.72,
+      "depthIn": 2.05
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-qn90f-neo-qled-65": {
+    "dims": {
+      "widthIn": 56.9,
+      "heightIn": 32.6,
+      "depthIn": 1.1
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-qn90f-neo-qled-75": {
+    "dims": {
+      "widthIn": 65.7,
+      "heightIn": 37.7,
+      "depthIn": 1.1
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-s90f-oled-65": {
+    "dims": {
+      "widthIn": 56.9,
+      "heightIn": 32.5,
+      "depthIn": 1.6
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-s90f-oled-77": {
+    "dims": {
+      "widthIn": 67.72,
+      "heightIn": 38.9,
+      "depthIn": 1.81
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-s95f-oled-65": {
+    "dims": {
+      "widthIn": 56.83,
+      "heightIn": 32.65,
+      "depthIn": 0.43
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-s95f-oled-77": {
+    "dims": {
+      "widthIn": 67.6,
+      "heightIn": 38.7,
+      "depthIn": 0.43
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "samsung-u8000f-crystal-uhd-65": {
+    "dims": {
+      "widthIn": 56.9,
+      "heightIn": 32.7,
+      "depthIn": 3
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "tcl-qm7k-75": {
+    "dims": {
+      "widthIn": 65.6,
+      "heightIn": 37.8,
+      "depthIn": 2.2
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "sony-ht-a3000": {
+    "dims": {
+      "widthIn": 37.4,
+      "heightIn": 2.52,
+      "depthIn": 5.04
+    },
+    "sources": [
+      "https://www.sony.ca/en/electronics/sound-bars/ht-a3000/specifications"
+    ]
+  },
+  "sony-ht-x8500": {
+    "dims": {
+      "heightIn": 2.52,
+      "depthIn": 3.78
+    },
+    "sources": [
+      "https://sony.co.th/en/electronics/sound-bars/ht-x8500/specifications"
+    ]
+  },
+  "sony-ht-z9f": {
+    "dims": {
+      "widthIn": 39.37,
+      "heightIn": 2.52,
+      "depthIn": 3.9,
+      "subDims": {
+        "widthIn": 7.48,
+        "heightIn": 15.04,
+        "depthIn": 15.2
+      }
+    },
+    "sources": [
+      "https://www.soundandvision.com/content/sony-ht-z9f-soundbar-review-specs"
+    ]
+  },
+  "sony-ht-s400": {
+    "dims": {
+      "widthIn": 35.43,
+      "heightIn": 2.52,
+      "depthIn": 3.46,
+      "subDims": {
+        "widthIn": 7.56,
+        "heightIn": 15.24,
+        "depthIn": 15.75
+      }
+    },
+    "sources": [
+      "https://sony.ca/en/electronics/sound-bars/ht-s400/specifications"
+    ]
+  },
+  "sony-ht-st5000": {
+    "dims": {
+      "heightIn": 3.15,
+      "depthIn": 5.71,
+      "subDims": {
+        "widthIn": 9.76,
+        "heightIn": 15.87,
+        "depthIn": 16.77
+      }
+    },
+    "sources": [
+      "https://www.soundandvision.com/content/sony-ht-st5000-soundbar-system-specs?qt-related_posts=3"
+    ]
+  },
+  "sony-bravia-theater-bar-9": {
+    "dims": {
+      "heightIn": 2.52,
+      "depthIn": 4.45
+    }
+  },
+  "sony-bravia-theater-bar-8": {
+    "dims": {
+      "heightIn": 2.52,
+      "depthIn": 4.45
+    }
+  },
+  "sony-bravia-theater-bar-7": {
+    "dims": {
+      "heightIn": 2.52,
+      "depthIn": 4.92
+    }
+  },
+  "sony-bravia-theater-bar-6": {
+    "dims": {
+      "widthIn": 37.4,
+      "heightIn": 2.52,
+      "depthIn": 4.33,
+      "subDims": {
+        "widthIn": 8.27,
+        "heightIn": 15.28,
+        "depthIn": 15.28
+      }
+    }
+  },
+  "sonos-arc-ultra": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#1c1c1c",
+        "imageUrl": "https://media.sonos.com/images/znqtjj88/production/c6e84e0ad4ee82bcada3148dee547f972f2e2d7f-2880x2880.png"
+      },
+      {
+        "name": "White",
+        "hex": "#e4e4e4",
+        "imageUrl": "https://media.sonos.com/images/znqtjj88/production/7c41980b8d287b92b325271311d9e597705821f7-2880x2880.png"
+      }
+    ],
+    "dims": {
+      "heightIn": 2.9,
+      "depthIn": 4.3
+    },
+    "sources": [
+      "https://www.sonos.com/en-us/shop/arc-ultra"
+    ]
+  },
+  "sonos-beam-ultra": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#272728",
+        "imageUrl": "https://media.sonos.com/images/znqtjj88/production/4f60aec671e144e2297a6e452c31479e63946bc1-2000x2000.png"
+      },
+      {
+        "name": "White",
+        "hex": "#e6e6e6",
+        "imageUrl": null
+      }
+    ],
+    "dims": {
+      "heightIn": 2.56,
+      "depthIn": 4.13
+    },
+    "sources": [
+      "https://www.sonos.com/en-us/shop/beam-ultra"
+    ]
+  },
+  "sonos-beam-gen-2": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#282828",
+        "imageUrl": "https://media.sonos.com/images/znqtjj88/production/e12ba440b45fc67e970049734783d6fb0b6b20d1-2480x2480.png"
+      },
+      {
+        "name": "White",
+        "hex": "#e6e6e6",
+        "imageUrl": "https://media.sonos.com/images/znqtjj88/production/2a3d37a3f4f5fc46621daef644d97c5a13e27940-2480x2480.png"
+      }
+    ],
+    "dims": {
+      "heightIn": 2.68,
+      "depthIn": 3.94
+    },
+    "sources": [
+      "https://www.sonos.com/en-us/shop/beam.html"
+    ]
+  },
+  "sonos-ray": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#232323",
+        "imageUrl": "https://media.sonos.com/images/znqtjj88/production/66e3cfe30d0b259876278d17a526295d43f044e5-2480x2480.png"
+      },
+      {
+        "name": "White",
+        "hex": "#e6e6e6",
+        "imageUrl": "https://media.sonos.com/images/znqtjj88/production/ad60e597f8b789b7b9cfbc4976f7a3dca659cc26-2480x2480.png"
+      }
+    ],
+    "dims": {
+      "heightIn": 2.76,
+      "depthIn": 3.66
+    },
+    "sources": [
+      "https://www.sonos.com/en-us/shop/ray"
+    ]
+  },
+  "bose-smart-ultra-soundbar": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#3c3c3c",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6550/6550611_rd.jpg"
+      },
+      {
+        "name": "Arctic White",
+        "hex": "#e6e6e6",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6550/6550610_rd.jpg"
+      }
+    ],
+    "dims": {
+      "heightIn": 2.29,
+      "depthIn": 4.21
+    },
+    "sources": [
+      "https://rtings.com/soundbar/tools/compare/bose-smart-ultra-soundbar-klipsch-flexus-core-200/44924/59796"
+    ],
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6550/6550611_rd.jpg"
+  },
+  "bose-smart-soundbar-900": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#3c3c3c",
+        "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Bose-Black-Smart-Soundbar-900-863350-1100-Left-Angled-2.jpg"
+      },
+      {
+        "name": "Arctic White",
+        "hex": "#e6e6e6",
+        "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6470/6470265_rd.jpg"
+      }
+    ],
+    "dims": {
+      "heightIn": 2.29,
+      "depthIn": 4.21
+    },
+    "sources": [
+      "https://support.bose.com/s/article/smart-soundbar-900-specifications"
+    ]
+  },
+  "vizio-sb36512-f6": {
+    "dims": {
+      "widthIn": 36,
+      "heightIn": 2.6,
+      "depthIn": 3.4,
+      "subDims": {
+        "widthIn": 7,
+        "heightIn": 11.5,
+        "depthIn": 11.4
+      },
+      "rearDims": {
+        "widthIn": 2.6,
+        "heightIn": 5.7,
+        "depthIn": 2.9
+      }
+    }
+  },
+  "vizio-sb3220n-f6": {
+    "dims": {
+      "widthIn": 31.7,
+      "heightIn": 3,
+      "depthIn": 3
+    }
+  },
+  "vizio-sb3820-c6": {
+    "dims": {
+      "widthIn": 38.2,
+      "heightIn": 3,
+      "depthIn": 3
+    },
+    "sources": [
+      "https://support.vizio.com/s/article/SB3820x-C6-Model-Information"
+    ]
+  },
+  "vizio-sb2020n-j6": {
+    "dims": {
+      "widthIn": 20,
+      "heightIn": 2.19,
+      "depthIn": 4.45
+    },
+    "sources": [
+      "https://support.vizio.com/s/article/SB2020n-J6-Model-Information?language=en_US"
+    ]
+  },
+  "yamaha-yas-209": {
+    "dims": {
+      "heightIn": 2.5,
+      "depthIn": 4.25,
+      "subDims": {
+        "widthIn": 7.5,
+        "heightIn": 16.5,
+        "depthIn": 16
+      }
+    }
+  },
+  "polk-magnifi-max-ax-sr": {
+    "dims": {
+      "heightIn": 2.8,
+      "depthIn": 4.6,
+      "subDims": {
+        "widthIn": 11.9,
+        "heightIn": 16,
+        "depthIn": 15.7
+      }
+    }
+  },
+  "klipsch-flexus-core-300": {
+    "dims": {
+      "heightIn": 3.06,
+      "depthIn": 4.94
+    }
+  },
+  "denon-home-sound-bar-550": {
+    "dims": {
+      "heightIn": 3,
+      "depthIn": 4.8
+    },
+    "sources": [
+      "https://www.adorama.com/dehsb550.html"
+    ]
+  },
+  "sennheiser-ambeo-soundbar-mini": {
+    "dims": {
+      "widthIn": 27.56,
+      "heightIn": 2.64,
+      "depthIn": 3.98
+    }
+  },
+  "creative-stage": {
+    "dims": {
+      "widthIn": 21.65,
+      "heightIn": 2.76,
+      "depthIn": 3.07
+    },
+    "sources": [
+      "https://us.creative.com/p/speakers/creative-stage"
+    ]
+  },
+  "roku-streambar": {
+    "dims": {
+      "widthIn": 14,
+      "heightIn": 2.4,
+      "depthIn": 4.2
+    }
+  },
+  "roku-streambar-pro": {
+    "dims": {
+      "widthIn": 32.2,
+      "heightIn": 2.8,
+      "depthIn": 3.9
+    }
+  },
+  "roku-ultra-4850r": {
+    "dims": {
+      "widthIn": 4.9,
+      "heightIn": 1,
+      "depthIn": 5
+    },
+    "sources": [
+      "https://www.staples.com/roku-ultra-4k-4850r-streaming-media-player-black/product_24618141"
+    ]
+  },
+  "roku-streaming-stick-plus-3830": {
+    "dims": {
+      "widthIn": 3.7,
+      "heightIn": 0.45,
+      "depthIn": 0.8
+    },
+    "sources": [
+      "https://www.pcworld.com/article/2760710/rokus-new-streaming-sticks-are-small-enough-to-go-anywhere.html"
+    ]
+  },
+  "roku-streaming-stick-hd-3840": {
+    "dims": {
+      "widthIn": 3.7,
+      "heightIn": 0.45,
+      "depthIn": 0.8
+    },
+    "sources": [
+      "https://www.staples.com/roku-3840r-streaming-media-player-stick-black/product_24654584"
+    ]
+  },
+  "roku-express-3960": {
+    "dims": {
+      "widthIn": 3,
+      "heightIn": 0.75,
+      "depthIn": 1.5
+    },
+    "sources": [
+      "https://www.staples.com/roku-express-3960r-streaming-media-player-black/product_24556360"
+    ]
+  },
+  "amazon-fire-tv-stick-3rd-gen": {
+    "dims": {
+      "widthIn": 3.39,
+      "heightIn": 0.51,
+      "depthIn": 1.18
+    }
+  },
+  "amazon-fire-tv-stick-4k-max-2nd-gen": {
+    "dims": {
+      "widthIn": 3.9,
+      "heightIn": 0.55,
+      "depthIn": 1.18
+    }
+  },
+  "amazon-fire-tv-stick-4k-2nd-gen": {
+    "dims": {
+      "widthIn": 3.9,
+      "heightIn": 0.55,
+      "depthIn": 1.18
+    }
+  },
+  "amazon-fire-tv-1st-gen": {
+    "dims": {
+      "widthIn": 4.53,
+      "heightIn": 0.69,
+      "depthIn": 4.53
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amazon_Fire_TV"
+    ]
+  },
+  "amazon-fire-tv-3rd-gen": {
+    "dims": {
+      "widthIn": 2.56,
+      "heightIn": 0.59,
+      "depthIn": 2.56
+    }
+  },
+  "google-tv-streamer-4k": {
+    "dims": {
+      "widthIn": 6.36,
+      "heightIn": 1,
+      "depthIn": 2.97
+    },
+    "sources": [
+      "https://support.google.com/chromecast/answer/3046409?hl=en"
+    ]
+  },
+  "nvidia-shield-tv-2017": {
+    "dims": {
+      "widthIn": 6.26,
+      "heightIn": 1.02,
+      "depthIn": 3.86
+    },
+    "sources": [
+      "https://www.anandtech.com/show/11015"
+    ]
+  },
+  "nvidia-shield-tv-2019": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6370/6370422cv11d.jpg",
+    "dims": {
+      "widthIn": 6.5,
+      "heightIn": 1.57,
+      "depthIn": 1.57
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/6370422.p"
+    ]
+  },
+  "apple-tv-4k-3rd-gen-128gb": {
+    "dims": {
+      "widthIn": 3.66,
+      "heightIn": 1.2,
+      "depthIn": 3.66
+    }
+  },
+  "apple-tv-4k-4th-gen-128gb": {
+    "dims": {
+      "widthIn": 3.67,
+      "heightIn": 1.22,
+      "depthIn": 3.67
+    },
+    "sources": [
+      "https://support.apple.com/en-us/149359"
+    ]
+  },
+  "apple-tv-4k-1st-gen": {
+    "dims": {
+      "widthIn": 3.9,
+      "heightIn": 1.4,
+      "depthIn": 3.9
+    }
+  },
+  "apple-tv-4k-2nd-gen": {
+    "dims": {
+      "widthIn": 3.9,
+      "heightIn": 1.4,
+      "depthIn": 3.9
+    }
+  },
+  "sony-playstation-5-slim-disc": {
+    "dims": {
+      "widthIn": 3.78,
+      "heightIn": 14.09,
+      "depthIn": 8.5
+    },
+    "sources": [
+      "https://sportskeeda.com/esports/ps5-slim-vs-xbox-series-x-size-specifications-weight-and-more-compared"
+    ],
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6646/6646419_rd.jpg"
+  },
+  "sony-playstation-5-pro": {
+    "finishes": [
+      {
+        "name": "White",
+        "hex": "#e8e9ee",
+        "imageUrl": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-pro-dualsense-image-block-01-en-16aug24?$facebook$"
+      }
+    ],
+    "dims": {
+      "widthIn": 3.5,
+      "heightIn": 15.28,
+      "depthIn": 8.5
+    },
+    "sources": [
+      "https://www.techradar.com/gaming/ps5-pro-vs-xbox-series-x"
+    ]
+  },
+  "microsoft-xbox-series-x": {
+    "finishes": [
+      {
+        "name": "Carbon Black",
+        "hex": "#2c2d2f",
+        "imageUrl": "https://m.media-amazon.com/images/I/61WV2vIMfFL._SL1500_.jpg"
+      }
+    ],
+    "dims": {
+      "widthIn": 5.94,
+      "heightIn": 11.85,
+      "depthIn": 5.94
+    },
+    "sources": [
+      "https://www.tomsguide.com/news/ps5-vs-xbox-series-x-vs-xbox-series-s-console-sizes-compared"
+    ]
+  },
+  "microsoft-xbox-series-s-512gb": {
+    "finishes": [
+      {
+        "name": "Robot White",
+        "hex": "#eceded",
+        "imageUrl": "https://m.media-amazon.com/images/I/61hbxViX8PL._SL1500_.jpg"
+      }
+    ],
+    "dims": {
+      "widthIn": 2.56,
+      "heightIn": 10.83,
+      "depthIn": 5.94
+    },
+    "sources": [
+      "https://www.tomsguide.com/news/ps5-vs-xbox-series-x-vs-xbox-series-s-console-sizes-compared"
+    ]
+  },
+  "nintendo-switch-2": {
+    "dims": {
+      "widthIn": 10.7,
+      "heightIn": 4.5,
+      "depthIn": 0.55
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "panasonic-dp-ub820": {
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 2.44,
+      "depthIn": 8.03
+    },
+    "sources": [
+      "https://panasonic.com/uk/consumer/home-entertainment/blu-ray-and-dvd/dp-ub820eb.specs.html"
+    ]
+  },
+  "panasonic-dp-ub9000": {
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 3.19,
+      "depthIn": 11.81
+    },
+    "sources": [
+      "https://www.panasonic.com/au/consumer/home-entertainment/blu-ray-and-dvd-players/dp-ub9000gn1.specs.html"
+    ]
+  },
+  "panasonic-dp-ub450": {
+    "dims": {
+      "widthIn": 12.6,
+      "heightIn": 1.81,
+      "depthIn": 7.6
+    },
+    "sources": [
+      "https://www.panasonic.com/uk/consumer/home-entertainment/blu-ray-and-dvd/dp-ub450eb.specs.html"
+    ]
+  },
+  "sony-ubp-x700": {
+    "dims": {
+      "widthIn": 12.6,
+      "heightIn": 1.77,
+      "depthIn": 8.54
+    },
+    "sources": [
+      "https://www.sony.ca/en/electronics/blu-ray-disc-players/ubp-x700/specifications"
+    ]
+  },
+  "sony-ubp-x800m2": {
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 1.97,
+      "depthIn": 10.43
+    },
+    "sources": [
+      "https://www.sony.ca/en/electronics/support/home-video-blu-ray-disc-players-recorders/ubp-x800m2/specifications"
+    ]
+  },
+  "sony-bdp-s1700": {
+    "dims": {
+      "widthIn": 9.06,
+      "heightIn": 1.54,
+      "depthIn": 7.64
+    },
+    "sources": [
+      "https://www.sony.ie/electronics/blu-ray-disc-players/bdp-s1700/specifications"
+    ]
+  },
+  "sony-bdp-s6700": {
+    "dims": {
+      "widthIn": 10.04,
+      "heightIn": 1.54,
+      "depthIn": 7.56
+    },
+    "sources": [
+      "https://sony.ca/en/electronics/blu-ray-disc-players/bdp-s6700/specifications"
+    ]
+  },
+  "oppo-bdp-103": {
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 3.11,
+      "depthIn": 12.24
+    }
+  },
+  "oppo-bdp-93": {
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 3.11,
+      "depthIn": 12.24
+    }
+  },
+  "oppo-bdp-105": {
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 4.84,
+      "depthIn": 12.24
+    }
+  },
+  "oppo-udp-203": {
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 3.11,
+      "depthIn": 12.24
+    },
+    "sources": [
+      "https://www.audioholics.com/blu-ray-and-dvd-player-reviews/oppo-udp-203-udp-205"
+    ]
+  },
+  "oppo-udp-205": {
+    "dims": {
+      "widthIn": 16.93,
+      "heightIn": 4.84,
+      "depthIn": 12.24
+    },
+    "sources": [
+      "https://en.homecinesolutions.fr/p/17020-oppo-udp-205-eu"
+    ]
+  },
+  "pioneer-udp-lx800": {
+    "dims": {
+      "widthIn": 17.13,
+      "heightIn": 5.16,
+      "depthIn": 13.35
+    },
+    "sources": [
+      "https://hifinews.com/content/pioneer-udp-lx800-universal-bd-player-lab-report"
+    ]
+  },
+  "reavon-ubr-x200": {
+    "dims": {
+      "widthIn": 17,
+      "heightIn": 3.5,
+      "depthIn": 11.8
+    },
+    "sources": [
+      "https://www.soundandvision.com/node/121281"
+    ]
+  },
+  "reavon-ubr-x100": {
+    "dims": {
+      "widthIn": 17,
+      "heightIn": 3.5,
+      "depthIn": 11.8
+    },
+    "sources": [
+      "https://www.soundandvision.com/node/121281"
+    ]
+  },
+  "kaleidescape-strato-c": {
+    "dims": {
+      "widthIn": 7.87,
+      "heightIn": 1.52,
+      "depthIn": 10
+    },
+    "sources": [
+      "https://www.kaleidescape.com/strato-c-movie-player/spec/"
+    ]
+  },
+  "kaleidescape-strato-v": {
+    "dims": {
+      "widthIn": 7.87,
+      "heightIn": 1.52,
+      "depthIn": 10
+    },
+    "sources": [
+      "https://www.kaleidescape.com/strato-v-movie-player/spec/"
+    ]
+  },
+  "zidoo-z9x": {
+    "dims": {
+      "widthIn": 7.44,
+      "heightIn": 1,
+      "depthIn": 5.08
+    },
+    "sources": [
+      "https://www.cnx-software.com/2020/08/13/zidoo-z10-pro-z9x-realtek-rtd1619dr-4k-android-media-players-launched-for-229-and-up/"
+    ]
+  },
+  "zidoo-z1000-pro": {
+    "dims": {
+      "widthIn": 13.78,
+      "heightIn": 2.95,
+      "depthIn": 9.45
+    },
+    "sources": [
+      "https://en.homecinesolutions.fr/p/21267-zidoo-z1000-pro"
+    ]
+  },
+  "dune-hd-pro-vision-4k-solo": {
+    "dims": {
+      "widthIn": 8.46,
+      "heightIn": 2.8,
+      "depthIn": 6.85
+    },
+    "sources": [
+      "https://e-catalog.co.uk/DUNE-HD-PRO-VISION-4K-SOLO.htm"
+    ]
+  },
+  "xiaomi-tv-box-s-2nd-gen": {
+    "dims": {
+      "widthIn": 3.75,
+      "heightIn": 0.66,
+      "depthIn": 3.75
+    }
+  },
+  "nvidia-shield-tv-pro": {
+    "dims": {
+      "widthIn": 6.26,
+      "heightIn": 1.02,
+      "depthIn": 3.86
+    },
+    "sources": [
+      "https://www.nvidia.com/en-au/shield/shield-tv-pro/"
+    ]
+  },
+  "sony-bravia-theater-quad": {
+    "dims": {
+      "widthIn": 11.38,
+      "heightIn": 12.05,
+      "depthIn": 5.08
+    },
+    "sources": [
+      "https://www.sony.co.in/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a9m2/specifications"
+    ]
+  },
+  "klipsch-cinema-600": {
+    "dims": {
+      "widthIn": 45,
+      "heightIn": 2.88,
+      "depthIn": 3.38,
+      "subDims": {
+        "widthIn": 14.25,
+        "heightIn": 18.5,
+        "depthIn": 14.5
+      }
+    },
+    "sources": [
+      "https://manualmachine.com/klipsch/cinema600/16684282-specification-sheet"
+    ]
+  },
+  "sony-ht-s100f": {
+    "dims": {
+      "widthIn": 35.43,
+      "heightIn": 2.52,
+      "depthIn": 3.46
+    },
+    "sources": [
+      "https://manualowl.com/m/Sony/HT-S100F/Manual/539875?page=33"
+    ]
+  },
+  "panasonic-z95b-oled-65": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/1046/10467987_sd.jpg",
+    "dims": {
+      "widthIn": 57.01,
+      "heightIn": 34.96,
+      "depthIn": 2.05
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/10467987.p",
+      "https://www.panasonic.com/uk/consumer/televisions/4K-OLED-TV/tv-65z95beb.specs.html"
+    ]
+  },
+  "panasonic-z95b-oled-77": {
+    "dims": {
+      "widthIn": 67.4,
+      "heightIn": 40.94,
+      "depthIn": 2.4
+    },
+    "sources": [
+      "https://www.panasonic.com/uk/consumer/televisions/4K-OLED-TV/tv-77z95beb.specs.html"
+    ]
+  },
+  "tcl-qm9k-65": {
+    "dims": {
+      "widthIn": 56.46,
+      "heightIn": 32.44,
+      "depthIn": 1.97
+    },
+    "sources": [
+      "https://seekingtech.com/tcl-qm9k-wall-mount-specs/"
+    ]
+  },
+  "tcl-qm9k-75": {
+    "dims": {
+      "widthIn": 65.28,
+      "heightIn": 37.36,
+      "depthIn": 2.01
+    },
+    "sources": [
+      "https://seekingtech.com/tcl-qm9k-wall-mount-specs/"
+    ]
+  },
+  "tcl-qm8l-75": {
+    "dims": {
+      "widthIn": 65.59,
+      "heightIn": 37.36
+    }
+  },
+  "samsung-s95h-oled-65": {
+    "dims": {
+      "widthIn": 59.43,
+      "heightIn": 35.23,
+      "depthIn": 1.04
+    },
+    "sources": [
+      "https://www.tomsguide.com/tvs/oled-tvs/samsung-s95h-oled-tv-review"
+    ]
+  },
+  "samsung-s95h-oled-77": {
+    "dims": {
+      "widthIn": 70.2,
+      "heightIn": 41.34,
+      "depthIn": 1.06
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "lg-b4-oled-48": {
+    "dims": {
+      "widthIn": 42.13,
+      "heightIn": 24.41,
+      "depthIn": 1.81
+    },
+    "sources": [
+      "https://seekingtech.com/lg-b4-wall-mount-specs/"
+    ]
+  },
+  "panasonic-z95a-oled-65": {
+    "dims": {
+      "widthIn": 57.01,
+      "heightIn": 35,
+      "depthIn": 2.72
+    },
+    "sources": [
+      "https://help.na.panasonic.com/answers/features-and-specifications-television-amazon-fire-lcd-led-model-tv-65z95ap/"
+    ]
+  },
+  "panasonic-z85a-oled-65": {
+    "dims": {
+      "widthIn": 57.01,
+      "heightIn": 32.99,
+      "depthIn": 2.72
+    },
+    "sources": [
+      "https://easylounge.com/pdf/Produits/9269139e-0168-4d41-b7ae-8ae529d5cd76/tv-65z85aeg-6673dee41cd151.53740169.pdf"
+    ]
+  },
+  "panasonic-z85a-oled-55": {
+    "dims": {
+      "widthIn": 48.31,
+      "heightIn": 28.11,
+      "depthIn": 2.72
+    },
+    "sources": [
+      "https://easylounge.com/pdf/Produits/febd0434-2585-4fd2-989c-1b02798836c8/tv-55z85aeg-6673de89117af3.70180603.pdf"
+    ]
+  },
+  "klipsch-flexus-core-200": {
+    "dims": {
+      "heightIn": 3,
+      "depthIn": 5
+    },
+    "sources": [
+      "https://rtings.com/soundbar/tools/compare/bose-smart-ultra-soundbar-klipsch-flexus-core-200/44924/59796"
+    ]
+  },
+  "samsung-hw-q59ct": {
+    "dims": {
+      "widthIn": 38.6,
+      "heightIn": 2.3,
+      "depthIn": 4.1,
+      "subDims": {
+        "widthIn": 7.1,
+        "heightIn": 13.5,
+        "depthIn": 10.7
+      }
+    },
+    "sources": [
+      "https://www.samsung.com/us/televisions-home-theater/home-theater/sound-bars/hw-q59ct-5-1ch-soundbar-w-dolby-digital-5-1-dts-virtual-x-2021-hw-q59ct-za"
+    ]
+  },
+  "amazon-fire-tv-cube-3rd-gen": {
+    "dims": {
+      "widthIn": 3.38,
+      "heightIn": 2.99,
+      "depthIn": 3.38
+    },
+    "sources": [
+      "https://www.androidpolice.com/amazon-fire-tv-cube-3rd-gen-review/"
+    ]
+  },
+  "tcl-qm8l-85": {
+    "dims": {
+      "widthIn": 74,
+      "heightIn": 42.2,
+      "depthIn": 2.1
+    },
+    "sources": [
+      "https://static.pcrichard.com/docs/85QM8L_Specifications-Sheet_01.pdf"
+    ]
+  },
+  "tcl-qm7l-85": {
+    "dims": {
+      "widthIn": 74.4,
+      "heightIn": 42.7,
+      "depthIn": 2.3
+    },
+    "sources": [
+      "https://static.pcrichard.com/docs/85QM7L_Specifications-Sheet_01.pdf"
+    ]
+  },
+  "tcl-qm8k-75": {
+    "dims": {
+      "heightIn": 37.4,
+      "depthIn": 2
+    },
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "nakamichi-dragon-11-4-6": {
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/1020/10207946cv11d.jpg",
+    "dims": {
+      "heightIn": 4.4,
+      "depthIn": 7.7,
+      "subDims": {
+        "widthIn": 12.5,
+        "heightIn": 20.9,
+        "depthIn": 11.2
+      },
+      "rearDims": {
+        "widthIn": 9.1,
+        "heightIn": 10.6,
+        "depthIn": 8.3
+      }
+    },
+    "sources": [
+      "https://www.bestbuy.com/site/10207946.p"
+    ]
+  },
+  "sony-bravia-theater-bar-5": {
+    "dims": {
+      "heightIn": 2.52,
+      "depthIn": 3.94,
+      "subDims": {
+        "widthIn": 7.56,
+        "heightIn": 15.28,
+        "depthIn": 15.75
+      }
+    },
+    "sources": [
+      "https://www.sony.com.au/home-theatre-sound-bars/products/bravia-theatre-bar-5/spec"
+    ]
+  },
+  "ugoos-am6b-plus": {
+    "dims": {
+      "widthIn": 4.61,
+      "heightIn": 0.73,
+      "depthIn": 4.61
+    },
+    "sources": [
+      "https://www.cnx-software.com/2021/06/29/wifi-6-tv-box-ugoos-am6b-plus-2021/"
+    ]
+  },
+  "zidoo-z10-pro": {
+    "dims": {
+      "widthIn": 7.76,
+      "heightIn": 2.95,
+      "depthIn": 7.76
+    },
+    "sources": [
+      "https://en.homecinesolutions.fr/p/21266-zidoo-z10-pro"
+    ]
+  },
+  "zidoo-z9x-pro": {
+    "dims": {
+      "widthIn": 7.44,
+      "heightIn": 1.18,
+      "depthIn": 5.91
+    },
+    "sources": [
+      "https://www.son-video.com/article/haute-fidelite-streaming-et-reseau-lecteurs-reseau-av/zidoo/z9x-pro"
+    ]
+  },
+  "magnetar-udp900-mkii": {
+    "dims": {
+      "widthIn": 17.52,
+      "heightIn": 5.24,
+      "depthIn": 12.64
+    },
+    "sources": [
+      "https://www.audiohum.com/gb/image-home-cinema/dvd-blu-ray/magnetar-udp900-mkii"
+    ]
+  },
+  "hisense-u6k-65": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/966ec3660a6153d658759ed30bde5c9c1611c76c.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  },
+  "hisense-u6k-75": {
+    "imageUrl": "https://images.icecat.biz/img/gallery/966ec3660a6153d658759ed30bde5c9c1611c76c.jpg",
+    "sources": [
+      "https://icecat.biz"
+    ]
+  }
+}

@@ -43,3 +43,6 @@ next-env.d.ts
 /data/staging/
 /data/scene-renders/
 __pycache__/
+
+# built from data/models by `bun run models` (runs before every build)
+/lib/room3d/compiled.json

@@ -2,8 +2,9 @@ import { describe, expect, test } from 'bun:test'
 import sharp from 'sharp'
 import { productJsonLd, pageMetadata, breadcrumbJsonLd } from '@/lib/seo'
 import { BuildCard, CategoryCard, GuideCard, HomeCard, MessageCard, ProductCard } from './cards'
-import { buildCardData, buildTiles, categoryPicks, homeRows, productCardData } from './model'
-import { clip, fitSize, OG_CACHE, ogResponse, renderPhoto } from './og'
+import { buildCardData, buildPhotos, categoryPicks, homeRows, productCardData, rankParts } from './model'
+import { clip, fitSize, measure, OG_CACHE, ogResponse, renderPhoto } from './og'
+import { wrapText } from './text'
 
 /** WhatsApp drops previews over ~300 KB; keep well under it. */
 const BUDGET = 150 * 1024
@@ -77,15 +78,17 @@ describe('cards render to a 1200x630 JPEG under budget', () => {
     expectCard(await render(<ProductCard {...productCardData(long, null)} />))
   })
 
-  test('build with 1 to 4 tiles', async () => {
-    for (const n of [1, 2, 3, 4]) {
-      const tiles = Array.from({ length: n }, (_, i) => ({
-        slot: (['display', 'receiver', 'front', 'subwoofer'] as const)[i],
+  test('build with 1 to 12 parts, no photos', async () => {
+    const slots = ['display', 'receiver', 'front', 'subwoofer', 'center', 'surround', 'rear', 'height', 'amplifier', 'screen', 'source', 'source'] as const
+    for (const n of [1, 2, 3, 4, 5, 9, 12]) {
+      const lines = slots.slice(0, n).map((slot, i) => ({
+        slot,
         qty: 1,
-        product: { category: ['tv', 'receiver', 'speaker', 'subwoofer'][i], specs: { sizeIn: 65, role: 'tower', driverIn: 12 }, imageUrl: null },
+        product: { _id: `p${i}`, name: 'Klipsch Reference Premiere RP-8060FA II Atmos Tower', category: 'speaker', specs: { role: 'tower' }, imageUrl: null },
       })) as never
-      const data = buildCardData({ title: 'Living room', layout: '5.1.2', total: 4200, unpriced: 1, parts: 6, tiles }, [])
-      expect(data.partsNote).toBe('6 parts, 1 unpriced')
+      const data = buildCardData({ title: 'Living room', layout: '5.1.2', total: 4200, unpriced: 1, parts: n, ranked: rankParts(lines) }, [])
+      expect(data.meta).toBe(`5.1.2 · ${n} ${n === 1 ? 'part' : 'parts'}, 1 unpriced`)
+      expect(data.tiles.length + data.others.length).toBe(n)
       expectCard(await render(<BuildCard {...data} />))
     }
   })
@@ -112,10 +115,28 @@ describe('model', () => {
     expect(d.chips.length).toBeLessThanOrEqual(3)
   })
 
-  test('build tiles: display first, one per slot, four at most', () => {
-    const line = (slot: string) => ({ slot, qty: 1, product: { _id: slot } })
-    const tiles = buildTiles(['surround', 'subwoofer', 'front', 'subwoofer', 'display', 'receiver', 'center'].map(line) as never)
-    expect(tiles.map((t) => t.slot)).toEqual(['display', 'receiver', 'front', 'subwoofer'])
+  test('build parts: one per slot first, display leading, a product once', () => {
+    const line = (slot: string, id = slot) => ({ slot, qty: 1, product: { _id: id } })
+    const ranked = rankParts([line('surround', 'a'), line('rear', 'a'), line('subwoofer', 'b'), line('front'), line('subwoofer', 'c'), line('display'), line('receiver')] as never)
+    expect(ranked.map((l) => l.product._id as string)).toEqual(['display', 'receiver', 'front', 'b', 'a', 'c'])
+  })
+
+  test('build photos use the chosen finish', () => {
+    const product = { _id: 'q', imageUrl: 'main', finishes: [{ name: 'Black', imageUrl: 'black' }, { name: 'Walnut', imageUrl: 'walnut' }, { name: 'White' }] }
+    const url = (finish?: string) => buildPhotos([{ slot: 'front', qty: 2, product, finish }] as never)[0]!.url
+    expect([url(), url('Walnut'), url('White'), url('Gone')]).toEqual(['black', 'walnut', 'main', 'black'])
+  })
+
+  test('wrapText keeps words whole and lines inside the width', () => {
+    const fits = (t: string) => measure.medium(t, 22) <= 268
+    const long = wrapText('Definitive Technology Dymension DM95 On-Wall Surrounds (pair)', 2, fits)
+    expect(long.lines.length).toBe(2)
+    expect(long.lines.every(fits)).toBe(true)
+    expect(long.lines[1]).toMatch(/^\S.* \S+…$/)
+    expect('Definitive Technology Dymension DM95 On-Wall Surrounds (pair)').toContain(long.lines[1]!.slice(0, -1))
+    expect(wrapText('KEF Q350', 2, fits)).toEqual({ lines: ['KEF Q350'], clean: true })
+    expect(wrapText('x'.repeat(90), 2, fits).lines.every(fits)).toBe(true)
+    expect(wrapText('', 2, fits).lines).toEqual([])
   })
 
   test('category picks prefer photographed parts spread across the price list', () => {

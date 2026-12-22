@@ -1008,8 +1008,8 @@
       "powerMaxW": 150,
       "drivers": "1x 5.25\" aluminum woofer, JET folded ribbon tweeter",
       "widthIn": 8.06,
-      "heightIn": 8.52,
-      "depthIn": 12.54,
+      "heightIn": 12.54,
+      "depthIn": 8.52,
       "weightLbs": 14.73,
       "finishes": [
         "Satin Black",
@@ -3579,7 +3579,7 @@
       "depthIn": 10.0,
       "weightLbs": 8.0,
       "finishes": [],
-      "dolbyEnabled": false
+      "dolbyEnabled": true
     }
   },
   {

@@ -5595,9 +5595,9 @@
       "freqLowHz": 17,
       "wireless": false,
       "appControl": false,
-      "widthIn": 25,
-      "heightIn": 26,
-      "depthIn": 27,
+      "widthIn": 20,
+      "heightIn": 20.5,
+      "depthIn": 22,
       "weightLbs": 93
     }
   },

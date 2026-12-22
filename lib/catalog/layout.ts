@@ -78,3 +78,49 @@ export function speakerSlotQty(layout: ParsedLayout): Record<
     subwoofer: subs,
   };
 }
+
+// ---------------------------------------------------------------------------
+// Built-in height drivers
+// ---------------------------------------------------------------------------
+
+/** A build line as the height count reads it. */
+export type HeightLine = {
+  slot: Slot;
+  qty: number;
+  product: { category: string; specs: unknown };
+};
+
+/** Slots whose speakers can carry a height channel in their tops. */
+const BUILT_IN_SLOTS: ReadonlySet<Slot> = new Set<Slot>(["front", "surround", "rear"]);
+/**
+ * Roles where `dolbyEnabled` doesn't mean "an ear-level speaker with a height driver on top": they
+ * are height speakers themselves, a pack of several boxes, or a center (heights come in pairs).
+ */
+const NOT_BUILT_IN_ROLES: ReadonlySet<string> = new Set(["atmos-module", "height", "in-ceiling", "satellite-pack", "center"]);
+
+/** An ear-level speaker with an up-firing Atmos driver built in (Klipsch RP-8263FA). */
+export function hasBuiltInHeight(product: HeightLine["product"]): boolean {
+  if (product.category !== "speaker") return false;
+  const { role, dolbyEnabled } = (product.specs ?? {}) as { role?: unknown; dolbyEnabled?: unknown };
+  return dolbyEnabled === true && typeof role === "string" && !NOT_BUILT_IN_ROLES.has(role);
+}
+
+/** The front, surround and rear lines whose speakers have height drivers built in. */
+export function builtInHeightLines<L extends HeightLine>(lines: readonly L[]): L[] {
+  return lines.filter((l) => l.qty > 0 && BUILT_IN_SLOTS.has(l.slot) && hasBuiltInHeight(l.product));
+}
+
+/** Height channels the build's ear-level speakers already carry: one per speaker. */
+export function builtInHeights(lines: readonly HeightLine[]): number {
+  return builtInHeightLines(lines).reduce((n, l) => n + l.qty, 0);
+}
+
+/**
+ * `speakerSlotQty` for a build: the height slot needs only what the built-in up-firing drivers
+ * don't cover. Receiver channels don't change (`processingChannelsFor`): a built-in driver has its
+ * own terminals and takes a channel like any other height speaker.
+ */
+export function neededSlotQty(layout: ParsedLayout, lines: readonly HeightLine[]): ReturnType<typeof speakerSlotQty> {
+  const need = speakerSlotQty(layout);
+  return { ...need, height: Math.max(0, need.height - builtInHeights(lines)) };
+}

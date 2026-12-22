@@ -15,6 +15,7 @@ import NextLink from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useMemo, useState } from 'react'
 import { Button } from '@/components/catalyst/button'
+import { BuildRoom } from '@/components/room3d/build-room'
 import { MobileTotals } from '@/components/build/build-page'
 import { BuildToastPortal, errorMessage, showBuildToast } from '@/components/build/build-toast'
 import { CompatPanel, verdictOf } from '@/components/build/compat-panel'
@@ -195,6 +196,7 @@ function PublishedView({ view, community }: { view: View; community: Community }
       )}
 
       <div className="mt-8 space-y-6">
+        {lines.length > 0 && <BuildRoom layout={build.layout} lines={lines} room={build.room} />}
         <CompatPanel issues={issues} lines={lines} empty={lines.length === 0} />
         {lines.length === 0 ? (
           <p className="border-y border-border py-10 text-center text-sm/6 text-fg-muted">No parts in this build.</p>

@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  // Read at run time by app/api/models, so it has to ship with that function.
+  outputFileTracingIncludes: { "/api/models": ["./lib/room3d/compiled.json"] },
   turbopack: {
     rules: {
       "*.css": {

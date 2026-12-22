@@ -18,6 +18,7 @@ import {
   type BuildView,
   type SpeakerSlot,
 } from "../context";
+import type { ParsedLayout } from "../../catalog/layout";
 import type { Issue, Product } from "../types";
 
 /** Peak level at the seat below which we flag fronts as short on headroom. */
@@ -469,7 +470,11 @@ export function layoutGaps(v: BuildView): Issue[] {
     const have = v.qty(slot);
     const [one, many] = SLOT_NOUN[slot];
     const products = v.lines.filter((l) => l.slot === slot).map((l) => l.product);
-    if (need > 0 && have === 0) {
+    if (slot === "height" && v.builtInHeights > 0) {
+      const { issue: found, gap } = builtInHeightGap(v, v.layout, need, have, products);
+      if (gap) gaps++;
+      if (found) out.push(found);
+    } else if (need > 0 && have === 0) {
       gaps++;
       out.push(issue(`layout-missing-${slot}`, "warning", `No ${slot === "center" ? one : many}`, missingDetail(slot, L, need, bed, subs, heights), {
         slots: [slot],
@@ -507,12 +512,75 @@ export function layoutGaps(v: BuildView): Issue[] {
         "layout-complete",
         "ok",
         `All ${v.channelsNeeded} speaker positions filled`,
-        `The build has every speaker ${L} calls for.`,
-        { slots: slots.filter((s) => v.need![s] > 0), products: [], guide: "receiver-channels" },
+        `The build has every speaker ${L} calls for.${v.builtInHeights > 0 && heights > 0 ? ` ${builtInCover(v, heights)}` : ""}`,
+        { slots: slots.filter((s) => v.need![s] > 0 || (s === "height" && heights > 0)), products: [], guide: "receiver-channels" },
       ),
     );
   }
   return out;
+}
+
+/** "The up-firing drivers built into the RP-8263FA cover 2 of the 4 heights." */
+function builtInCover(v: BuildView, heights: number): string {
+  const covered = Math.min(v.builtInHeights, heights);
+  return `The up-firing drivers built into the ${names(v.builtInHeightProducts)} cover ${covered === heights ? (heights === 2 ? "both" : `all ${heights}`) : `${covered} of the ${heights}`} heights.`;
+}
+
+/**
+ * The height slot when the fronts, surrounds or rears have up-firing drivers in their tops. Each
+ * of those speakers is one of the layout's heights, so `need` is only what is left.
+ */
+function builtInHeightGap(
+  v: BuildView,
+  layout: ParsedLayout,
+  need: number,
+  have: number,
+  products: Product[],
+): { issue: Issue | null; gap: boolean } {
+  const L = v.layoutStr;
+  const { bed, subs, heights } = layout;
+  const builtIn = v.builtInHeights;
+  const towers = names(v.builtInHeightProducts);
+  const opts = { slots: ["height" as const], products: [...v.builtInHeightProducts, ...products], guide: "atmos-heights" as const };
+
+  if (have < need) {
+    const smaller = layoutString(bed, subs, builtIn - (builtIn % 2));
+    const detail =
+      have === 0
+        ? `${builtInCover(v, heights)} Add ${need} more for ${L}, or switch to ${smaller}.`
+        : `${builtInCover(v, heights)} ${L} needs ${need} more and the build has ${have}. Raise the quantity of the ${names(products)} to ${need}.`;
+    return {
+      gap: true,
+      issue: issue(
+        have === 0 ? "layout-missing-height" : "layout-short-height",
+        "warning",
+        `${Math.min(builtIn, heights) + have} of ${heights} height speakers`,
+        detail,
+        { ...opts, products },
+      ),
+    };
+  }
+
+  const total = builtIn + have;
+  if (total <= heights) return { gap: false, issue: null };
+  if (heights === 0) {
+    const detail =
+      have > 0
+        ? `${L} has no heights, so the ${names(products)} and the up-firing drivers built into the ${towers} will stay silent. Switch to a layout with heights to use them.`
+        : `The ${towers} ${v.builtInHeightProducts.length === 1 ? "has" : "have"} up-firing Atmos drivers built in, and ${L} leaves them silent. The rest of the speaker plays as normal. Switch to ${layoutString(bed, subs, Math.max(2, builtIn - (builtIn % 2)))} to use them, if the receiver has ${plural(builtIn, "channel")} to spare.`;
+    return { gap: false, issue: issue("layout-extra-height", "note", `Height drivers not used by ${L}`, detail, opts) };
+  }
+  const extra = total - heights;
+  const fix =
+    have === 0
+      ? `The other ${extra} will stay silent. Pick a layout with more heights to use them.`
+      : need === 0
+        ? `You don't need the ${names(products)}. Remove ${have === 1 ? "it" : "them"}, or pick a layout with more heights.`
+        : `You need ${need} of the ${names(products)}, not ${have}. Lower the quantity, or pick a layout with more heights.`;
+  return {
+    gap: false,
+    issue: issue("layout-extra-height", "note", `${total} height speakers, ${L} uses ${heights}`, `${builtInCover(v, heights)} ${fix}`, opts),
+  };
 }
 
 function missingDetail(slot: SpeakerSlot, L: string, need: number, bed: number, subs: number, heights: number): string {
@@ -610,7 +678,7 @@ export function missingEssentials(v: BuildView): Issue[] {
         "warning",
         "Subwoofer needs a receiver or soundbar",
         `Nothing in the build sends a bass signal to the ${names(subs)}. Add ${v.soundbarLayout ? "a soundbar with a subwoofer output" : "a receiver with a sub output, or a soundbar that supports an external sub"}.`,
-        { slots: [v.soundbarLayout ? "soundbar" : "receiver", "subwoofer"], products: subs, guide: "subwoofer-placement" },
+        { slots: [v.soundbarLayout ? "soundbar" : "receiver"], products: subs, guide: "subwoofer-placement" },
       ),
     );
   }
@@ -623,7 +691,7 @@ export function missingEssentials(v: BuildView): Issue[] {
         "error",
         "Speakers need a receiver",
         `Passive speakers like the ${ps[0]!.name} need a receiver, or a processor plus amplifiers, to power them and decode surround sound.`,
-        { slots: ["receiver", ...slotsOf(v, ...ps)], products: ps, guide: "receiver-channels" },
+        { slots: ["receiver"], products: ps, guide: "receiver-channels" },
       ),
     );
   }

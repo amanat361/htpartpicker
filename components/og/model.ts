@@ -2,12 +2,13 @@
  * Catalog and build records to card data (./cards.tsx). Pure, so the routes, the tests and the
  * benchmark share one mapping. Photos come in already converted (renderPhoto / cachedPhoto).
  */
-import { keySpecs, layoutDescription, layoutLabel, SOUNDBAR_LAYOUT, type BuildLine } from '@/components/build/model'
+import { keySpecs, layoutLabel, type BuildLine } from '@/components/build/model'
 import type { FullProduct, LeanProduct } from '@/components/product/types'
 import { CATEGORY_BY_KEY } from '@/lib/catalog/categories'
-import { isCategory, SLOT_KEYS, SLOTS } from '@/lib/catalog/types'
+import { resolveFinish } from '@/lib/catalog/finish'
+import { isCategory, SLOT_KEYS } from '@/lib/catalog/types'
 import { formatNumber, formatPrice } from '@/lib/ui/format'
-import type { BuildCardData, CategoryCardData, HomeRow, ProductCardData } from './cards'
+import { buildPhotoBoxes, type BuildCardData, type CategoryCardData, type HomeRow, type ProductCardData } from './cards'
 
 /** Photo box sizes, so the photo is converted at the size it's drawn. */
 export const PHOTO_BOX = {
@@ -46,38 +47,56 @@ export function productCardData(p: FullProduct, photo: string | null): ProductCa
 
 const TILE_ORDER: readonly string[] = ['display', 'screen', 'soundbar', 'receiver', 'front', 'subwoofer', 'center']
 
-/** The four parts that say the most about a build, one per slot: display first, then sound. */
-export function buildTiles(lines: readonly BuildLine[]): BuildLine[] {
+/**
+ * A build's distinct parts, the ones that say the most first: one per slot (display, then sound),
+ * then the rest in build-list order. A speaker used in two places counts once here.
+ */
+export function rankParts(lines: readonly BuildLine[]): BuildLine[] {
   const order = (l: BuildLine) => {
     const i = TILE_ORDER.indexOf(l.slot)
     return i === -1 ? TILE_ORDER.length + SLOT_KEYS.indexOf(l.slot) : i
   }
-  const seen = new Set<string>()
-  return [...lines]
-    .sort((a, b) => order(a) - order(b))
-    .filter((l) => !seen.has(l.slot) && seen.add(l.slot))
-    .slice(0, 4)
+  const slots = new Set<string>()
+  const products = new Set<string>()
+  const first: BuildLine[] = []
+  const rest: BuildLine[] = []
+  for (const l of [...lines].sort((a, b) => order(a) - order(b))) {
+    if (products.has(l.product._id)) continue
+    products.add(l.product._id)
+    if (slots.has(l.slot)) rest.push(l)
+    else first.push(l)
+    slots.add(l.slot)
+  }
+  return [...first, ...rest]
+}
+
+export const BUILD_TILES = 4
+
+/** What the build card needs photos of, with each photo's box. */
+export function buildPhotos(parts: readonly BuildLine[]): { url: string | null; width: number; height: number }[] {
+  const tiles = parts.slice(0, BUILD_TILES)
+  const boxes = buildPhotoBoxes(tiles.length)
+  return tiles.map((l, i) => ({ url: resolveFinish(l.product, l.finish).imageUrl, ...boxes[i]! }))
 }
 
 export function buildCardData(
-  b: { title: string; layout: string; total: number; unpriced: number; parts: number; tiles: BuildLine[] },
+  b: { title: string; layout: string; total: number; unpriced: number; parts: number; ranked: readonly BuildLine[] },
   photos: (string | null)[]
 ): BuildCardData {
   const total = b.total > 0 ? formatPrice(b.total, 'whole') : null
   const parts = `${b.parts} ${b.parts === 1 ? 'part' : 'parts'}`
   return {
     title: b.title,
-    layout: layoutLabel(b.layout),
-    description: b.layout === SOUNDBAR_LAYOUT ? '' : layoutDescription(b.layout),
+    meta: `${layoutLabel(b.layout)} · ${parts}${b.unpriced > 0 && total ? `, ${b.unpriced} unpriced` : ''}`,
     total,
-    partsNote: b.unpriced > 0 && total ? `${parts}, ${b.unpriced} unpriced` : parts,
-    items: b.tiles.map((l, i) => ({
+    tiles: b.ranked.slice(0, BUILD_TILES).map((l, i) => ({
       photo: photos[i] ?? null,
+      name: l.product.name,
       category: l.product.category,
       specs: l.product.specs,
-      // Slot labels are plural ("Subwoofers"); one part reads singular.
-      label: l.qty > 1 ? SLOTS[l.slot]?.label : SLOTS[l.slot]?.label.replace(/s$/, ''),
     })),
+    parts: b.parts,
+    others: b.ranked.slice(BUILD_TILES).map((l) => l.product.name),
   }
 }
 

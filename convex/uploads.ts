@@ -143,7 +143,7 @@ export async function deletePhoto(ctx: MutationCtx, storageId: Id<"_storage">): 
  * Daily sweep (convex/crons.ts). Phase "rows": upload rows older than 24
  * hours with no build, and their files. Phase "files": files stored in the
  * last week (but over 24 hours ago, and after TRACKED_SINCE) that no upload
- * row or product points at. Works in batches, rescheduling itself.
+ * row, product or finish photo points at. Works in batches, rescheduling itself.
  */
 export const cleanupUploads = internalMutation({
   args: {
@@ -190,6 +190,11 @@ export const cleanupUploads = internalMutation({
         .withIndex("by_imageStorage", (q) => q.eq("imageStorageId", file._id))
         .first();
       if (product !== null) continue;
+      const finish = await ctx.db
+        .query("finishImages")
+        .withIndex("by_storage", (q) => q.eq("storageId", file._id))
+        .first();
+      if (finish !== null) continue;
       await ctx.storage.delete(file._id);
     }
     if (!page.isDone) {

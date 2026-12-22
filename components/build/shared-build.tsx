@@ -7,6 +7,7 @@ import { Copy, Link2, Lock, Pencil } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 import { useMemo, useState } from 'react'
 import { Button } from '@/components/catalyst/button'
+import { BuildRoom } from '@/components/room3d/build-room'
 import { EmptyState } from '@/components/ui/empty-state'
 import { Price } from '@/components/ui/price'
 import { Skeleton, LoadingRegion } from '@/components/ui/skeleton'
@@ -136,7 +137,10 @@ function SharedView({ view }: { view: View }) {
           {lines.length === 0 ? (
             <p className="border-y border-border py-10 text-center text-sm/6 text-fg-muted">No parts in this build yet.</p>
           ) : (
-            <SlotList layout={build.layout} lines={lines} issues={issues} />
+            <>
+              <BuildRoom layout={build.layout} lines={lines} room={build.room} />
+              <SlotList layout={build.layout} lines={lines} issues={issues} />
+            </>
           )}
           <FactsStrip layout={build.layout} lines={lines} summary={summary} room={build.room} editable={false} />
         </div>

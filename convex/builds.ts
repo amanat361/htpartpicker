@@ -11,9 +11,10 @@
 import { ConvexError, v } from "convex/values";
 import type { Doc, Id } from "./_generated/dataModel";
 import { mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
-import { DEFAULT_LAYOUT, isValidLayout, parseLayout, speakerSlotQty } from "../lib/catalog/layout";
+import { DEFAULT_LAYOUT, isValidLayout, neededSlotQty, parseLayout, type HeightLine } from "../lib/catalog/layout";
+import { findFinish } from "../lib/catalog/finish";
 import { SLOTS, productFitsSlot, unitsToBuy, type Slot } from "../lib/catalog/types";
-import { toLean, vLeanProduct } from "./products";
+import { toBuildProduct, vLeanProduct } from "./products";
 import { randomId, requireViewerId, viewerId } from "./lib/session";
 import { deletePhoto } from "./uploads";
 import { vBuild, vBuildItem, vRoom, vSlot, vVisibility } from "./schema";
@@ -73,16 +74,30 @@ function checkQty(slot: Slot, qty: number): number {
 
 type SpeakerSlot = "front" | "center" | "surround" | "rear" | "height";
 
-/** Speakers the layout puts in a speaker slot (0 = the layout doesn't use it). */
-function layoutQty(slot: Slot, layout: string): number {
-  const parsed = parseLayout(layout);
-  if (parsed === null || !SLOTS[slot].qtyIsSpeakers) return 0;
-  return Math.min(speakerSlotQty(parsed)[slot as SpeakerSlot], SLOTS[slot].maxQty);
+/** The build's lines with their products, for counting up-firing drivers built into the speakers. */
+async function heightLines(ctx: MutationCtx, items: Doc<"builds">["items"]): Promise<HeightLine[]> {
+  const out: HeightLine[] = [];
+  for (const { slot, qty, productId } of items) {
+    if (slot !== "front" && slot !== "surround" && slot !== "rear") continue;
+    const product = await ctx.db.get("products", productId);
+    if (product !== null) out.push({ slot, qty, product });
+  }
+  return out;
 }
 
-/** Default qty for a product added to a slot, given the build's layout. */
-function defaultQty(slot: Slot, layout: string): number {
-  const q = layoutQty(slot, layout);
+/**
+ * Speakers the layout needs in a speaker slot (0 = none): heights leave out the ones built into
+ * the other speakers.
+ */
+function layoutQty(slot: Slot, layout: string, lines: readonly HeightLine[]): number {
+  const parsed = parseLayout(layout);
+  if (parsed === null || !SLOTS[slot].qtyIsSpeakers) return 0;
+  return Math.min(neededSlotQty(parsed, lines)[slot as SpeakerSlot], SLOTS[slot].maxQty);
+}
+
+/** Default qty for a product added to a slot, given the build's layout and speakers. */
+function defaultQty(slot: Slot, layout: string, lines: readonly HeightLine[]): number {
+  const q = layoutQty(slot, layout, lines);
   return q > 0 ? q : SLOTS[slot].defaultQty;
 }
 
@@ -94,6 +109,13 @@ async function loadFittingProduct(ctx: MutationCtx, slot: Slot, productId: Id<"p
     fail("INVALID", `${product.name} doesn't fit ${SLOTS[slot].label}.`);
   }
   return product;
+}
+
+/** The finish's catalog name; throws when the product doesn't come in it. */
+export function checkFinish(product: Doc<"products">, finish: string): string {
+  const found = findFinish(product, finish);
+  if (found === undefined) fail("INVALID", `${product.name} doesn't come in that finish.`);
+  return found.name;
 }
 
 async function touch(ctx: MutationCtx, id: Id<"builds">, patch: Partial<Doc<"builds">>) {
@@ -151,7 +173,7 @@ async function viewOf(ctx: QueryCtx, build: Doc<"builds">, userId: Id<"users"> |
   const products = [];
   for (const id of ids) {
     const p = await ctx.db.get("products", id);
-    if (p !== null) products.push(await toLean(ctx, p));
+    if (p !== null) products.push(await toBuildProduct(ctx, p));
   }
   return { build, isOwner: build.ownerId === userId, products };
 }
@@ -272,10 +294,11 @@ export const setLayout = mutation({
   handler: async (ctx, { id, layout }) => {
     const build = await ownBuild(ctx, id);
     if (!isValidLayout(layout)) fail("INVALID", `Unknown layout ${layout}.`);
+    const lines = await heightLines(ctx, build.items);
     const items = build.items.map((item) => {
       if (!SLOTS[item.slot].qtyIsSpeakers) return item;
-      const before = layoutQty(item.slot, build.layout);
-      const after = layoutQty(item.slot, layout);
+      const before = layoutQty(item.slot, build.layout, lines);
+      const after = layoutQty(item.slot, layout, lines);
       // The new layout doesn't use this slot (5.1.4 -> 5.1): leave the qty
       // alone and let the compat engine flag the mismatch.
       if (after === 0) return item;
@@ -292,7 +315,8 @@ export const setLayout = mutation({
 /**
  * Put a product in a slot. Single slots replace what was there; multi slots
  * (subwoofer, source) append, or bump qty when the product is already there.
- * qty defaults from the slot and layout (heights 2 or 4, fronts 2...).
+ * qty defaults from the slot and layout (fronts 2, heights 2 or 4 less any built into the fronts...).
+ * Adding the product a slot already holds keeps its finish unless one is given.
  */
 export const addItem = mutation({
   args: {
@@ -300,28 +324,35 @@ export const addItem = mutation({
     slot: vSlot,
     productId: v.id("products"),
     qty: v.optional(v.number()),
+    finish: v.optional(v.string()),
   },
   returns: v.null(),
-  handler: async (ctx, { id, slot, productId, qty }) => {
+  handler: async (ctx, { id, slot, productId, qty, finish }) => {
     const build = await ownBuild(ctx, id);
-    await loadFittingProduct(ctx, slot, productId);
+    const product = await loadFittingProduct(ctx, slot, productId);
     const meta = SLOTS[slot];
     let items = build.items;
+    const chosen =
+      finish !== undefined
+        ? checkFinish(product, finish)
+        : items.find((i) => i.slot === slot && i.productId === productId)?.finish;
+    const withFinish = chosen === undefined ? {} : { finish: chosen };
+    const startQty = qty ?? defaultQty(slot, build.layout, slot === "height" ? await heightLines(ctx, items) : []);
     if (meta.multi) {
       const existing = items.find((i) => i.slot === slot && i.productId === productId);
       if (existing) {
         const next = checkQty(slot, existing.qty + (qty ?? 1));
-        items = items.map((i) => (i === existing ? { ...i, qty: next } : i));
+        items = items.map((i) => (i === existing ? { ...i, qty: next, ...withFinish } : i));
       } else {
-        items = [...items, { slot, productId, qty: checkQty(slot, qty ?? defaultQty(slot, build.layout)) }];
+        items = [...items, { slot, productId, qty: checkQty(slot, startQty), ...withFinish }];
       }
     } else {
-      const q = checkQty(slot, qty ?? defaultQty(slot, build.layout));
+      const q = checkQty(slot, startQty);
       const at = items.findIndex((i) => i.slot === slot);
       items =
         at === -1
-          ? [...items, { slot, productId, qty: q }]
-          : items.map((i, n) => (n === at ? { slot, productId, qty: q } : i));
+          ? [...items, { slot, productId, qty: q, ...withFinish }]
+          : items.map((i, n) => (n === at ? { slot, productId, qty: q, ...withFinish } : i));
     }
     if (items.length > MAX_ITEMS) fail("INVALID", "That's a lot of parts. Remove some first.");
     await touch(ctx, id, { items });
@@ -357,7 +388,32 @@ export const setQty = mutation({
   },
 });
 
-/** Swap one product for another in the same slot, keeping its quantity. */
+/** Choose the finish of a part in the build; null goes back to the default. */
+export const setFinish = mutation({
+  args: {
+    id: v.id("builds"),
+    slot: vSlot,
+    productId: v.id("products"),
+    finish: v.union(v.string(), v.null()),
+  },
+  returns: v.null(),
+  handler: async (ctx, { id, slot, productId, finish }) => {
+    const build = await ownBuild(ctx, id);
+    if (!build.items.some((i) => i.slot === slot && i.productId === productId)) {
+      fail("NOT_FOUND", "That part isn't in this build.");
+    }
+    const product = await ctx.db.get("products", productId);
+    if (product === null) fail("NOT_FOUND", "Product not found.");
+    const chosen = finish === null ? undefined : checkFinish(product, finish);
+    const items = build.items.map((i) =>
+      i.slot === slot && i.productId === productId ? { ...i, finish: chosen } : i,
+    );
+    await touch(ctx, id, { items });
+    return null;
+  },
+});
+
+/** Swap one product for another in the same slot, keeping its quantity but not its finish. */
 export const replaceItem = mutation({
   args: {
     id: v.id("builds"),
@@ -374,7 +430,7 @@ export const replaceItem = mutation({
     }
     const dupe = build.items.find((i) => i.slot === slot && i.productId === newProductId);
     let items = build.items.map((i) =>
-      i.slot === slot && i.productId === oldProductId ? { ...i, productId: newProductId } : i,
+      i.slot === slot && i.productId === oldProductId ? { slot, productId: newProductId, qty: i.qty } : i,
     );
     if (dupe) {
       // Multi slot already had the new product: merge quantities.
@@ -385,7 +441,7 @@ export const replaceItem = mutation({
         if (i.slot !== slot || i.productId !== newProductId) return [i];
         if (kept) return [];
         kept = true;
-        return [{ ...i, qty }];
+        return [{ ...i, qty, ...(dupe.finish === undefined ? {} : { finish: dupe.finish }) }];
       });
     }
     await touch(ctx, id, { items });

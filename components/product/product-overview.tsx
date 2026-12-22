@@ -1,6 +1,5 @@
 import { ChevronRight, ExternalLink } from 'lucide-react'
 import NextLink from 'next/link'
-import { ProductImage } from '@/components/browse/product-image'
 import { categoryHref } from '@/components/shell/nav'
 import { CATEGORY_BY_KEY } from '@/lib/catalog/categories'
 import type { Tier } from '@/lib/catalog/types'
@@ -40,23 +39,6 @@ export function Breadcrumb({ product }: { product: Pick<PageProduct, 'category' 
         </li>
       </ol>
     </nav>
-  )
-}
-
-/** Large product image on a quiet panel. */
-export function ProductHero({ product }: { product: PageProduct }) {
-  return (
-    <div className="aspect-[4/3] overflow-hidden rounded-2xl shadow-card">
-      <ProductImage
-        src={product.imageUrl}
-        alt={product.name}
-        category={product.category}
-        specs={product.specs}
-        size="fill"
-        priority
-        className="sm:p-10"
-      />
-    </div>
   )
 }
 

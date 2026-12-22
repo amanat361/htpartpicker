@@ -1,10 +1,10 @@
 /**
- * Self-host product images: download each product's source imageUrl,
- * normalize it and store it in Convex file storage (products.imageStorageId),
- * which the site then serves instead of hotlinking the retailer CDN
+ * Self-host product images: download each product's source imageUrl and the
+ * photo of each of its finishes, normalize them and store them in Convex file
+ * storage (products.imageStorageId, finishImages), which the site then serves instead of hotlinking the retailer CDN
  * (convex/lib/productImage.ts).
  *
- *   bun scripts/ingest-images.ts                 # products with no stored image (dev)
+ *   bun scripts/ingest-images.ts                 # photos with no stored copy, or whose source URL changed (dev)
  *   bun scripts/ingest-images.ts --force         # redo every product
  *   bun scripts/ingest-images.ts --slug lg-c6-oled-55 --slug sonos-arc   # only these
  *   bun scripts/ingest-images.ts --prod          # target the production deployment
@@ -141,7 +141,14 @@ async function upload(webp: Buffer): Promise<string> {
 
 // --- main ------------------------------------------------------------------
 
-type Source = { slug: string; imageUrl: string | null; hasStored: boolean };
+type Source = {
+  slug: string;
+  imageUrl: string | null;
+  /** The stored copy was made from the current URL. */
+  hasStored: boolean;
+  finishes: { imageUrl: string; hasStored: boolean }[];
+};
+type Photo = { slug: string; imageUrl: string; finish: boolean; hasStored: boolean };
 type Failure = { slug: string; imageUrl: string | null; reason: string };
 
 if (import.meta.main) {
@@ -152,9 +159,13 @@ if (import.meta.main) {
 
   const scoped = slugs.size > 0 ? all.filter((p) => slugs.has(p.slug)) : all;
   const noSource = scoped.filter((p) => p.imageUrl === null);
-  const todo = scoped.filter((p) => p.imageUrl !== null && (force || !p.hasStored));
+  const photos = scoped.flatMap((p): Photo[] => [
+    ...(p.imageUrl === null ? [] : [{ slug: p.slug, imageUrl: p.imageUrl, finish: false, hasStored: p.hasStored }]),
+    ...p.finishes.map((f) => ({ slug: p.slug, imageUrl: f.imageUrl, finish: true, hasStored: f.hasStored })),
+  ]);
+  const todo = photos.filter((p) => force || !p.hasStored);
   console.log(
-    `${scoped.length} products in scope: ${todo.length} to ingest, ${scoped.length - todo.length - noSource.length} already stored, ${noSource.length} without imageUrl.`,
+    `${scoped.length} products in scope, ${photos.length} photos (${photos.filter((p) => p.finish).length} of finishes): ${todo.length} to ingest, ${photos.length - todo.length} already stored. ${noSource.length} products without imageUrl.`,
   );
   urlsWanted = todo.length;
 
@@ -164,7 +175,7 @@ if (import.meta.main) {
   let done = 0;
 
   await pool(todo, CONCURRENCY, async (p) => {
-    const src = p.imageUrl!;
+    const src = p.imageUrl;
     try {
       let bytes: Buffer;
       try {
@@ -181,10 +192,14 @@ if (import.meta.main) {
       }
       if (Math.max(out.srcW, out.srcH) < 300) small.push(`${p.slug} (${out.srcW}x${out.srcH})`);
       const storageId = await upload(out.webp);
-      const res = await run<string>("images:setProductImage", { slug: p.slug, storageId });
-      if (res !== "ok") throw new Error(`setProductImage: ${res}`);
+      const res = await run<string>(p.finish ? "images:setFinishImage" : "images:setProductImage", {
+        slug: p.slug,
+        source: src,
+        storageId,
+      });
+      if (res !== "ok") throw new Error(`store: ${res}`);
       ok++;
-      console.log(`  OK ${p.slug}`);
+      console.log(`  OK ${p.slug}${p.finish ? " (finish)" : ""}`);
     } catch (e) {
       failures.push({ slug: p.slug, imageUrl: src, reason: (e as Error).message.split("\n")[0]! });
     }

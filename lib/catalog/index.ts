@@ -3,3 +3,4 @@ export * from "./types";
 export * from "./layout";
 export * from "./categories";
 export * from "./display";
+export * from "./finish";

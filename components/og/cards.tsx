@@ -5,8 +5,9 @@
  * Text sizes are picked by length (fitSize) and long strings are clipped on a word, because Satori
  * has no reliable multi-line clamp: a name never runs into the price under it.
  */
-import type { ReactNode } from 'react'
-import { Chip, clip, Eyebrow, fitSize, NavyPage, OG, PartImage, StageGrid, Wordmark, type StageItem } from './og'
+import type { CSSProperties, ReactNode } from 'react'
+import { Chip, clip, Eyebrow, fitSize, measure, NavyPage, OG, OG_SIZE, PartImage, StageGrid, Wordmark, type StageItem } from './og'
+import { wrapText } from './text'
 
 const DOMAIN = 'htpartpicker.com'
 
@@ -145,40 +146,170 @@ export function ProductCard(d: ProductCardData) {
 
 // ---------------------------------------------------------------------------------------------
 
+export type BuildPart = StageItem & { name: string }
+
 export type BuildCardData = {
   title: string
-  /** "5.1.2", "Soundbar". */
-  layout: string
-  /** "5 speakers, 1 sub, 2 height", empty for soundbars. */
-  description: string
+  /** "5.1.2 · 9 parts". */
+  meta: string
   total: string | null
-  partsNote: string
-  items: StageItem[]
+  /** Up to four parts shown with their photo. */
+  tiles: BuildPart[]
+  /** Names of the parts after those, most important first. */
+  others: string[]
+  /** All parts in the build, for "and 4 more". */
+  parts: number
 }
 
-/** /b/[shareId]: title, layout, total and up to four of its parts on the stage. */
+/**
+ * The build card's grid. The page splits in half across: the line under the title block runs on as
+ * the line between the photo rows. Captions sit at the bottom of their tile, and the layout line
+ * and the price share the baseline of the captions beside them.
+ */
+const BUILD = {
+  /** Left column. */
+  left: 552,
+  padLeft: 56,
+  padRight: 40,
+  half: 315,
+  /** Space around a tile's content. */
+  pad: 28,
+  caption: { size: 22, line: 28 },
+  /** From a half's bottom edge to the last caption line's bottom. */
+  bottom: 24,
+  row: { size: 22, line: 34, max: 5 },
+} as const
+
+type Box = { w: number; h: number }
+
+/** Tile sizes for 1 to 4 parts: one fills the stage, two stand side by side, three lead with a wide one. */
+function buildTileSizes(count: number): Box[] {
+  const w = OG_SIZE.width - BUILD.left
+  const wide = { w, h: BUILD.half }
+  const cell = { w: w / 2, h: BUILD.half }
+  if (count <= 1) return [{ w, h: OG_SIZE.height }]
+  if (count === 2) return [0, 1].map(() => ({ w: w / 2, h: OG_SIZE.height }))
+  return count === 3 ? [wide, cell, cell] : [cell, cell, cell, cell]
+}
+
+/** The photo box in each tile, so the routes convert photos at the size they're drawn. */
+export function buildPhotoBoxes(count: number): { width: number; height: number }[] {
+  return buildTileSizes(count).map(({ w, h }) => ({
+    width: w - BUILD.pad * 2,
+    height: h - BUILD.pad - BUILD.caption.line * 2 - BUILD.bottom - 16,
+  }))
+}
+
+function BuildTile({ part, box, photo, style }: { part: BuildPart; box: Box; photo: { width: number; height: number }; style?: CSSProperties }) {
+  const { size, line } = BUILD.caption
+  const { lines } = wrapText(part.name, 2, (t) => measure.medium(t, size) <= photo.width)
+  return (
+    <div
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        width: box.w,
+        height: box.h,
+        padding: `${BUILD.pad}px ${BUILD.pad}px ${BUILD.bottom}px`,
+        ...style,
+      }}
+    >
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', ...photo }}>
+        <PartImage photo={part.photo} category={part.category} specs={part.specs} {...photo} />
+      </div>
+      <div style={{ display: 'flex', flexDirection: 'column' }}>
+        {lines.map((t) => (
+          <div key={t} style={{ display: 'flex', fontSize: size, lineHeight: `${line}px`, fontWeight: 500, color: OG.stageInk, whiteSpace: 'nowrap' }}>
+            {t}
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function BuildStage({ tiles }: { tiles: BuildPart[] }) {
+  const boxes = buildTileSizes(tiles.length)
+  const photos = buildPhotoBoxes(tiles.length)
+  const line = `1px solid ${OG.stageLine}`
+  return (
+    <div style={{ display: 'flex', flexWrap: 'wrap', width: OG_SIZE.width - BUILD.left, height: OG_SIZE.height, backgroundColor: OG.stage }}>
+      {tiles.map((part, i) => {
+        const box = boxes[i]!
+        const topRow = box.h === BUILD.half && i < tiles.length - 2
+        const isLeft = tiles.length === 3 ? i === 1 : tiles.length > 1 && i % 2 === 0
+        return (
+          <BuildTile
+            key={i}
+            part={part}
+            box={box}
+            photo={photos[i]!}
+            style={{ ...(topRow ? { borderBottom: line } : {}), ...(isLeft ? { borderRight: line } : {}) }}
+          />
+        )
+      })}
+    </div>
+  )
+}
+
+/** /b/[shareId]: title, layout and part count, total, four parts by photo and name, the rest by name. */
 export function BuildCard(d: BuildCardData) {
+  const width = BUILD.left - BUILD.padLeft - BUILD.padRight
+  const spacing = (size: number) => size * -0.032
+  const titleAt = ([size, max]: readonly [number, number]) =>
+    wrapText(d.title, max, (t) => measure.semibold(t, size, spacing(size)) <= width)
+  // Size and lines, best first: one big line, then two, then three small ones.
+  const steps = [[64, 1], [56, 1], [56, 2], [48, 2], [42, 3], [38, 3]] as const
+  const step = steps.find((s) => titleAt(s).clean) ?? steps[steps.length - 1]!
+  const titleSize = step[0]
+
+  const { row } = BUILD
+  // The last row says how many are left, unless exactly the rest fits.
+  const listed = d.others.length > row.max ? d.others.slice(0, row.max - 1) : d.others
+  const more = d.others.length > listed.length ? d.parts - d.tiles.length - listed.length : 0
+
   return (
     <NavyPage>
-      <Column footer={<Footer left={d.total ? <Figure value={d.total} note={d.partsNote} /> : <Figure value={d.partsNote} size={40} />} />}>
-        <Eyebrow>Home theater build</Eyebrow>
-        <div style={{ display: 'flex', marginTop: 14 }}>
-          <Title
-            text={d.title}
-            max={60}
-            steps={[
-              [18, 68],
-              [30, 58],
-              [60, 48],
-            ]}
-          />
+      <div style={{ display: 'flex', flexDirection: 'column', width: BUILD.left, padding: `0 ${BUILD.padRight}px 0 ${BUILD.padLeft}px` }}>
+        <div
+          style={{
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            height: BUILD.half,
+            padding: `40px 0 ${BUILD.bottom}px`,
+            borderBottom: `1px solid ${d.tiles.length > 2 ? OG.line : 'transparent'}`,
+          }}
+        >
+          <Wordmark size={24} />
+          <div style={{ display: 'flex', flexDirection: 'column' }}>
+            {titleAt(step).lines.map((t) => (
+              <div
+                key={t}
+                style={{ display: 'flex', fontSize: titleSize, fontWeight: 600, lineHeight: 1.08, letterSpacing: spacing(titleSize), whiteSpace: 'nowrap' }}
+              >
+                {t}
+              </div>
+            ))}
+            <div style={{ display: 'flex', marginTop: 12, marginBottom: 1, fontSize: 26, lineHeight: `${BUILD.caption.line}px`, color: OG.muted }}>{d.meta}</div>
+          </div>
         </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginTop: 26 }}>
-          <Chip>{d.layout}</Chip>
-          {d.description && <div style={{ display: 'flex', fontSize: 25, color: OG.muted }}>{clip(d.description, 34)}</div>}
+        <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', height: BUILD.half, padding: `24px 0 ${BUILD.bottom}px` }}>
+          <div style={{ display: 'flex', flexDirection: 'column' }}>
+            {listed.map((name, i) => (
+              <div key={i} style={{ display: 'flex', fontSize: row.size, lineHeight: `${row.line}px`, color: OG.muted, whiteSpace: 'nowrap' }}>
+                {wrapText(name, 1, (t) => measure.regular(t, row.size) <= width).lines[0]}
+              </div>
+            ))}
+            {more > 0 && (
+              <div style={{ display: 'flex', fontSize: row.size, lineHeight: `${row.line}px`, color: OG.subtle }}>{`and ${more} more`}</div>
+            )}
+          </div>
+          <div style={{ display: 'flex', fontSize: 60, fontWeight: 600, lineHeight: '60px', letterSpacing: -1.8, marginBottom: -3 }}>{d.total ?? ''}</div>
         </div>
-      </Column>
-      {d.items.length > 0 && <StageGrid items={d.items} width={STAGE_W} height={630} />}
+      </div>
+      {d.tiles.length > 0 && <BuildStage tiles={d.tiles} />}
     </NavyPage>
   )
 }

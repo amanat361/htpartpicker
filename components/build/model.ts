@@ -7,14 +7,15 @@ import type { api } from '@/convex/_generated/api'
 import type { Doc, Id } from '@/convex/_generated/dataModel'
 import { CATEGORY_BY_KEY, sentenceCase } from '@/lib/catalog/categories'
 import { projectorResolution } from '@/lib/catalog/display'
-import { parseLayout, speakerSlotQty } from '@/lib/catalog/layout'
+import { builtInHeightLines, builtInHeights, neededSlotQty, parseLayout } from '@/lib/catalog/layout'
 import { lineCost } from '@/lib/build/cost'
 import { SLOTS, type Category, type Slot, type SoldAs } from '@/lib/catalog/types'
 
 /** A product row as the build queries return it (convex/products.ts `vLeanProduct`). */
 export type LeanProduct = NonNullable<FunctionReturnType<typeof api.products.getMany>[number]>
 
-export type BuildLine = { slot: Slot; qty: number; product: LeanProduct }
+/** `finish` is the chosen finish's name; unset means the default (lib/catalog/finish.ts). */
+export type BuildLine = { slot: Slot; qty: number; product: LeanProduct; finish?: string }
 
 export type BuildWithLines = Doc<'builds'> & { lines: BuildLine[] }
 
@@ -59,7 +60,7 @@ export function joinLines(build: Doc<'builds'>, products: readonly LeanProduct[]
   const lines: BuildLine[] = []
   for (const item of build.items) {
     const product = byId.get(item.productId)
-    if (product) lines.push({ slot: item.slot, qty: item.qty, product })
+    if (product) lines.push({ slot: item.slot, qty: item.qty, product, ...(item.finish ? { finish: item.finish } : {}) })
   }
   return lines
 }
@@ -99,8 +100,12 @@ export function totalsOf(lines: readonly BuildLine[]): Totals {
 
 export type SlotRow = {
   slot: Slot
-  /** Speakers (or subs) the layout calls for; 0 when it doesn't set a count. */
+  /** Speakers (or subs) still to choose for the layout; 0 when it doesn't set a count. */
   target: number
+  /** Heights: how many the up-firing drivers built into the ear-level speakers cover (not in `target`). */
+  builtIn: number
+  /** Heights: every one is built in, so an empty slot is done, not missing. */
+  covered: boolean
   /** Part of the layout (shown even when empty). False: optional, lives under "Add more" until filled. */
   required: boolean
   /** The slot holds parts but the layout doesn't use it (heights in a 5.1). */
@@ -125,7 +130,9 @@ export function slotRows(layout: string, lines: readonly BuildLine[]): { rows: S
   const display = bySlot.get('display')?.[0]
   const soundbar = layout === SOUNDBAR_LAYOUT
   const parsed = soundbar ? null : parseLayout(layout)
-  const qty = parsed ? speakerSlotQty(parsed) : null
+  const qty = parsed ? neededSlotQty(parsed, lines) : null
+  const heights = parsed?.heights ?? 0
+  const builtIn = Math.min(builtInHeights(lines), heights)
 
   const plan = new Map<Slot, { target: number; required: boolean }>()
   plan.set('display', { target: 1, required: true })
@@ -138,7 +145,7 @@ export function slotRows(layout: string, lines: readonly BuildLine[]): { rows: S
     plan.set('amplifier', { target: 1, required: false })
     for (const s of SPEAKER_SLOTS) {
       const n = qty ? Math.min(qty[s], SLOTS[s].maxQty) : 0
-      if (n > 0) plan.set(s, { target: n, required: true })
+      if (n > 0 || (s === 'height' && heights > 0)) plan.set(s, { target: n, required: true })
     }
     const subs = qty?.subwoofer ?? 0
     plan.set('subwoofer', { target: subs, required: subs > 0 })
@@ -160,12 +167,24 @@ export function slotRows(layout: string, lines: readonly BuildLine[]): { rows: S
     rows.push({
       slot: s,
       target: p?.target ?? 0,
+      builtIn: s === 'height' ? builtIn : 0,
+      covered: s === 'height' && builtIn > 0 && p?.target === 0,
       required: p?.required ?? false,
       unused: !p,
       lines: bySlot.get(s) ?? [],
     })
   }
   return { rows, addable }
+}
+
+/** The layout still needs a part here. */
+export function isMissing(row: SlotRow): boolean {
+  return row.lines.length === 0 && !row.unused && !row.covered
+}
+
+/** Names of the speakers with up-firing drivers built in: "Klipsch RP-8263FA". */
+export function builtInHeightNames(lines: readonly BuildLine[]): string {
+  return [...new Set(builtInHeightLines(lines).map((l) => l.product.name))].join(' and ')
 }
 
 // ---------------------------------------------------------------------------

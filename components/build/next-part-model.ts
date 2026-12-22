@@ -4,7 +4,7 @@
  * Pure, so next-part-model.test.ts covers every layout without React.
  */
 import { SLOTS, type Category, type Slot } from '@/lib/catalog/types'
-import { chooseHref, chooseLabel, slotCategories, slotRows, type BuildLine } from './model'
+import { chooseHref, chooseLabel, isMissing, slotCategories, slotRows, type BuildLine } from './model'
 
 export type NextChoice = {
   slot: Slot
@@ -49,7 +49,8 @@ export function nextParts(
       if (isOwned && row.lines.every((l) => isOwned(l.product._id))) owned++
       continue
     }
-    if (row.slot === justAdded) continue
+    // Heights built into the fronts count as filled: there is nothing to choose.
+    if (row.slot === justAdded || !isMissing(row)) continue
     const [first, ...rest] = slotCategories(row.slot)
     missing.push({
       slot: row.slot,

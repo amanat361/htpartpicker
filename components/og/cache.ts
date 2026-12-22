@@ -13,7 +13,7 @@ import type { FullProduct, LeanProduct } from '@/components/product/types'
 import { api } from '@/convex/_generated/api'
 import type { Category } from '@/lib/catalog/types'
 import { renderPhoto } from './og'
-import { buildTiles, HOME_PARTS } from './model'
+import { HOME_PARTS, rankParts } from './model'
 
 /**
  * A catalog photo as a JPEG data URI sized for its box, cached for days: catalog photos are
@@ -47,7 +47,7 @@ export async function categoryRows(category: Category): Promise<LeanProduct[] | 
   }
 }
 
-export type BuildSummary = { title: string; layout: string; total: number; unpriced: number; parts: number; tiles: BuildLine[] }
+export type BuildSummary = { title: string; layout: string; total: number; unpriced: number; parts: number; ranked: BuildLine[] }
 
 /**
  * What the build card shows, for builds the link opens without signing in (public and unlisted).
@@ -67,7 +67,7 @@ export async function buildSummary(shareId: string): Promise<BuildSummary | null
       total: totals.total,
       unpriced: totals.unpriced,
       parts: totals.parts,
-      tiles: buildTiles(lines),
+      ranked: rankParts(lines),
     }
   } catch {
     return null

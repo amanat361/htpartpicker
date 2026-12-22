@@ -2,7 +2,7 @@
  * Turns a BuildContext into the structured view every rule reads, plus the
  * small helpers rules share (spec accessors, issue builder, formatting).
  */
-import { parseLayout, speakerSlotQty, type ParsedLayout } from "../catalog/layout";
+import { builtInHeightLines, builtInHeights, neededSlotQty, parseLayout, type ParsedLayout } from "../catalog/layout";
 import type { Slot } from "../catalog/types";
 import type { BuildContext, BuildLine, GuideSlug, Issue, Product, Room, Severity } from "./types";
 
@@ -45,9 +45,16 @@ export type BuildView = {
   layout: ParsedLayout | null;
   /** The build is set up for a soundbar (layout "soundbar"); there is no channel layout. */
   soundbarLayout: boolean;
-  /** Speakers each slot needs for the layout; null when the layout is invalid. */
+  /**
+   * Speakers each slot needs for the layout; null when the layout is invalid. `height` leaves out
+   * the channels covered by built-in up-firing drivers (`builtInHeights`).
+   */
   need: Record<SpeakerSlot | "subwoofer", number> | null;
-  /** Bed + heights, or the speakers in the build when the layout is invalid. */
+  /** Height channels built into the fronts, surrounds and rears, one per speaker. */
+  builtInHeights: number;
+  /** The products those are built into. */
+  builtInHeightProducts: Product[];
+  /** Bed + heights (built-in ones too), or the channels the speakers take when the layout is invalid. */
   channelsNeeded: number;
   lines: BuildLine[];
   room?: Room;
@@ -81,7 +88,8 @@ export function buildView(ctx: BuildContext): BuildView {
   const lines = ctx.lines.filter((l) => l.qty > 0);
   const soundbarLayout = ctx.layout === SOUNDBAR_LAYOUT;
   const layout = soundbarLayout ? null : parseLayout(ctx.layout);
-  const need = layout ? speakerSlotQty(layout) : null;
+  const need = layout ? neededSlotQty(layout, lines) : null;
+  const builtIn = builtInHeights(lines);
   const inSlot = (slot: Slot) => lines.filter((l) => l.slot === slot);
   const qty = (slot: Slot) => inSlot(slot).reduce((s, l) => s + l.qty, 0);
   const first = (slot: Slot) => inSlot(slot)[0]?.product;
@@ -102,7 +110,9 @@ export function buildView(ctx: BuildContext): BuildView {
     layout,
     soundbarLayout,
     need,
-    channelsNeeded: layout ? layout.bed + layout.heights : soundbarLayout ? 0 : speakerCount,
+    builtInHeights: builtIn,
+    builtInHeightProducts: builtInHeightLines(lines).map((l) => l.product),
+    channelsNeeded: layout ? layout.bed + layout.heights : soundbarLayout ? 0 : speakerCount + builtIn,
     lines,
     room: ctx.room,
     display,

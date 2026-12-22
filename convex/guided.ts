@@ -14,6 +14,7 @@ import { CATEGORY_KEYS, SLOTS, productFitsSlot, type Slot } from "../lib/catalog
 import { toLean, vLeanProduct } from "./products";
 import { randomId, requireViewerId } from "./lib/session";
 import { SOUNDBAR_LAYOUT } from "./buildView";
+import { checkFinish } from "./builds";
 import { vBuildItem, vRoom } from "./schema";
 
 const SHARE_ID_LENGTH = 8;
@@ -87,7 +88,7 @@ export const createFromPlan = mutation({
 
     const seen = new Set<string>();
     const filled = new Set<Slot>();
-    const items: { slot: Slot; productId: Id<"products">; qty: number }[] = [];
+    const items: { slot: Slot; productId: Id<"products">; qty: number; finish?: string }[] = [];
     for (const item of args.items) {
       const meta = SLOTS[item.slot];
       if (!Number.isInteger(item.qty) || item.qty < 1 || item.qty > meta.maxQty) {
@@ -104,7 +105,12 @@ export const createFromPlan = mutation({
       }
       seen.add(key);
       filled.add(item.slot);
-      items.push({ slot: item.slot, productId: item.productId, qty: item.qty });
+      items.push({
+        slot: item.slot,
+        productId: item.productId,
+        qty: item.qty,
+        ...(item.finish === undefined ? {} : { finish: checkFinish(product, item.finish) }),
+      });
     }
 
     const shareId = await newShareId(ctx);

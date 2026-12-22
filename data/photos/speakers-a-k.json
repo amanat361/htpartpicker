@@ -1,0 +1,5559 @@
+{
+  "arendal-1723-bookshelf-s-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Bookshelf_S_0002_1723-S_Bookshelf_P1_SB-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Bookshelf_S_0002_1723-S_Bookshelf_P1_SB-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-bookshelf-s-thx/"
+    ]
+  },
+  "arendal-1723-center-s-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Center_S_0002_1723-S_Center_SB-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Center_S_0002_1723-S_Center_SB-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-center-s-thx/"
+    ]
+  },
+  "arendal-1723-center-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Series__0009_1723_Center_P1_GrilleOff_Matte_Black-1-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Series__0009_1723_Center_P1_GrilleOff_Matte_Black-1-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-center-thx/"
+    ]
+  },
+  "arendal-1723-monitor-s-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Monitor_S_0002_1723-S_Monitor_SB-1-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Monitor_S_0002_1723-S_Monitor_SB-1-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-monitor-s-thx/"
+    ]
+  },
+  "arendal-1723-monitor-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Monitor__0006_1723_Monitor_P1_GrilleOff_Matte_Black-1-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Monitor__0006_1723_Monitor_P1_GrilleOff_Matte_Black-1-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-monitor-thx/"
+    ]
+  },
+  "arendal-1723-surround-s-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Surround_S_0002_1723-S_Surround_SB-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Surround_S_0002_1723-S_Surround_SB-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-surround-s-thx/"
+    ]
+  },
+  "arendal-1723-surround-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Surround__0001_1723_Surround_P1_GrilleOff_Matte_Black-1-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Surround__0001_1723_Surround_P1_GrilleOff_Matte_Black-1-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-surround-thx/"
+    ]
+  },
+  "arendal-1723-tower-s-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Tower_S_0006_1723-S_Tower_SB-1-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Tower_S_0006_1723-S_Tower_SB-1-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-tower-s-thx/"
+    ]
+  },
+  "arendal-1723-tower-thx": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Tower_0011_1723_Tower_P1_GrilleOff_Matte_Black-1-2000.webp",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1723_Tower_0011_1723_Tower_P1_GrilleOff_Matte_Black-1-2000.webp"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1723-tower-thx/"
+    ]
+  },
+  "arendal-1961-bookshelf": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1961_Bookshelf__0003_1961_BookShelf_P1_B-2000.webp",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1961_Bookshelf__0003_1961_BookShelf_P1_B-2000.webp"
+      },
+      {
+        "name": "White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://arendalsound.com/uploads/2020/06/1961_Product_Overview_1000px_Bookshelf_P1_GrilleOff_White-1-1.png"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1961-bookshelf/"
+    ]
+  },
+  "arendal-1961-center": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1961_Center_0001_1961_Center_P1_B-2000.webp",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1961_Center_0001_1961_Center_P1_B-2000.webp"
+      },
+      {
+        "name": "White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://arendalsound.com/uploads/2020/06/1961_Product_Overview_1000px_Center_P1_GrilleOff_White-2.png"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1961-center/"
+    ]
+  },
+  "arendal-1961-monitor": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1961_Monitor_0001_1961_Monitor_P1_B-2000.webp",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1961_Monitor_0001_1961_Monitor_P1_B-2000.webp"
+      },
+      {
+        "name": "White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://arendalsound.com/uploads/2020/06/1961_Product_Overview_1000px_Monitor_P1_GrilleOff_White-1-1.png"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1961-monitor/"
+    ]
+  },
+  "arendal-1961-tower": {
+    "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1961_Tower_0001_1961_Tower_P1_B-2000.webp",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://arendalsound.com/uploads/2021/03/Product_Images_2000x2000px_1961_Tower_0001_1961_Tower_P1_B-2000.webp"
+      },
+      {
+        "name": "White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://arendalsound.com/uploads/2020/06/1961_Product_Overview_1000px_Tower_P1_GrilleOff_White-1-1.png"
+      }
+    ],
+    "sources": [
+      "https://arendalsound.com/product/1961-tower/"
+    ]
+  },
+  "bowers-wilkins-603-s2-anniversary-edition": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/1590755.jpg",
+    "finishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/1590755.jpg"
+      },
+      {
+        "name": "Matte White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2936/603S2AnniversaryEditionWhite.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/bowers-wilkins-tests/603-s2-anniversary-edition-testbericht.html",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-600-series-anniversary-edition-floorstanding-loudspeaker-in-matte-white---603-s2-anniversary-edition-mw-"
+    ]
+  },
+  "bowers-wilkins-603-s3": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#19191a",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw266ad0c9/bowers/PDP/603-S3/603-S3-Black/603-S3-Black_Image_1.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efefed",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw2cd5e83a/bowers/PDP/603-S3/603-S3-White/603-S3-White_Image_1.png"
+      },
+      {
+        "name": "Oak",
+        "hex": "#c2a27c",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwc8cd0765/bowers/PDP/603-S3/603-S3-Oak/603-S3-Oak_Image_1.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/x/300659.html"
+    ]
+  },
+  "bowers-wilkins-606-s2-anniversary-edition": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/71af2c93-bc65-4d0e-bd4a-7ed1eb67b670_272172f8-2fe9-4ffd-b698-6c1be168c5cf.jpg",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#19191a",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/71af2c93-bc65-4d0e-bd4a-7ed1eb67b670_272172f8-2fe9-4ffd-b698-6c1be168c5cf.jpg"
+      },
+      {
+        "name": "Oak",
+        "hex": "#c2a27c",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/d87b3817-ed60-4f53-8193-a1662028840f_04f5684b-713f-40c8-9b47-5f75a62d8477.jpg"
+      }
+    ],
+    "sources": [
+      "https://listenup.com/products/bowers-wilkins-606-anniversary-series-black-clearance-open-box",
+      "https://listenup.com/products/bowers-wilkins-606-anniversary-series-oak-clearance-open-box"
+    ]
+  },
+  "bowers-wilkins-607-s2-anniversary-edition": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/c84391a1-6840-4e00-8a7e-4a00e2f70da3.jpg",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#19191a",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/c84391a1-6840-4e00-8a7e-4a00e2f70da3.jpg"
+      },
+      {
+        "name": "Oak",
+        "hex": "#c2a27c",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/519837c3-7a32-47ae-845e-b1e93f5c4d86.jpg"
+      }
+    ],
+    "sources": [
+      "https://listenup.com/products/bowers-wilkins-607-s2-anniversary-edition-bookshelf-speaker-black-clearance-open-box",
+      "https://listenup.com/products/b-w-607-s2-anniversary-edition-bookshelf-speakers-clearance-open-box"
+    ]
+  },
+  "bowers-wilkins-607-s3": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#19191a",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw8f26112e/bowers/PDP/607-S3/607-S3-Black/607-S3-Black_Image_1.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efefed",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwc2f08743/bowers/PDP/607-S3/607-S3-White/607-S3-White_Image_1.png"
+      },
+      {
+        "name": "Oak",
+        "hex": "#c2a27c",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwa3fd7d3c/bowers/PDP/607-S3/607-S3-Oak/607-S3-Oak_Image_1.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/x/300661.html"
+    ]
+  },
+  "bowers-wilkins-683-2007": {
+    "imageUrl": "https://web.archive.org/web/20101107220904id_/http://www.bowers-wilkins.com/Images/Product/Default/large/683_Black-Ash_OFF.jpg",
+    "sources": [
+      "https://web.archive.org/web/20101107220904/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/600_Series/683.html"
+    ]
+  },
+  "bowers-wilkins-683-s2": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_683S2.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "bowers-wilkins-684-2007": {
+    "imageUrl": "https://web.archive.org/web/20101108000951id_/http://www.bowers-wilkins.com/Images/Product/Default/large/684_Black-Ash_OFF.jpg",
+    "sources": [
+      "https://web.archive.org/web/20101108000951/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/600_Series/684.html"
+    ]
+  },
+  "bowers-wilkins-684-s2": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_684S2.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "bowers-wilkins-685-2007": {
+    "imageUrl": "https://web.archive.org/web/20101107153650id_/http://www.bowers-wilkins.com/Images/Product/Default/large/685_Black-Ash_OFF.jpg",
+    "sources": [
+      "https://web.archive.org/web/20101107153650/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/600_Series/685.html"
+    ]
+  },
+  "bowers-wilkins-685-s2": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_685S2.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "bowers-wilkins-686-2007": {
+    "imageUrl": "https://web.archive.org/web/20101107220909id_/http://www.bowers-wilkins.com/Images/Product/Default/large/686_Black-Ash_OFF.jpg",
+    "sources": [
+      "https://web.archive.org/web/20101107220909/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/600_Series/686.html"
+    ]
+  },
+  "bowers-wilkins-702-s2": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/689578d8-6a29-42d6-80d0-242bacaf3563.jpg",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/689578d8-6a29-42d6-80d0-242bacaf3563.jpg"
+      }
+    ],
+    "sources": [
+      "https://listenup.com/products/bowers-wilkins-702-s2-tower-speaker-b-stock-gloss-black-clearance-open-box",
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/702-s2"
+    ]
+  },
+  "bowers-wilkins-702-s3": {
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw7efe2edd/bowers/PDP/702-S3/702-S3-Black/702-S3-Black_Image_1.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw71f5bbe2/bowers/PDP/702-S3/702-S3-Satin-White/702-S3-Satin-White_Image_1.png"
+      },
+      {
+        "name": "Mocha",
+        "hex": "#4a342b",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwccf2688e/bowers/PDP/702-S3/702-S3-Mocha/702-S3-Mocha_Image_1.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/x/300518.html"
+    ]
+  },
+  "bowers-wilkins-703-s2": {
+    "imageUrl": "https://web.archive.org/web/20220409012019id_/https://www.bowerswilkins.com/-/media/images/bw_nd_ecom/pdp/product-images-for-filtertab/700series/bw_700series_703s2.png",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://web.archive.org/web/20220409012019id_/https://www.bowerswilkins.com/-/media/images/bw_nd_ecom/pdp/product-images-for-filtertab/700series/bw_700series_703s2.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/703-s2"
+    ]
+  },
+  "bowers-wilkins-704-s2": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/db4b7f1e-dbf9-4384-9ddc-48a76b52ee55.jpg",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/db4b7f1e-dbf9-4384-9ddc-48a76b52ee55.jpg"
+      }
+    ],
+    "sources": [
+      "https://listenup.com/products/bowers-wilkins-704-s2-tower-speaker-b-stock-clearance-open-box",
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/704-s2"
+    ]
+  },
+  "bowers-wilkins-705-s2": {
+    "imageUrl": "https://web.archive.org/web/20220409012019id_/https://www.bowerswilkins.com/-/media/images/bw_nd_ecom/pdp/product-images-for-filtertab/700series/bw_700series_705s2.png",
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/x/150204.html"
+    ]
+  },
+  "bowers-wilkins-705-s3": {
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwafd635a0/bowers/PDP/705-S3/705-S3-Black/705-S3-Black_Image_1.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw29fff57b/bowers/PDP/705-S3/705-S3-Satin-White/705-S3-Satin-White_Image_1.png"
+      },
+      {
+        "name": "Mocha",
+        "hex": "#4a342b",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw73e1253f/bowers/PDP/705-S3/705-S3-Mocha/705-S3-Mocha_Image_1.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/x/300522.html"
+    ]
+  },
+  "bowers-wilkins-706-s2": {
+    "imageUrl": "https://web.archive.org/web/20220409012019id_/https://www.bowerswilkins.com/-/media/images/bw_nd_ecom/pdp/product-images-for-filtertab/700series/bw_700series_706s2.png",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://web.archive.org/web/20220409012019id_/https://www.bowerswilkins.com/-/media/images/bw_nd_ecom/pdp/product-images-for-filtertab/700series/bw_700series_706s2.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/706-s2"
+    ]
+  },
+  "bowers-wilkins-707-s2": {
+    "imageUrl": "https://web.archive.org/web/20220409012019id_/https://www.bowerswilkins.com/-/media/images/bw_nd_ecom/pdp/product-images-for-filtertab/700series/bw_700series_707s2.png",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://web.archive.org/web/20220409012019id_/https://www.bowerswilkins.com/-/media/images/bw_nd_ecom/pdp/product-images-for-filtertab/700series/bw_700series_707s2.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/707-s2"
+    ]
+  },
+  "bowers-wilkins-800-d3": {
+    "imageUrl": "https://web.archive.org/web/20160507044152id_/http://www.bowers-wilkins.com/Images/Product/Default/large/800_product.png",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://web.archive.org/web/20160507044152id_/http://www.bowers-wilkins.com/Images/Product/Alternative/shopexplore/800-gallery-B_GrillOff.jpg"
+      },
+      {
+        "name": "Rosenut",
+        "hex": "#7a3226",
+        "imageUrl": "https://web.archive.org/web/20160507044152id_/http://www.bowers-wilkins.com/Images/Product/Alternative/shopexplore/800-gallery-R_GrillOff.jpg"
+      }
+    ],
+    "sources": [
+      "https://web.archive.org/web/20160507044152/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/800_Series_Diamond/800-D3.html"
+    ]
+  },
+  "bowers-wilkins-802-d3": {
+    "imageUrl": "https://web.archive.org/web/20150911193721id_/http://www.bowers-wilkins.com/Images/Product/Default/large/802_product.png",
+    "sources": [
+      "https://web.archive.org/web/20150911193721/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/800_Series_Diamond/802-D3.html"
+    ]
+  },
+  "bowers-wilkins-803-d3": {
+    "imageUrl": "https://web.archive.org/web/20150911194044id_/http://www.bowers-wilkins.com/Images/Product/Default/large/803_product.png",
+    "sources": [
+      "https://web.archive.org/web/20150911194044/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/800_Series_Diamond/803-D3.html"
+    ]
+  },
+  "bowers-wilkins-804-d3": {
+    "imageUrl": "https://web.archive.org/web/20150911195820id_/http://www.bowers-wilkins.com/Images/Product/Default/large/804_product.png",
+    "sources": [
+      "https://web.archive.org/web/20150911195820/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/800_Series_Diamond/804-D3.html"
+    ]
+  },
+  "bowers-wilkins-805-d3": {
+    "imageUrl": "https://web.archive.org/web/20150911221549id_/http://www.bowers-wilkins.com/Images/Product/Default/large/805_product.png",
+    "sources": [
+      "https://web.archive.org/web/20150911221549/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/800_Series_Diamond/805-D3.html"
+    ]
+  },
+  "bowers-wilkins-ccm50": {
+    "dims": {
+      "widthIn": 7.9,
+      "heightIn": 7.9,
+      "depthIn": 3.1
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw9fcecebb/archive-manuals/eng_fp10341_ccm50_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm616": {
+    "dims": {
+      "widthIn": 9.1,
+      "heightIn": 9.1,
+      "depthIn": 4.1
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dwbce40a6a/archive-manuals/eng_fp22632_ccm-616_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm618": {
+    "dims": {
+      "widthIn": 11,
+      "heightIn": 11,
+      "depthIn": 4.3
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw7a9811eb/archive-manuals/eng_fp22675_ccm-618_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm626": {
+    "dims": {
+      "widthIn": 9.1,
+      "heightIn": 9.1,
+      "depthIn": 4.1
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw0dd7c962/archive-manuals/eng_fp22640_ccm-626_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm628": {
+    "dims": {
+      "widthIn": 11,
+      "heightIn": 11,
+      "depthIn": 4.3
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dwa56948c7/archive-manuals/eng_fp22683_ccm-628_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm636": {
+    "dims": {
+      "widthIn": 9.1,
+      "heightIn": 9.1,
+      "depthIn": 4.1
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw784d5004/archive-manuals/eng_fp22659_ccm-636_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm646s": {
+    "dims": {
+      "widthIn": 9.1,
+      "heightIn": 9.1,
+      "depthIn": 4.1
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dwf1361d76/archive-manuals/eng_fp22691_ccm-646s_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm65": {
+    "dims": {
+      "widthIn": 9.1,
+      "heightIn": 9.1,
+      "depthIn": 3.7
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dwa1f26841/archive-manuals/eng_fp10342_ccm65_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm663rd": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-CCM663RD.jpg",
+    "dims": {
+      "widthIn": 9.4,
+      "heightIn": 9.4,
+      "depthIn": 3.6
+    },
+    "sources": [
+      "https://www.abt.com/",
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw203e1645/archive-manuals/ccm663rd-information-sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm746s": {
+    "dims": {
+      "widthIn": 9.1,
+      "heightIn": 9.1,
+      "depthIn": 3.9
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dwd70539a8/archive-manuals/eng_fp22748_ccm-746s_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm80": {
+    "dims": {
+      "widthIn": 11,
+      "heightIn": 11,
+      "depthIn": 4
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw44d86b6d/archive-manuals/eng_fp10343_ccm80_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm816": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_CCM816.jpg",
+    "dims": {
+      "widthIn": 9,
+      "heightIn": 9,
+      "depthIn": 5.8
+    },
+    "sources": [
+      "https://www.abt.com/",
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw9fb93a7f/archive-manuals/eng_fp28163_ccm-816_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm817": {
+    "dims": {
+      "widthIn": 10.7,
+      "heightIn": 9.5,
+      "depthIn": 4
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw2ef694d4/archive-manuals/eng_fp22436_ccm-817_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-ccm818": {
+    "imageUrl": "https://web.archive.org/web/20110514021050id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CCM-818_Black_OFF.jpg",
+    "dims": {
+      "widthIn": 11,
+      "heightIn": 11,
+      "depthIn": 5.4
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw793cebcc/archive-manuals/eng_fp24391_ccm-818_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cm-centre": {
+    "imageUrl": "https://web.archive.org/web/20101108001102id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM-Centre_Gloss-Black_OFF.jpg",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://web.archive.org/web/20101108001102id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM-Centre_Gloss-Black_OFF.jpg"
+      },
+      {
+        "name": "Rosenut",
+        "hex": "#7a3226",
+        "imageUrl": "https://web.archive.org/web/20101108001102id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM-Centre_Rosenut_OFF.jpg"
+      },
+      {
+        "name": "Wenge",
+        "hex": "#3b2b24",
+        "imageUrl": "https://web.archive.org/web/20101108001102id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM-Centre_Wenge_OFF.jpg"
+      }
+    ],
+    "sources": [
+      "https://web.archive.org/web/20101108001102/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/CM_Series/CM-Centre.html"
+    ]
+  },
+  "bowers-wilkins-cm-centre-2": {
+    "imageUrl": "https://web.archive.org/web/20101108001057id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM-Centre-2_Gloss-Black_OFF.jpg",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://web.archive.org/web/20101108001057id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM-Centre-2_Gloss-Black_OFF.jpg"
+      },
+      {
+        "name": "Rosenut",
+        "hex": "#7a3226",
+        "imageUrl": "https://web.archive.org/web/20101108001057id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM-Centre-2_Rosenut_OFF.jpg"
+      },
+      {
+        "name": "Wenge",
+        "hex": "#3b2b24",
+        "imageUrl": "https://web.archive.org/web/20101108001057id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM-Centre-2_Wenge_OFF.jpg"
+      }
+    ],
+    "sources": [
+      "https://web.archive.org/web/20101108001057/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/CM_Series/CM-Centre-2.html"
+    ]
+  },
+  "bowers-wilkins-cm1": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/66/66945.jpg",
+    "sources": [
+      "https://web.archive.org/web/20101107220951/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/CM_Series/CM1.html",
+      "https://www.testberichte.de/p/b-w-bowers-wilkins-tests/cm1-testbericht.html"
+    ]
+  },
+  "bowers-wilkins-cm5": {
+    "imageUrl": "https://web.archive.org/web/20101108001108id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM5_Gloss-Black_OFF.jpg",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://web.archive.org/web/20101108001108id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CM5_Gloss-Black_OFF.jpg"
+      }
+    ],
+    "sources": [
+      "https://web.archive.org/web/20101108001108/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/CM_Series/CM5.html"
+    ]
+  },
+  "bowers-wilkins-cwm-cinema-6": {
+    "imageUrl": "https://web.archive.org/web/20110301004956id_/http://www.bowers-wilkins.com/Images/Product/Default/large/CWM-CINEMA-6_Black_OFF.jpg",
+    "dims": {
+      "depthIn": 3.6
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw139085c7/archive-manuals/eng_fp27049_cwm-cinema-6_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm-ds8": {
+    "dims": {
+      "widthIn": 11.6,
+      "heightIn": 20.6,
+      "depthIn": 3.6
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw4dfc5a8e/archive-manuals/eng_fp23875_cwm-ds8_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm-lcr7": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_CWMLCR7.jpg",
+    "dims": {
+      "widthIn": 6.9,
+      "heightIn": 24.6,
+      "depthIn": 3.9
+    },
+    "sources": [
+      "https://www.abt.com/",
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw02bdbaef/archive-manuals/eng_fp23859_cwm-lcr7_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm500": {
+    "dims": {
+      "widthIn": 6.9,
+      "heightIn": 9,
+      "depthIn": 3.3
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dwc4e78803/archive-manuals/eng_fp10344_cwm500_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm6160": {
+    "dims": {
+      "depthIn": 3.5
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw90be6b65/archive-manuals/eng_fp22705_cwm-6160_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm6260": {
+    "dims": {
+      "depthIn": 3.7
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw7a39779f/archive-manuals/eng_fp22713_cwm-6260_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm650": {
+    "dims": {
+      "widthIn": 8.5,
+      "heightIn": 12.2,
+      "depthIn": 3.3
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dwf63a4406/archive-manuals/eng_fp10345_cwm650_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm800": {
+    "dims": {
+      "widthIn": 10,
+      "heightIn": 14.6,
+      "depthIn": 3.7
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw2a573b75/archive-manuals/eng_fp10346_cwm800_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm8180": {
+    "dims": {
+      "widthIn": 11.6,
+      "heightIn": 20.6,
+      "depthIn": 3.6
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw45d0d3c8/archive-manuals/eng_fp23863_cwm-8180_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-cwm8i": {
+    "dims": {
+      "depthIn": 3.4
+    },
+    "sources": [
+      "https://www.bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_europe_shared/default/dw2f124252/archive-manuals/eng_ft00044_cwm8i_info_sheet.pdf"
+    ]
+  },
+  "bowers-wilkins-htm1-d3": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2844/HTM1-D3.png",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2844/HTM1-D3.png"
+      },
+      {
+        "name": "Rosenut",
+        "hex": "#7a3226",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2818/HTM1.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2816/HTM1.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-800-series-diamond-htm1-d3",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-800-series-diamond-3-way-optimized-matrix-vented-box-system-htm1-d3-rn-",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-800-series-diamond-3-way-optimized-matrix-vented-box-system-htm1-d3-w-"
+    ]
+  },
+  "bowers-wilkins-htm2-d3": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2846/HTM2_D3.jpg",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2846/HTM2_D3.jpg"
+      },
+      {
+        "name": "Rosenut",
+        "hex": "#7a3226",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2821/htm2.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2819/htm2.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-800-series-diamond-3-way-optimized-matrix-vented-box-system-htm2-d3",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-800-series-diamond-3-way-optimized-matrix-vented-box-system-htm2-d3-rn-",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-800-series-diamond-3-way-optimized-matrix-vented-box-system-htm2-d3-w-"
+    ]
+  },
+  "bowers-wilkins-htm6-s3": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#19191a",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw40d15437/bowers/PDP/HTM6-S3/HTM6-S3-Black/HTM6-S3-Black_Image_1.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efefed",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwb25ecf57/bowers/PDP/HTM6-S3/HTM6-S3-White/HTM6-S3-White_Image_1.png"
+      },
+      {
+        "name": "Oak",
+        "hex": "#c2a27c",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw3bba5796/bowers/PDP/HTM6-S3/HTM6-S3-Oak/HTM6-S3-Oak_Image_1.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/x/300662.html"
+    ]
+  },
+  "bowers-wilkins-htm61-2007": {
+    "imageUrl": "https://web.archive.org/web/20101107220919id_/http://www.bowers-wilkins.com/Images/Product/Default/large/HTM61_Black-Ash_OFF.jpg",
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://web.archive.org/web/20101107220919id_/http://www.bowers-wilkins.com/Images/Product/Default/large/HTM61_Black-Ash_OFF.jpg"
+      }
+    ],
+    "sources": [
+      "https://web.archive.org/web/20101107220919/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/600_Series/HTM61.html"
+    ]
+  },
+  "bowers-wilkins-htm61-s2": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_HTM61S2.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "bowers-wilkins-htm62-2007": {
+    "imageUrl": "https://web.archive.org/web/20101107220924id_/http://www.bowers-wilkins.com/Images/Product/Default/large/HTM62_Black-Ash_OFF.jpg",
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://web.archive.org/web/20101107220924id_/http://www.bowers-wilkins.com/Images/Product/Default/large/HTM62_Black-Ash_OFF.jpg"
+      }
+    ],
+    "sources": [
+      "https://web.archive.org/web/20101107220924/http://www.bowers-wilkins.com:80/Speakers/Home_Audio/600_Series/HTM62.html"
+    ]
+  },
+  "bowers-wilkins-htm71-s2": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2979/htm71_1.jpg",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2979/htm71_1.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2985/htm71_1.jpg"
+      },
+      {
+        "name": "Rosenut",
+        "hex": "#7a3226",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2992/htm71_1.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/htm71-s2",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-center-channel-speaker---htm71-s2-B",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-center-channel-speaker---htm71-s2-w-",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-center-channel-speaker---htm71-s2-rn-"
+    ]
+  },
+  "bowers-wilkins-htm71-s3": {
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw4d9b2b85/bowers/PDP/HTM71-S3/HTM71-S3-Black/HTM71-S3-Black_Image_1.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwbed4688a/bowers/PDP/HTM71-S3/HTM71-S3-Satin-White/HTM71-S3-Satin-White_Image_1.png"
+      },
+      {
+        "name": "Mocha",
+        "hex": "#4a342b",
+        "imageUrl": "https://www.bowerswilkins.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwe071f9fb/bowers/PDP/HTM71-S3/HTM71-S3-Mocha/HTM71-S3-Mocha_Image_1.png"
+      }
+    ],
+    "sources": [
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/x/300498.html"
+    ]
+  },
+  "bowers-wilkins-htm72-s2": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2722/htm7_1.jpg",
+    "finishes": [
+      {
+        "name": "Gloss Black",
+        "hex": "#0f0f10",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2722/htm7_1.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2726/htm7_1.jpg"
+      },
+      {
+        "name": "Rosenut",
+        "hex": "#7a3226",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/2728/htm7_1.jpg"
+      }
+    ],
+    "sources": [
+      "https://listenup.com/products/bowers-wilkins-htm72-s2-center-channel-speaker-clearance-open-box",
+      "https://www.bowerswilkins.com/en-us/product/loudspeakers/htm72-s2",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-center-channel-speaker---htm72-s2",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-center-channel-speaker---htm72-s2-w-",
+      "https://www.fmaudiovideo.com/products/view/bowers-wilkins-center-channel-speaker---htm72-s2-rn-"
+    ]
+  },
+  "dali-oberon-1": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022330/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%201/OBERON_1_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022330/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%201/OBERON_1_white.png"
+      },
+      {
+        "name": "Dark Walnut",
+        "hex": "#4f3527",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022328/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%201/OBERON_1_dark_walnut.png"
+      },
+      {
+        "name": "Light Oak",
+        "hex": "#c8a67c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022332/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%201/OBERON_1_light_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 6.38,
+      "heightIn": 10.79,
+      "depthIn": 9.21
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/oberon/oberon-1/"
+    ]
+  },
+  "dali-oberon-3": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022353/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%203/OBERON_3_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022353/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%203/OBERON_3_white.png"
+      },
+      {
+        "name": "Dark Walnut",
+        "hex": "#4f3527",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022353/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%203/OBERON_3_dark_walnut.png"
+      },
+      {
+        "name": "Light Oak",
+        "hex": "#c8a67c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022355/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%203/OBERON_3_light_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.87,
+      "heightIn": 13.78,
+      "depthIn": 12.4
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/oberon/oberon-3/"
+    ]
+  },
+  "dali-oberon-5": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022387/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%205/OBERON_5_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022387/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%205/OBERON_5_white.png"
+      },
+      {
+        "name": "Dark Walnut",
+        "hex": "#4f3527",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022388/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%205/OBERON_5_dark_walnut.png"
+      },
+      {
+        "name": "Light Oak",
+        "hex": "#c8a67c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022388/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%205/OBERON_5_light_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 6.38,
+      "heightIn": 32.68,
+      "depthIn": 11.14
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/oberon/oberon-5/"
+    ]
+  },
+  "dali-oberon-7": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022431/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%207/OBERON_7_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022430/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%207/OBERON_7_white.png"
+      },
+      {
+        "name": "Dark Walnut",
+        "hex": "#4f3527",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022431/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%207/OBERON_7_dark_walnut.png"
+      },
+      {
+        "name": "Light Oak",
+        "hex": "#c8a67c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022432/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%207/OBERON_7_light_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.87,
+      "heightIn": 39.96,
+      "depthIn": 13.39
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/oberon/oberon-7/"
+    ]
+  },
+  "dali-oberon-9": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022471/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%209/OBERON_9_black_ash.png"
+      },
+      {
+        "name": "Dark Walnut",
+        "hex": "#4f3527",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022473/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%209/OBERON_9_dark_walnut.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 10.24,
+      "heightIn": 46.14,
+      "depthIn": 15.98
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/oberon/oberon-9/"
+    ]
+  },
+  "dali-oberon-on-wall": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022576/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%20ON-WALL/OBERON_ON-WALL_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022577/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%20ON-WALL/OBERON_ON-WALL_white.png"
+      },
+      {
+        "name": "Dark Walnut",
+        "hex": "#4f3527",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022579/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%20ON-WALL/OBERON_ON-WALL_dark_walnut.png"
+      },
+      {
+        "name": "Light Oak",
+        "hex": "#c8a67c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022578/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%20ON-WALL/OBERON_ON-WALL_light_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 9.65,
+      "heightIn": 15.16,
+      "depthIn": 4.72
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/oberon/oberon-on-wall/"
+    ]
+  },
+  "dali-oberon-vokal": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022643/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%20VOKAL/OBERON_VOKAL_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022641/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%20VOKAL/OBERON_VOKAL_white.png"
+      },
+      {
+        "name": "Dark Walnut",
+        "hex": "#4f3527",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022642/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%20VOKAL/OBERON_VOKAL_dark_walnut.png"
+      },
+      {
+        "name": "Light Oak",
+        "hex": "#c8a67c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685022643/Storyblok/Images/Products/Loudspeakers/OBERON/OBERON%20VOKAL/OBERON_VOKAL_light_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 17.36,
+      "heightIn": 6.34,
+      "depthIn": 11.61
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/oberon/oberon-vokal/"
+    ]
+  },
+  "dali-opticon-1-mk2": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1701093782/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%201%20MK2/OPTICON_1_MK2_black_ash.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685028900/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%201%20MK2/OPTICON_1_MK2_satin_white.png"
+      },
+      {
+        "name": "Tobacco Oak",
+        "hex": "#43342c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685028900/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%201%20MK2/OPTICON_1_MK2_tobacco_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 5.98,
+      "heightIn": 10.28,
+      "depthIn": 9.09
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/opticon-mk2/opticon-1-mk2/",
+      "https://www.hifi-regler.de/p/dali-opticon-1-mkii.html"
+    ]
+  },
+  "dali-opticon-2-mk2": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1701093808/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%202%20MK2/OPTICON_2_MK2_black_ash.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029426/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%202%20MK2/OPTICON_2_MK2_satin_white.png"
+      },
+      {
+        "name": "Tobacco Oak",
+        "hex": "#43342c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029426/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%202%20MK2/OPTICON_2_MK2_tobacco_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.68,
+      "heightIn": 13.82,
+      "depthIn": 11.69
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/opticon-mk2/opticon-2-mk2/",
+      "https://www.hifi-regler.de/p/dali-opticon-2-mkii.html"
+    ]
+  },
+  "dali-opticon-6-mk2": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1701093835/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%206%20MK2/OPTICON_6_MK2_black_ash.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029445/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%206%20MK2/OPTICON_6_MK2_satin_white.png"
+      },
+      {
+        "name": "Tobacco Oak",
+        "hex": "#43342c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029445/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%206%20MK2/OPTICON_6_MK2_tobacco_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.68,
+      "heightIn": 39.41,
+      "depthIn": 12.99
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/opticon-mk2/opticon-6-mk2/",
+      "https://www.hifi-regler.de/p/dali-opticon-6-mkii.html"
+    ]
+  },
+  "dali-opticon-8-mk2": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1701088079/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%208%20MK2/OPTICON_8_MK2_black_ash.png"
+      },
+      {
+        "name": "Tobacco Oak",
+        "hex": "#43342c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029509/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%208%20MK2/OPTICON_8_MK2_tobacco_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 9.49,
+      "heightIn": 44.92,
+      "depthIn": 17.72
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/opticon-mk2/opticon-8-mk2/",
+      "https://www.hifi-regler.de/p/dali-opticon-8-mkii.html"
+    ]
+  },
+  "dali-opticon-lcr-mk2": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1701093867/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%20LCR%20MK2/OPTICON_LCR_MK2_black_ash.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029535/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%20LCR%20MK2/OPTICON_LCR_MK2_satin_white.png"
+      },
+      {
+        "name": "Tobacco Oak",
+        "hex": "#43342c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029538/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%20LCR%20MK2/OPTICON_LCR_MK2_tobacco_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 11.22,
+      "heightIn": 18.98,
+      "depthIn": 5.04
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/opticon-mk2/opticon-lcr-mk2/",
+      "https://www.hifi-regler.de/p/dali-opticon-lcr-mkii.html"
+    ]
+  },
+  "dali-opticon-vokal-mk2": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1701093898/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%20VOKAL%20MK2/OPTICON_VOKAL_MK2_black_ash.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029600/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%20VOKAL%20MK2/OPTICON_VOKAL_MK2_satin_white.png"
+      },
+      {
+        "name": "Tobacco Oak",
+        "hex": "#43342c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685029600/Storyblok/Images/Products/Loudspeakers/OPTICON%20MK2/OPTICON%20VOKAL%20MK2/OPTICON_VOKAL_MK2_tobacco_oak.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 17.13,
+      "heightIn": 7.91,
+      "depthIn": 12.28
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/opticon-mk2/opticon-vokal-mk2/",
+      "https://www.hifi-regler.de/p/dali-opticon-vokal-mkii.html"
+    ]
+  },
+  "dali-rubicon-2": {
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105628/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%202/RUBICON-2_black.png"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105626/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%202/RUBICON-2_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105630/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%202/RUBICON-2_walnut.png"
+      },
+      {
+        "name": "Natural Walnut",
+        "hex": "#7a5238",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687246036/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%202/RUBICON_2_natural_walnut.png"
+      },
+      {
+        "name": "Rosso",
+        "hex": "#6b1f1c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105647/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%202/RUBICON_2_rosso.png"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#3f1c1d",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687246037/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%202/RUBICON_2_maroon.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.68,
+      "heightIn": 13.78,
+      "depthIn": 13.19
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/rubicon/rubicon-2/"
+    ]
+  },
+  "dali-rubicon-5": {
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105683/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%205/RUBICON-5_black.png"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105683/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%205/RUBICON-5_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105685/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%205/RUBICON-5_walnut.png"
+      },
+      {
+        "name": "Rosso",
+        "hex": "#6b1f1c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105664/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%205/RUBICON_5_rosso.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.68,
+      "heightIn": 35.04,
+      "depthIn": 13.31
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/rubicon/rubicon-5/"
+    ]
+  },
+  "dali-rubicon-6": {
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105727/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%206/RUBICON-6_black.png"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105727/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%206/RUBICON-6_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105729/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%206/RUBICON-6_walnut.png"
+      },
+      {
+        "name": "Natural Walnut",
+        "hex": "#7a5238",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687246000/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%206/RUBICON_6_natural_walnut.png"
+      },
+      {
+        "name": "Rosso",
+        "hex": "#6b1f1c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685105708/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%206/RUBICON_6_rosso.png"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#3f1c1d",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687246003/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%206/RUBICON_6_maroon.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.87,
+      "heightIn": 38.98,
+      "depthIn": 14.96
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/rubicon/rubicon-6/"
+    ]
+  },
+  "dali-rubicon-8": {
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107038/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%208/RUBICON_8_black.png"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107038/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%208/RUBICON_8_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107043/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%208/RUBICON_8_walnut.png"
+      },
+      {
+        "name": "Natural Walnut",
+        "hex": "#7a5238",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687245978/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%208/RUBICON_8_natural_walnut.png"
+      },
+      {
+        "name": "Rosso",
+        "hex": "#6b1f1c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107043/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%208/RUBICON_8_rosso.png"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#3f1c1d",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687245974/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%208/RUBICON_8_maroon.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 8.66,
+      "heightIn": 43.31,
+      "depthIn": 17.48
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/rubicon/rubicon-8/"
+    ]
+  },
+  "dali-rubicon-lcr": {
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107068/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20LCR/RUBICON_LCR_black.png"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107068/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20LCR/RUBICON_LCR_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107076/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20LCR/RUBICON_LCR_walnut.png"
+      },
+      {
+        "name": "Natural Walnut",
+        "hex": "#7a5238",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687245945/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20LCR/RUBICON_LCR_natural_walnut.png"
+      },
+      {
+        "name": "Rosso",
+        "hex": "#6b1f1c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107076/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20LCR/RUBICON_LCR_rosso.png"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#3f1c1d",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687245948/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20LCR/RUBICON_LCR_maroon.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 10.94,
+      "heightIn": 18.31,
+      "depthIn": 5.59
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/rubicon/rubicon-lcr/"
+    ]
+  },
+  "dali-rubicon-vokal": {
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107113/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20VOKAL/RUBICON_VOKAL_black.png"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107108/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20VOKAL/RUBICON_VOKAL_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107112/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20VOKAL/RUBICON_VOKAL_walnut.png"
+      },
+      {
+        "name": "Natural Walnut",
+        "hex": "#7a5238",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687245878/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20VOKAL/RUBICON_VOKAL_natural_walnut.png"
+      },
+      {
+        "name": "Rosso",
+        "hex": "#6b1f1c",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685107112/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20VOKAL/RUBICON_VOKAL_rosso.png"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#3f1c1d",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1687245889/Storyblok/Images/Products/Loudspeakers/RUBICON/RUBICON%20VOKAL/RUBICON_VOKAL_maroon.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 22.87,
+      "heightIn": 7.76,
+      "depthIn": 15.75
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/rubicon/rubicon-vokal/"
+    ]
+  },
+  "dali-spektor-1": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450912/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%201/SPEKTOR_1_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450913/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%201/SPEKTOR_1_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450927/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%201/SPEKTOR_1_walnut.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 5.51,
+      "heightIn": 9.33,
+      "depthIn": 7.68
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/spektor/spektor-1/"
+    ]
+  },
+  "dali-spektor-2": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450879/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%202/SPEKTOR_2_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450877/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%202/SPEKTOR_2_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450892/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%202/SPEKTOR_2_walnut.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 6.69,
+      "heightIn": 11.5,
+      "depthIn": 9.37
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/spektor/spektor-2/"
+    ]
+  },
+  "dali-spektor-6": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450848/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%206/SPEKTOR_6_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450839/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%206/SPEKTOR_6_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450849/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%206/SPEKTOR_6_walnut.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.68,
+      "heightIn": 38.27,
+      "depthIn": 12.32
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/spektor/spektor-6/"
+    ]
+  },
+  "dali-spektor-vokal": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1c1b1b",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450810/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%20VOKAL/SPEKTOR_VOKAL_black_ash.png"
+      },
+      {
+        "name": "White",
+        "hex": "#efeeea",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450801/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%20VOKAL/SPEKTOR_VOKAL_white.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6a4733",
+        "imageUrl": "https://res.cloudinary.com/dalispeakers/image/upload/w_1000/v1685450811/Storyblok/Images/Products/Loudspeakers/SPEKTOR/SPEKTOR%20VOKAL/SPEKTOR_VOKAL_walnut.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 17.13,
+      "heightIn": 5.98,
+      "depthIn": 8.03
+    },
+    "sources": [
+      "https://www.dali-speakers.com/en/products/discontinued/spektor/spektor-vokal/"
+    ]
+  },
+  "definitive-technology-a90": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw3c408d05/definitive/archive-pdp/definitive_technology_component_height_module_speaker_a90_studio_002_24052021.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112001.html"
+    ]
+  },
+  "definitive-technology-bp-8020st": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/8659/BP-8020ST.jpg",
+    "sources": [
+      "https://www.abt.com/",
+      "https://www.fmaudiovideo.com/products/view/definitive-technology-floor-standing-bipolar-supertower-loudspeaker-with-built-in-powered-subwoofer--890"
+    ]
+  },
+  "definitive-technology-bp-8040st": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/8658/BP-8040ST.jpg",
+    "sources": [
+      "https://www.testberichte.de/p/definitive-technology-tests/bp-8040st-testbericht.html",
+      "https://www.fmaudiovideo.com/products/view/definitive-technology-floor-standing-bipolar-supertower-loudspeaker-with-built-in-powered-subwoofer--889"
+    ]
+  },
+  "definitive-technology-bp-8060st": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/8656/BP8060ST.jpg",
+    "sources": [
+      "https://www.abt.com/",
+      "https://www.fmaudiovideo.com/products/view/definitive-technology-floor-standing-bipolar-supertower-loudspeaker-with-built-in-powered-subwoofer--887"
+    ]
+  },
+  "definitive-technology-bp-8080st": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_BP8080ST.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "definitive-technology-bp9020": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw5cdd87ab/definitive/archive-pdp/bp9020_studio_001_25052023.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112021.html"
+    ]
+  },
+  "definitive-technology-bp9040": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw269cd41a/definitive/archive-pdp/bp9040_studio_001_25052023.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112022.html"
+    ]
+  },
+  "definitive-technology-bp9060": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw6565cfbc/definitive/archive-pdp/bp9060_studio_002__25052023.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112023.html"
+    ]
+  },
+  "definitive-technology-bp9080x": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw79b6de94/definitive/archive-pdp/bp9080_studio_001_25052023.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112024.html"
+    ]
+  },
+  "definitive-technology-cs-8040hd": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_CS8040HD.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "definitive-technology-cs-8060hd": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_CS8060HD.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "definitive-technology-cs-8080hd": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_CS8080HD.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "definitive-technology-cs9040": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwd5f1db4b/definitive/archive-pdp/definitive_component_center_channel_speaker_cs9040_studio_008_24052021.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112030.html"
+    ]
+  },
+  "definitive-technology-cs9060": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwceb4ff7d/definitive/archive-pdp/definitive_component_center_channel_speaker_cs9060_studio_008_24052021.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112031.html"
+    ]
+  },
+  "definitive-technology-cs9080": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwa540de5c/definitive/archive-pdp/definitive_component_center_channel_speaker_cs9080_studio_008_24052021.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112032.html"
+    ]
+  },
+  "definitive-technology-d11": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw0135b2cd/definitive/archive-pdp/d11-audiophile_bookshelf_speaker_studio_009_archive.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112039.html"
+    ]
+  },
+  "definitive-technology-d5c": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/3779/D5C7.jpg",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/3779/D5C7.jpg"
+      },
+      {
+        "name": "White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/4328/D5C_w_19.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.fmaudiovideo.com/products/view/definitive-technology-demand-series-high-performance-center-channel-speaker---d5c-b-",
+      "https://www.fmaudiovideo.com/products/view/definitive-technology-demand-series-high-performance-center-channel-speaker---d5c-w-"
+    ]
+  },
+  "definitive-technology-d7": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw97c8bf96/definitive/archive-pdp/d7-black-group_02062021_archive.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112037.html"
+    ]
+  },
+  "definitive-technology-d9": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw6ba0862b/definitive/archive-pdp/d9-audiophile_bookshelf_speaker_studio_006_archive.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112038.html"
+    ]
+  },
+  "definitive-technology-di-5-5r": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/12374/DI55R.jpg",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112044.html",
+      "https://www.fmaudiovideo.com/products/view/Disappearing-Series-Round-5-25-In-Wall-Loudspeaker---DI-5-5R-DI-5-5R"
+    ]
+  },
+  "definitive-technology-di-6-5lcr": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_DI65LCR.jpg",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112047.html",
+      "https://www.abt.com/"
+    ]
+  },
+  "definitive-technology-di-6-5r": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/3895/DI65R.jpg",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112006.html",
+      "https://www.fmaudiovideo.com/products/view/Disappearing-Series-Round-6-5-quot-In-Wall-In-Ceiling-Speaker---DI-6-5R-DI-6-5R"
+    ]
+  },
+  "definitive-technology-di-8r": {
+    "imageUrl": "https://www.fmaudiovideo.com/files/image/attachment/3913/DI8R.jpg",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112007.html",
+      "https://www.fmaudiovideo.com/products/view/Disappearing-Series-8-Round-In-Wall-In-Ceiling-Speaker---DI-8R-DI-8R"
+    ]
+  },
+  "definitive-technology-mythos-gem": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwb2f20fd4/definitive/archive-pdp/mythos-gem.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112075.html"
+    ]
+  },
+  "definitive-technology-mythos-nine": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw1ace956f/definitive/archive-pdp/mythos-nine.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112074.html"
+    ]
+  },
+  "definitive-technology-mythos-six": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dwe46321a8/definitive/archive-pdp/mythos-six.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112072.html"
+    ]
+  },
+  "definitive-technology-procenter-1000": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw21487a56/definitive/PDP_Buy-Stack/ProCenter-1000/ProCenter-1000-Black/ProCenter-1000-Black_Image_studio-front-no-grille.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112091.html"
+    ]
+  },
+  "definitive-technology-procenter-2000": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw3a6517a0/definitive/PDP_Buy-Stack/ProCenter-2000/ProCenter-2000-Black/ProCenter-2000-Black_Image_studio-angle-facing-right-grille.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112092.html"
+    ]
+  },
+  "definitive-technology-promonitor-1000": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw28ce1624/definitive/PDP_Buy-Stack/ProMonitor-1000/ProMonitor-1000-Black/ProMonitor-1000-Black_Image_studio-front-no-grille.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112096.html"
+    ]
+  },
+  "definitive-technology-promonitor-800": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw73260f5e/definitive/PDP_Buy-Stack/ProMonitor-800/ProMonitor-800-Black/ProMonitor-800-Black_Image_studio-front-grille.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112097.html"
+    ]
+  },
+  "definitive-technology-sr-8040bp": {
+    "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_SR8040BP.jpg",
+    "sources": [
+      "https://www.abt.com/"
+    ]
+  },
+  "definitive-technology-sr9040": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw33e0e461/definitive/archive-pdp/surround_speaker_sr_9040_studio_001-single.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112137.html"
+    ]
+  },
+  "definitive-technology-sr9080": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw78074100/definitive/archive-pdp/definitive_technology_component_surround_speaker_SR_9080_studio_001-single_24052021.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112152.html"
+    ]
+  },
+  "definitive-technology-studiomonitor-45": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw56f59ea6/definitive/archive-pdp/studiomonitor-45.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112132.html"
+    ]
+  },
+  "definitive-technology-studiomonitor-55": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw2a0cce32/definitive/archive-pdp/studiomonitor-55.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112134.html"
+    ]
+  },
+  "definitive-technology-studiomonitor-65": {
+    "imageUrl": "https://www.definitivetechnology.com/dw/image/v2/bgjh_prd/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw7d8088e3/definitive/archive-pdp/studiomonitor-65.png",
+    "sources": [
+      "https://www.definitivetechnology.com/en/product/archive/x/112135.html"
+    ]
+  },
+  "dynaudio-emit-10": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Emit/Packshots/2021/emit_10_black_front.png",
+    "finishes": [
+      {
+        "name": "Black Satin",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Emit/Packshots/2021/emit_10_black_front.png"
+      },
+      {
+        "name": "White Satin",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Emit/Packshots/2021/emit_10_white_front.png"
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/emit/emit-10"
+    ]
+  },
+  "dynaudio-emit-20": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Emit/Packshots/2021/emit_20_black_front.png",
+    "finishes": [
+      {
+        "name": "Black Satin",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Emit/Packshots/2021/emit_20_black_front.png"
+      },
+      {
+        "name": "White Satin",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Emit/Packshots/2021/emit_20_white_front.png"
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/emit/emit-20"
+    ]
+  },
+  "dynaudio-emit-25c": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/Dynaudio/Home%20Audio/Emit/Packshots/2021/relative_sizes/Dynaudio_Emit_25%20C_black_rs.png",
+    "finishes": [
+      {
+        "name": "Black Satin",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/Dynaudio/Home%20Audio/Emit/Packshots/2021/relative_sizes/Dynaudio_Emit_25%20C_black_rs.png"
+      },
+      {
+        "name": "White Satin",
+        "hex": "#f1f1ef",
+        "imageUrl": null
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/emit/emit-25c"
+    ]
+  },
+  "dynaudio-emit-30": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/Dynaudio/Home%20Audio/Emit/Packshots/2021/relative_sizes/Dynaudio_Emit_30_black_rs.png",
+    "finishes": [
+      {
+        "name": "Black Satin",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/Dynaudio/Home%20Audio/Emit/Packshots/2021/relative_sizes/Dynaudio_Emit_30_black_rs.png"
+      },
+      {
+        "name": "White Satin",
+        "hex": "#f1f1ef",
+        "imageUrl": null
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/emit/emit-30"
+    ]
+  },
+  "dynaudio-emit-50": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/Dynaudio/Home%20Audio/Emit/Packshots/2021/relative_sizes/Dynaudio_Emit%2050_black_rs.png",
+    "finishes": [
+      {
+        "name": "Black Satin",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/Dynaudio/Home%20Audio/Emit/Packshots/2021/relative_sizes/Dynaudio_Emit%2050_black_rs.png"
+      },
+      {
+        "name": "White Satin",
+        "hex": "#f1f1ef",
+        "imageUrl": null
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/emit/emit-50"
+    ]
+  },
+  "dynaudio-evoke-10": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-10_black_front.png",
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-10_black_front.png"
+      },
+      {
+        "name": "White High Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/evoke_10_white_front.png"
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/evoke_10_walnut_wood_front.png"
+      },
+      {
+        "name": "Blonde Wood",
+        "hex": "#cdb592",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/evoke_10_blonde_wood_front.png"
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/evoke/evoke-10"
+    ]
+  },
+  "dynaudio-evoke-20": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-20_black_front.png",
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-20_black_front.png"
+      },
+      {
+        "name": "White High Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-20_white_front.png"
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/evoke_20_walnut_wood_front.png"
+      },
+      {
+        "name": "Blonde Wood",
+        "hex": "#cdb592",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/evoke_20_blonde_wood_front.png"
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/evoke/evoke-20"
+    ]
+  },
+  "dynaudio-evoke-25c": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-25C_black_front.png",
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-25C_black_front.png"
+      },
+      {
+        "name": "White High Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-25C_white_front.png"
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-25C_walnut_front.png"
+      },
+      {
+        "name": "Blonde Wood",
+        "hex": "#cdb592",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-25C_blonde-wood_front.png"
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/evoke/evoke-25c"
+    ]
+  },
+  "dynaudio-evoke-30": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-30_black_front.png",
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-30_black_front.png"
+      },
+      {
+        "name": "White High Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-30_white_front.png"
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-30_walnut_front.png"
+      },
+      {
+        "name": "Blonde Wood",
+        "hex": "#cdb592",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-30_blonde-wood_front.png"
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/evoke/evoke-30"
+    ]
+  },
+  "dynaudio-evoke-50": {
+    "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-50_black_front.png",
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-50_black_front.png"
+      },
+      {
+        "name": "White High Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-50_white_front.png"
+      },
+      {
+        "name": "Walnut Wood",
+        "hex": "#6d4a33",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-50_walnut_front.png"
+      },
+      {
+        "name": "Blonde Wood",
+        "hex": "#cdb592",
+        "imageUrl": "https://14515867.fs1.hubspotusercontent-na1.net/hubfs/14515867/01.%20Dynaudio/Home%20Audio/Evoke/Packshots/main-module-images/Dynaudio-Evoke-50_blonde-wood_front.png"
+      }
+    ],
+    "sources": [
+      "https://dynaudio.com/home-audio/evoke/evoke-50"
+    ]
+  },
+  "elac-af-61": {
+    "imageUrl": "https://www.hifinews.com/images/718elac.promo_.jpg",
+    "sources": [
+      "https://www.hifinews.com/content/elac-adante-af-61-loudspeaker"
+    ]
+  },
+  "elac-as-61": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/1442440.jpg",
+    "sources": [
+      "https://www.testberichte.de/p/elac-tests/adante-as-61-testbericht.html"
+    ]
+  },
+  "elac-b4": {
+    "imageUrl": "https://www.popzara.com/wp-content/uploads/2017/05/elac-b4_02.jpg",
+    "sources": [
+      "https://www.popzara.com/tech/audio-video-reviews/elac-b4-bookshelf-speakers/"
+    ]
+  },
+  "elac-b5": {
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/vPidigSAbWkBwNrGr5y2NB.jpg",
+    "sources": [
+      "https://www.whathifi.com/elac/debut-b5/review"
+    ]
+  },
+  "elac-b6": {
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/N6RzkbferN2FYfxGNYJwLa.jpg",
+    "sources": [
+      "https://www.whathifi.com/elac/debut-b6/review"
+    ]
+  },
+  "elac-bs243-4": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_carina_bs243.4_schwarz.jpg",
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1b1b1c",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_carina_bs243.4_schwarz.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_carina_bs_243_weiss2_22.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-carina-bs-243.4.html"
+    ]
+  },
+  "elac-bs403": {
+    "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/ELAC-VELA-BS-403-03.jpg",
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/ELAC-VELA-BS-403-03.jpg"
+      },
+      {
+        "name": "White High Gloss",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/1377037.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/elac-tests/vela-bs-403-testbericht.html",
+      "https://speakerdecision.com/review/ELAC-VELA-BS-403"
+    ]
+  },
+  "elac-bs403-2": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-404-2_sw_side.jpg",
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-404-2_sw_side.jpg"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#f5f5f4",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-404-2_ws_side.jpg"
+      },
+      {
+        "name": "Walnut High Gloss",
+        "hex": "#8a5432",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-404-2_nuss_side.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-vela-bs-403.2.html"
+    ]
+  },
+  "elac-bs404-2": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-404-2_sw.jpg",
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-404-2_sw.jpg"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#f5f5f4",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-404-2_ws.jpg"
+      },
+      {
+        "name": "Walnut High Gloss",
+        "hex": "#8a5432",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-404-2_nuss.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-vela-bs-404.2.html"
+    ]
+  },
+  "elac-c5": {
+    "imageUrl": "https://www.popzara.com/wp-content/uploads/2016/04/elac_debutsystem_14.jpg",
+    "sources": [
+      "https://www.popzara.com/tech/audio-video-reviews/elac-b5-debut-speaker-system/"
+    ]
+  },
+  "elac-cc401": {
+    "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/ELAC-VELA-CC-401.jpg",
+    "sources": [
+      "https://speakerdecision.com/review/ELAC-VELA-CC-401"
+    ]
+  },
+  "elac-cc401-2": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-401-2_sw_front.jpg",
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-401-2_sw_front.jpg"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#f5f5f4",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-401-2_ws_front.jpg"
+      },
+      {
+        "name": "Walnut High Gloss",
+        "hex": "#8a5432",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-401-2_nuss_front.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-vela-cc-401.2.html"
+    ]
+  },
+  "elac-debut-2-f52": {
+    "imageUrl": "https://elac.com/img/product/df52/df52-feature-01-studio-pair.webp",
+    "sources": [
+      "https://elac.com/df52"
+    ]
+  },
+  "elac-debut-2-f62": {
+    "imageUrl": "https://elac.com/img/product/df62/df62-feature-01-studio-pair.webp",
+    "sources": [
+      "https://elac.com/df62"
+    ]
+  },
+  "elac-debut-a4": {
+    "imageUrl": "https://web.archive.org/web/2016id_/https://elac-content.s3.amazonaws.com/uploads/2015/11/A4_gallery_11-750x579.jpg",
+    "sources": [
+      "https://web.archive.org/web/2017/https://www.elac.com/product/debut-a4/"
+    ]
+  },
+  "elac-debut-reference-dfr52": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_debut_reference_f5_schwarz_92.jpg",
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-debut-reference-dfr52.html"
+    ]
+  },
+  "elac-f5": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/1412309.jpg",
+    "sources": [
+      "https://www.testberichte.de/p/elac-tests/debut-f5-testbericht.html"
+    ]
+  },
+  "elac-f6": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/1108058.jpg",
+    "sources": [
+      "https://www.testberichte.de/p/elac-tests/debut-f6-testbericht.html"
+    ]
+  },
+  "elac-fs247-4": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_carina_fs_247_schwarz2.jpg",
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1b1b1c",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_carina_fs_247_schwarz2.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_carina_fs247.4_weiss.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-carina-fs-247.4.html"
+    ]
+  },
+  "elac-fs407": {
+    "imageUrl": "https://hifi.de/wp-content/uploads/2021/12/elac-vela-407-fs-1024x1024.png",
+    "sources": [
+      "https://hifi.de/test/standlautsprecher-elac-vela-fs-407-test-85130"
+    ]
+  },
+  "elac-fs407-2": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_fs_407_2_sw.jpg",
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_fs_407_2_sw.jpg"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#f5f5f4",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_fs_407_2_ws.jpg"
+      },
+      {
+        "name": "Walnut High Gloss",
+        "hex": "#8a5432",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_fs_407_2_nuss.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-vela-fs-407.2.html"
+    ]
+  },
+  "elac-fs408-2": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_fs_407_2_sw.jpg",
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_fs_407_2_sw.jpg"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#f5f5f4",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_fs_407_2_ws.jpg"
+      },
+      {
+        "name": "Walnut High Gloss",
+        "hex": "#8a5432",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_fs_407_2_nuss-25.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-vela-fs-408.2.html"
+    ]
+  },
+  "elac-fs409": {
+    "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/ELAC-VELA-FS-409-02.jpg",
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/ELAC-VELA-FS-409-02.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/elac-tests/vela-fs-409-testbericht.html",
+      "https://speakerdecision.com/review/ELAC-VELA-FS-409"
+    ]
+  },
+  "elac-fs409-2": {
+    "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-409-2_sw_side.jpg",
+    "finishes": [
+      {
+        "name": "High Gloss Black",
+        "hex": "#0e0e0f",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-409-2_sw_side.jpg"
+      },
+      {
+        "name": "High Gloss White",
+        "hex": "#f5f5f4",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-409-2_ws_side.jpg"
+      },
+      {
+        "name": "Walnut High Gloss",
+        "hex": "#8a5432",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/elac/elac_vela-cc-409-2_nuss_side.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/elac-vela-fs-409.2.html"
+    ]
+  },
+  "elac-ub5": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/1208373.jpg",
+    "sources": [
+      "https://www.testberichte.de/p/elac-tests/uni-fi-bs-u5-testbericht.html",
+      "https://speakerdecision.com/review/ELAC-Uni-Fi-UB5"
+    ]
+  },
+  "elac-uc5": {
+    "imageUrl": "https://nerdtechy.com/wp-content/uploads/2016/06/ELAC-Uni-fi-UC5-Center-Speaker.jpg",
+    "sources": [
+      "https://nerdtechy.com/elac-uni-fi-speaker-review"
+    ]
+  },
+  "elac-uf5": {
+    "imageUrl": "https://nerdtechy.com/wp-content/uploads/2016/06/ELAC-Uni-fi-UF5-Floorstanding-Speaker.jpg",
+    "sources": [
+      "https://nerdtechy.com/elac-uni-fi-speaker-review"
+    ]
+  },
+  "focal-theva-n1": {
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva1_sw.jpg"
+      },
+      {
+        "name": "Dark Wood",
+        "hex": "#6e4530",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva1_dw.jpg"
+      },
+      {
+        "name": "Light Wood",
+        "hex": "#dcc09a",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva1_lw.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/focal-theva-n1.html"
+    ]
+  },
+  "focal-theva-n2": {
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva2_sw.jpg"
+      },
+      {
+        "name": "Dark Wood",
+        "hex": "#6e4530",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva2_dw.jpg"
+      },
+      {
+        "name": "Light Wood",
+        "hex": "#dcc09a",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva2_lw.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/focal-theva-n2.html"
+    ]
+  },
+  "focal-theva-n3": {
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva3_sw.jpg"
+      },
+      {
+        "name": "Dark Wood",
+        "hex": "#6e4530",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva3_dw.jpg"
+      },
+      {
+        "name": "Light Wood",
+        "hex": "#dcc09a",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/focal/focal_theva3_lw.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/focal-theva-n3.html"
+    ]
+  },
+  "focal-vestia-n1": {
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://dam.focal-naim.com/m/3d4dcd63cf30f8f8/original/Vestia_N1_BHG_34-jpg.jpg"
+      },
+      {
+        "name": "Dark Wood",
+        "hex": "#6e4530",
+        "imageUrl": "https://dam.focal-naim.com/m/5ad57c2a5134cb1a/original/Vestia_N1_DW_34-png.png"
+      },
+      {
+        "name": "Light Wood",
+        "hex": "#dcc09a",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://www.focal.com/products/vestia-n1"
+    ]
+  },
+  "focal-vestia-n2": {
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://dam.focal-naim.com/m/7a66728df9609c6b/original/Vestia_N2_BHG_34-jpg.jpg"
+      },
+      {
+        "name": "Dark Wood",
+        "hex": "#6e4530",
+        "imageUrl": null
+      },
+      {
+        "name": "Light Wood",
+        "hex": "#dcc09a",
+        "imageUrl": "https://dam.focal-naim.com/m/72d57033140c4700/original/Vestia_N2_LW_34-png.png"
+      }
+    ],
+    "sources": [
+      "https://www.focal.com/products/vestia-n2"
+    ]
+  },
+  "focal-vestia-n3": {
+    "finishes": [
+      {
+        "name": "Black High Gloss",
+        "hex": "#111112",
+        "imageUrl": "https://dam.focal-naim.com/m/19e7f05f8b8915dd/original/Vestia_N3_BHG_34-jpg.jpg"
+      },
+      {
+        "name": "Dark Wood",
+        "hex": "#6e4530",
+        "imageUrl": "https://dam.focal-naim.com/m/3ee5e5354f52deda/original/Vestia_N3_DW_34-png.png"
+      },
+      {
+        "name": "Light Wood",
+        "hex": "#dcc09a",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://www.focal.com/products/vestia-n3"
+    ]
+  },
+  "goldenear-aon-2": {
+    "imageUrl": "https://web.archive.org/web/20250325175433id_/https://www.goldenear.com/wp-content/uploads/2023/04/aon-2.jpg",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-aon-3": {
+    "imageUrl": "https://web.archive.org/web/20250325180649id_/https://www.goldenear.com/wp-content/uploads/2023/04/aon-3.jpg",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-invisa-525": {
+    "imageUrl": "https://web.archive.org/web/20240121223514id_/https://www.goldenear.com/wp-content/uploads/2023/04/invisa-525-sq-rd.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-invisa-600": {
+    "imageUrl": "https://web.archive.org/web/20240121223458id_/https://www.goldenear.com/wp-content/uploads/2023/04/invisa-600-sq-rd.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-invisa-650": {
+    "imageUrl": "https://upscaleaudio.com/cdn/shop/products/Invisa650.jpg?v=1741631320",
+    "sources": [
+      "https://upscaleaudio.com/products/goldenear-invisa-650-in-ceiling-in-wall-loudspeaker-each"
+    ]
+  },
+  "goldenear-invisa-htr-7000": {
+    "imageUrl": "https://web.archive.org/web/20240121223545id_/https://www.goldenear.com/wp-content/uploads/2023/04/htr-7000-sq-rd-1.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-invisa-mpx": {
+    "imageUrl": "https://web.archive.org/web/20240121223611id_/https://www.goldenear.com/wp-content/uploads/2023/04/invisa-mpx-featured.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-invisa-sps": {
+    "imageUrl": "https://web.archive.org/web/20240121223556id_/https://www.goldenear.com/wp-content/uploads/2023/04/invisa-sps-featured.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-supercenter-reference": {
+    "imageUrl": "https://web.archive.org/web/20230529010437id_/https://www.goldenear.com/wp-content/uploads/2023/01/super-center-ref.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-supercenter-x": {
+    "imageUrl": "https://web.archive.org/web/20230529010336id_/https://www.goldenear.com/wp-content/uploads/2023/03/super-center-X-featured-1.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-supercenter-xl": {
+    "imageUrl": "https://web.archive.org/web/20230529010408id_/https://www.goldenear.com/wp-content/uploads/2023/03/super-center-XL-featured-1.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-supersat-3": {
+    "imageUrl": "https://web.archive.org/web/20230520043106id_/https://www.goldenear.com/wp-content/uploads/2023/04/supersat-3.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-supersat-50": {
+    "imageUrl": "https://web.archive.org/web/20230520043106id_/https://www.goldenear.com/wp-content/uploads/2023/04/supersat-50.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-supersat-50c": {
+    "imageUrl": "https://web.archive.org/web/20230520043106id_/https://www.goldenear.com/wp-content/uploads/2023/04/supersat-50.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-supersat-60": {
+    "imageUrl": "https://web.archive.org/web/20230520043106id_/https://www.goldenear.com/wp-content/uploads/2023/04/supersat-60.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-supersat-60c": {
+    "imageUrl": "https://web.archive.org/web/20230520043106id_/https://www.goldenear.com/wp-content/uploads/2023/04/supersat-60.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-triton-five": {
+    "imageUrl": "https://web.archive.org/web/20230518210007id_/https://www.goldenear.com/wp-content/uploads/2023/01/triton-five-featured.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-triton-reference": {
+    "imageUrl": "https://web.archive.org/web/20230522022110id_/https://www.goldenear.com/wp-content/uploads/2023/02/triton-reference-featured-2.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-triton-seven": {
+    "imageUrl": "https://web.archive.org/web/20230522011938id_/https://www.goldenear.com/wp-content/uploads/2023/01/triton-seven-featured.png",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-triton-three-plus": {
+    "imageUrl": "https://web.archive.org/web/20230518061650id_/https://www.goldenear.com/wp-content/uploads/2023/04/three-plus-trans-1.jpg",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "goldenear-triton-two-plus": {
+    "imageUrl": "https://web.archive.org/web/20230529010637id_/https://www.goldenear.com/wp-content/uploads/2023/03/GET_Triton2_Trans-and-with-grille.jpg",
+    "sources": [
+      "https://www.goldenear.com/"
+    ]
+  },
+  "infinity-reference-r152": {
+    "imageUrl": "https://web.archive.org/web/20240128021142id_/https://www.infinityspeakers.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdd3daa6a/Infinity-Reference-R152-Black-Hero-1605x1605px.png",
+    "sources": [
+      "https://www.infinityspeakers.com/"
+    ]
+  },
+  "infinity-reference-r162": {
+    "imageUrl": "https://web.archive.org/web/20230521104121id_/https://www.infinityspeakers.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7e20fe1c/Infinity-Reference-R162-Black-Hero-1605x1605px.png",
+    "sources": [
+      "https://www.infinityspeakers.com/"
+    ]
+  },
+  "infinity-reference-r253": {
+    "imageUrl": "https://web.archive.org/web/20230122032009id_/https://www.infinityspeakers.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwec6fb650/Infinity-Reference-R253-Black-Hero-1605x1605px.jpg?sw=626&sh=626&sm=fit&sfrm=png",
+    "sources": [
+      "https://www.infinityspeakers.com/"
+    ]
+  },
+  "infinity-reference-r263": {
+    "imageUrl": "https://web.archive.org/web/20230122032009id_/https://www.infinityspeakers.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwec6fb650/Infinity-Reference-R253-Black-Hero-1605x1605px.jpg?sw=626&sh=626&sm=fit&sfrm=png",
+    "sources": [
+      "https://www.infinityspeakers.com/"
+    ]
+  },
+  "infinity-reference-rc252": {
+    "imageUrl": "https://web.archive.org/web/20230108215635id_/https://www.infinityspeakers.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe9d9d7df/Infinity-Reference-RC263-Black-Hero-1605x1605px.png",
+    "sources": [
+      "https://www.infinityspeakers.com/"
+    ]
+  },
+  "infinity-reference-rc263": {
+    "imageUrl": "https://web.archive.org/web/20230108215635id_/https://www.infinityspeakers.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe9d9d7df/Infinity-Reference-RC263-Black-Hero-1605x1605px.png",
+    "sources": [
+      "https://www.infinityspeakers.com/"
+    ]
+  },
+  "infinity-reference-rs152": {
+    "imageUrl": "https://web.archive.org/web/20230808120338id_/https://www.infinityspeakers.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7508f854/Infinity-Reference-RS152-Black-Hero-1605x1605px.png",
+    "sources": [
+      "https://www.infinityspeakers.com/"
+    ]
+  },
+  "jbl-stage-2-240b": {
+    "finishes": [
+      {
+        "name": "Espresso",
+        "hex": "#2b2826",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage240b_6.jpg"
+      },
+      {
+        "name": "Latte",
+        "hex": "#cdb292",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage240b_7.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/jbl-stage-240b-100011673.html"
+    ]
+  },
+  "jbl-stage-2-250b": {
+    "finishes": [
+      {
+        "name": "Espresso",
+        "hex": "#2b2826",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage250_4.jpg"
+      },
+      {
+        "name": "Latte",
+        "hex": "#cdb292",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage250_5.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/jbl-stage-250b-100011674.html"
+    ]
+  },
+  "jbl-stage-2-260f": {
+    "finishes": [
+      {
+        "name": "Espresso",
+        "hex": "#2b2826",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage260f_2.jpg"
+      },
+      {
+        "name": "Latte",
+        "hex": "#cdb292",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/jbl-stage-260f-100011677.html"
+    ]
+  },
+  "jbl-stage-2-280f": {
+    "finishes": [
+      {
+        "name": "Espresso",
+        "hex": "#2b2826",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage280f_5.jpg"
+      },
+      {
+        "name": "Latte",
+        "hex": "#cdb292",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage280f_6.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/jbl-stage-280f-100011678.html"
+    ]
+  },
+  "jbl-stage-245c": {
+    "finishes": [
+      {
+        "name": "Espresso",
+        "hex": "#2b2826",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage245c_5.jpg"
+      },
+      {
+        "name": "Latte",
+        "hex": "#cdb292",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/jbl/jbl_stage245c_6.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/jbl-stage-245c-100011676.html"
+    ]
+  },
+  "jbl-studio-520c": {
+    "imageUrl": "https://www.avlife.com.hk/uploadfiles/va0v2qbvbq0//images/product/studio_520c.png",
+    "sources": [
+      "https://www.avlife.com.hk/mobile/eng/product/ProductPage?cmd=detail&product=A0B0E705A965E993475252F7E3025A1815917754626722078850827FFA0B65AC"
+    ]
+  },
+  "jbl-studio-530": {
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/QsXYt5xTKZnYBQ2aQ7L56B.jpg",
+    "dims": {
+      "widthIn": 8.44,
+      "heightIn": 18.38,
+      "depthIn": 8.75
+    },
+    "sources": [
+      "https://www.whathifi.com/jbl/studio-530/review",
+      "https://www.manualsdir.com/manuals/802556/jbl-synthesis-studio-530.html"
+    ]
+  },
+  "jbl-studio-570": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/464506.jpg",
+    "sources": [
+      "https://www.testberichte.de/p/jbl-tests/studio-580-testbericht.html"
+    ]
+  },
+  "jbl-studio-580": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/464506.jpg",
+    "dims": {
+      "widthIn": 9.88,
+      "heightIn": 42.06,
+      "depthIn": 13.75
+    },
+    "sources": [
+      "https://www.manualsdir.com/manuals/802556/jbl-synthesis-studio-530.html",
+      "https://www.testberichte.de/p/jbl-tests/studio-580-testbericht.html"
+    ]
+  },
+  "jbl-studio-590": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/569283.jpg",
+    "dims": {
+      "widthIn": 12.69,
+      "heightIn": 49.75,
+      "depthIn": 16.25
+    },
+    "sources": [
+      "https://www.manualsdir.com/manuals/802556/jbl-synthesis-studio-530.html",
+      "https://www.testberichte.de/p/jbl-tests/studio-590-testbericht.html"
+    ]
+  },
+  "kef-ci100-2qr": {
+    "dims": {
+      "widthIn": 5.35,
+      "heightIn": 5.35,
+      "depthIn": 2.24
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci100.2qr.html"
+    ]
+  },
+  "kef-ci100qs": {
+    "dims": {
+      "widthIn": 5.0,
+      "heightIn": 5.0,
+      "depthIn": 2.99
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci100qs.html"
+    ]
+  },
+  "kef-ci130-2cr": {
+    "dims": {
+      "widthIn": 7.61,
+      "heightIn": 7.61,
+      "depthIn": 3.24
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci130.2cr.html"
+    ]
+  },
+  "kef-ci130-2cs": {
+    "dims": {
+      "widthIn": 7.24,
+      "heightIn": 7.24,
+      "depthIn": 3.19
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci130.2cs.html"
+    ]
+  },
+  "kef-ci130er": {
+    "dims": {
+      "widthIn": 7.61,
+      "heightIn": 7.61,
+      "depthIn": 3.19
+    },
+    "sources": [
+      "https://www.cybermarket.co.uk/kef-ci130er-5-25-ceiling-speaker-pair-1749273.html"
+    ]
+  },
+  "kef-ci130qr": {
+    "dims": {
+      "widthIn": 7.61,
+      "heightIn": 7.61,
+      "depthIn": 3.27
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci130qr.html"
+    ]
+  },
+  "kef-ci130qs": {
+    "dims": {
+      "widthIn": 7.24,
+      "heightIn": 7.24,
+      "depthIn": 3.31
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci130qs.html"
+    ]
+  },
+  "kef-ci160-2cl": {
+    "dims": {
+      "widthIn": 8.78,
+      "heightIn": 11.93,
+      "depthIn": 3.49
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160.2cl.html"
+    ]
+  },
+  "kef-ci160-2cr": {
+    "dims": {
+      "widthIn": 9.24,
+      "heightIn": 9.24,
+      "depthIn": 3.49
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160.2cr.html"
+    ]
+  },
+  "kef-ci160-2cs": {
+    "dims": {
+      "widthIn": 8.78,
+      "heightIn": 8.78,
+      "depthIn": 3.49
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160.2cs.html"
+    ]
+  },
+  "kef-ci160crds": {
+    "dims": {
+      "widthIn": 9.24,
+      "heightIn": 9.24,
+      "depthIn": 3.66
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160crds.html"
+    ]
+  },
+  "kef-ci160er": {
+    "dims": {
+      "widthIn": 9.24,
+      "heightIn": 9.24,
+      "depthIn": 3.49
+    },
+    "sources": [
+      "https://www.cybermarket.co.uk/kef-ci160er-6-5-ceiling-speaker-pair-1749332.html"
+    ]
+  },
+  "kef-ci160ql": {
+    "dims": {
+      "widthIn": 8.78,
+      "heightIn": 11.93,
+      "depthIn": 3.84
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160ql.html"
+    ]
+  },
+  "kef-ci160qr": {
+    "dims": {
+      "widthIn": 9.24,
+      "heightIn": 9.24,
+      "depthIn": 3.86
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160qr.html"
+    ]
+  },
+  "kef-ci160qs": {
+    "dims": {
+      "widthIn": 8.78,
+      "heightIn": 8.78,
+      "depthIn": 3.82
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160qs.html"
+    ]
+  },
+  "kef-ci160rr-thx": {
+    "dims": {
+      "widthIn": 9.24,
+      "heightIn": 9.24,
+      "depthIn": 4.53
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160rr-thx.html"
+    ]
+  },
+  "kef-ci160tr": {
+    "dims": {
+      "widthIn": 9.24,
+      "heightIn": 9.24,
+      "depthIn": 1.57
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160tr.html"
+    ]
+  },
+  "kef-ci160ts": {
+    "dims": {
+      "widthIn": 8.77,
+      "heightIn": 8.77,
+      "depthIn": 1.61
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci160ts.html"
+    ]
+  },
+  "kef-ci200-2cr": {
+    "dims": {
+      "widthIn": 11.4,
+      "heightIn": 11.4,
+      "depthIn": 4.07
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci200.2cr.html"
+    ]
+  },
+  "kef-ci200er": {
+    "dims": {
+      "widthIn": 11.4,
+      "heightIn": 11.4,
+      "depthIn": 4.07
+    },
+    "sources": [
+      "https://www.cybermarket.co.uk/kef-ci200er-8-ceiling-speaker-pair-1749333.html"
+    ]
+  },
+  "kef-ci200qr": {
+    "dims": {
+      "widthIn": 11.4,
+      "heightIn": 11.4,
+      "depthIn": 4.32
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci200qr.html"
+    ]
+  },
+  "kef-ci200qs": {
+    "dims": {
+      "widthIn": 10.75,
+      "heightIn": 10.75,
+      "depthIn": 4.17
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci200qs.html"
+    ]
+  },
+  "kef-ci200rs-thx": {
+    "dims": {
+      "widthIn": 10.75,
+      "heightIn": 10.75,
+      "depthIn": 5.22
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci200rs-thx.html"
+    ]
+  },
+  "kef-ci250rrm-thx": {
+    "dims": {
+      "widthIn": 13.62,
+      "heightIn": 13.62,
+      "depthIn": 6.89
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci250rrm-thx.html"
+    ]
+  },
+  "kef-ci3160rlm-thx": {
+    "dims": {
+      "widthIn": 9.06,
+      "heightIn": 26.77,
+      "depthIn": 4.16
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci3160rlm-thx.html"
+    ]
+  },
+  "kef-ci4100ql-thx": {
+    "dims": {
+      "widthIn": 5.04,
+      "heightIn": 19.29,
+      "depthIn": 3.19
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci4100ql.html"
+    ]
+  },
+  "kef-ci5160rlm-thx": {
+    "dims": {
+      "widthIn": 9.06,
+      "heightIn": 42.13,
+      "depthIn": 4.16
+    },
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-ci5160rlm-thx.html"
+    ]
+  },
+  "kef-ls50": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/51KQOFvlUwL._SL1000.jpg?v=1526544350",
+    "finishes": [
+      {
+        "name": "Piano Black",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/51KQOFvlUwL._SL1000.jpg?v=1526544350"
+      },
+      {
+        "name": "Gloss White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef_ls50_bookshelf_speaker_pair_-_gloss_white_a.jpg?v=1526540889"
+      },
+      {
+        "name": "Racing Red",
+        "hex": "#b3202a",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/ls50_red_two.jpg?v=1526540886"
+      },
+      {
+        "name": "Titanium Grey",
+        "hex": "#55565a",
+        "imageUrl": null
+      },
+      {
+        "name": "Frosted Black",
+        "hex": "#262729",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/ls50-testbericht.html",
+      "https://weboptimizers-testing.myshopify.com/products/kef-ls50",
+      "https://weboptimizers-testing.myshopify.com/products/kef-ls50-white-blue",
+      "https://weboptimizers-testing.myshopify.com/products/kef-ls50-racing-red-black"
+    ]
+  },
+  "kef-ls50-meta": {
+    "finishes": [
+      {
+        "name": "Carbon Black",
+        "hex": "#2a2a2b",
+        "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/KEF-LS50-CB-Bookshelf-Speakers-LS50METABK.jpg"
+      },
+      {
+        "name": "Mineral White",
+        "hex": "#eeeeeb",
+        "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/KEF-LS50-MW-Bookshelf-Speakers-LS50METAWH.jpg"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/ls50-meta"
+    ]
+  },
+  "kef-q100": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/370305.jpg",
+    "finishes": [
+      {
+        "name": "European Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/370305.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/q100-testbericht.html"
+    ]
+  },
+  "kef-q11-meta": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q11-meta_sp4093b0_product__front-side.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q11-meta_sp4093a0_product__front-side.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q11-meta_sp4093w0_product__front-side.png"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q11-meta"
+    ]
+  },
+  "kef-q150": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/kef_q150_black_c28f087a-a39a-491e-bc18-8109a882cabf.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/kef_q150_white_da26dee4-446a-4036-bb68-5834346070db.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q150_walnut_fc0aa103-1508-4caa-8482-e0fc2c81a078.jpg"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q150-bookshelf-speaker"
+    ]
+  },
+  "kef-q200c": {
+    "imageUrl": "https://www.cybermarket.co.uk/images/product/main/Q200c_blackoak.jpg",
+    "finishes": [
+      {
+        "name": "Black Oak",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://www.cybermarket.co.uk/images/product/main/Q200c_blackoak.jpg"
+      },
+      {
+        "name": "European Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://www.cybermarket.co.uk/images/product/main/Q200c_walnut.jpg"
+      },
+      {
+        "name": "White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.cybermarket.co.uk/images/product/main/Q200c_white.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.cybermarket.co.uk/kef-q600c-hifi-home-cinema-centre-1161177.html"
+    ]
+  },
+  "kef-q250c": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q250c_black_ee0c4f94-b85c-45d3-8828-7a4c5607acbe.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q250c_white_985676f1-83f3-4019-8a31-5a3439b1eea9.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q250c_walnut_9cdbb3e0-b26b-49d8-bb9a-393dfaf3605b.jpg"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q250c-centre-channel-speaker"
+    ]
+  },
+  "kef-q3-meta": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q3-meta_sp4089b0_product__front-side.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q3-meta_sp4089a0_product__front-side.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q3-meta_sp4089w0_product__front-side.png"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q3-meta"
+    ]
+  },
+  "kef-q300": {
+    "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefq300blackash1013.jpg",
+    "finishes": [
+      {
+        "name": "Black Oak",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefq300blackash1013.jpg"
+      },
+      {
+        "name": "European Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "http://www.acoustic-images.com/wp-content/uploads/2011/12/KEF-Q3001.png"
+      },
+      {
+        "name": "English Cherry",
+        "hex": "#8a3b22",
+        "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefq300englishcherry1014.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/q300-testbericht.html",
+      "https://acponline.co.nz/product/kef-q300-black-ash",
+      "https://www.acoustic-images.com/products/speakers/kef/q300/"
+    ]
+  },
+  "kef-q350": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q350-black_5a952cac-9ff2-4ba1-8b04-50a4c8004698.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q350-white_f7c15e07-06db-4de5-a5bf-e02c97150f1b.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q350-walnut_1024x1024_f5172719-e5ce-4926-8b29-df6a97de9060.jpg"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q350-bookshelf-speaker"
+    ]
+  },
+  "kef-q4-meta": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q4-meta_sp4088b0_product__front-side.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q4-meta_sp4088a0_product__front-side.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q4-meta_sp4088w0_product__front-side.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 9.84,
+      "heightIn": 15.75,
+      "depthIn": 5.59
+    },
+    "sources": [
+      "https://us.kef.com/products/q4-meta",
+      "https://www.hifi-regler.de/p/kef-q4-meta.html"
+    ]
+  },
+  "kef-q500": {
+    "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefq500blackash1005.jpg",
+    "finishes": [
+      {
+        "name": "Black Oak",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefq500blackash1005.jpg"
+      },
+      {
+        "name": "European Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "http://www.acoustic-images.com/wp-content/uploads/2011/12/KEF-Q5001.png"
+      },
+      {
+        "name": "English Cherry",
+        "hex": "#8a3b22",
+        "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/361179.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/q500-testbericht.html",
+      "https://acponline.co.nz/product/kef-q500-black-ash",
+      "https://www.acoustic-images.com/products/speakers/kef/q500/"
+    ]
+  },
+  "kef-q550": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/kef_q550_black_34400fc2-52a0-45d0-9f2d-cb24af0efa20.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/kef_q550_white_12972611-8795-4279-acac-8ef539b89dbe.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/kef_q550_walnut_1024x1024_12325f71-a2b8-420a-b8fd-1fb184377100.jpg"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q550-floorstanding-speaker"
+    ]
+  },
+  "kef-q6-meta": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_q6_meta_schwarz_hifi-regler.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_q6_meta_weiss_hifi-regler.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_q6_meta_walnuss_hifi-regler.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-q6-meta.html"
+    ]
+  },
+  "kef-q600c": {
+    "imageUrl": "https://www.cybermarket.co.uk/images/product/main/Q600c_walnut.jpg",
+    "finishes": [
+      {
+        "name": "Black Oak",
+        "hex": "#1a1a1b",
+        "imageUrl": null
+      },
+      {
+        "name": "European Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://www.cybermarket.co.uk/images/product/main/Q600c_walnut.jpg"
+      },
+      {
+        "name": "English Cherry",
+        "hex": "#8a3b22",
+        "imageUrl": "https://www.cybermarket.co.uk/images/product/main/g_Q600c_rosewood.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.cybermarket.co.uk/kef-q600c-hifi-home-cinema-centre-1161177.html"
+    ]
+  },
+  "kef-q650c": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q650c_b_c112acc9-bbd4-4dd7-9f17-730ec7713672.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q650c_w_70674964-3fb6-476a-9e0f-903a87ffcefd.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/Q650c_37a3b790-1343-4d02-bc69-163f619768f0.jpg"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q650c-centre-channel-speaker"
+    ]
+  },
+  "kef-q7-meta": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q7-meta_sp4092b0_product__front-side.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q7-meta_sp4092a0_product__front-side.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q7-meta_sp4092w0_product__front-side.png"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q7-meta"
+    ]
+  },
+  "kef-q700": {
+    "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/370322.jpg",
+    "finishes": [
+      {
+        "name": "Black Oak",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/370322.jpg"
+      },
+      {
+        "name": "European Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "http://www.acoustic-images.com/wp-content/uploads/2011/12/KEF-Q7001.png"
+      },
+      {
+        "name": "English Cherry",
+        "hex": "#8a3b22",
+        "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefq700englishcherry1006.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/q700-testbericht.html",
+      "https://acponline.co.nz/product/kef-q700-english-cherry",
+      "https://www.acoustic-images.com/products/speakers/kef/q700/"
+    ]
+  },
+  "kef-q750": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q750_-_b_96fd25ca-4d34-4b54-84d4-ad5d37864288.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q750_-_w_59b479bc-3e68-4d93-b8c8-799388ebd1f5.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/q750_-_w_1024x1024_de7a054f-ee0a-4132-b995-2286b51150ac.jpg"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q750-floorstanding-speaker"
+    ]
+  },
+  "kef-q8-meta": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q8-meta_sp4094b0_product__front-side.png"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q8-meta_sp4094a0_product__front-side.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/q8-meta_sp4094w0_product__front-side.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.09,
+      "heightIn": 6.93,
+      "depthIn": 10.2
+    },
+    "sources": [
+      "https://us.kef.com/products/q8-meta",
+      "https://www.hifi-regler.de/p/kef-q8-meta.html"
+    ]
+  },
+  "kef-q800ds": {
+    "imageUrl": "https://mslaudiovisuals.com/cdn/shop/products/800.jpg?v=1638063801",
+    "finishes": [
+      {
+        "name": "Black Oak",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://mslaudiovisuals.com/cdn/shop/products/800.jpg?v=1638063801"
+      },
+      {
+        "name": "European Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-q800ds-walnut_orig.jpg?v=1526544717"
+      },
+      {
+        "name": "White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-q800ds-white.jpg?v=1526541096"
+      }
+    ],
+    "sources": [
+      "https://weboptimizers-testing.myshopify.com/products/kef-q800ds",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r800ds-white",
+      "https://mslaudiovisuals.com/products/kef-r800ds-dipole-surround-speakers"
+    ]
+  },
+  "kef-q900": {
+    "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefq900black1007.jpg",
+    "finishes": [
+      {
+        "name": "Black Oak",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefq900black1007.jpg"
+      },
+      {
+        "name": "European Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "http://www.acoustic-images.com/wp-content/uploads/2011/12/KEF-Q-9001.png"
+      },
+      {
+        "name": "English Cherry",
+        "hex": "#8a3b22",
+        "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/366542.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/q900-testbericht.html",
+      "https://acponline.co.nz/product/kef-q900-black",
+      "https://www.acoustic-images.com/products/speakers/kef/q900/"
+    ]
+  },
+  "kef-q950": {
+    "finishes": [
+      {
+        "name": "Satin Black",
+        "hex": "#1c1c1d",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/kef_q950_black_082c8566-8b79-41d9-ade8-1f66cc7fb050.jpg"
+      },
+      {
+        "name": "Satin White",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/kef_q950_white_9c4b069c-5ee4-4e0e-93b4-bdf9aece191e.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0611/4174/5911/products/kef_q950_walnut_1024x1024_1324efff-b9bc-44ef-9252-1c30a0684a02.jpg"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/q950-floorstanding-speaker"
+    ]
+  },
+  "kef-r100-2011": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-r100-walnut-veneer-1100x1100.jpg?v=1526540911",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-r100-noir-laque-piano_p_1200.jpg?v=1526544742"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/r100white.jpg?v=1526540909"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-r100-walnut-veneer-1100x1100.jpg?v=1526540911"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/r-serie-r100-testbericht.html",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r100-bookshelf",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r100-white",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r100-walnut"
+    ]
+  },
+  "kef-r11": {
+    "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R11.jpg",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R11.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/r11-testbericht.html",
+      "https://speakerdecision.com/review/KEF-R11"
+    ]
+  },
+  "kef-r11-meta": {
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#0f0f10",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r11-meta_sp4056b1_product__front-side.png"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r11-meta_sp4056a1_product__front-side.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r11-meta_sp4056w0_product__front-side.png"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/r11-meta",
+      "https://www.hifi-regler.de/p/kef-r11-meta.html"
+    ]
+  },
+  "kef-r2-meta": {
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#0f0f10",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_r-2-meta_bl.jpg"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_r-2-meta_ws.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_r-2-meta_nuss.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-r2-meta.html"
+    ]
+  },
+  "kef-r2c": {
+    "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R2c.jpg",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R2c.jpg"
+      }
+    ],
+    "sources": [
+      "https://speakerdecision.com/review/KEF-R2c"
+    ]
+  },
+  "kef-r3": {
+    "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R3-02.jpg",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://www.testberichte.de/imgs/p_imgs_og/1383836.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R3-02.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/r3-testbericht.html",
+      "https://speakerdecision.com/review/KEF-R3"
+    ]
+  },
+  "kef-r3-meta": {
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#0f0f10",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r3-meta_sp4053b1_product__front-side.png"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r3-meta_sp4053a1_product__front-side.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r3-meta_sp4053w0_product__front-side.png"
+      },
+      {
+        "name": "Indigo Gloss",
+        "hex": "#1d2742",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r3-meta_sp4053c1_product__front-side.png"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/r3-meta",
+      "https://www.hifi-regler.de/p/kef-r3-meta.html"
+    ]
+  },
+  "kef-r300-2011": {
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZNuF2pnNypN4UxYkFXmcAR.jpg",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef_r300_wal.jpg?v=1526544743"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-r300.jpg?v=1526540881"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-r300-noyer_p_1200_grande_632cf8cd-c15a-4a3e-9034-33cac2da77c3.jpg?v=1526540882"
+      },
+      {
+        "name": "Rosewood",
+        "hex": "#5a2420",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/c2e5fb1ab65a9bb3c63fb4608a7d7452_10.jpg?v=1526540910"
+      }
+    ],
+    "sources": [
+      "https://www.whathifi.com/kef/r300/review",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r300-bookshelf",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r300-white",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r300-walnut",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r100-rosewood"
+    ]
+  },
+  "kef-r5": {
+    "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R5.jpg",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R5.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/r5-testbericht.html",
+      "https://speakerdecision.com/review/KEF-R5"
+    ]
+  },
+  "kef-r500-2011": {
+    "imageUrl": "https://soundstagehifi.com/images/stories/equipment/201208_kef_r500_2b.png",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/r500lrg_grande_ad639728-a45c-4cae-aef7-a94c418302a2.jpg?v=1526541230"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/diffusori-acustici-3-vie-hifi-kef-r500_2262.jpg?v=1526544744"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-r500_4.jpg?v=1526541229"
+      }
+    ],
+    "dims": {
+      "widthIn": 7.1,
+      "heightIn": 40,
+      "depthIn": 12
+    },
+    "sources": [
+      "https://soundstagehifi.com/index.php/equipment-reviews/444-kef-r500-loudspeakers",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r500-black",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r500-floorstanding",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r500-walnut"
+    ]
+  },
+  "kef-r600c-2011": {
+    "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefr600cpianoblack1020.jpg",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefr600cpianoblack1020.jpg"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/r600-white_2.jpg?v=1526541122"
+      },
+      {
+        "name": "Rosewood",
+        "hex": "#5a2420",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef_r600c_centre_4faa12e757ad3_1_grande_2bf8b917-e698-46ff-a32d-9d15cab8bc33.jpg?v=1526541121"
+      }
+    ],
+    "sources": [
+      "https://acponline.co.nz/product/kef-r600c-piano-black",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r600c-white-1",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r600c-walnut"
+    ]
+  },
+  "kef-r7": {
+    "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R7.jpg",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://speakerdecision.com/image-gallery/images/speaker/1500/KEF-R7.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.testberichte.de/p/kef-tests/r7-testbericht.html",
+      "https://speakerdecision.com/review/KEF-R7"
+    ]
+  },
+  "kef-r7-meta": {
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#0f0f10",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r7-meta_sp4055b1_product__front-side.png"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r7-meta_sp4055a1_product__front-side.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r7-meta_sp4055w0_product__front-side.png"
+      },
+      {
+        "name": "Titanium Gloss",
+        "hex": "#77746f",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0819/0473/0361/files/r7-meta_sp4055h1_product__front-side.png"
+      }
+    ],
+    "sources": [
+      "https://us.kef.com/products/r7-meta",
+      "https://www.hifi-regler.de/p/kef-r7-meta.html"
+    ]
+  },
+  "kef-r8-meta": {
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#0f0f10",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_r-8-meta_bl.jpg"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f4f4f3",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_r-8-meta_ws.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://www.hifi-regler.de/fm/products/kef/kef_r-8-meta_nuss.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.hifi-regler.de/p/kef-r8-meta.html"
+    ]
+  },
+  "kef-r800ds-2011": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/7181_1314888922_3aebe4e2-6a62-404e-9063-edd9596622ef.jpg?v=1526541098",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/7181_1314888922_3aebe4e2-6a62-404e-9063-edd9596622ef.jpg?v=1526541098"
+      },
+      {
+        "name": "White Gloss",
+        "hex": "#f1f1ef",
+        "imageUrl": null
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/4377940de778c1b2105bbf6dbd9b76d5_10.jpg?v=1526541094"
+      },
+      {
+        "name": "Rosewood",
+        "hex": "#5a2420",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://weboptimizers-testing.myshopify.com/products/kef-r800ds-black",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r800ds-walnut"
+    ]
+  },
+  "kef-r8a": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2246/9355/files/25846684ad9da46f7ac7ced2c4fa6bf1.jpg",
+    "finishes": [
+      {
+        "name": "Black Gloss",
+        "hex": "#0f0f10",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/2246/9355/files/25846684ad9da46f7ac7ced2c4fa6bf1.jpg"
+      }
+    ],
+    "sources": [
+      "https://hificentre.com/products/kef-r8a-dolby-atmos-speaker"
+    ]
+  },
+  "kef-r900-2011": {
+    "imageUrl": "https://cdn2.highdefdigest.com/media/2016/05/26/300/R900_4R.jpg",
+    "finishes": [
+      {
+        "name": "White Gloss",
+        "hex": "#f1f1ef",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/kef-r900-white.jpg?v=1526541207"
+      },
+      {
+        "name": "Rosewood",
+        "hex": "#5a2420",
+        "imageUrl": "https://iautomate.co.nz/wp-content/uploads/acponline_media_2026_backup/2025/02/kefr900rosewood1009.jpg"
+      },
+      {
+        "name": "Black Gloss",
+        "hex": "#1a1a1b",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/r900lrg_0a40e252-e6d6-4648-a7fd-9359f730db9b.jpg?v=1526541208"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6d4a33",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0022/1111/9170/products/KEF-R900-Walnut.jpg?v=1526541205"
+      }
+    ],
+    "sources": [
+      "https://hdgear.highdefdigest.com/34168/kefrseriesloudspeakers.html",
+      "https://acponline.co.nz/product/kef-r900-rosewood",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r900-gloss-black",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r900-gloss-white",
+      "https://weboptimizers-testing.myshopify.com/products/kef-r900-gloss-walnut"
+    ]
+  },
+  "kef-t101": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/b54b67af-a98b-405c-a703-4298ce9ac0a7.jpg",
+    "sources": [
+      "https://listenup.com/products/kef-t101-satellite-speakers-pair"
+    ]
+  },
+  "kef-t101c": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/ff06c151-fed1-447b-94cb-e5ba271c3652.jpg",
+    "sources": [
+      "https://listenup.com/products/kef-t101c-center-channel-speaker"
+    ]
+  },
+  "kef-t301": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/22bf4ea4-12b1-46fa-8f22-70ed38b9ea9c.jpg",
+    "sources": [
+      "https://listenup.com/products/kef-t301-satellite-speakers-clearance-open-box"
+    ]
+  },
+  "kef-t301c": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/9e905cd3-4fb7-4fa4-b6e8-597b01c5869a.jpg",
+    "sources": [
+      "https://listenup.com/products/kef-t301c-center-channel-speaker"
+    ]
+  },
+  "klipsch-cdt-2650-c-ii": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/CDT-2650-C-II-Half-Grille_2024-07-09-204059_kkjt.jpg",
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-cdt-2800-c-ii": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/CDT-2800-C-II-Half-Grille_2024-07-09-210728_scgv.jpg",
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-cornwall-iii": {
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/50beac7ce4b0e692146c0efa/1386139022246-NGFXB9WKVNAZSQGCRNR5/Cornwall_III_635043081175390000_large.jpg",
+    "sources": [
+      "https://elevatehomeentertainment.squarespace.com/catalogo-a/klipsch-cornwall-iii-floorstanding-speaker"
+    ]
+  },
+  "klipsch-cornwall-iv": {
+    "finishes": [
+      {
+        "name": "American Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Cornwall-IV-Carousel-7.png"
+      },
+      {
+        "name": "Satin Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Cornwall-IV-Carousel-11.png"
+      },
+      {
+        "name": "Natural Cherry",
+        "hex": "#8a4a2c",
+        "imageUrl": null
+      },
+      {
+        "name": "American Auburn",
+        "hex": "#6b2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Cornwall-IV_AA_Right_NoGrille_2000x2000.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-cs-16c-ii": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/CS-16-1.jpg",
+    "dims": {
+      "widthIn": 9.2,
+      "heightIn": 9.2
+    },
+    "sources": [
+      "https://www.klipsch.com/",
+      "https://www.klipsch.com/products/cs-16c-ii"
+    ]
+  },
+  "klipsch-cs-18c": {
+    "dims": {
+      "widthIn": 10.75,
+      "heightIn": 10.75
+    },
+    "sources": [
+      "https://www.klipsch.com/products/cs-18c"
+    ]
+  },
+  "klipsch-ds-160c": {
+    "dims": {
+      "widthIn": 9.2,
+      "heightIn": 9.2
+    },
+    "sources": [
+      "https://www.klipsch.com/products/ds-160c"
+    ]
+  },
+  "klipsch-ds-160cdt": {
+    "dims": {
+      "widthIn": 9.2,
+      "heightIn": 9.2
+    },
+    "sources": [
+      "https://www.klipsch.com/products/ds-160cdt"
+    ]
+  },
+  "klipsch-ds-160csm": {
+    "dims": {
+      "widthIn": 9.2,
+      "heightIn": 9.2
+    },
+    "sources": [
+      "https://www.klipsch.com/products/ds-160csm"
+    ]
+  },
+  "klipsch-ds-160w": {
+    "dims": {
+      "widthIn": 9.0,
+      "heightIn": 14.1
+    },
+    "sources": [
+      "https://www.klipsch.com/products/ds-160w"
+    ]
+  },
+  "klipsch-ds-180cdt": {
+    "dims": {
+      "widthIn": 10.75,
+      "heightIn": 10.75
+    },
+    "sources": [
+      "https://www.klipsch.com/products/ds-180cdt"
+    ]
+  },
+  "klipsch-ds-180csm": {
+    "dims": {
+      "widthIn": 10.75,
+      "heightIn": 10.75
+    },
+    "sources": [
+      "https://www.klipsch.com/products/ds-180csm"
+    ]
+  },
+  "klipsch-ds-250w-lcr": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/DS-250W-LCR-1.jpg",
+    "dims": {
+      "widthIn": 7.5,
+      "heightIn": 17.4
+    },
+    "sources": [
+      "https://www.klipsch.com/",
+      "https://www.klipsch.com/products/ds-250w-lcr"
+    ]
+  },
+  "klipsch-forte-iii": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/Forte-III_Walnut_Angle-Grille.jpg",
+    "finishes": [
+      {
+        "name": "American Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Forte-III_Walnut_Angle-Grille.jpg"
+      },
+      {
+        "name": "Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Forte-III_Black-Ash_Angle-Grille.jpg"
+      },
+      {
+        "name": "Natural Cherry",
+        "hex": "#8a4a2c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Forte-III_Cherry_Angle-Grille.jpg"
+      },
+      {
+        "name": "Distressed Oak",
+        "hex": "#9b7f63",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Forte-III_DisOak_Angle-Grille.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-forte-iv": {
+    "finishes": [
+      {
+        "name": "American Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Forte-IV_American-Walnut_Angle_2000x2000.png"
+      },
+      {
+        "name": "Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Forte-IV_Black-Ash_Angle_2000x2000.png"
+      },
+      {
+        "name": "Natural Cherry",
+        "hex": "#8a4a2c",
+        "imageUrl": null
+      },
+      {
+        "name": "Distressed Oak",
+        "hex": "#9b7f63",
+        "imageUrl": null
+      },
+      {
+        "name": "Red Oak",
+        "hex": "#c79a6b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-Forte-IV_RedOak_Angle_off_2000x2000.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-heresy-iii": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/Heresy-III-Walnut_2024-07-10-002820_pzew.jpg",
+    "finishes": [
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Heresy-III-Walnut_2024-07-10-002820_pzew.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#8a4a2c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Heresy-III-Cherry_2024-07-10-002815_szmk.jpg"
+      },
+      {
+        "name": "Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Heresy-III-Black_2024-07-10-002809_dead.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-heresy-iv": {
+    "finishes": [
+      {
+        "name": "American Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Heresy-IV_American-Walnut_Right_2024-07-09-235304_fbrk.jpg"
+      },
+      {
+        "name": "Satin Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Heresy-IV_Black-Ash_Right_2024-07-09-235310_dvgw.jpg"
+      },
+      {
+        "name": "Natural Cherry",
+        "hex": "#8a4a2c",
+        "imageUrl": null
+      },
+      {
+        "name": "Distressed Oak",
+        "hex": "#9b7f63",
+        "imageUrl": null
+      },
+      {
+        "name": "Red Oak",
+        "hex": "#c79a6b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-Heresy-IV_RedOak_Right_off_2000x2000.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-klipschorn-ak5": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/Klipschorn-Right-Walnut.jpg",
+    "finishes": [
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipschorn-Right-Walnut.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#8a4a2c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipschorn-Right-Cherry.jpg"
+      },
+      {
+        "name": "Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipschorn-Right-Black-Ash.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-klipschorn-ak6": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/Klipschorn_Black_Angle-Right-Grille.jpg",
+    "finishes": [
+      {
+        "name": "Satin Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipschorn_Black_Angle-Right-Grille.jpg"
+      },
+      {
+        "name": "American Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipschorn_Walnut_Angle-Right-Grille.jpg"
+      },
+      {
+        "name": "Natural Cherry",
+        "hex": "#8a4a2c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipschorn_Cherry_Angle-Right-Grille.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-la-scala-al5": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/La-Scala-AL5_Black-Ash_Right-Grille.jpg",
+    "finishes": [
+      {
+        "name": "Satin Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/La-Scala-AL5_Black-Ash_Right-Grille.jpg"
+      },
+      {
+        "name": "American Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/La-Scala-AL5_Walnut_Right-Grille.jpg"
+      },
+      {
+        "name": "Natural Cherry",
+        "hex": "#8a4a2c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/La-Scala-AL5_Cherry_Right-Grille.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-la-scala-ii": {
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/50beac7ce4b0e692146c0efa/1386138593114-HCC13MQM64V0CLEXCTC3/LaScala_II_%281%29_635043080488440000_large.jpg",
+    "dims": {
+      "widthIn": 24.25,
+      "heightIn": 38.5,
+      "depthIn": 25.25
+    },
+    "sources": [
+      "https://elevatehomeentertainment.squarespace.com/catalogo-a/klipsch-la-scala-ii-floorstanding-speaker"
+    ]
+  },
+  "klipsch-pro-14rc": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/pro14RC-hero_flatLight.jpg",
+    "dims": {
+      "widthIn": 4.86,
+      "heightIn": 4.86
+    },
+    "sources": [
+      "https://www.klipsch.com/",
+      "https://www.klipsch.com/products/pro-14rc"
+    ]
+  },
+  "klipsch-pro-160rpc": {
+    "dims": {
+      "widthIn": 9.2,
+      "heightIn": 9.2
+    },
+    "sources": [
+      "https://www.klipsch.com/products/pro-160rpc-in-ceiling-speaker"
+    ]
+  },
+  "klipsch-pro-160rpw": {
+    "dims": {
+      "widthIn": 9.0,
+      "heightIn": 14.1
+    },
+    "sources": [
+      "https://www.klipsch.com/products/pro-160rpw-in-wall-speaker"
+    ]
+  },
+  "klipsch-pro-180rpc": {
+    "dims": {
+      "widthIn": 10.75,
+      "heightIn": 10.75
+    },
+    "sources": [
+      "https://www.klipsch.com/products/pro-180rpc-in-ceiling-speaker"
+    ]
+  },
+  "klipsch-pro-180rpw": {
+    "dims": {
+      "widthIn": 10.16,
+      "heightIn": 15.75
+    },
+    "sources": [
+      "https://www.klipsch.com/products/pro-180rpw-in-wall-speaker"
+    ]
+  },
+  "klipsch-pro-18rc": {
+    "dims": {
+      "widthIn": 10.89,
+      "heightIn": 10.89
+    },
+    "sources": [
+      "https://www.klipsch.com/products/pro-18rc"
+    ]
+  },
+  "klipsch-pro-24rw-lcr": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/PRO-24W-LCR-1.jpg",
+    "dims": {
+      "widthIn": 6.2,
+      "heightIn": 13.3
+    },
+    "sources": [
+      "https://www.klipsch.com/",
+      "https://www.klipsch.com/products/pro-24rw-lcr"
+    ]
+  },
+  "klipsch-pro-25rw-lcr": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/PRO-25RW-LCR-1.jpg",
+    "dims": {
+      "widthIn": 7.5,
+      "heightIn": 17.4
+    },
+    "sources": [
+      "https://www.klipsch.com/",
+      "https://www.klipsch.com/products/pro-25rw-lcr"
+    ]
+  },
+  "klipsch-r-14sa": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/R-14SA.jpg",
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-r-25c": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/R-25C-Angle.jpg",
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rc-64-iii": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RC-64-III_Black_Angle.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#b07a4a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RC-64-III_Cherry_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RC-64-III_Walnut_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-5000f-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-5000F-II-Black-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-5000F-II-Walnut-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-5103m": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5103M-BK-HeroR_Pair2000x2000.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5103M-WN-HeroR_Pair2000x2000.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-6000f-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-6000F-II-Black-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-6000F-II-Walnut-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-600m-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-600M-II-Black-Pair-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-600M-II-Walnut-Pair-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-6103m": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP6103M-BK-HeroR_Pair2000x2000.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP6103M-WN-HeroR_Pair2000x2000.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-6203f": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP6203F-BK-HeroR2000x2000.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP6203F-WN-HeroL2000x2000.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-8000f-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8000F-II-Black-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8000F-II-Walnut-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-8203f": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP8203F-BK-HeroR2000x2000.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP8203F-WN-HeroR2000x2000.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-reference-premiere-rp-8263fa": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP8263FA-BK-HeroR2000x2000.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP8263FA-WN-HeroR2000x2000.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rf-7-iii": {
+    "finishes": [
+      {
+        "name": "Black Ash",
+        "hex": "#1d1c1b",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RF-7-III_Black_Angle.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#b07a4a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RF-7-III_Cherry_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RF-7-III_Walnut_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-150m": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-150M-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-150M-Angle-Cherry.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-150M_Piano-Black_Angle_180507_085201.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-160m": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-160M-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-160M-Angle-Cherry.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-160M_Piano-Black_Angle_180507_085246.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-240s": {
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#1b1b1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-240S-Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-240S_Piano-Black_Front_180507_085327.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-250c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-250C-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-250C-Angle-Cherry.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-250C_Piano-Black_Angle_180509_090455.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-250f": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/RP-250F-Angle-Ebony.jpg",
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-250F-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-250F-Angle-Cherry.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-250F_Piano-Black_Angle_180509_090518.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-250s": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/RP-250S-Angle.jpg",
+    "finishes": [
+      {
+        "name": "Black",
+        "hex": "#1b1b1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-250S-Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-250S_Piano-Black_Front_180507_085456.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-260f": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-260F-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-260F-Angle-Cherry.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-260F_Piano-Black_Angle_180509_090603.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-280f": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-280F-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-280F-Angle-Cherry.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-280F_Piano-Black_Angle_180509_090634.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-280F_Walnut_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-280fa": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-280FA-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-280-FA-Cherry.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-280FA-Angle-Walnut.jpg"
+      },
+      {
+        "name": "Black",
+        "hex": "#151515",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-280FA-Angle-Black-1.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-4000f": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-4000F_Black-Vinyl_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-400c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-400C_Black-Vinyl_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-400m": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-400M_Black-Vinyl_Pair.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-402s": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-402S_Black-Vinyl_Pair.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-402S_Walnut_Pair.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-402S_Piano-Black_Pair.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-404c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-404C_Black-Vinyl_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-404C_Walnut_Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-404C_Piano-Black_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-404c-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-404C-II-Black-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-404C-II-Walnut-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-440c": {
+    "imageUrl": "https://klipsch.imgix.net/product-images/RP-440C-Angle-Ebony.jpg",
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-440C-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-440C-Angle-Cherry.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-440C_Piano-Black_Angle_180509_090702.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-450c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-450C-Angle-Ebony.jpg"
+      },
+      {
+        "name": "Cherry",
+        "hex": "#6a2f22",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-450C-Angle-Cherry.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-450C_Piano-Black_Angle_180509_090721.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-450ca": {
+    "finishes": [
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-450CA-Walnut.jpg"
+      },
+      {
+        "name": "Ebony",
+        "hex": "#1f1b1a",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-450CA-Angle-Ebony.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-5000f": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-5000F_Black-Vinyl_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-5000F_Walnut_Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/SQUARERP-5000F_Piano-Black_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-500c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500C_Black-Vinyl_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500C_Walnut_Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": null
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-500c-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500C-II-Black-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500C-II-Walnut-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-500m": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500M_Black-Vinyl_Pair.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500M_Walnut_Pair.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500M_Piano-Black_Pair.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-500m-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500M-II-Black-Pair-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500M-II-Walnut-Pair-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-500sa": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500SA_Black-Vinyl_Pair.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500SA_Walnut_Pair.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500SA_Piano-Black_Pair.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-500sa-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500SA-II-Black-Pair-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-500SA-II-Walnut-Hero-Pair-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-502s": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-502S_Black-Vinyl_Pair.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-502S_Walnut_Pair.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-502S_Piano-Black_Pair.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-502s-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-502S-II-Black-Pair-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-502S-II-Walnut-Hero-Pair-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-504c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-504C_Black-Vinyl_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-504C_Walnut_Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-504C_Piano-Black_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-504c-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-504C-II-Black-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-504C-II-Walnut-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-5103sa-iii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5103SA-BK-HeroR_Pair2000x2000.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5103SA-WN-HeroR_Pair2000x2000.png"
+      }
+    ],
+    "dims": {
+      "widthIn": 6.81,
+      "heightIn": 8.56,
+      "depthIn": 12.63
+    },
+    "sources": [
+      "https://www.klipsch.com/",
+      "https://speakerdecision.com/review/Klipsch-Reference-Premiere-RP-5103SA"
+    ]
+  },
+  "klipsch-rp-5203c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5203C-BK-HeroR2000x2000.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5203C-WN-HeroR2000x2000.png"
+      }
+    ],
+    "dims": {
+      "heightIn": 6.88,
+      "depthIn": 10.56
+    },
+    "sources": [
+      "https://www.klipsch.com/",
+      "https://speakerdecision.com/review/Klipsch-Reference-Premiere-RP-5203C"
+    ]
+  },
+  "klipsch-rp-5403c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5403C-BK-HeroR2000x2000.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/Klipsch-RPIII-RP5403C-WN-HeroR2000x2000.png"
+      }
+    ],
+    "dims": {
+      "heightIn": 6.88,
+      "depthIn": 15.06
+    },
+    "sources": [
+      "https://www.klipsch.com/",
+      "https://speakerdecision.com/review/Klipsch-Reference-Premiere-RP-5403C"
+    ]
+  },
+  "klipsch-rp-6000f": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-6000F_Black-Vinyl_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-6000F_Walnut_Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-6000F_Piano-Black_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-600c": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-600C_Black-Vinyl_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-600C_Walnut_Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/SQUARERP-600C_Piano-Black_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-600m": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-600M_Black-Vinyl_Pair.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-600M_Walnut_Pair.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-600M_Piano-Black_Pair.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-8000f": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8000F_Black-Vinyl_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8000F_Walnut_Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8000F_Piano-Black_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-8060fa": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8060FA_Black-Vinyl_Angle.jpg"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8060FA_Walnut_Angle.jpg"
+      },
+      {
+        "name": "Piano Black",
+        "hex": "#0d0d0e",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8060FA_Piano-Black_Angle.jpg"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-rp-8060fa-ii": {
+    "finishes": [
+      {
+        "name": "Ebony",
+        "hex": "#1f1d1c",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8060FA-II-Black-Hero-Grille-Off.png"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#6b4a35",
+        "imageUrl": "https://klipsch.imgix.net/product-images/RP-8060FA-II-Walnut-Hero-Grille-Off.png"
+      }
+    ],
+    "sources": [
+      "https://www.klipsch.com/"
+    ]
+  },
+  "klipsch-thx-502-l": {
+    "dims": {
+      "depthIn": 3.49
+    },
+    "sources": [
+      "https://www.klipsch.com/products/thx-502-l"
+    ]
+  },
+  "klipsch-thx-8000-l": {
+    "dims": {
+      "depthIn": 3.88
+    },
+    "sources": [
+      "https://www.klipsch.com/products/thx-8000-l"
+    ]
+  },
+  "klipsch-thx-8000-s": {
+    "dims": {
+      "depthIn": 3.88
+    },
+    "sources": [
+      "https://www.klipsch.com/products/thx-8000-s"
+    ]
+  }
+}

@@ -15,89 +15,30 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Button } from '@/components/catalyst/button'
 import { Listbox, ListboxDescription, ListboxLabel, ListboxOption } from '@/components/catalyst/listbox'
 import { BuildToastPortal, errorMessage, showBuildToast } from '@/components/build/build-toast'
-import { layoutDescription, type BuildWithLines } from '@/components/build/model'
+import { SOUNDBAR_LAYOUT, layoutDescription, type BuildWithLines } from '@/components/build/model'
+import { Room3D } from '@/components/room3d/room-3d'
 import { LoadingRegion, Skeleton } from '@/components/ui/skeleton'
 import { api } from '@/convex/_generated/api'
 import { useCurrentBuild } from '@/hooks/useCurrentBuild'
 import {
-  DEFAULT_STATE,
   LIMITS,
   PLANNER_LAYOUTS,
   STORAGE_KEY,
-  fromSavedRoom,
   isValid,
   parseStored,
-  plannerLayoutFor,
   sameRoom,
   toSavedRoom,
   validate,
-  type DisplayType,
   type PlannerState,
 } from '@/lib/planner/state'
-import { computePlan, type PlanProjector } from '@/lib/planner/plan'
-import { SIZE_MAX_IN, SIZE_MIN_IN, clampSize, defaultSize, displayAdvice } from '@/lib/planner/screen'
+import { computePlan } from '@/lib/planner/plan'
+import { SIZE_MAX_IN, SIZE_MIN_IN, clampSize } from '@/lib/planner/screen'
 import type { UnitSystem } from '@/lib/planner/units'
+import { NO_LINES, factsOf, initialState, type BuildFacts } from './from-build'
 import { CountField, LengthField, Segmented, SizeField } from './controls'
 import { Findings, Panel, SizePanel, SpeakerTable, SubPanel, ThrowPanel, findingsFor } from './results'
 import { SideView } from './side-view'
 import { TopView } from './top-view'
-
-// ---------------------------------------------------------------------------
-// What the build already says
-// ---------------------------------------------------------------------------
-
-type BuildFacts = {
-  displayType?: DisplayType
-  displayName?: string
-  /** TV size or screen diagonal, inches. */
-  sizeIn?: number
-  aspect?: string
-  projector?: PlanProjector
-}
-
-const num = (v: unknown): number | undefined => (typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : undefined)
-
-function factsOf(build: BuildWithLines | null | undefined): BuildFacts {
-  if (!build) return {}
-  const facts: BuildFacts = {}
-  const display = build.lines.find((l) => l.slot === 'display')?.product
-  const screen = build.lines.find((l) => l.slot === 'screen')?.product
-  if (display?.category === 'tv') {
-    facts.displayType = 'tv'
-    facts.displayName = display.name
-    facts.sizeIn = num(display.specs.sizeIn)
-  } else if (display?.category === 'projector') {
-    facts.displayType = 'projector'
-    facts.displayName = display.name
-    const tMin = num(display.specs.throwRatioMin)
-    const tMax = num(display.specs.throwRatioMax) ?? tMin
-    if (tMin !== undefined && tMax !== undefined) {
-      facts.projector = { name: display.name, throwRatioMin: tMin, throwRatioMax: tMax, ust: display.specs.ust === true }
-    }
-  }
-  if (screen && facts.displayType !== 'tv') {
-    facts.sizeIn = num(screen.specs.diagonalIn)
-    if (typeof screen.specs.aspect === 'string') facts.aspect = screen.specs.aspect
-    if (!facts.displayType) facts.displayType = 'projector'
-  }
-  return facts
-}
-
-function initialState(build: BuildWithLines | null, stored: Partial<PlannerState> | null): PlannerState {
-  const s: PlannerState = { ...DEFAULT_STATE, ...stored }
-  if (!stored?.sizeIn) s.sizeIn = defaultSize(s.seatDistanceFt)
-  // Past about 100 in only a projector makes sense, so a first visit that lands there starts on one
-  // rather than offering TVs that don't exist.
-  if (!stored?.displayType && displayAdvice(s.sizeIn).suits === 'projector') s.displayType = 'projector'
-  if (build) {
-    if (build.room) Object.assign(s, fromSavedRoom(build.room))
-    s.layout = plannerLayoutFor(build.layout)
-    const f = factsOf(build)
-    if (f.displayType) s.displayType = f.displayType
-    if (f.sizeIn) s.sizeIn = clampSize(f.sizeIn)
-  }
-  return s
-}
 
 function readStored(): Partial<PlannerState> | null {
   try {
@@ -190,8 +131,14 @@ function Planner({
   }, [projectors, plan.throw.maxRatio])
 
   return (
-    <div className="mt-8 grid gap-8 lg:mt-10 lg:grid-cols-[22rem_minmax(0,1fr)] lg:items-start lg:gap-10 xl:grid-cols-[24rem_minmax(0,1fr)]">
-      <Inputs state={state} set={set} errors={errors} valid={valid} facts={facts} build={build} current={current} />
+    <div className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-8 lg:mt-10 lg:grid-cols-[22rem_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-x-10 lg:gap-y-6 xl:grid-cols-[24rem_minmax(0,1fr)]">
+      <div className="lg:row-span-2 lg:self-stretch">
+        <Inputs state={state} set={set} errors={errors} valid={valid} facts={facts} build={build} current={current} />
+      </div>
+
+      <section aria-label="Your room in 3D" className="overflow-hidden max-lg:order-first rounded-xl border border-border bg-panel shadow-card">
+        <Room3D plan={plan} lines={build?.lines ?? NO_LINES} displayType={drawn.displayType} sizeIn={drawn.sizeIn} soundbar={build?.layout === SOUNDBAR_LAYOUT} />
+      </section>
 
       <div className="min-w-0 space-y-6">
         <Findings findings={findings} />
@@ -447,7 +394,7 @@ function Legend({ hasHeights, hasSubs }: { hasHeights: boolean; hasSubs: boolean
 
 function PlannerSkeleton() {
   return (
-    <LoadingRegion label="Loading the planner" className="mt-8 grid gap-8 lg:mt-10 lg:grid-cols-[22rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[24rem_minmax(0,1fr)]">
+    <LoadingRegion label="Loading the planner" className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-8 lg:mt-10 lg:grid-cols-[22rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[24rem_minmax(0,1fr)]">
       <div className="rounded-xl border border-border bg-panel p-5 shadow-card">
         <Skeleton className="h-5 w-24" />
         <div className="mt-6 grid grid-cols-2 gap-3">

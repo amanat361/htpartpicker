@@ -4,7 +4,7 @@ Render the homepage builds: every plan in data/landing.json as a cutaway room, d
   uv run --no-project --python 3.13 --with bpy python scripts/scene/render.py [--only tv-6000,...] [--look day|night]
       [--width 1920] [--samples 160] [--out dir]
 
-Writes <out>/<display>-<budget>-<look>.png (transparent) and <out>/<display>-<budget>.json, where each
+Run scripts/scene/models.ts first. Writes <out>/<display>-<budget>-<look>.png (transparent) and <out>/<display>-<budget>.json, where each
 part sits in the picture. scripts/scene/export.ts turns them into public/landing/scene/*.webp.
 """
 import argparse, glob, json, os, sys
@@ -168,8 +168,9 @@ def furnish(plan, img, night):
         on_top = place("center", lines["center"]["slug"], 0, cy - 3, top)
     if "soundbar" in lines:
         on_top = place("soundbar", lines["soundbar"]["slug"], 0, cy - 4, top)
-    s = catalog[lines["screen" if proj else "display"]["slug"]]["specs"]
-    sw, sh = s["widthIn"], s["heightIn"]
+    hung = lines["screen" if proj else "display"]["slug"]
+    s = catalog[hung]["specs"]
+    sw, sh = s.get("widthIn") or MODELS[hung]["size"][0], s.get("heightIn") or MODELS[hung]["size"][1]
     bottom = top + on_top + 2.2
     g = group("part:screen" if proj else "part:display", (0, wall, max(bottom, 58 - sh / 2 - (6 if proj else 8))))
     if proj:
@@ -207,19 +208,16 @@ def furnish(plan, img, night):
         pair("surround", lines["surround"]["slug"], 74, sofa_y - 4, -90, False)
     if "rear" in lines:
         pair("rear", lines["rear"]["slug"], 40, sofa_y - 44, -155, False)
-    if "height" in lines and lines["height"]["slug"] in PARTS:
+    if "height" in lines and MODELS[lines["height"]["slug"]]["role"] == "atmos-module":  # there is no ceiling to show the others in
         slug = lines["height"]["slug"]
         w, h, d, _ = PARTS[slug]
-        built_in = lines.get("front", {}).get("slug", "").endswith("fa")  # these towers fire up already
-        for sx in (-1, 1):
-            if built_in:
-                place("height", slug, sx * fx, wall - d / 2 - 0.5, 80)
-            else:
-                x, y, z, r = tops[("front", sx)]
-                place("height", slug, x, y, z, r)
-            if lines["height"]["qty"] > 2:
-                x, y, z, r = tops[("surround", sx)]
-                place("height", slug, x, y, z, r)
+        built_in = MODELS.get(lines.get("front", {}).get("slug"), {}).get("builtIn")
+        # One pair on the fronts unless they fire up themselves, the next pair on the surrounds.
+        spots = ([] if built_in else ["front"]) + ["surround"]
+        for on in spots[: (lines["height"]["qty"] + 1) // 2]:
+            for sx in (-1, 1):
+                if (on, sx) in tops:
+                    place("height", slug, *tops[(on, sx)])
     fw = PARTS[lines["front"]["slug"]][0] if "front" in lines else 0
     if "subwoofer" in lines:
         slug = lines["subwoofer"]["slug"]
@@ -234,14 +232,13 @@ def furnish(plan, img, night):
             small(group("part:soundbar", (sx * 62, sofa_y - 12, 30), -sx * 120), 4.5, 8.5, 5)
     sofa(sofa_y)
     if proj:
-        kind = PROJECTORS[lines["display"]["slug"]]
-        if kind in ("optoma", "benq"):  # short throw: on the coffee table
-            table(0, -78, 40, 20, 15)
-            projector(group("part:display", (0, -78, 15)), kind)
-        else:
-            table(0, sofa_y - 30, 44, 15, 40)
-            projector(group("part:display", (0, sofa_y - 30, 40)), kind)
-            table(0, -80, 40, 20, 15)
+        slug = lines["display"]["slug"]
+        short = (catalog[slug]["specs"].get("throwRatioMin") or 9) < 1
+        y, z = (-78, 15) if short else (sofa_y - 30, 40)  # short throw goes on the coffee table
+        if not short:
+            table(0, y, 44, 15, z)
+        table(0, -78 if short else -80, 40, 20, 15)
+        place("display", slug, 0, y, z, 180)
     else:
         table(0, -80, 40, 20, 15)
 

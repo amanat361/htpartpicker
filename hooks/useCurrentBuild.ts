@@ -12,7 +12,7 @@
  *   remembered id when the viewer owns it, else their most recent build.
  * - `ensureBuild()` signs a brand new visitor in anonymously and creates the
  *   build on the first write; nothing is created by just looking.
- * - qty, remove, replace, rename, layout and clear are optimistic, so the
+ * - qty, finish, remove, replace, rename, layout and clear are optimistic, so the
  *   list reacts on the click.
  */
 import { useConvex, useConvexAuth, useMutation, useQuery } from 'convex/react'
@@ -115,9 +115,10 @@ export type CurrentBuild = {
   isLoading: boolean
   /** The build's id, creating the build (and an anonymous session) when there is none. */
   ensureBuild(layout?: string, name?: string): Promise<Id<'builds'>>
-  add(slot: Slot, productId: Id<'products'>, qty?: number): Promise<void>
+  add(slot: Slot, productId: Id<'products'>, qty?: number, finish?: string): Promise<void>
   remove(slot: Slot, productId: Id<'products'>): Promise<void>
   setQty(slot: Slot, productId: Id<'products'>, qty: number): Promise<void>
+  setFinish(slot: Slot, productId: Id<'products'>, finish: string): Promise<void>
   replace(slot: Slot, oldProductId: Id<'products'>, newProductId: Id<'products'>): Promise<void>
   rename(name: string): Promise<void>
   setLayout(layout: string): Promise<void>
@@ -167,6 +168,12 @@ export function useCurrentBuild(): CurrentBuild {
     patchBuild(store, args.id, (b) => ({
       ...b,
       items: b.items.map((i) => (same(args.slot, args.productId)(i) ? { ...i, qty: args.qty } : i)),
+    }))
+  )
+  const setFinishM = useMutation(api.builds.setFinish).withOptimisticUpdate((store, args) =>
+    patchBuild(store, args.id, (b) => ({
+      ...b,
+      items: b.items.map((i) => (same(args.slot, args.productId)(i) ? { ...i, finish: args.finish ?? undefined } : i)),
     }))
   )
   const replaceItem = useMutation(api.builds.replaceItem)
@@ -220,9 +227,9 @@ export function useCurrentBuild(): CurrentBuild {
     isLoading: build === undefined,
     ensureBuild,
     add: useCallback(
-      async (slot, productId, qty) => {
+      async (slot, productId, qty, finish) => {
         const id = await ensureBuild()
-        await addItem({ id, slot, productId, ...(qty === undefined ? {} : { qty }) })
+        await addItem({ id, slot, productId, ...(qty === undefined ? {} : { qty }), ...(finish === undefined ? {} : { finish }) })
       },
       [ensureBuild, addItem]
     ),
@@ -237,6 +244,12 @@ export function useCurrentBuild(): CurrentBuild {
         await setQtyM({ id: requireId(), slot, productId, qty })
       },
       [requireId, setQtyM]
+    ),
+    setFinish: useCallback(
+      async (slot, productId, finish) => {
+        await setFinishM({ id: requireId(), slot, productId, finish })
+      },
+      [requireId, setFinishM]
     ),
     replace: useCallback(
       async (slot, oldProductId, newProductId) => {

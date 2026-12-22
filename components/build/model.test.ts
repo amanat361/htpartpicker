@@ -2,6 +2,7 @@ import { describe, expect, test } from 'bun:test'
 import type { Doc, Id } from '@/convex/_generated/dataModel'
 import {
   chooseHref,
+  isMissing,
   joinLines,
   keySpecs,
   layoutDescription,
@@ -64,6 +65,15 @@ describe('line pricing', () => {
 })
 
 describe('slotRows', () => {
+  test('up-firing drivers in the fronts count toward the heights', () => {
+    const fronts = line('front', 2, product('speaker', { role: 'tower', soldAs: 'single', dolbyEnabled: true }))
+    const height = (layout: string, lines: BuildLine[]) => slotRows(layout, lines).rows.find((r) => r.slot === 'height')
+    expect(height('7.2.4', [fronts])).toMatchObject({ target: 2, builtIn: 2, covered: false })
+    expect(isMissing(height('7.2.4', [fronts])!)).toBe(true)
+    expect(height('5.1.2', [fronts])).toMatchObject({ target: 0, builtIn: 2, covered: true, unused: false })
+    expect(isMissing(height('5.1.2', [fronts])!)).toBe(false)
+    expect(height('5.1', [fronts])).toBeUndefined()
+  })
   test('5.1.2 shows the layout slots, optional ones under add more', () => {
     const { rows, addable } = slotRows('5.1.2', [])
     expect(rows.map((r) => r.slot)).toEqual(['display', 'receiver', 'front', 'center', 'surround', 'height', 'subwoofer', 'source'])
@@ -138,7 +148,12 @@ describe('helpers', () => {
         { slot: 'receiver', productId: 'gone' as Id<'products'>, qty: 1 },
       ],
     } as unknown as Doc<'builds'>
-    expect(joinLines(build, [p])).toHaveLength(1)
+    expect(joinLines(build, [p])).toEqual([{ slot: 'display', qty: 1, product: p }])
+  })
+  test('joinLines carries the chosen finish', () => {
+    const p = product('speaker', {})
+    const build = { items: [{ slot: 'front', productId: p._id, qty: 2, finish: 'Walnut' }] } as unknown as Doc<'builds'>
+    expect(joinLines(build, [p])[0]!.finish).toBe('Walnut')
   })
 })
 

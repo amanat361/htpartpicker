@@ -1,8 +1,8 @@
-import { v } from "convex/values";
+import { v, type Infer } from "convex/values";
 import type { Doc } from "./_generated/dataModel";
 import { query, type QueryCtx } from "./_generated/server";
-import { productFields, vCategory, vTier } from "./schema";
-import { productImageUrl } from "./lib/productImage";
+import { productFields, vCategory, vFinish, vTier } from "./schema";
+import { productFinishes, productImageUrl } from "./lib/productImage";
 
 /**
  * A product row for tables, build lists and pickers: everything the browse
@@ -29,6 +29,8 @@ export const vLeanProduct = v.object({
   /** Uploaded image if any, else the catalog imageUrl. */
   imageUrl: v.union(v.string(), v.null()),
   specs: v.record(v.string(), v.any()),
+  /** Only on the products of a build (`toBuildProduct`); lists stay lean. */
+  finishes: v.optional(v.array(vFinish)),
   hidden: v.boolean(),
 });
 
@@ -42,7 +44,7 @@ export const vFullProduct = v.object({
   hidden: v.boolean(),
 });
 
-export async function toLean(ctx: QueryCtx, p: Doc<"products">) {
+export async function toLean(ctx: QueryCtx, p: Doc<"products">): Promise<Infer<typeof vLeanProduct>> {
   let bestRetailer: string | null = null;
   let bestUrl: string | undefined;
   let best = Infinity;
@@ -74,7 +76,14 @@ export async function toLean(ctx: QueryCtx, p: Doc<"products">) {
   };
 }
 
+/** A lean row plus its finishes (served photo URLs), for the parts of a build. */
+export async function toBuildProduct(ctx: QueryCtx, p: Doc<"products">): Promise<Infer<typeof vLeanProduct>> {
+  const finishes = await productFinishes(ctx, p);
+  return { ...(await toLean(ctx, p)), ...(finishes ? { finishes } : {}) };
+}
+
 async function toFull(ctx: QueryCtx, p: Doc<"products">) {
+  const finishes = await productFinishes(ctx, p);
   return {
     _id: p._id,
     _creationTime: p._creationTime,
@@ -94,6 +103,7 @@ async function toFull(ctx: QueryCtx, p: Doc<"products">) {
     highlights: p.highlights,
     tier: p.tier,
     specs: p.specs,
+    ...(finishes ? { finishes } : {}),
     bestPrice: p.bestPrice,
     hidden: p.hidden,
   };

@@ -47,6 +47,11 @@ function BuildEditor({ build, current }: { build: BuildWithLines; current: Curre
           showBuildToast({ message: errorMessage(e), tone: 'err' })
         })
       },
+      setFinish(line: BuildLine, finish: string) {
+        current.setFinish(line.slot, line.product._id, finish).catch((e: unknown) => {
+          showBuildToast({ message: errorMessage(e), tone: 'err' })
+        })
+      },
       remove(line: BuildLine) {
         current
           .remove(line.slot, line.product._id)
@@ -56,7 +61,7 @@ function BuildEditor({ build, current }: { build: BuildWithLines; current: Curre
               action: {
                 label: 'Undo',
                 onClick: () => {
-                  current.add(line.slot, line.product._id, line.qty).catch((e: unknown) => {
+                  current.add(line.slot, line.product._id, line.qty, line.finish).catch((e: unknown) => {
                     showBuildToast({ message: errorMessage(e), tone: 'err' })
                   })
                 },

@@ -6,7 +6,7 @@
  * - checkCandidate: what adding (or swapping in) one product would cause.
  * - summarizeBuild: totals, speaker and channel counts, rough power draw.
  */
-import { parseLayout, speakerSlotQty } from "../catalog/layout";
+import { neededSlotQty, parseLayout } from "../catalog/layout";
 import { SLOTS, productFitsSlot } from "../catalog/types";
 import { lineCost } from "../build/cost";
 import { SOUNDBAR_LAYOUT, buildView, issue, num, str, type BuildView } from "./context";
@@ -98,11 +98,11 @@ export function isCompleteness(i: Issue): boolean {
 }
 
 /** Quantity a product gets when it goes into a slot (mirrors convex/builds.ts). */
-export function defaultQtyFor(slot: Slot, layout: string): number {
+export function defaultQtyFor(slot: Slot, layout: string, lines: readonly BuildLine[]): number {
   const meta = SLOTS[slot];
   const parsed = parseLayout(layout);
   if (parsed && meta.qtyIsSpeakers) {
-    const q = speakerSlotQty(parsed)[slot as "front" | "center" | "surround" | "rear" | "height"];
+    const q = neededSlotQty(parsed, lines)[slot as "front" | "center" | "surround" | "rear" | "height"];
     if (q > 0) return Math.min(q, meta.maxQty);
   }
   return meta.defaultQty;
@@ -117,7 +117,7 @@ export function withCandidate(ctx: BuildContext, candidate: Product, slot: Slot)
   if (meta.multi) {
     lines = [...ctx.lines, { slot, qty: meta.defaultQty, product: candidate }];
   } else {
-    const qty = existing[0]?.qty ?? defaultQtyFor(slot, ctx.layout);
+    const qty = existing[0]?.qty ?? defaultQtyFor(slot, ctx.layout, ctx.lines);
     lines = [...ctx.lines.filter((l) => l.slot !== slot), { slot, qty: Math.min(qty, meta.maxQty), product: candidate }];
   }
   // Display swaps between TV and projector keep the screen; nothing else to fix up.

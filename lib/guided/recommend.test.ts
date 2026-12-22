@@ -1,6 +1,6 @@
 import { beforeAll, describe, expect, test } from "bun:test";
 import { evaluateBuild } from "../compat";
-import { parseLayout, speakerSlotQty } from "../catalog/layout";
+import { builtInHeights, neededSlotQty, parseLayout } from "../catalog/layout";
 import { loadGuidedCatalog } from "./catalog-fixture";
 import { seriesName } from "./explain";
 import { BUDGET_PRESETS, ROOM_PRESETS, defaultAnswers, fitLayoutToRoom, recommendLayout } from "./presets";
@@ -57,12 +57,32 @@ describe("plan shape", () => {
     const a = answers({ budget: 12000, display: "tv" });
     for (const o of recommend(catalog, a).options) {
       const p = parseLayout(o.layout)!;
-      const need = speakerSlotQty(p);
+      const need = neededSlotQty(p, o.lines);
       for (const slot of ["front", "center", "surround", "rear", "height"] as const) {
         const qty = o.lines.filter((l) => l.slot === slot).reduce((s, l) => s + l.qty, 0);
         expect(qty).toBe(need[slot]);
       }
       expect(o.lines.filter((l) => l.slot === "subwoofer").reduce((s, l) => s + l.qty, 0)).toBe(p.subs);
+    }
+  });
+
+  test("towers with up-firing drivers: buys only the missing heights and says why", () => {
+    // Leave the up-firing towers as the only fronts.
+    const only = catalog.filter(
+      (p) => p.category !== "speaker" || !["tower", "bookshelf"].includes(String(p.specs.role)) || p.slug === "klipsch-reference-premiere-rp-8263fa",
+    );
+    for (const [layout, buy] of [["7.2.4", 2], ["5.1.2", 0]] as const) {
+      const a = answers({ budget: 25000, display: "tv", layout });
+      const o = recommend(only, a).options.find((x) => x.layout === layout)!;
+      const front = o.lines.find((l) => l.slot === "front")!;
+      const heights = o.lines.filter((l) => l.slot === "height");
+      expect(builtInHeights(o.lines)).toBeGreaterThanOrEqual(2);
+      expect(heights.reduce((n, l) => n + l.qty, 0)).toBe(buy);
+      expect(front.why.join(" ")).toContain("Up-firing Atmos drivers built in: 2 of the");
+      if (buy > 0) expect(heights[0]!.why).toContain("Only 2 needed, not 4: the fronts have up-firing drivers built in");
+      for (const l of heights) expect(l.why.join(" ")).not.toContain("top of the fronts");
+      expect(errorsOf(o, a)).toEqual([]);
+      expect(evaluateBuild({ layout, lines: o.lines, room: a.room }).some((i) => i.id === "layout-complete")).toBe(true);
     }
   });
 

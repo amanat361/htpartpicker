@@ -12,7 +12,7 @@
 import { ConvexError, v } from "convex/values";
 import type { Doc } from "./_generated/dataModel";
 import { mutation, query, type QueryCtx } from "./_generated/server";
-import { toLean, vLeanProduct } from "./products";
+import { toBuildProduct, vLeanProduct } from "./products";
 import { requireViewerId, viewerId } from "./lib/session";
 import { vBuild } from "./schema";
 
@@ -30,7 +30,7 @@ async function productsOf(ctx: QueryCtx, build: Doc<"builds">) {
   const ids = [...new Set(build.items.map((i) => i.productId))];
   const docs = await Promise.all(ids.map((id) => ctx.db.get("products", id)));
   const out = [];
-  for (const p of docs) if (p !== null) out.push(await toLean(ctx, p));
+  for (const p of docs) if (p !== null) out.push(await toBuildProduct(ctx, p));
   return out;
 }
 

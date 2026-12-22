@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
 import { fetchQuery } from 'convex/nextjs'
+import { connection } from 'next/server'
 import { Suspense } from 'react'
 import { api } from '@/convex/_generated/api'
 import { CommunityBuild } from '@/components/community/community-build'
 
 /** Title and summary of a published build, checked on each request. Null for unlisted or missing builds. */
 async function publicSummary(shareId: string): Promise<{ title: string; description: string | null } | null> {
+  await connection() // outside the try: Next stops the prerender here by throwing
   try {
     const build = await fetchQuery(api.community.getPublic, { shareId })
     if (!build) return null

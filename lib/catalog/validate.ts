@@ -31,6 +31,8 @@ export type PreparedCatalog = {
   products: CatalogProduct[];
   files: FileReport[];
   duplicates: { slug: string; keptFrom: string; droppedFrom: string }[];
+  /** Problems in the photo overlays (lib/catalog/overlay.ts), set by scripts/catalog-files.ts. */
+  photoWarnings?: string[];
 };
 
 const IMAGE_EXT_RE = /\.(jpe?g|png|webp|avif)(\?|#|$)/i;
@@ -155,7 +157,7 @@ function unknownKeyWarnings(raw: unknown): RowIssue[] {
   const known = new Set([
     "slug", "category", "brand", "model", "name", "family", "releaseYear", "msrp",
     "prices", "priceCheckedAt", "productUrl", "imageUrl", "summary", "highlights",
-    "tier", "specs",
+    "tier", "specs", "finishes",
   ]);
   const out: RowIssue[] = [];
   for (const k of Object.keys(row)) {
@@ -324,6 +326,11 @@ export function formatReport(prepared: PreparedCatalog, opts: { verbose?: boolea
         }
       }
     }
+  }
+  const photo = prepared.photoWarnings ?? [];
+  if (photo.length > 0) {
+    lines.push(`Photo overlays: ${photo.length} ${photo.length === 1 ? "warning" : "warnings"}`);
+    for (const w of photo) lines.push(`  warn   ${w}`);
   }
   lines.push("");
   lines.push(

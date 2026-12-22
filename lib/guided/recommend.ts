@@ -11,6 +11,8 @@
  *    (fronts, center, surrounds, rears and heights, from one series where the
  *    catalog has it), the subwoofers and a source. Candidates are pre-filtered
  *    by the room, the layout and the priorities.
+ *    Fronts with up-firing drivers in their tops count toward the heights, so
+ *    those packages buy only the height speakers still missing.
  * 3. Score with diminishing returns per group: weight x ln(cost) plus spec
  *    bonuses (room correction, size for the seat, timbre matching...). With
  *    log utility the best spend per group is proportional to its weight, so
@@ -29,7 +31,7 @@ import {
   throwDistanceRange,
   viewingAngleDeg,
 } from "../build/geometry";
-import { parseLayout, speakerSlotQty, type ParsedLayout } from "../catalog/layout";
+import { hasBuiltInHeight, neededSlotQty, parseLayout, speakerSlotQty, type ParsedLayout } from "../catalog/layout";
 import { SLOTS, type Category, type Slot } from "../catalog/types";
 import { evaluateBuild, isCompleteness } from "../compat";
 import { bool, list, num, str } from "../compat/context";
@@ -548,10 +550,12 @@ function speakerPicks<P extends GuidedProduct>(env: Env<P>, layout: ParsedLayout
   const qty = (slot: "front" | "center" | "surround" | "rear" | "height") => Math.min(need[slot], SLOTS[slot].maxQty);
   const all = products(env, "speaker").filter((p) => roleOf(p) !== "satellite-pack" && num(p, "impedanceOhms") !== null);
   const by = (...roles: string[]) => all.filter((p) => roles.includes(roleOf(p) ?? ""));
-  const fronts = by("tower", "bookshelf");
+  // Up-firing drivers need a ceiling within reach, whether they're modules or built into a tower.
+  const tooTall = room.heightFt > 14;
+  const fronts = by("tower", "bookshelf").filter((p) => !(tooTall && layout.heights > 0 && hasBuiltInHeight(p)));
   const centers = by("center");
   const sidePool = pr.tidy ? by("surround", "bookshelf", "in-wall", "in-ceiling") : by("surround", "bookshelf");
-  const heightPool = by("height", "atmos-module", "in-ceiling").filter((p) => !(roleOf(p) === "atmos-module" && room.heightFt > 14));
+  const heightPool = by("height", "atmos-module", "in-ceiling").filter((p) => !(roleOf(p) === "atmos-module" && tooTall));
   const small = roomArea(room) < 170;
 
   const out: { lines: RawLine<P>[]; bonus: number }[] = [];
@@ -570,22 +574,26 @@ function speakerPicks<P extends GuidedProduct>(env: Env<P>, layout: ParsedLayout
     }
     for (const c of centerOpts) {
       for (const s of sideOpts) {
-        for (const h of heightOpts) {
-          const lines: RawLine<P>[] = [{ slot: "front", qty: 2, product: f }];
-          let bonus = base;
-          if (c) {
-            lines.push({ slot: "center", qty: qty("center"), product: c.product });
-            bonus += c.bonus + priceTrust(c.product);
-          }
-          if (s) {
-            lines.push({ slot: "surround", qty: qty("surround"), product: s.product });
-            if (qty("rear") > 0) lines.push({ slot: "rear", qty: qty("rear"), product: s.product });
-            bonus += s.bonus + priceTrust(s.product);
-            const role = roleOf(s.product);
-            if (pr.tidy && (role === "in-wall" || role === "in-ceiling")) bonus += 0.12;
-          }
+        const ear: RawLine<P>[] = [{ slot: "front", qty: 2, product: f }];
+        let earBonus = base;
+        if (c) {
+          ear.push({ slot: "center", qty: qty("center"), product: c.product });
+          earBonus += c.bonus + priceTrust(c.product);
+        }
+        if (s) {
+          ear.push({ slot: "surround", qty: qty("surround"), product: s.product });
+          if (qty("rear") > 0) ear.push({ slot: "rear", qty: qty("rear"), product: s.product });
+          earBonus += s.bonus + priceTrust(s.product);
+          const role = roleOf(s.product);
+          if (pr.tidy && (role === "in-wall" || role === "in-ceiling")) earBonus += 0.12;
+        }
+        // Buy only the heights the ear-level speakers don't already carry.
+        const heightQty = Math.min(neededSlotQty(layout, ear).height, SLOTS.height.maxQty);
+        for (const h of heightQty > 0 ? heightOpts : [null]) {
+          const lines = [...ear];
+          let bonus = earBonus;
           if (h) {
-            lines.push({ slot: "height", qty: qty("height"), product: h.product });
+            lines.push({ slot: "height", qty: heightQty, product: h.product });
             bonus += h.bonus + priceTrust(h.product);
             if (pr.tidy && roleOf(h.product) === "in-ceiling") bonus += 0.12;
           }

@@ -7,7 +7,7 @@
    "lines": [
     {
      "slot": "display",
-     "slug": "sony-bravia-3-ii-75",
+     "slug": "tcl-qm6k-85",
      "qty": 1
     },
     {
@@ -24,7 +24,7 @@
    "lines": [
     {
      "slot": "display",
-     "slug": "lg-qned85b-65",
+     "slug": "tcl-qm6k-75",
      "qty": 1
     },
     {
@@ -34,22 +34,22 @@
     },
     {
      "slot": "front",
-     "slug": "jbl-stage-2-240b",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "center",
-     "slug": "jbl-stage-245c",
+     "slug": "sony-ss-cs8m2",
      "qty": 1
     },
     {
      "slot": "surround",
-     "slug": "jbl-stage-2-240b",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "subwoofer",
-     "slug": "sony-sa-cs9m2",
+     "slug": "polk-monitor-xt-mxt10",
      "qty": 1
     }
    ]
@@ -61,7 +61,7 @@
    "lines": [
     {
      "slot": "display",
-     "slug": "sony-bravia-3-ii-75",
+     "slug": "tcl-qm6k-85",
      "qty": 1
     },
     {
@@ -71,32 +71,32 @@
     },
     {
      "slot": "front",
-     "slug": "elac-debut-3-db53",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "center",
-     "slug": "elac-debut-3-dc53",
+     "slug": "sony-ss-cs8m2",
      "qty": 1
     },
     {
      "slot": "surround",
-     "slug": "elac-debut-3-db53",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "height",
-     "slug": "elac-debut-3-da43",
+     "slug": "sony-ss-csem2",
      "qty": 2
     },
     {
      "slot": "subwoofer",
-     "slug": "polk-monitor-xt-mxt10",
+     "slug": "hsu-vtf-3-mk5-hp",
      "qty": 1
     },
     {
      "slot": "source",
-     "slug": "amazon-fire-tv-stick-4k-max-2nd-gen",
+     "slug": "google-tv-streamer-4k",
      "qty": 1
     }
    ]
@@ -108,7 +108,7 @@
    "lines": [
     {
      "slot": "display",
-     "slug": "lg-qned85b-75",
+     "slug": "tcl-qm6k-98",
      "qty": 1
     },
     {
@@ -118,27 +118,27 @@
     },
     {
      "slot": "front",
-     "slug": "elac-debut-3-db53",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "center",
-     "slug": "elac-debut-3-dc53",
+     "slug": "sony-ss-cs8m2",
      "qty": 1
     },
     {
      "slot": "surround",
-     "slug": "elac-debut-3-db53",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "height",
-     "slug": "elac-debut-3-da43",
+     "slug": "sony-ss-csem2",
      "qty": 4
     },
     {
      "slot": "subwoofer",
-     "slug": "klipsch-rp-1200sw",
+     "slug": "svs-pb12-plus",
      "qty": 1
     },
     {
@@ -155,47 +155,42 @@
    "lines": [
     {
      "slot": "display",
-     "slug": "lg-b6-oled-77",
+     "slug": "tcl-qm6k-98",
      "qty": 1
     },
     {
      "slot": "receiver",
-     "slug": "onkyo-tx-rz50",
-     "qty": 1
-    },
-    {
-     "slot": "amplifier",
-     "slug": "emotiva-basx-a5-plus",
+     "slug": "onkyo-tx-rz70",
      "qty": 1
     },
     {
      "slot": "front",
-     "slug": "elac-debut-3-df53",
+     "slug": "klipsch-reference-premiere-rp-6203f",
      "qty": 2
     },
     {
      "slot": "center",
-     "slug": "elac-debut-3-dc53",
+     "slug": "klipsch-rp-5203c",
      "qty": 1
     },
     {
      "slot": "surround",
-     "slug": "elac-debut-3-db63",
+     "slug": "klipsch-reference-premiere-rp-5103m",
      "qty": 2
     },
     {
      "slot": "rear",
-     "slug": "elac-debut-3-db63",
+     "slug": "klipsch-reference-premiere-rp-5103m",
      "qty": 2
     },
     {
      "slot": "height",
-     "slug": "elac-debut-3-da43",
+     "slug": "klipsch-rp-5103sa-iii",
      "qty": 4
     },
     {
      "slot": "subwoofer",
-     "slug": "svs-sb-3000-revolution",
+     "slug": "klipsch-rp-1400sw",
      "qty": 1
     },
     {
@@ -217,22 +212,17 @@
     },
     {
      "slot": "receiver",
-     "slug": "onkyo-tx-rz50",
-     "qty": 1
-    },
-    {
-     "slot": "amplifier",
-     "slug": "emotiva-basx-a5-plus",
+     "slug": "onkyo-tx-rz70",
      "qty": 1
     },
     {
      "slot": "front",
-     "slug": "klipsch-reference-premiere-rp-8203f",
+     "slug": "klipsch-reference-premiere-rp-8263fa",
      "qty": 2
     },
     {
      "slot": "center",
-     "slug": "klipsch-rp-5403c",
+     "slug": "klipsch-rp-5203c",
      "qty": 1
     },
     {
@@ -248,7 +238,7 @@
     {
      "slot": "height",
      "slug": "klipsch-rp-5103sa-iii",
-     "qty": 4
+     "qty": 2
     },
     {
      "slot": "subwoofer",
@@ -274,12 +264,7 @@
     },
     {
      "slot": "receiver",
-     "slug": "onkyo-tx-rz50",
-     "qty": 1
-    },
-    {
-     "slot": "amplifier",
-     "slug": "emotiva-xpa-5-gen3",
+     "slug": "anthem-mrx-1140-8k",
      "qty": 1
     },
     {
@@ -305,7 +290,7 @@
     {
      "slot": "height",
      "slug": "klipsch-rp-5103sa-iii",
-     "qty": 4
+     "qty": 2
     },
     {
      "slot": "subwoofer",
@@ -314,7 +299,7 @@
     },
     {
      "slot": "source",
-     "slug": "panasonic-dp-ub9000",
+     "slug": "magnetar-udp800-mkii",
      "qty": 1
     }
    ]
@@ -331,7 +316,7 @@
     },
     {
      "slot": "screen",
-     "slug": "elite-oms110h2",
+     "slug": "elite-er115wh2",
      "qty": 1
     },
     {
@@ -353,17 +338,17 @@
     },
     {
      "slot": "screen",
-     "slug": "silver-ticket-str-169110",
+     "slug": "silver-ticket-str-169120",
      "qty": 1
     },
     {
      "slot": "receiver",
-     "slug": "onkyo-tx-nr6100",
+     "slug": "denon-avr-s980h",
      "qty": 1
     },
     {
      "slot": "front",
-     "slug": "polk-monitor-xt60",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
@@ -373,17 +358,17 @@
     },
     {
      "slot": "surround",
-     "slug": "polk-monitor-xt20",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "height",
-     "slug": "polk-70rt",
+     "slug": "sony-ss-csem2",
      "qty": 2
     },
     {
      "slot": "subwoofer",
-     "slug": "polk-monitor-xt-mxt10",
+     "slug": "svs-3000-micro",
      "qty": 1
     },
     {
@@ -400,12 +385,12 @@
    "lines": [
     {
      "slot": "display",
-     "slug": "optoma-uhd35stx",
+     "slug": "benq-tk710sti",
      "qty": 1
     },
     {
      "slot": "screen",
-     "slug": "elite-er115wh2",
+     "slug": "silver-ticket-str-169120",
      "qty": 1
     },
     {
@@ -415,27 +400,27 @@
     },
     {
      "slot": "front",
-     "slug": "elac-debut-3-db53",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "center",
-     "slug": "elac-debut-3-dc53",
+     "slug": "sony-ss-cs8m2",
      "qty": 1
     },
     {
      "slot": "surround",
-     "slug": "elac-debut-3-db53",
+     "slug": "sony-ss-cs5m2",
      "qty": 2
     },
     {
      "slot": "height",
-     "slug": "elac-debut-3-da43",
+     "slug": "sony-ss-csem2",
      "qty": 4
     },
     {
      "slot": "subwoofer",
-     "slug": "sony-sa-cs9m2",
+     "slug": "klipsch-rp-1200sw",
      "qty": 1
     },
     {
@@ -462,12 +447,7 @@
     },
     {
      "slot": "receiver",
-     "slug": "onkyo-tx-rz50",
-     "qty": 1
-    },
-    {
-     "slot": "amplifier",
-     "slug": "emotiva-basx-a5-plus",
+     "slug": "onkyo-tx-rz70",
      "qty": 1
     },
     {
@@ -514,42 +494,37 @@
    "lines": [
     {
      "slot": "display",
-     "slug": "xgimi-horizon-30-max",
+     "slug": "jvc-dla-nz500",
      "qty": 1
     },
     {
      "slot": "screen",
-     "slug": "elite-eb110hw3-e12",
+     "slug": "elite-er120dhd3",
      "qty": 1
     },
     {
      "slot": "receiver",
-     "slug": "onkyo-tx-rz50",
-     "qty": 1
-    },
-    {
-     "slot": "amplifier",
-     "slug": "emotiva-basx-a5-plus",
+     "slug": "onkyo-tx-rz70",
      "qty": 1
     },
     {
      "slot": "front",
-     "slug": "klipsch-reference-premiere-rp-8263fa",
+     "slug": "klipsch-reference-premiere-rp-6203f",
      "qty": 2
     },
     {
      "slot": "center",
-     "slug": "klipsch-rp-5403c",
+     "slug": "klipsch-rp-5203c",
      "qty": 1
     },
     {
      "slot": "surround",
-     "slug": "klipsch-reference-premiere-rp-6103m",
+     "slug": "klipsch-reference-premiere-rp-5103m",
      "qty": 2
     },
     {
      "slot": "rear",
-     "slug": "klipsch-reference-premiere-rp-6103m",
+     "slug": "klipsch-reference-premiere-rp-5103m",
      "qty": 2
     },
     {
@@ -559,7 +534,7 @@
     },
     {
      "slot": "subwoofer",
-     "slug": "svs-sb-5000-revolution",
+     "slug": "svs-sb-3000-revolution",
      "qty": 1
     },
     {
@@ -576,52 +551,52 @@
    "lines": [
     {
      "slot": "display",
-     "slug": "jvc-dla-nz700",
+     "slug": "jvc-dla-nz500",
      "qty": 1
     },
     {
      "slot": "screen",
-     "slug": "elite-etb120hw3-e8",
+     "slug": "elite-eb110hw3-e12",
      "qty": 1
     },
     {
      "slot": "receiver",
-     "slug": "denon-avr-x6800h",
+     "slug": "onkyo-tx-rz70",
      "qty": 1
     },
     {
      "slot": "front",
-     "slug": "klipsch-reference-premiere-rp-8263fa",
+     "slug": "bowers-wilkins-603-s3",
      "qty": 2
     },
     {
      "slot": "center",
-     "slug": "klipsch-rp-5403c",
+     "slug": "bowers-wilkins-htm6-s3",
      "qty": 1
     },
     {
      "slot": "surround",
-     "slug": "klipsch-reference-premiere-rp-6103m",
+     "slug": "bowers-wilkins-607-s3",
      "qty": 2
     },
     {
      "slot": "rear",
-     "slug": "klipsch-reference-premiere-rp-6103m",
+     "slug": "bowers-wilkins-607-s3",
      "qty": 2
     },
     {
      "slot": "height",
-     "slug": "klipsch-rp-5103sa-iii",
+     "slug": "bowers-wilkins-ccm7-5-s2",
      "qty": 4
     },
     {
      "slot": "subwoofer",
-     "slug": "svs-pb-5000-revolution",
+     "slug": "svs-pb-3000-revolution",
      "qty": 2
     },
     {
      "slot": "source",
-     "slug": "panasonic-dp-ub420",
+     "slug": "panasonic-dp-ub9000",
      "qty": 1
     }
    ]

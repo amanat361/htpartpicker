@@ -1,5 +1,6 @@
 'use client'
 
+import { ChevronRight } from 'lucide-react'
 import NextLink from 'next/link'
 import { useEffect, useId, useState } from 'react'
 import type { Slot } from '@/lib/catalog/types'
@@ -23,7 +24,7 @@ function load(scene: string): Promise<void> {
 /**
  * The build in a room, path-traced ahead of time from models at the products' real sizes
  * (scripts/scene). Dark theme shows the same room with the lights off. The active part is lit and
- * the rest dimmed; pointing at a part in the room does the same.
+ * the rest dimmed; pointing at a part in the room, or tapping it, does the same.
  */
 export function RoomStage({
   starter,
@@ -65,7 +66,9 @@ export function RoomStage({
     <div
       className="relative aspect-[4/3] overflow-hidden bg-raised sm:aspect-[2.05]"
       onPointerEnter={() => setWarm(true)}
-      onMouseLeave={() => onActive(null)}
+      onPointerLeave={(e) => e.pointerType === 'mouse' && onActive(null)}
+      // A tap on the bare room lets go of the part.
+      onClick={(e) => !(e.target as Element).closest('a') && onActive(null)}
     >
       {/* Phones see the middle of the picture, larger. */}
       <div className="absolute inset-y-0 left-1/2 aspect-[2.05] h-full -translate-x-[47%] sm:-translate-x-1/2">
@@ -83,8 +86,15 @@ export function RoomStage({
                 prefetch={false}
                 tabIndex={-1}
                 aria-hidden="true"
-                onMouseEnter={() => onActive(slot)}
-                className="absolute"
+                onPointerEnter={(e) => e.pointerType === 'mouse' && onActive(slot)}
+                // Touch has no hover: the first tap lights the part, the second opens it.
+                onClick={(e) => {
+                  if ((e.nativeEvent as PointerEvent).pointerType !== 'mouse' && active !== slot) {
+                    e.preventDefault()
+                    onActive(slot)
+                  }
+                }}
+                className="absolute touch-manipulation pointer-coarse:after:absolute pointer-coarse:after:-inset-2"
                 style={{ left: pct(s[0]), top: pct(s[1]), width: pct(s[2] - s[0]), height: pct(s[3] - s[1]) }}
               />
             )
@@ -92,9 +102,15 @@ export function RoomStage({
         })}
       </div>
       {line && lit.length > 0 && (
-        <p className="pointer-events-none absolute bottom-3 left-3 max-w-[calc(100%-1.5rem)] truncate rounded-lg bg-panel px-3 py-1.5 text-sm/5 font-medium text-fg shadow-card sm:bottom-4 sm:left-4">
-          {line.name}
-        </p>
+        <NextLink
+          href={`/product/${line.slug}`}
+          prefetch={false}
+          tabIndex={-1}
+          className="absolute bottom-3 left-3 flex max-w-[calc(100%-1.5rem)] items-center gap-1 rounded-lg bg-panel px-3 py-1.5 text-sm/5 font-medium text-fg shadow-card sm:bottom-4 sm:left-4 pointer-coarse:py-2.5 pointer-fine:pointer-events-none"
+        >
+          <span className="truncate">{line.name}</span>
+          <ChevronRight aria-hidden="true" className="size-4 shrink-0 text-fg-subtle pointer-fine:hidden" />
+        </NextLink>
       )}
     </div>
   )

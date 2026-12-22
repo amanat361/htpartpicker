@@ -3,10 +3,12 @@
  * Internal only: not callable from clients.
  */
 import { v } from "convex/values";
+import type { Doc } from "./_generated/dataModel";
 import { internalMutation, internalQuery } from "./_generated/server";
 import { productFields } from "./schema";
 import { catalogProductSchema } from "../lib/catalog/schemas";
 import { computeBestPrice, computeSearchText } from "../lib/catalog/types";
+import { pruneFinishImages } from "./lib/productImage";
 
 const MAX_BATCH = 100;
 
@@ -23,8 +25,9 @@ function stableStringify(value: unknown): string {
  * Upsert a batch of products by slug. Each row is re-validated with the
  * catalog zod schema; invalid rows are skipped and reported, never written.
  * Keeps `hidden` and `imageStorageId` of existing rows (admin/image pipeline
- * state; the stored image is dropped when the row's imageUrl changes),
- * recomputes bestPrice and searchText.
+ * state), recomputes bestPrice and searchText. When a row's imageUrl changes,
+ * the old stored copy stays up until scripts/ingest-images.ts replaces it;
+ * it is dropped only when the row has no photo any more.
  */
 export const importBatch = internalMutation({
   args: { products: v.array(v.object(productFields)) },
@@ -72,6 +75,7 @@ export const importBatch = internalMutation({
         highlights: p.highlights,
         tier: p.tier,
         specs: p.specs as Record<string, unknown>,
+        finishes: p.finishes,
         bestPrice: computeBestPrice(p),
         searchText: computeSearchText(p),
       };
@@ -92,14 +96,19 @@ export const importBatch = internalMutation({
         unchanged++;
         continue;
       }
-      // A new source image makes the stored copy stale: drop it so
-      // scripts/ingest-images.ts picks the product up again.
+      const patch: Partial<Doc<"products">> = { ...row };
       if (existing.imageStorageId !== undefined && existing.imageUrl !== row.imageUrl) {
-        await ctx.storage.delete(existing.imageStorageId);
-        await ctx.db.patch("products", existing._id, { ...row, imageStorageId: undefined });
-      } else {
-        await ctx.db.patch("products", existing._id, row);
+        if (row.imageUrl === null) {
+          await ctx.storage.delete(existing.imageStorageId);
+          patch.imageStorageId = undefined;
+          patch.imageSource = undefined;
+        } else {
+          // Copies made before imageSource existed came from the old imageUrl.
+          patch.imageSource = existing.imageSource ?? existing.imageUrl ?? undefined;
+        }
       }
+      await ctx.db.patch("products", existing._id, patch);
+      if (existing.finishes !== undefined) await pruneFinishImages(ctx, existing._id, row.finishes);
       updated++;
     }
     return { inserted, updated, unchanged, invalid };
@@ -117,6 +126,7 @@ export const wipeProducts = internalMutation({
     const rows = await ctx.db.query("products").take(Math.min(limit ?? 200, 1000));
     for (const r of rows) {
       if (r.imageStorageId !== undefined) await ctx.storage.delete(r.imageStorageId);
+      await pruneFinishImages(ctx, r._id);
       await ctx.db.delete("products", r._id);
     }
     return rows.length;

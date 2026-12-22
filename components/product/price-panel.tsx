@@ -1,7 +1,7 @@
-import { AddToBuildButton } from '@/components/build/add-to-build'
 import { OfferList } from '@/components/retailer/retailer-mark'
 import { formatDate, formatPrice, pluralize } from '@/lib/ui/format'
-import { asAddableProduct, soldAsOf, type PageProduct } from './types'
+import { AddFinishToBuild } from './finish'
+import { soldAsOf, type PageProduct } from './types'
 
 /** "per pair" / "each" for speakers, so a $400 pair never reads as $400 a speaker. */
 function unitNote(p: PageProduct): string | null {
@@ -103,7 +103,7 @@ export function PricePanel({ product }: { product: PageProduct }) {
             </p>
           </>
         )}
-        <AddToBuildButton product={asAddableProduct(product)} size="md" className="mt-5 w-full" />
+        <AddFinishToBuild product={product} className="mt-5 w-full" />
       </div>
 
       {fromRetailer && (

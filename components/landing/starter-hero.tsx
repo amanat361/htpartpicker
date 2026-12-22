@@ -145,8 +145,8 @@ export function StarterHero({ starters }: { starters: Starter[] }) {
               {starter.lines.map((l) => (
                 <li
                   key={l.slot}
-                  onMouseEnter={() => setSpot(l.slot)}
-                  onMouseLeave={() => setSpot(null)}
+                  onPointerEnter={(e) => e.pointerType === 'mouse' && setSpot(l.slot)}
+                  onPointerLeave={(e) => e.pointerType === 'mouse' && setSpot(null)}
                   onFocus={() => setSpot(l.slot)}
                   onBlur={() => setSpot(null)}
                   className="flex min-w-0 items-baseline justify-between gap-3"

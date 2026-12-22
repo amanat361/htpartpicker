@@ -17,7 +17,7 @@ import type { Doc } from "./_generated/dataModel";
 import { mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
 import { catalogProductSchema } from "../lib/catalog/schemas";
 import { computeBestPrice, computeSearchText, type CatalogProduct } from "../lib/catalog/types";
-import { productImageUrl } from "./lib/productImage";
+import { productImageUrl, pruneFinishImages } from "./lib/productImage";
 import { requireAdmin, viewerId } from "./lib/session";
 import { productFields, vCategory, vTier } from "./schema";
 
@@ -64,6 +64,7 @@ function rowOf(p: CatalogProduct) {
     highlights: p.highlights,
     tier: p.tier,
     specs: p.specs as Record<string, unknown>,
+    finishes: p.finishes,
     bestPrice: computeBestPrice(p),
     searchText: computeSearchText(p),
   };
@@ -167,6 +168,7 @@ export const getProduct = query({
       highlights: p.highlights,
       tier: p.tier,
       specs: p.specs,
+      ...(p.finishes ? { finishes: p.finishes } : {}),
       hidden: p.hidden,
       bestPrice: p.bestPrice,
       hasUploadedImage: p.imageStorageId !== undefined,
@@ -251,9 +253,11 @@ export const saveProduct = mutation({
     if (existing.imageStorageId !== undefined && existing.imageUrl !== row.imageUrl) {
       await ctx.storage.delete(existing.imageStorageId);
       patch.imageStorageId = undefined;
+      patch.imageSource = undefined;
     }
     if (hidden !== undefined) patch.hidden = hidden;
     await ctx.db.patch("products", existing._id, patch);
+    if (existing.finishes !== undefined) await pruneFinishImages(ctx, existing._id, row.finishes);
     return {
       ok: true as const,
       id: existing._id,

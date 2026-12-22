@@ -47,6 +47,7 @@ export function toPageProduct(p: FullProduct): PageProduct {
     bestRetailer: best ? best.retailer : null,
     priceCount: p.prices.length,
     imageUrl: p.imageUrl,
+    ...(p.finishes ? { finishes: p.finishes } : {}),
     specs: p.specs,
     hidden: p.hidden,
     summary: p.summary,

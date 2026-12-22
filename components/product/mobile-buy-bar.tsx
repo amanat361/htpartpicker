@@ -1,12 +1,12 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { AddToBuildButton } from '@/components/build/add-to-build'
 import { RetailerMark } from '@/components/retailer/retailer-mark'
 import { retailerInfo } from '@/components/retailer/retailer'
 import { cn } from '@/lib/ui/cn'
 import { formatPrice } from '@/lib/ui/format'
-import { asAddableProduct, soldAsOf, type PageProduct } from './types'
+import { AddFinishToBuild } from './finish'
+import { soldAsOf, type PageProduct } from './types'
 
 /**
  * Phones and tablets: once the buy box scrolls out of view, a slim bar pinned to the bottom keeps
@@ -79,7 +79,7 @@ export function MobileBuyBar({ product }: { product: PageProduct }) {
             )}
           </p>
         </div>
-        <AddToBuildButton product={asAddableProduct(product)} size="md" />
+        <AddFinishToBuild product={product} />
       </div>
     </div>
   )

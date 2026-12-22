@@ -5,7 +5,7 @@
  * quantity, price, actions), stacked rows on phones. Read-only on shared builds.
  */
 import * as Headless from '@headlessui/react'
-import { CircleX, ExternalLink, Plus, TriangleAlert, X } from 'lucide-react'
+import { CircleCheck, CircleX, ExternalLink, Plus, TriangleAlert, X } from 'lucide-react'
 import NextLink from 'next/link'
 import { Fragment } from 'react'
 import type { Issue } from '@/lib/compat'
@@ -18,13 +18,15 @@ import { lineCost, lineUnits, priceOf } from '@/lib/build/cost'
 import { Tooltip } from '@/components/ui/tooltip'
 import { cn } from '@/lib/ui/cn'
 import { formatPrice } from '@/lib/ui/format'
-import { chooseHref, chooseLabel, slotCategories, slotRows, soldAsOf, type BuildLine, type SlotRow } from './model'
+import { FinishLabel, FinishPicker } from './finish-picker'
+import { builtInHeightNames, chooseHref, chooseLabel, isMissing, slotCategories, slotRows, soldAsOf, type BuildLine, type SlotRow } from './model'
 import type { Owned } from './owned'
 import { IconButton, ProductThumb, QtyStepper, SpecChips } from './parts'
 
 export type SlotListActions = {
   setQty(line: BuildLine, qty: number): void
   remove(line: BuildLine): void
+  setFinish(line: BuildLine, finish: string): void
 }
 
 type Props = {
@@ -38,7 +40,7 @@ type Props = {
 
 /** The first slot the layout still needs, for the page's one next step. */
 export function nextEmptySlot(layout: string, lines: readonly BuildLine[]): Slot | null {
-  return slotRows(layout, lines).rows.find((r) => r.lines.length === 0 && !r.unused)?.slot ?? null
+  return slotRows(layout, lines).rows.find(isMissing)?.slot ?? null
 }
 
 /** The worst open issue touching a slot, for the row marker. */
@@ -52,8 +54,9 @@ function slotIssue(issues: readonly Issue[], slot: Slot): Issue | undefined {
 export function SlotList({ layout, lines, issues, actions, owned }: Props) {
   const { rows, addable } = slotRows(layout, lines)
   const readOnly = !actions
-  const visibleRows = readOnly ? rows.filter((r) => r.lines.length > 0) : rows
-  const nextSlot = visibleRows.find((r) => r.lines.length === 0 && !r.unused)?.slot
+  const visibleRows = readOnly ? rows.filter((r) => r.lines.length > 0 || r.covered) : rows
+  const nextSlot = visibleRows.find(isMissing)?.slot
+  const builtInTo = builtInHeightNames(lines)
 
   return (
     <div className="@container">
@@ -98,7 +101,9 @@ export function SlotList({ layout, lines, issues, actions, owned }: Props) {
         <tbody className="border-t border-border">
           {visibleRows.map((row) => (
             <Fragment key={row.slot}>
-              {row.lines.length === 0 ? (
+              {row.covered && row.lines.length === 0 ? (
+                <CoveredRow row={row} readOnly={readOnly} builtInTo={builtInTo} />
+              ) : row.lines.length === 0 ? (
                 <EmptyRow row={row} readOnly={readOnly} next={row.slot === nextSlot} />
               ) : (
                 row.lines.map((line, i) => (
@@ -125,7 +130,11 @@ export function SlotList({ layout, lines, issues, actions, owned }: Props) {
           row.lines.length === 0 ? (
             <li key={row.slot} className="flex min-h-14 items-center justify-between gap-3 py-2.5">
               <SlotLabel row={row} />
-              {!readOnly && <ChooseLinks slot={row.slot} compact next={row.slot === nextSlot} />}
+              {row.covered ? (
+                <BuiltIn name={builtInTo} className="justify-end text-right" />
+              ) : (
+                !readOnly && <ChooseLinks slot={row.slot} compact next={row.slot === nextSlot} />
+              )}
             </li>
           ) : (
             <Fragment key={row.slot}>
@@ -185,7 +194,9 @@ function SlotLabel({ row, issue, hidden }: { row: SlotRow; issue?: Issue; hidden
       </span>
       {row.unused && <span className="text-xs/4 whitespace-nowrap text-warn">Not in this layout</span>}
       {!row.unused && row.lines.length === 0 && row.target > 1 && SLOTS[row.slot].qtyIsSpeakers && (
-        <span className="text-xs/4 text-fg-subtle tabular-nums">{row.target} speakers</span>
+        <span className="text-xs/4 text-fg-subtle tabular-nums">
+          {row.builtIn > 0 ? `${row.target} more, ${row.builtIn} built in` : `${row.target} speakers`}
+        </span>
       )}
     </span>
   )
@@ -227,6 +238,29 @@ function EmptyRow({ row, readOnly, next }: { row: SlotRow; readOnly: boolean; ne
       </td>
       <td colSpan={readOnly ? 2 : 5} className="py-3.5">
         {readOnly ? <span className="text-fg-subtle">None</span> : <ChooseLinks slot={row.slot} next={next} />}
+      </td>
+    </tr>
+  )
+}
+
+/** Heights the speakers in the build already carry: done, with nothing to choose. */
+function BuiltIn({ name, className }: { name: string; className?: string }) {
+  return (
+    <span className={cn('flex min-w-0 items-center gap-2 text-sm/5 text-fg-muted', className)}>
+      <CircleCheck aria-hidden="true" className="size-4 shrink-0 text-ok" strokeWidth={2} />
+      <span className="min-w-0">Built into the {name}</span>
+    </span>
+  )
+}
+
+function CoveredRow({ row, readOnly, builtInTo }: { row: SlotRow; readOnly: boolean; builtInTo: string }) {
+  return (
+    <tr className="border-b border-border">
+      <td className="py-3.5 pr-4 align-middle">
+        <SlotLabel row={row} />
+      </td>
+      <td colSpan={readOnly ? 2 : 5} className="py-3.5">
+        <BuiltIn name={builtInTo} />
       </td>
     </tr>
   )
@@ -295,7 +329,8 @@ function StoreLink({ line }: { line: BuildLine }) {
 function qtyHint(row: SlotRow, line: BuildLine): string | null {
   if (!SLOTS[row.slot].qtyIsSpeakers) return null
   const units = lineUnits(line)
-  if (row.target > 0 && line.qty !== row.target) return `Layout uses ${row.target}`
+  if (row.covered) return 'Layout needs none'
+  if (row.target > 0 && line.qty !== row.target) return `Layout ${row.builtIn > 0 ? 'needs' : 'uses'} ${row.target}`
   return soldAsOf(line.product) === 'pair' ? `${units} ${units === 1 ? 'pair' : 'pairs'}` : null
 }
 
@@ -320,10 +355,10 @@ function LinePrice({ row, line, readOnly, isOwned, align = 'end' }: { row: SlotR
   )
 }
 
-function ProductCell({ line }: { line: BuildLine }) {
+function ProductCell({ line, actions }: { line: BuildLine; actions?: SlotListActions }) {
   return (
     <div className="flex min-w-0 items-center gap-3">
-      <ProductThumb product={line.product} />
+      <ProductThumb product={line.product} finish={line.finish} />
       <div className="min-w-0">
         <NextLink
           href={`/product/${line.product.slug}`}
@@ -332,6 +367,11 @@ function ProductCell({ line }: { line: BuildLine }) {
           {line.product.name}
         </NextLink>
         <SpecChips product={line.product} className="mt-0.5 h-5 overflow-hidden" />
+        {actions ? (
+          <FinishPicker product={line.product} finish={line.finish} onChange={(f) => actions.setFinish(line, f)} />
+        ) : (
+          line.finish && <FinishLabel product={line.product} finish={line.finish} />
+        )}
       </div>
     </div>
   )
@@ -401,7 +441,7 @@ function LineRow({ row, line, first, issue, actions, owned }: LineProps) {
         <SlotLabel row={row} issue={issue} hidden={!first} />
       </td>
       <td className="py-3 pr-4">
-        <ProductCell line={line} />
+        <ProductCell line={line} actions={actions} />
       </td>
       {actions && (
         <td className="py-3 pr-4">
@@ -439,7 +479,7 @@ function MobileLine({ row, line, first, issue, actions, owned }: LineProps) {
       )}
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
-          <ProductCell line={line} />
+          <ProductCell line={line} actions={actions} />
         </div>
         <LinePrice row={row} line={line} readOnly={!actions} isOwned={isOwned} />
       </div>

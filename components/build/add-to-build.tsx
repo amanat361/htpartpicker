@@ -18,7 +18,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { DropdownDescription, DropdownDivider, DropdownHeading, DropdownItem, DropdownLabel, DropdownMenu, DropdownSection } from '@/components/catalyst/dropdown'
 import type { Id } from '@/convex/_generated/dataModel'
 import { useCurrentBuild } from '@/hooks/useCurrentBuild'
-import { parseLayout, speakerSlotQty, DEFAULT_LAYOUT } from '@/lib/catalog/layout'
+import { resolveFinish } from '@/lib/catalog/finish'
+import { neededSlotQty, parseLayout, speakerSlotQty, DEFAULT_LAYOUT, type HeightLine } from '@/lib/catalog/layout'
 import { isSlot, SLOTS, slotsForProduct, type Slot } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 import { BuildToastPortal, errorMessage, showBuildToast } from './build-toast'
@@ -40,6 +41,8 @@ export type SlotChoice = {
   replaces: string | null
   /** The layout uses this slot and it is empty. */
   open: boolean
+  /** The layout's heights are all built into the speakers in the build. */
+  covered: boolean
   /** The current build has this product in this slot. */
   inBuild: boolean
 }
@@ -60,6 +63,12 @@ function layoutUses(layout: string, slot: Slot): boolean {
   return true
 }
 
+/** Every height the layout has is built into the build's fronts, surrounds or rears. */
+function heightsCovered(layout: string, lines: readonly HeightLine[]): boolean {
+  const p = layout === SOUNDBAR_LAYOUT ? null : parseLayout(layout)
+  return p !== null && p.heights > 0 && neededSlotQty(p, lines).height === 0
+}
+
 export type SlotPick = { slot: Slot | null; choices: SlotChoice[]; ambiguous: boolean; inBuild: boolean }
 
 /**
@@ -70,7 +79,7 @@ export type SlotPick = { slot: Slot | null; choices: SlotChoice[]; ambiguous: bo
  */
 export function pickSlot(
   product: AddableProduct,
-  build: { layout: string; lines: readonly { slot: Slot; product: { _id: string; name: string } }[] } | null | undefined,
+  build: { layout: string; lines: readonly (HeightLine & { product: { _id: string; name: string } })[] } | null | undefined,
   preferred?: Slot
 ): SlotPick {
   const fits = slotsForProduct({ category: product.category, speakerRole: roleOf(product) })
@@ -80,11 +89,13 @@ export function pickSlot(
     const here = lines.filter((l) => l.slot === slot)
     const inBuild = here.some((l) => l.product._id === product._id)
     const meta = SLOTS[slot]
+    const covered = slot === 'height' && heightsCovered(layout, lines)
     return {
       slot,
       label: meta.label,
       replaces: !meta.multi && here[0] && !inBuild ? here[0].product.name : null,
-      open: here.length === 0 && layoutUses(layout, slot),
+      open: here.length === 0 && !covered && layoutUses(layout, slot),
+      covered,
       inBuild,
     }
   })
@@ -146,12 +157,15 @@ const rowAdded = 'border-accent/45 bg-accent-soft text-accent-ink hover:border-a
 export function AddToBuildButton({
   product,
   slot: slotProp,
+  finish,
   size = 'md',
   variant = size === 'sm' ? 'row' : 'primary',
   className,
 }: {
   product: AddableProduct
   slot?: Slot
+  /** The finish on show (product page), added with the part. */
+  finish?: string
   size?: 'sm' | 'md'
   /** `primary` is the solid amber action (product page); `row` is the quiet control for lists. */
   variant?: 'primary' | 'row'
@@ -182,7 +196,7 @@ export function AddToBuildButton({
     const previous = !meta.multi ? build?.lines.find((l) => l.slot === target) : undefined
     setBusy(true)
     try {
-      await current.add(target, product._id)
+      await current.add(target, product._id, undefined, finish)
       if (previous && previous.product._id !== product._id) {
         const old = previous
         showBuildToast({
@@ -190,7 +204,7 @@ export function AddToBuildButton({
           action: {
             label: 'Undo',
             onClick: () => {
-              void current.add(target, old.product._id, old.qty).catch((e: unknown) => {
+              void current.add(target, old.product._id, old.qty, old.finish).catch((e: unknown) => {
                 showBuildToast({ message: errorMessage(e), tone: 'err' })
               })
             },
@@ -206,9 +220,20 @@ export function AddToBuildButton({
     }
   }
 
+  const lineIn = (target: Slot) => build?.lines.find((l) => l.slot === target && l.product._id === product._id)
+
+  async function changeFinish(target: Slot, name: string) {
+    try {
+      await current.setFinish(target, product._id, name)
+      showBuildToast({ message: `Changed ${SLOTS[target].label} to ${name}` })
+    } catch (e) {
+      showBuildToast({ message: errorMessage(e), tone: 'err' })
+    }
+  }
+
   async function removeFrom(target: Slot) {
-    // Undo puts back the same quantity (six heights come back as six, not the layout default).
-    const qty = build?.lines.find((l) => l.slot === target && l.product._id === product._id)?.qty
+    // Undo puts back the same quantity and finish (six heights come back as six, not the layout default).
+    const line = lineIn(target)
     try {
       await current.remove(target, product._id)
       showBuildToast({
@@ -216,7 +241,7 @@ export function AddToBuildButton({
         action: {
           label: 'Undo',
           onClick: () => {
-            void current.add(target, product._id, qty).catch((e: unknown) => {
+            void current.add(target, product._id, line?.qty, line?.finish).catch((e: unknown) => {
               showBuildToast({ message: errorMessage(e), tone: 'err' })
             })
           },
@@ -251,6 +276,8 @@ export function AddToBuildButton({
 
   const inSlots = choices.filter((c) => c.inBuild)
   const other = choices.filter((c) => !c.inBuild)
+  /** Slots holding this part in another finish than the one on show. */
+  const refinish = finish ? inSlots.filter((c) => resolveFinish(lineIn(c.slot)?.product ?? {}, lineIn(c.slot)?.finish).name !== finish) : []
 
   return (
     <>
@@ -274,6 +301,13 @@ export function AddToBuildButton({
               <DropdownItem onClick={() => router.push('/build')}>
                 <DropdownLabel>View build</DropdownLabel>
               </DropdownItem>
+              {refinish.map((c) => (
+                <DropdownItem key={`fn-${c.slot}`} onClick={() => void changeFinish(c.slot, finish!)}>
+                  <DropdownLabel>
+                    Change {c.label} to {finish}
+                  </DropdownLabel>
+                </DropdownItem>
+              ))}
               {inSlots.map((c) => (
                 <DropdownItem key={`rm-${c.slot}`} onClick={() => void removeFrom(c.slot)}>
                   <DropdownLabel>Remove from {c.label}</DropdownLabel>
@@ -289,7 +323,7 @@ export function AddToBuildButton({
                 <DropdownItem key={c.slot} onClick={() => void addTo(c.slot)}>
                   <DropdownLabel>{c.label}</DropdownLabel>
                   <DropdownDescription>
-                    {c.replaces ? `Replaces ${c.replaces}` : c.open ? 'Empty' : SLOTS[c.slot].multi ? 'Adds another' : 'Not in this layout'}
+                    {c.replaces ? `Replaces ${c.replaces}` : c.open ? 'Empty' : SLOTS[c.slot].multi ? 'Adds another' : c.covered ? 'Already built into your speakers' : 'Not in this layout'}
                   </DropdownDescription>
                 </DropdownItem>
               ))}

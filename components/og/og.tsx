@@ -12,6 +12,7 @@ import { ImageResponse } from 'next/og'
 import type { CSSProperties, ReactElement, ReactNode } from 'react'
 import { drawProductArt, type ArtPalette } from '@/components/product-art/product-art'
 import { svgDataUri } from '@/components/product-art/svg-string'
+import { measureWith } from './text'
 
 export const OG_SIZE = { width: 1200, height: 630 }
 
@@ -56,6 +57,9 @@ const [regular, medium, semibold, mono] = await Promise.all([
   readFile(join(FONT_DIR, 'geist-sans/Geist-SemiBold.ttf')),
   readFile(join(FONT_DIR, 'geist-mono/GeistMono-Medium.ttf')),
 ])
+
+/** Text widths in the cards' fonts, for breaking lines on whole words (./text.ts). */
+export const measure = { regular: measureWith(regular), medium: measureWith(medium), semibold: measureWith(semibold) }
 
 export const OG_FONTS = [
   { name: 'Geist', data: regular, weight: 400 as const, style: 'normal' as const },
@@ -204,8 +208,8 @@ export function PartImage({
   ) : null
 }
 
-/** One cell of a white stage: the part centered, its slot label in the corner. */
-export type StageItem = { photo: string | null; category: string; specs: unknown; label?: string }
+/** One cell of a white stage. */
+export type StageItem = { photo: string | null; category: string; specs: unknown }
 
 /**
  * A white stage split into one to four cells with hairlines between them: 1 fills it, 2 sit side
@@ -220,7 +224,6 @@ export function StageGrid({ items, width, height }: { items: StageItem[]; width:
         key={key}
         style={{
           display: 'flex',
-          position: 'relative',
           alignItems: 'center',
           justifyContent: 'center',
           width: w,
@@ -228,24 +231,7 @@ export function StageGrid({ items, width, height }: { items: StageItem[]; width:
           ...border,
         }}
       >
-        <PartImage photo={item.photo} category={item.category} specs={item.specs} width={w - pad * 2} height={h - pad * 2 - 18} />
-        {item.label && (
-          <div
-            style={{
-              display: 'flex',
-              position: 'absolute',
-              left: 22,
-              bottom: 18,
-              fontSize: 15,
-              fontWeight: 600,
-              letterSpacing: 1.6,
-              textTransform: 'uppercase',
-              color: OG.stageMuted,
-            }}
-          >
-            {item.label}
-          </div>
-        )}
+        <PartImage photo={item.photo} category={item.category} specs={item.specs} width={w - pad * 2} height={h - pad * 2} />
       </div>
     )
   }
@@ -309,8 +295,10 @@ export async function renderPhoto(
     if (!res.ok) return null
     const input = Buffer.from(await res.arrayBuffer())
     const { default: sharp } = await import('sharp')
-    const small = await sharp(input)
-      .flatten({ background: '#ffffff' })
+    // Flatten in a pass of its own: resizing while decoding a cut-out blends its edge with the
+    // black under the transparent pixels and leaves a grey line around the product.
+    const flat = await sharp(input).flatten({ background: '#ffffff' }).raw().toBuffer({ resolveWithObject: true })
+    const small = await sharp(flat.data, { raw: flat.info })
       .resize(Math.round(width * 1.1), Math.round(height * 1.1), { fit: 'inside', withoutEnlargement: true })
       .raw()
       .toBuffer({ resolveWithObject: true })

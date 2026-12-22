@@ -46,7 +46,7 @@ export const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 /** "5.1", "5.1.2", "7.2.4", "9.4.6", "2.0". */
 export const CHANNEL_LAYOUT_RE = /^\d{1,2}\.\d(?:\.\d{1,2})?$/;
 
-const httpUrl = () =>
+export const httpUrl = () =>
   z
     .string()
     .url()
@@ -318,6 +318,13 @@ export const priceSchema = z.object({
 });
 export type RetailerPrice = z.infer<typeof priceSchema>;
 
+/** A cabinet finish the product was sold in (lib/catalog/finish.ts resolves one to a photo). */
+export const finishSchema = z.object({
+  name: z.string().min(1).max(60),
+  hex: z.string().regex(/^#[0-9a-f]{6}$/, "expected a colour like #1a1a1b").optional(),
+  imageUrl: httpUrl().optional(),
+});
+
 const commonShape = {
   slug: z.string().regex(SLUG_RE, "slug must be lowercase kebab-case"),
   brand: z.string().min(1),
@@ -333,6 +340,12 @@ const commonShape = {
   summary: z.string().min(1),
   highlights: z.array(z.string().min(1)).max(8),
   tier: z.enum(TIERS),
+  /** Most common first. */
+  finishes: z
+    .array(finishSchema)
+    .max(24)
+    .refine((list) => new Set(list.map((f) => f.name.toLowerCase())).size === list.length, { message: "duplicate finishes" })
+    .optional(),
 };
 
 function productVariant<C extends Category>(category: C) {

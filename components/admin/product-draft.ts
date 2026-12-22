@@ -4,6 +4,7 @@
  * same zod schema on the client first, so issues show next to their fields before a round trip.
  */
 import { catalogProductSchema } from '@/lib/catalog/schemas'
+import type { Finish } from '@/lib/catalog/finish'
 import { type Category, type Tier } from '@/lib/catalog/types'
 import { draftFromSpecs, plainIssue, specsFromDraft, type SpecDraft } from './spec-fields'
 
@@ -26,6 +27,8 @@ export type ProductDraft = {
   priceCheckedAt: string
   prices: PriceDraft[]
   specs: SpecDraft
+  /** Carried through unedited: finishes come from data/photos (docs/photos-brief.md). */
+  finishes?: Finish[]
   hidden: boolean
 }
 
@@ -47,6 +50,7 @@ export type StoredProduct = {
   priceCheckedAt: string
   prices: { retailer: string; price: number; url: string }[]
   specs: Record<string, unknown>
+  finishes?: Finish[]
   hidden: boolean
 }
 
@@ -105,6 +109,7 @@ export function draftFromProduct(p: StoredProduct): ProductDraft {
     priceCheckedAt: p.priceCheckedAt,
     prices: p.prices.map((x) => ({ key: newPriceKey(), retailer: x.retailer, price: String(x.price), url: x.url })),
     specs: draftFromSpecs(p.category, p.specs),
+    ...(p.finishes ? { finishes: p.finishes } : {}),
     hidden: p.hidden,
   }
 }
@@ -142,6 +147,7 @@ export function productFromDraft(d: ProductDraft) {
     highlights: d.highlights.map((h) => h.trim()).filter((h) => h.length > 0),
     tier: d.tier,
     specs: specsFromDraft(d.category, d.specs),
+    ...(d.finishes ? { finishes: d.finishes } : {}),
   }
 }
 

@@ -53,8 +53,8 @@ status tones `--ok`, `--warn`, `--err`, `--info` each with a `-soft` tint, plus 
 ## Homepage
 
 - The hero is the product: a budget slider picks a real, compatible build and shows it in a rendered room. Pointing at a part lights it up in the room. Dark theme is the same room with the lights off.
-- Never photo cutouts in a scene: every part is a 3D model at catalog dimensions with the product's own driver layout (`scripts/scene/parts.py`), path-traced in Blender (the `bpy` package through uv, nothing to install). No 3D runs in the browser.
-- To refresh: `bun scripts/build-landing.ts` picks the builds, then `scripts/scene/render-all.sh` renders them (about 25 minutes) and writes `public/landing/scene/` and `data/landing-scene.json`. A product new to the homepage needs an entry in `parts.py`.
+- Never photo cutouts in a scene: every part is a 3D model at its real size. The homepage pictures are path-traced in Blender (the `bpy` package through uv, nothing to install) from the same drawings the live room uses (`data/models`, see `docs/3d-models.md`), so no 3D runs in the browser there.
+- To refresh: `bun scripts/build-landing.ts` picks the builds, then `scripts/scene/render-all.sh` writes the models out for Blender, renders every build and writes `public/landing/scene/` and `data/landing-scene.json`. A new product needs nothing extra once it has a drawing.
 - Order: hero, category tiles with search, mistakes we catch, finished builds. Nothing else.
 
 ## Keeping it simple
