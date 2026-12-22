@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="7" fill="#161412"/>
-  <g transform="translate(2.5 4)">
-    <rect x="1.75" y="2.75" width="19.5" height="12.5" rx="2.25" stroke="#F3EFE9" stroke-width="1.6"/>
-    <path d="M8 19.25h7" stroke="#F3EFE9" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
-    <rect x="16.25" y="8.75" width="10" height="14.5" rx="2.25" fill="#161412" stroke="#F3EFE9" stroke-width="1.6"/>
-    <circle cx="21.25" cy="12.4" r="1.15" fill="#F3EFE9"/>
-    <circle cx="21.25" cy="18.25" r="2.6" stroke="#F2B544" stroke-width="1.6"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6.5" fill="#4f39f6"/><g transform="translate(3.2 3.2) scale(0.8)"><path fill="#fff" fill-rule="evenodd" d="M5.2 4h3.0999999999999996a2.2 2.2 0 0 1 2.2 2.2v19.6a2.2 2.2 0 0 1 -2.2 2.2h-3.0999999999999996a2.2 2.2 0 0 1 -2.2 -2.2v-19.6a2.2 2.2 0 0 1 2.2 -2.2zM23.7 4h3.0999999999999996a2.2 2.2 0 0 1 2.2 2.2v19.6a2.2 2.2 0 0 1 -2.2 2.2h-3.0999999999999996a2.2 2.2 0 0 1 -2.2 -2.2v-19.6a2.2 2.2 0 0 1 2.2 -2.2zM4.45 21.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0zM22.95 21.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0z"/><rect x="12" y="11.5" width="8" height="8" rx="1.2" fill="#c6d2ff"/></g></svg>

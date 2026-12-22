@@ -24,6 +24,7 @@ import { CATEGORIES, CATEGORY_BY_KEY } from '@/lib/catalog/categories'
 import { isCategory, type Category } from '@/lib/catalog/types'
 import { cn } from '@/lib/ui/cn'
 import { formatDate, pluralize } from '@/lib/ui/format'
+import { OpenReports } from './open-reports'
 import { useRevalidateProducts } from './use-revalidate'
 
 type Row = FunctionReturnType<typeof api.admin.listProducts>[number]
@@ -156,6 +157,8 @@ export function CatalogTable() {
           New product
         </Button>
       </header>
+
+      <OpenReports />
 
       <div className="mt-8 grid gap-3 sm:grid-cols-[minmax(0,1fr)_12rem_10rem]">
         <InputGroup>

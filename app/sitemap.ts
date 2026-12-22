@@ -6,7 +6,7 @@ import { api } from '@/convex/_generated/api'
 import { CATEGORIES } from '@/lib/catalog/categories'
 import { SITE_URL } from '@/lib/site'
 
-const STATIC_PATHS = ['/', '/products', '/compare', '/planner', '/guided', '/builds', '/guides']
+const STATIC_PATHS = ['/', '/products', '/compare', '/planner', '/guided', '/builds', '/guides', '/about', '/privacy']
 
 /**
  * Products, guides and public builds. Cached for hours and tagged like the catalog, so an admin

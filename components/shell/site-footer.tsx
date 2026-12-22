@@ -23,6 +23,7 @@ export function SiteFooter() {
       links: [
         ...NAV_LINKS.filter((l) => l.href === '/builds' || l.href === '/guides'),
         { label: 'My builds', href: '/account' },
+        { label: 'About', href: '/about' },
       ],
     },
   ]
@@ -59,7 +60,10 @@ export function SiteFooter() {
         <div className="flex flex-col gap-2 border-t border-border py-6 text-sm/6 text-fg-subtle md:flex-row md:items-center md:justify-between">
           <p>Prices are snapshots from retailers and change often. Check the store before you buy.</p>
           <p className="tabular-nums">
-            © 2026 HT Part Picker. Made by{' '}
+            <NextLink href="/privacy" className="rounded-sm font-medium text-fg-muted transition-colors hover:text-fg">
+              Privacy
+            </NextLink>
+            <span aria-hidden="true"> · </span>© 2026 HT Part Picker. Made by{' '}
             <a
               href="https://www.firewave.dev"
               target="_blank"

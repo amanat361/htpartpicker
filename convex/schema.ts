@@ -94,6 +94,8 @@ export const vBuild = v.object({
   ...buildFields,
 });
 
+export const vReportKind = v.union(v.literal("price"), v.literal("specs"), v.literal("photo"), v.literal("other"));
+
 export default defineSchema({
   users: defineTable({
     /** True for the silent per-visitor account; false once signed up. */
@@ -199,6 +201,18 @@ export default defineSchema({
     .index("by_user", ["userId", "createdAt"])
     .index("by_storage", ["storageId"])
     .index("by_build", ["buildId", "createdAt"]),
+
+  /**
+   * Mistakes in the catalog that visitors point out (convex/reports.ts). No
+   * user is stored: admins only need to know what's wrong.
+   */
+  reports: defineTable({
+    productId: v.id("products"),
+    kind: vReportKind,
+    note: v.string(),
+    status: v.union(v.literal("open"), v.literal("done")),
+    createdAt: v.number(),
+  }).index("by_status", ["status", "createdAt"]),
 
   /**
    * One-time tickets that carry an anonymous visitor's data into the account

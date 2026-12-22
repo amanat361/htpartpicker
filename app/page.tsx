@@ -1,4 +1,5 @@
 import { ArrowRight, CircleX, Info, TriangleAlert } from 'lucide-react'
+import type { Metadata } from 'next'
 import NextLink from 'next/link'
 import { BuildCard } from '@/components/community/build-card'
 import { catches, getBuildsToCopy, getStarters, tiles } from '@/components/landing/data'
@@ -6,7 +7,7 @@ import { PartSearch } from '@/components/landing/part-search'
 import { StarterHero } from '@/components/landing/starter-hero'
 import { CATEGORIES, categoryHref } from '@/components/shell/nav'
 import { pageMetadata } from '@/lib/seo'
-import { SITE_DESCRIPTION } from '@/lib/site'
+import { SITE_DESCRIPTION, SITE_NAME } from '@/lib/site'
 import { cn } from '@/lib/ui/cn'
 import { getCategoryCounts } from './products/data'
 
@@ -15,7 +16,11 @@ import { getCategoryCounts } from './products/data'
  * to copy. Everything shown is real: catalog prices, engine findings, published builds.
  */
 
-export const metadata = pageMetadata({ path: '/', title: 'Build your home theater like a PC', description: SITE_DESCRIPTION })
+export const metadata: Metadata = {
+  ...pageMetadata({ path: '/', title: 'Build your home theater like a PC', description: SITE_DESCRIPTION }),
+  // The root template doesn't apply to the page beside it, so the brand goes in by hand.
+  title: { absolute: `${SITE_NAME}: build your home theater like a PC` },
+}
 
 const h2 = 'text-3xl/9 font-semibold tracking-[-0.035em] text-balance text-fg sm:text-5xl/[1.05]'
 

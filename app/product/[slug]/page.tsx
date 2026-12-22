@@ -1,4 +1,4 @@
-import { JsonLd, pageMetadata, productJsonLd } from '@/lib/seo'
+import { breadcrumbJsonLd, JsonLd, pageMetadata, productJsonLd } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
@@ -8,6 +8,7 @@ import { PricePanel } from '@/components/product/price-panel'
 import { FinishProvider, ProductHero } from '@/components/product/finish'
 import { Breadcrumb, ProductIdentity } from '@/components/product/product-overview'
 import { ProductSkeleton } from '@/components/product/product-skeleton'
+import { ReportMistake } from '@/components/product/report-mistake'
 import { SimilarList } from '@/components/product/similar-list'
 import { SpecSheet } from '@/components/product/spec-sheet'
 import { toPageProduct, type FullProduct } from '@/components/product/types'
@@ -51,6 +52,13 @@ async function ProductView({ params }: Props) {
     <FinishProvider product={product}>
       <article className={PAGE_WRAP}>
         <JsonLd data={productJsonLd({ ...data.product, categoryLabel: CATEGORY_BY_KEY[data.product.category].label })} />
+        <JsonLd
+          data={breadcrumbJsonLd([
+            { name: 'Parts', path: '/products' },
+            { name: cat.plural, path: `/products/${cat.slug}` },
+            { name: product.name, path: `/product/${data.product.slug}` },
+          ])}
+        />
         <Breadcrumb product={product} />
 
         <div className={PAGE_GRID}>
@@ -68,9 +76,12 @@ async function ProductView({ params }: Props) {
           </aside>
 
           <section aria-labelledby="specs-heading" className="min-w-0 lg:col-start-1">
-            <h2 id="specs-heading" className="text-xl/8 font-semibold tracking-[-0.02em] text-fg">
-              Specs
-            </h2>
+            <div className="flex items-center justify-between gap-4">
+              <h2 id="specs-heading" className="text-xl/8 font-semibold tracking-[-0.02em] text-fg">
+                Specs
+              </h2>
+              <ReportMistake productId={data.product._id} name={product.name} />
+            </div>
             <div className="mt-4">
               <SpecSheet product={data.product} />
             </div>

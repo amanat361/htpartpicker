@@ -1,4 +1,4 @@
-import { pageMetadata } from '@/lib/seo'
+import { breadcrumbJsonLd, JsonLd, pageMetadata } from '@/lib/seo'
 import { ChevronRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import NextLink from 'next/link'
@@ -11,6 +11,46 @@ import { CATEGORIES, categoryBySlug, type Category } from '@/lib/catalog'
 import { catalogUrl } from '@/lib/catalog/url'
 import { getFirstRows } from '../data'
 
+/** What people type into a search engine, for the title and snippet. The page heading stays short. */
+const SEARCH: Record<Category, { title: string; description: string }> = {
+  tv: {
+    title: 'Compare TVs by size, panel and price',
+    description: 'OLED, Mini-LED and LED TVs side by side: size, refresh rate, HDMI 2.1 ports, HDR formats and price. Check that one fits your home theater build.',
+  },
+  projector: {
+    title: 'Compare home theater projectors by throw, lumens and price',
+    description: 'Long-throw, short-throw and ultra short throw projectors side by side: brightness, throw ratio, resolution, light source and price.',
+  },
+  screen: {
+    title: 'Compare projector screens by size, gain and price',
+    description: 'Fixed, motorized and ALR projector screens side by side: size, gain, material and price. Match one to your projector and room.',
+  },
+  receiver: {
+    title: 'Compare AV receivers by channels, power and price',
+    description: 'AV receivers and processors side by side: channels, watts, Dolby Atmos, HDMI 2.1, room correction and price. Check one against your speakers.',
+  },
+  amplifier: {
+    title: 'Compare home theater power amplifiers by channels and watts',
+    description: 'Multichannel power amplifiers side by side: channels, watts into 8 and 4 ohms, inputs and price. Add power or channels to your receiver.',
+  },
+  speaker: {
+    title: 'Compare home theater speakers by type, sensitivity and price',
+    description: 'Tower, bookshelf, center, surround and Atmos height speakers side by side: sensitivity, impedance, frequency response and price.',
+  },
+  subwoofer: {
+    title: 'Compare subwoofers by size, extension and price',
+    description: 'Sealed and ported home theater subwoofers side by side: driver size, low-frequency extension, power and price.',
+  },
+  soundbar: {
+    title: 'Compare soundbars by channels, Atmos and price',
+    description: 'Soundbars side by side: channels, Dolby Atmos, included subwoofer and surrounds, eARC and price.',
+  },
+  source: {
+    title: 'Compare streamers, 4K Blu-ray players and consoles',
+    description: 'Streamers, 4K Blu-ray players and game consoles side by side: resolution, HDR formats, audio support and price.',
+  },
+}
+
 export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ category: c.slug }))
 }
@@ -19,7 +59,7 @@ export async function generateMetadata({ params }: PageProps<'/products/[categor
   const { category } = await params
   const meta = categoryBySlug(category)
   if (!meta) return { title: 'Not found' }
-  return pageMetadata({ path: `/products/${category}`, title: meta.plural, description: meta.description })
+  return pageMetadata({ path: `/products/${category}`, ...SEARCH[meta.key] })
 }
 
 /**
@@ -57,6 +97,7 @@ async function CategoryView({ params }: Pick<PageProps<'/products/[category]'>, 
 
   return (
     <div className="mx-auto max-w-7xl px-4 pt-8 pb-20 sm:px-6 lg:px-8 lg:pt-10">
+      <JsonLd data={breadcrumbJsonLd([{ name: 'Parts', path: '/products' }, { name: meta.plural, path: `/products/${meta.slug}` }])} />
       <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-sm/5 text-fg-muted">
         <NextLink href="/products" className="rounded-sm transition-colors hover:text-fg">
           Parts

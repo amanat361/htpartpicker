@@ -11,7 +11,7 @@ export function AuthFrame({ title, subtitle, children }: { title: string; subtit
       <div className="flex grow items-center justify-center px-4 py-8 sm:px-6 lg:rounded-xl lg:bg-panel lg:p-14 lg:shadow-card lg:ring-1 lg:ring-border">
         <div className="w-full max-w-sm">
           <NextLink href="/" aria-label="HT Part Picker home" className="inline-flex rounded-md text-fg">
-            <LogoMark className="h-7 w-8" />
+            <LogoMark className="size-9" />
           </NextLink>
           <h1 className="mt-8 text-2xl/8 font-semibold tracking-[-0.02em] text-fg">{title}</h1>
           {subtitle && <p className="mt-1.5 text-sm/6 text-pretty text-fg-muted">{subtitle}</p>}

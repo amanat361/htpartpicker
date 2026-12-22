@@ -26,6 +26,7 @@ import type * as lib_productImage from "../lib/productImage.js";
 import type * as lib_session from "../lib/session.js";
 import type * as lib_signInEmail from "../lib/signInEmail.js";
 import type * as products from "../products.js";
+import type * as reports from "../reports.js";
 import type * as seed from "../seed.js";
 import type * as sitemap from "../sitemap.js";
 import type * as uploads from "../uploads.js";
@@ -56,6 +57,7 @@ declare const fullApi: ApiFromModules<{
   "lib/session": typeof lib_session;
   "lib/signInEmail": typeof lib_signInEmail;
   products: typeof products;
+  reports: typeof reports;
   seed: typeof seed;
   sitemap: typeof sitemap;
   uploads: typeof uploads;

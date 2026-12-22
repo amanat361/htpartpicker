@@ -12,6 +12,7 @@ import { ImageResponse } from 'next/og'
 import type { CSSProperties, ReactElement, ReactNode } from 'react'
 import { drawProductArt, type ArtPalette } from '@/components/product-art/product-art'
 import { svgDataUri } from '@/components/product-art/svg-string'
+import { markTileSvg } from '@/components/shell/mark'
 import { measureWith } from './text'
 
 export const OG_SIZE = { width: 1200, height: 630 }
@@ -104,9 +105,8 @@ export async function ogResponse(card: ReactElement, cache: string): Promise<Res
   }
 }
 
-/** The mark from components/shell/logo.tsx, on a navy tile with the indigo woofer ring. */
-const MARK = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#1b2350"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" stroke="#a5b4fc" stroke-opacity=".28"/><g transform="translate(2.5 4)"><rect x="1.75" y="2.75" width="19.5" height="12.5" rx="2.25" stroke="#fff" stroke-width="1.6"/><path d="M8 19.25h7" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".55"/><rect x="16.25" y="8.75" width="10" height="14.5" rx="2.25" fill="#1b2350" stroke="#fff" stroke-width="1.6"/><circle cx="21.25" cy="12.4" r="1.15" fill="#fff"/><circle cx="21.25" cy="18.25" r="2.6" stroke="#818cf8" stroke-width="1.8"/></g></svg>`
-export const MARK_URI = `data:image/svg+xml;utf8,${encodeURIComponent(MARK)}`
+/** The logo tile, as in the site header. */
+export const MARK_URI = `data:image/svg+xml;utf8,${encodeURIComponent(markTileSvg())}`
 
 export function Wordmark({ size = 26, color = OG.fg }: { size?: number; color?: string }) {
   return (
