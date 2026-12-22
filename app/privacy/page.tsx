@@ -19,15 +19,15 @@ export default function PrivacyPage() {
       </TextSection>
       <TextSection title="With an account">
         <p>
-          We store your email address, your display name and your builds, votes and comments. If you use Google, we receive your name,
-          email address and profile picture from Google. We use your first name as your display name until you change it, and we get no
+          We store your email address, your display name, your profile photo and your builds, votes and comments. If you use Google, we receive your name,
+          email address and profile picture from Google. We use your first name and picture on your profile until you change them, and we get no
           access to anything else in your Google account.
         </p>
         <p>If you ask for a sign-in code, we use your email address and IP address to limit how many codes can be sent.</p>
       </TextSection>
       <TextSection title="What other people can see">
         <p>
-          Builds you publish appear on the site with your display name, along with your comments. An unpublished build can be opened by
+          Builds you publish appear on the site with your display name and photo, along with your comments. An unpublished build can be opened by
           anyone who has its link, unless you make it private. Your email address is never shown.
         </p>
       </TextSection>

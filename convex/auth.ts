@@ -66,7 +66,10 @@ export const { signOut, refreshSession, isAuthenticated } = auth;
 export const { startSignInWithGoogle, completeSignInWithGoogle } = setupGoogle(auth, {
   component: components.authGoogle,
   allowedRedirectOrigins: [env.SITE_URL],
-}).attachUserCallbacks({ createUser: internal.users.createGoogleUser });
+}).attachUserCallbacks({
+  createUser: internal.users.createGoogleUser,
+  onSignIn: internal.avatars.onGoogleSignIn,
+});
 
 // ---------------------------------------------------------------------------
 // Building our own methods on the core

@@ -27,6 +27,7 @@ import { SlotList } from '@/components/build/slot-list'
 import { useCompat } from '@/components/build/use-compat'
 import { Price } from '@/components/ui/price'
 import { LoadingRegion, Skeleton } from '@/components/ui/skeleton'
+import { UserAvatar } from '@/components/shell/user-avatar'
 import { api } from '@/convex/_generated/api'
 import { setCurrentBuildId } from '@/hooks/useCurrentBuild'
 import { useEnsureSession } from '@/lib/auth/client'
@@ -145,6 +146,9 @@ function PublishedView({ view, community }: { view: View; community: Community }
           <h1 className="text-2xl/8 font-semibold tracking-[-0.02em] text-balance text-fg sm:text-[1.75rem]/9">{community.title}</h1>
           <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm/6 text-fg-muted">
             <span className="inline-flex min-w-0 items-center gap-2">
+              {community.author.avatarUrl && (
+                <UserAvatar name={community.author.name} src={community.author.avatarUrl} className="size-6 text-[10px]" />
+              )}
               <span className="truncate">
                 by <span className="font-medium text-fg">{community.author.name}</span>
               </span>

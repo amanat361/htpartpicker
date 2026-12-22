@@ -18,8 +18,9 @@ import { IconButton } from '@/components/build/parts'
 import { Skeleton, LoadingRegion } from '@/components/ui/skeleton'
 import { api } from '@/convex/_generated/api'
 import type { Id } from '@/convex/_generated/dataModel'
+import { UserAvatar } from '@/components/shell/user-avatar'
 import { cn } from '@/lib/ui/cn'
-import { fullDate, humanTime, initials } from './model'
+import { fullDate, humanTime } from './model'
 import { signInHref } from './publish-dialog'
 import { StaffBadge } from './staff-badge'
 
@@ -116,12 +117,7 @@ function CommentRow({ comment, now }: { comment: Comment; now: number }) {
 
   return (
     <li className={cn('group flex gap-3 py-4 transition-opacity', busy && 'opacity-50')}>
-      <span
-        aria-hidden="true"
-        className="inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-raised text-[11px] font-semibold text-fg-muted ring-1 ring-border-strong"
-      >
-        {initials(comment.author.name)}
-      </span>
+      <UserAvatar name={comment.author.name} src={comment.author.avatarUrl} className="size-8 text-[11px] text-fg-muted" />
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">
           <p className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1 text-sm/5">

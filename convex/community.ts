@@ -103,10 +103,10 @@ async function publicBuild(ctx: MutationCtx, buildId: Id<"builds">): Promise<Doc
   return build;
 }
 
-const vAuthor = v.object({ name: v.string(), isStaff: v.boolean() });
-type Author = { name: string; isStaff: boolean };
+const vAuthor = v.object({ name: v.string(), isStaff: v.boolean(), avatarUrl: v.union(v.string(), v.null()) });
+type Author = { name: string; isStaff: boolean; avatarUrl: string | null };
 
-/** Display name and staff flag for a user, memoized per query. */
+/** Display name, staff flag and photo for a user, memoized per query. */
 function authorLookup(ctx: QueryCtx) {
   const cache = new Map<Id<"users">, Promise<Author>>();
   return (userId: Id<"users">): Promise<Author> => {
@@ -118,7 +118,8 @@ function authorLookup(ctx: QueryCtx) {
         // Real accounts have an email and can't take the reserved name; the seeded staff user has neither.
         const isStaff =
           user !== null && user.isAnonymous !== true && user.displayName === STAFF_NAME && user.email === undefined;
-        return { name, isStaff };
+        const avatarUrl = user?.avatarStorageId ? await ctx.storage.getUrl(user.avatarStorageId) : null;
+        return { name, isStaff, avatarUrl };
       })();
       cache.set(userId, hit);
     }

@@ -8,15 +8,24 @@ import { Description, ErrorMessage, Field, Label } from '@/components/catalyst/f
 import { Input } from '@/components/catalyst/input'
 import { errorMessage, showBuildToast } from '@/components/build/build-toast'
 import { useSignOut } from '@/components/shell/account-menu'
+import { AvatarField } from './avatar-field'
 import { api } from '@/convex/_generated/api'
 
 const MAX_NAME = 40
 
 /**
- * Account settings as one inset panel of rows: display name (edited in place), email (read only:
+ * Account settings as one inset panel of rows: photo, display name (edited in place), email (read only:
  * it is what they sign in with) and sign out.
  */
-export function ProfilePanel({ email, displayName }: { email: string | null; displayName: string | null }) {
+export function ProfilePanel({
+  email,
+  displayName,
+  avatarUrl,
+}: {
+  email: string | null
+  displayName: string | null
+  avatarUrl: string | null
+}) {
   const signOut = useSignOut()
   const [signingOut, setSigningOut] = useState(false)
 
@@ -26,6 +35,9 @@ export function ProfilePanel({ email, displayName }: { email: string | null; dis
         Profile
       </h2>
       <div className="mt-3 divide-y divide-border rounded-xl bg-panel shadow-card ring-1 ring-border">
+        <div className="p-4">
+          <AvatarField name={displayName} email={email} src={avatarUrl} />
+        </div>
         <div className="p-4">
           {/* Keyed so a change from another tab resets the field. */}
           <DisplayNameField key={displayName ?? ''} initial={displayName ?? ''} />

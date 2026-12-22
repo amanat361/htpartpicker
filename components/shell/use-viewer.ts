@@ -14,7 +14,7 @@ export type Viewer =
   | { status: 'loading' }
   | { status: 'signed-out' }
   | { status: 'anonymous' }
-  | { status: 'user'; name: string | null; email: string | null }
+  | { status: 'user'; name: string | null; email: string | null; avatarUrl: string | null }
 
 export function useViewer(): Viewer {
   const { isLoading, isAuthenticated } = useConvexAuth()
@@ -24,7 +24,7 @@ export function useViewer(): Viewer {
   if (profile === undefined) return { status: 'loading' }
   // null: the session's user row is gone. merged: AccountSync is signing it out.
   if (profile === null || profile.isAnonymous || profile.merged) return { status: 'anonymous' }
-  return { status: 'user', name: profile.displayName, email: profile.email }
+  return { status: 'user', name: profile.displayName, email: profile.email, avatarUrl: profile.avatarUrl }
 }
 
 export function initialsFor(name: string | null, email: string | null): string {

@@ -9,7 +9,8 @@ import { useRouter } from 'next/navigation'
 import { cn } from '@/lib/ui/cn'
 import { Tooltip } from '@/components/ui/tooltip'
 import { api } from '@/convex/_generated/api'
-import { initialsFor, useViewer, type Viewer } from './use-viewer'
+import { UserAvatar } from './user-avatar'
+import { useViewer, type Viewer } from './use-viewer'
 
 const itemClass =
   'flex w-full items-center gap-2.5 rounded-lg px-2.5 py-1.5 text-left text-sm/6 text-fg data-focus:bg-raised'
@@ -59,9 +60,7 @@ export function AccountMenu() {
           )}
         >
           {signedIn ? (
-            <span className="inline-flex size-7 items-center justify-center rounded-full bg-raised text-[11px] font-semibold text-fg ring-1 ring-border-strong">
-              {initialsFor(name, email)}
-            </span>
+            <UserAvatar name={name} email={email} src={viewer.status === 'user' ? viewer.avatarUrl : null} className="size-7 text-[11px] text-fg" />
           ) : (
             <CircleUserRound aria-hidden="true" className="size-[18px]" strokeWidth={1.75} />
           )}

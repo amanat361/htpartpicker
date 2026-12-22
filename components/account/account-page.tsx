@@ -7,7 +7,7 @@ import { FolderOpen, Plus } from 'lucide-react'
 import { Button } from '@/components/catalyst/button'
 import { BuildToastPortal, errorMessage, showBuildToast } from '@/components/build/build-toast'
 import { setCurrentBuildId } from '@/hooks/useCurrentBuild'
-import { initialsFor } from '@/components/shell/use-viewer'
+import { UserAvatar } from '@/components/shell/user-avatar'
 import { EmptyState } from '@/components/ui/empty-state'
 import { Skeleton } from '@/components/ui/skeleton'
 import { api } from '@/convex/_generated/api'
@@ -57,12 +57,7 @@ export function AccountPage() {
     <div className={WRAP}>
       <header className="flex flex-wrap items-center gap-x-4 gap-y-3">
         {!anonymous && (
-          <span
-            aria-hidden="true"
-            className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-raised text-base font-semibold text-fg ring-1 ring-border-strong"
-          >
-            {initialsFor(viewer.displayName, viewer.email)}
-          </span>
+          <UserAvatar name={viewer.displayName} email={viewer.email} src={viewer.avatarUrl} className="size-12 text-base text-fg" />
         )}
         <div className="min-w-0 flex-1">
           <h1 className="truncate text-2xl/8 font-semibold tracking-[-0.025em] text-fg sm:text-3xl/9">
@@ -108,7 +103,7 @@ export function AccountPage() {
 
         {!anonymous && (
           <aside>
-            <ProfilePanel email={viewer.email} displayName={viewer.displayName} />
+            <ProfilePanel email={viewer.email} displayName={viewer.displayName} avatarUrl={viewer.avatarUrl} />
           </aside>
         )}
       </div>

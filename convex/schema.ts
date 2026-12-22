@@ -104,9 +104,18 @@ export default defineSchema({
     email: v.optional(v.string()),
     displayName: v.optional(v.string()),
     role: v.optional(v.literal("admin")),
+    /** Profile photo (convex/avatars.ts), shown on published builds and comments. */
+    avatarStorageId: v.optional(v.id("_storage")),
+    /**
+     * Set once the person picks or removes a photo themselves. Google sign-ins
+     * leave the photo alone from then on.
+     */
+    avatarChosen: v.optional(v.boolean()),
     /** Set on an anonymous user whose data moved into a real account. */
     mergedInto: v.optional(v.id("users")),
-  }).index("by_email", ["email"]),
+  })
+    .index("by_email", ["email"])
+    .index("by_avatar", ["avatarStorageId"]),
 
   products: defineTable({
     ...productFields,

@@ -13,6 +13,7 @@ import { layoutLabel } from '@/components/build/model'
 import { Price } from '@/components/ui/price'
 import { Skeleton } from '@/components/ui/skeleton'
 import type { api } from '@/convex/_generated/api'
+import { UserAvatar } from '@/components/shell/user-avatar'
 import { cn } from '@/lib/ui/cn'
 import { displayLabel, fullDate, humanTime } from './model'
 import { StaffBadge } from './staff-badge'
@@ -31,6 +32,9 @@ export function BuildCard({ build, priority = false }: { build: BuildCardData; p
           </NextLink>
         </h3>
         <p className="mt-1 flex min-w-0 items-center gap-2 text-sm/5 text-fg-muted">
+          {build.author.avatarUrl && (
+            <UserAvatar name={build.author.name} src={build.author.avatarUrl} className="size-5 text-[9px]" />
+          )}
           <span className="truncate">{build.author.name}</span>
           {build.author.isStaff && <StaffBadge />}
         </p>

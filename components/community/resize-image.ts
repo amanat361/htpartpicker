@@ -11,7 +11,8 @@ export const MAX_INPUT_BYTES = 40 * 1024 * 1024
 
 export class PhotoError extends Error {}
 
-export async function resizeImage(file: File): Promise<Blob> {
+/** `square` crops to the middle first, for profile photos. */
+export async function resizeImage(file: File, { maxEdge = MAX_EDGE, square = false } = {}): Promise<Blob> {
   if (!file.type.startsWith('image/')) throw new PhotoError(`${file.name} isn't an image.`)
   if (file.size > MAX_INPUT_BYTES) throw new PhotoError(`${file.name} is over 40 MB.`)
 
@@ -21,9 +22,12 @@ export async function resizeImage(file: File): Promise<Blob> {
   } catch {
     throw new PhotoError(`${file.name} couldn't be read. Try a JPEG or PNG.`)
   }
-  const scale = Math.min(1, MAX_EDGE / Math.max(bitmap.width, bitmap.height))
-  const width = Math.max(1, Math.round(bitmap.width * scale))
-  const height = Math.max(1, Math.round(bitmap.height * scale))
+  const side = Math.min(bitmap.width, bitmap.height)
+  const sw = square ? side : bitmap.width
+  const sh = square ? side : bitmap.height
+  const scale = Math.min(1, maxEdge / Math.max(sw, sh))
+  const width = Math.max(1, Math.round(sw * scale))
+  const height = Math.max(1, Math.round(sh * scale))
 
   const canvas = document.createElement('canvas')
   canvas.width = width
@@ -31,7 +35,7 @@ export async function resizeImage(file: File): Promise<Blob> {
   const ctx = canvas.getContext('2d')
   if (!ctx) throw new PhotoError('Your browser couldn’t process the photo.')
   ctx.imageSmoothingQuality = 'high'
-  ctx.drawImage(bitmap, 0, 0, width, height)
+  ctx.drawImage(bitmap, (bitmap.width - sw) / 2, (bitmap.height - sh) / 2, sw, sh, 0, 0, width, height)
   bitmap.close()
 
   const encode = (type: string) => new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, type, QUALITY))

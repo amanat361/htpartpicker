@@ -11,6 +11,7 @@
 import type * as account from "../account.js";
 import type * as admin from "../admin.js";
 import type * as auth from "../auth.js";
+import type * as avatars from "../avatars.js";
 import type * as buildView from "../buildView.js";
 import type * as builds from "../builds.js";
 import type * as catalogStats from "../catalogStats.js";
@@ -21,6 +22,7 @@ import type * as guided from "../guided.js";
 import type * as http from "../http.js";
 import type * as images from "../images.js";
 import type * as lib_email from "../lib/email.js";
+import type * as lib_googlePhoto from "../lib/googlePhoto.js";
 import type * as lib_names from "../lib/names.js";
 import type * as lib_productImage from "../lib/productImage.js";
 import type * as lib_session from "../lib/session.js";
@@ -42,6 +44,7 @@ declare const fullApi: ApiFromModules<{
   account: typeof account;
   admin: typeof admin;
   auth: typeof auth;
+  avatars: typeof avatars;
   buildView: typeof buildView;
   builds: typeof builds;
   catalogStats: typeof catalogStats;
@@ -52,6 +55,7 @@ declare const fullApi: ApiFromModules<{
   http: typeof http;
   images: typeof images;
   "lib/email": typeof lib_email;
+  "lib/googlePhoto": typeof lib_googlePhoto;
   "lib/names": typeof lib_names;
   "lib/productImage": typeof lib_productImage;
   "lib/session": typeof lib_session;

@@ -41,7 +41,7 @@ function fail(code: string, message: string): never {
   throw new ConvexError({ code, message });
 }
 
-async function requireAccount(ctx: MutationCtx): Promise<Doc<"users">> {
+export async function requireAccount(ctx: MutationCtx): Promise<Doc<"users">> {
   const user = await requireViewer(ctx);
   if (user.isAnonymous === true) fail("ACCOUNT_REQUIRED", "Sign in to an account to do that.");
   return user;
@@ -105,6 +105,15 @@ export const registerUpload = mutation({
   },
 });
 
+/** Whether a stored file is someone's profile photo. */
+async function isAvatar(ctx: MutationCtx, storageId: Id<"_storage">): Promise<boolean> {
+  const user = await ctx.db
+    .query("users")
+    .withIndex("by_avatar", (q) => q.eq("avatarStorageId", storageId))
+    .first();
+  return user !== null;
+}
+
 /**
  * For `community.publish`: attach a new photo to `buildId`. Throws unless the
  * caller uploaded it, it is a valid image and no other build uses it.
@@ -119,7 +128,12 @@ export async function claimPhoto(
     .query("uploads")
     .withIndex("by_storage", (q) => q.eq("storageId", storageId))
     .first();
-  if (row === null || row.userId !== userId || (row.buildId !== undefined && row.buildId !== buildId)) {
+  if (
+    row === null ||
+    row.userId !== userId ||
+    (row.buildId !== undefined && row.buildId !== buildId) ||
+    (await isAvatar(ctx, storageId))
+  ) {
     fail("INVALID", "A photo didn't finish uploading. Add it again.");
   }
   const meta = await ctx.db.system.get("_storage", storageId);
@@ -143,7 +157,7 @@ export async function deletePhoto(ctx: MutationCtx, storageId: Id<"_storage">): 
  * Daily sweep (convex/crons.ts). Phase "rows": upload rows older than 24
  * hours with no build, and their files. Phase "files": files stored in the
  * last week (but over 24 hours ago, and after TRACKED_SINCE) that no upload
- * row, product or finish photo points at. Works in batches, rescheduling itself.
+ * row, product, finish photo or profile photo points at. Works in batches, rescheduling itself.
  */
 export const cleanupUploads = internalMutation({
   args: {
@@ -160,7 +174,8 @@ export const cleanupUploads = internalMutation({
         .withIndex("by_build", (q) => q.eq("buildId", undefined).lt("createdAt", cutoff))
         .take(BATCH);
       for (const row of stale) {
-        if (row.storageId !== undefined && (await ctx.db.system.get("_storage", row.storageId)) !== null) {
+        // A photo that became someone's profile photo stays; only its row goes.
+        if (row.storageId !== undefined && !(await isAvatar(ctx, row.storageId)) && (await ctx.db.system.get("_storage", row.storageId)) !== null) {
           await ctx.storage.delete(row.storageId);
         }
         await ctx.db.delete("uploads", row._id);
@@ -195,6 +210,7 @@ export const cleanupUploads = internalMutation({
         .withIndex("by_storage", (q) => q.eq("storageId", file._id))
         .first();
       if (finish !== null) continue;
+      if (await isAvatar(ctx, file._id)) continue;
       await ctx.storage.delete(file._id);
     }
     if (!page.isDone) {

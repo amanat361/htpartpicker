@@ -97,6 +97,7 @@ const vViewer = v.union(
     /** The verified sign-in email; null for anonymous users. */
     email: v.union(v.string(), v.null()),
     displayName: v.union(v.string(), v.null()),
+    avatarUrl: v.union(v.string(), v.null()),
     role: v.union(v.literal("admin"), v.null()),
     /**
      * An anonymous user whose data already moved into an account (this
@@ -121,6 +122,7 @@ export const viewer = query({
       isAnonymous: user.isAnonymous === true,
       email: user.email ?? null,
       displayName: user.displayName ?? null,
+      avatarUrl: user.avatarStorageId ? await ctx.storage.getUrl(user.avatarStorageId) : null,
       role: user.role ?? null,
       merged: user.mergedInto !== undefined,
     };
