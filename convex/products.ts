@@ -23,6 +23,8 @@ export const vLeanProduct = v.object({
   bestPrice: v.union(v.number(), v.null()),
   /** Retailer with the best price, null when the price is msrp. */
   bestRetailer: v.union(v.string(), v.null()),
+  /** That retailer's page for the product; build lists link to it. */
+  bestUrl: v.optional(v.string()),
   priceCount: v.number(),
   /** Uploaded image if any, else the catalog imageUrl. */
   imageUrl: v.union(v.string(), v.null()),
@@ -42,11 +44,13 @@ export const vFullProduct = v.object({
 
 export async function toLean(ctx: QueryCtx, p: Doc<"products">) {
   let bestRetailer: string | null = null;
+  let bestUrl: string | undefined;
   let best = Infinity;
   for (const x of p.prices) {
     if (x.price < best) {
       best = x.price;
       bestRetailer = x.retailer;
+      bestUrl = x.url;
     }
   }
   return {
@@ -62,6 +66,7 @@ export async function toLean(ctx: QueryCtx, p: Doc<"products">) {
     msrp: p.msrp,
     bestPrice: p.bestPrice,
     bestRetailer,
+    ...(bestUrl ? { bestUrl } : {}),
     priceCount: p.prices.length,
     imageUrl: await productImageUrl(ctx, p),
     specs: p.specs,

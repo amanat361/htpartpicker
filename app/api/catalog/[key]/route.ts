@@ -5,7 +5,7 @@
  */
 import { fetchQuery } from 'convex/nextjs'
 import { cacheLife, cacheTag } from 'next/cache'
-import { getCategoryRows } from '@/app/products/data'
+import { getCategoryRows, withoutStoreUrl } from '@/app/products/data'
 import { api } from '@/convex/_generated/api'
 import { isCategory } from '@/lib/catalog'
 
@@ -14,7 +14,8 @@ async function getAllRows() {
   cacheLife('hours')
   cacheTag('products')
   // Only parts with a price can go in a suggested build; owned gear can be anything.
-  return await fetchQuery(api.guided.catalog, {})
+  const rows = await fetchQuery(api.guided.catalog, {})
+  return rows.map(withoutStoreUrl)
 }
 
 export async function GET(_req: Request, { params }: RouteContext<'/api/catalog/[key]'>) {

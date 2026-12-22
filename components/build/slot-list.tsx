@@ -4,11 +4,15 @@
  * The build list: one row per slot the layout uses. Aligned rows on wide screens (slot, part,
  * quantity, price, actions), stacked rows on phones. Read-only on shared builds.
  */
-import { ArrowLeftRight, CircleX, PackageCheck, Plus, TriangleAlert, X } from 'lucide-react'
+import * as Headless from '@headlessui/react'
+import { CircleX, ExternalLink, Plus, TriangleAlert, X } from 'lucide-react'
 import NextLink from 'next/link'
 import { Fragment } from 'react'
 import type { Issue } from '@/lib/compat'
 import { SLOTS, type Category, type Slot } from '@/lib/catalog/types'
+import { Checkbox } from '@/components/catalyst/checkbox'
+import { retailerInfo } from '@/components/retailer/retailer'
+import { RetailerMark } from '@/components/retailer/retailer-mark'
 import { Price } from '@/components/ui/price'
 import { lineCost, lineUnits, priceOf } from '@/lib/build/cost'
 import { Tooltip } from '@/components/ui/tooltip'
@@ -52,15 +56,16 @@ export function SlotList({ layout, lines, issues, actions, owned }: Props) {
   const nextSlot = visibleRows.find((r) => r.lines.length === 0 && !r.unused)?.slot
 
   return (
-    <div>
-      {/* Wide screens */}
-      <table className="w-full table-fixed border-collapse text-sm/5 max-md:hidden">
+    <div className="@container">
+      {/* Wide enough for columns */}
+      <table className="w-full table-fixed border-collapse text-sm/5 @max-3xl:hidden">
         <colgroup>
-          <col className="w-32 lg:w-36" />
+          <col className="w-32" />
           <col />
           {!readOnly && <col className="w-28" />}
           <col className="w-32" />
-          {!readOnly && <col className="w-28" />}
+          {owned && <col className="w-[4.5rem]" />}
+          {!readOnly && <col className="w-32" />}
         </colgroup>
         <thead>
           <tr className="text-left text-xs/5 font-medium text-fg-subtle">
@@ -78,6 +83,11 @@ export function SlotList({ layout, lines, issues, actions, owned }: Props) {
             <th scope="col" className="pb-2 text-right font-medium">
               Price
             </th>
+            {owned && (
+              <th scope="col" className="pb-2 text-right font-medium">
+                Own it
+              </th>
+            )}
             {!readOnly && (
               <th scope="col" className="pb-2">
                 <span className="sr-only">Actions</span>
@@ -110,7 +120,7 @@ export function SlotList({ layout, lines, issues, actions, owned }: Props) {
       </table>
 
       {/* Phones */}
-      <ul className="divide-y divide-border border-y border-border md:hidden">
+      <ul className="divide-y divide-border border-y border-border @3xl:hidden">
         {visibleRows.map((row) =>
           row.lines.length === 0 ? (
             <li key={row.slot} className="flex min-h-14 items-center justify-between gap-3 py-2.5">
@@ -215,7 +225,7 @@ function EmptyRow({ row, readOnly, next }: { row: SlotRow; readOnly: boolean; ne
       <td className="py-3.5 pr-4 align-middle">
         <SlotLabel row={row} />
       </td>
-      <td colSpan={readOnly ? 2 : 4} className="py-3.5">
+      <td colSpan={readOnly ? 2 : 5} className="py-3.5">
         {readOnly ? <span className="text-fg-subtle">None</span> : <ChooseLinks slot={row.slot} next={next} />}
       </td>
     </tr>
@@ -228,7 +238,7 @@ function AddAnotherRow({ row }: { row: SlotRow }) {
   return (
     <tr className="border-b border-border">
       <td />
-      <td colSpan={4} className="py-2">
+      <td colSpan={5} className="py-2">
         <NextLink
           href={chooseHref(row.slot)}
           className="inline-flex items-center gap-1.5 rounded text-[0.8125rem]/5 font-medium text-fg-muted hover:text-fg focus-visible:outline-2 focus-visible:outline-accent"
@@ -246,17 +256,40 @@ function AddAnotherRow({ row }: { row: SlotRow }) {
   )
 }
 
-/** "$249 each at Amazon", "$499 a pair", "MSRP": the line under a line's price. */
+/** "$249 each", "$499 a pair", "MSRP": what the line's price is made of, when it isn't obvious. */
 function unitText(row: SlotRow, line: BuildLine, readOnly: boolean): string | null {
   const price = priceOf(line.product)
-  const pair = soldAsOf(line.product) === 'pair'
-  const where = line.product.bestRetailer
   const bits: string[] = []
   if (readOnly && line.qty > 1) bits.push(SLOTS[row.slot].qtyIsSpeakers ? `${line.qty} speakers` : `× ${line.qty}`)
-  if (price !== null && (pair || lineUnits(line) > 1)) bits.push(`${formatPrice(price, 'whole')} ${pair ? 'a pair' : 'each'}`)
-  if (where) bits.push(where)
-  else if (line.product.bestPrice === null && line.product.msrp !== null) bits.push('MSRP')
+  if (price !== null && lineUnits(line) > 1) bits.push(`${formatPrice(price, 'whole')} ${soldAsOf(line.product) === 'pair' ? 'a pair' : 'each'}`)
+  if (line.product.bestPrice === null && line.product.msrp !== null) bits.push('MSRP')
   return bits.length ? bits.join(' · ') : null
+}
+
+/** The cheapest store, straight to its page for the part. */
+function StoreLink({ line }: { line: BuildLine }) {
+  const { bestRetailer, bestUrl, brand, name } = line.product
+  if (!bestRetailer) return null
+  const store = retailerInfo(bestRetailer, bestUrl ?? null, brand)
+  const body = (
+    <>
+      <RetailerMark info={store} size="xs" />
+      <span className="min-w-0 truncate">{store.name}</span>
+    </>
+  )
+  if (!bestUrl) return <span className="flex max-w-full items-center gap-1.5 text-xs/4 text-fg-subtle">{body}</span>
+  return (
+    <a
+      href={bestUrl}
+      target="_blank"
+      rel="noopener"
+      className="mt-0.5 flex max-w-full items-center gap-1.5 rounded-sm text-xs/5 font-medium text-fg-muted transition-colors hover:text-accent-ink focus-visible:outline-2 focus-visible:outline-accent"
+    >
+      {body}
+      <ExternalLink aria-hidden="true" className="size-3 shrink-0" strokeWidth={2} />
+      <span className="sr-only">: buy {name} (opens in a new tab)</span>
+    </a>
+  )
 }
 
 function qtyHint(row: SlotRow, line: BuildLine): string | null {
@@ -278,7 +311,10 @@ function LinePrice({ row, line, readOnly, isOwned, align = 'end' }: { row: SlotR
       {isOwned ? (
         <Price value={lineCost(line)} style="whole" className="text-xs/4 text-fg-subtle line-through" />
       ) : (
-        sub && <span className="max-w-full truncate text-xs/4 text-fg-subtle tabular-nums">{sub}</span>
+        <>
+          {sub && <span className="max-w-full truncate text-xs/4 text-fg-subtle tabular-nums">{sub}</span>}
+          <StoreLink line={line} />
+        </>
       )}
     </span>
   )
@@ -291,11 +327,11 @@ function ProductCell({ line }: { line: BuildLine }) {
       <div className="min-w-0">
         <NextLink
           href={`/product/${line.product.slug}`}
-          className="block truncate rounded font-medium text-fg hover:text-accent-ink focus-visible:outline-2 focus-visible:outline-accent"
+          className="line-clamp-2 rounded font-medium text-fg hover:text-accent-ink focus-visible:outline-2 focus-visible:outline-accent"
         >
           {line.product.name}
         </NextLink>
-        <SpecChips product={line.product} className="mt-0.5" />
+        <SpecChips product={line.product} className="mt-0.5 h-5 overflow-hidden" />
       </div>
     </div>
   )
@@ -310,24 +346,27 @@ type LineProps = {
   owned?: Owned
 }
 
-function RowActions({ line, actions, owned }: { line: BuildLine; actions: SlotListActions; owned?: Owned }) {
-  const meta = SLOTS[line.slot]
-  const isOwned = owned?.has(line.product._id) ?? false
+function OwnedCheckbox({ line, owned, labelled }: { line: BuildLine; owned: Owned; labelled?: boolean }) {
   return (
-    <span className="flex items-center justify-end gap-0.5">
-      {owned && (
-        <IconButton
-          label={isOwned ? `Count ${line.product.name} as a purchase` : `I own ${line.product.name}`}
-          pressed={isOwned}
-          onClick={() => owned.toggle(line.product._id)}
+    <Checkbox
+      checked={owned.has(line.product._id)}
+      onChange={() => owned.toggle(line.product._id)}
+      aria-label={labelled ? undefined : `I already own ${line.product.name}`}
+    />
+  )
+}
+
+function RowActions({ line, actions }: { line: BuildLine; actions: SlotListActions }) {
+  return (
+    <span className="flex items-center justify-end gap-1">
+      {!SLOTS[line.slot].multi && (
+        <NextLink
+          href={chooseHref(line.slot, line.product.category)}
+          aria-label={`Change ${line.product.name}`}
+          className="inline-flex h-9 items-center rounded-lg bg-panel px-3 text-[0.8125rem]/5 font-medium text-fg-muted ring-1 ring-border-strong transition-colors duration-150 ring-inset hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent sm:h-8"
         >
-          <PackageCheck aria-hidden="true" strokeWidth={1.75} />
-        </IconButton>
-      )}
-      {!meta.multi && (
-        <IconButton label={`Swap ${line.product.name}`} href={chooseHref(line.slot, line.product.category)}>
-          <ArrowLeftRight aria-hidden="true" strokeWidth={1.75} />
-        </IconButton>
+          Change
+        </NextLink>
       )}
       <IconButton label={`Remove ${line.product.name}`} tone="danger" onClick={() => actions.remove(line)}>
         <X aria-hidden="true" strokeWidth={1.75} />
@@ -372,9 +411,16 @@ function LineRow({ row, line, first, issue, actions, owned }: LineProps) {
       <td className="py-3 align-middle">
         <LinePrice row={row} line={line} readOnly={!actions} isOwned={isOwned} />
       </td>
+      {owned && (
+        <td className="py-3 align-middle">
+          <span className="flex justify-end pr-2.5">
+            <OwnedCheckbox line={line} owned={owned} />
+          </span>
+        </td>
+      )}
       {actions && (
         <td className="py-3 pl-2 align-middle">
-          <RowActions line={line} actions={actions} owned={owned} />
+          <RowActions line={line} actions={actions} />
         </td>
       )}
     </tr>
@@ -399,9 +445,15 @@ function MobileLine({ row, line, first, issue, actions, owned }: LineProps) {
       </div>
       {actions && (
         <div className="mt-2.5 flex items-center gap-3">
-          {meta.maxQty > 1 ? <Qty row={row} line={line} actions={actions} /> : <span />}
+          {meta.maxQty > 1 && <Qty row={row} line={line} actions={actions} />}
+          {owned && (
+            <Headless.Field className="flex min-h-9 items-center gap-2">
+              <OwnedCheckbox line={line} owned={owned} labelled />
+              <Headless.Label className="text-[0.8125rem]/5 whitespace-nowrap text-fg-muted select-none">Own it</Headless.Label>
+            </Headless.Field>
+          )}
           <span className="ml-auto">
-            <RowActions line={line} actions={actions} owned={owned} />
+            <RowActions line={line} actions={actions} />
           </span>
         </div>
       )}

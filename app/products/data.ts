@@ -10,12 +10,20 @@ import { api } from '@/convex/_generated/api'
 import { groupRows, sortRows } from '@/components/browse/model'
 import type { Category } from '@/lib/catalog'
 
+/** Tables link to the product page, not the store, so feeds leave the store link out. */
+export function withoutStoreUrl<T extends { bestUrl?: string }>(row: T): Omit<T, 'bestUrl'> {
+  const copy = { ...row }
+  delete copy.bestUrl
+  return copy
+}
+
 /** Every visible product in a category, cheapest first: the browse table's first render. */
 export async function getCategoryRows(category: Category) {
   'use cache'
   cacheLife('hours')
   cacheTag('products', `category:${category}`)
-  return await fetchQuery(api.products.listByCategory, { category })
+  const rows = await fetchQuery(api.products.listByCategory, { category })
+  return rows.map(withoutStoreUrl)
 }
 
 /** Visible products per category key, for the /products index. */
