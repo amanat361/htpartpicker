@@ -1,7 +1,9 @@
+import { vGoogleProfile } from "@convex-dev/auth/methods/google/server";
 import { ConvexError, v } from "convex/values";
 import { components } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
-import { internalMutation, mutation, query, type MutationCtx } from "./_generated/server";
+import { internalMutation, internalQuery, mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
+import { isEmail, normalizeEmail } from "./lib/email";
 import { isReservedName } from "./lib/names";
 import { randomId, requireViewer, viewerId } from "./lib/session";
 
@@ -19,15 +21,70 @@ export const createAnonymousUser = internalMutation({
   },
 });
 
-export const createPasswordUser = internalMutation({
+/** The account that proved it owns this address (normalized), if any. */
+async function accountByEmail(ctx: QueryCtx | MutationCtx, email: string): Promise<Id<"users"> | null> {
+  const user = await ctx.db
+    .query("users")
+    .withIndex("by_email", (q) => q.eq("email", email))
+    .unique();
+  return user?._id ?? null;
+}
+
+export const idByEmail = internalQuery({
+  args: { email: v.string() },
+  returns: v.union(v.id("users"), v.null()),
+  handler: async (ctx, { email }) => await accountByEmail(ctx, email),
+});
+
+export const createEmailUser = internalMutation({
   args: {
-    method: v.object({ name: v.literal("usernamePassword"), profile: v.object({}) }),
+    method: v.object({ name: v.literal("emailCode"), profile: v.object({ email: v.string() }) }),
   },
   returns: v.id("users"),
-  handler: async (ctx) => {
-    return await ctx.db.insert("users", { isAnonymous: false });
+  handler: async (ctx, { method: { profile } }) => {
+    return await ctx.db.insert("users", {
+      isAnonymous: false,
+      email: profile.email,
+      displayName: defaultName(nameFromEmail(profile.email)),
+    });
   },
 });
+
+/**
+ * First sign-in with a Google account. When someone already proved they own the
+ * same address, this returns their account instead of making a second one; Google
+ * is then linked to it for good.
+ */
+export const createGoogleUser = internalMutation({
+  args: { method: v.object({ name: v.literal("google"), profile: vGoogleProfile }) },
+  returns: v.id("users"),
+  handler: async (ctx, { method: { profile } }) => {
+    // An address Google hasn't verified proves nothing, so it is never matched or stored.
+    const email = profile.emailVerified && profile.email ? normalizeEmail(profile.email) : undefined;
+    if (email !== undefined) {
+      const existing = await accountByEmail(ctx, email);
+      if (existing !== null) return existing;
+    }
+    // First name only: the display name is public on builds and comments.
+    const firstName = profile.name?.trim().split(/\s+/)[0];
+    return await ctx.db.insert("users", {
+      isAnonymous: false,
+      email,
+      displayName: defaultName(firstName || (email ? nameFromEmail(email) : "")),
+    });
+  },
+});
+
+/** "sam.amanat@example.com" -> "sam.amanat" */
+function nameFromEmail(email: string): string {
+  return email.split("@")[0] ?? "";
+}
+
+/** A starting display name, within the limits `setDisplayName` enforces. */
+function defaultName(name: string): string {
+  const clean = name.trim().slice(0, 40);
+  return clean === "" || isReservedName(clean) ? "Member" : clean;
+}
 
 // ---------------------------------------------------------------------------
 // Viewer
@@ -38,7 +95,7 @@ const vViewer = v.union(
   v.object({
     id: v.id("users"),
     isAnonymous: v.boolean(),
-    /** The sign-in email (stored as the username); null for anonymous users. */
+    /** The verified sign-in email; null for anonymous users. */
     email: v.union(v.string(), v.null()),
     displayName: v.union(v.string(), v.null()),
     role: v.union(v.literal("admin"), v.null()),
@@ -60,45 +117,14 @@ export const viewer = query({
     if (id === null) return null;
     const user = await ctx.db.get("users", id);
     if (user === null) return null;
-    const isAnonymous = user.isAnonymous === true;
-    const email = isAnonymous
-      ? null
-      : await ctx.runQuery(components.authUsername.public.getUsername, { userId: id });
     return {
       id,
-      isAnonymous,
-      email,
+      isAnonymous: user.isAnonymous === true,
+      email: user.email ?? null,
       displayName: user.displayName ?? null,
       role: user.role ?? null,
       merged: user.mergedInto !== undefined,
     };
-  },
-});
-
-/** "sam.amanat@example.com" -> "sam.amanat" (trimmed to the display name limit). */
-function nameFromEmail(email: string): string {
-  const local = email.split("@")[0]?.trim() ?? "";
-  return (local.length > 0 ? local : email).slice(0, 40);
-}
-
-/**
- * Give an account its default display name (from the email) if it has none.
- * Community lists read `users.displayName` per row instead of calling the
- * username component per row. Idempotent; the client calls it after sign-up
- * and sign-in (AccountSync in lib/auth/client.ts). The create callback can't
- * do this: the method's profile is empty and the username is set after it runs.
- */
-export const ensureProfile = mutation({
-  args: {},
-  returns: v.null(),
-  handler: async (ctx) => {
-    const user = await requireViewer(ctx);
-    if (user.isAnonymous === true || user.displayName !== undefined) return null;
-    const email = await ctx.runQuery(components.authUsername.public.getUsername, { userId: user._id });
-    if (email === null) return null;
-    const name = nameFromEmail(email);
-    await ctx.db.patch("users", user._id, { displayName: isReservedName(name) ? "Member" : name });
-    return null;
   },
 });
 
@@ -124,10 +150,10 @@ export const setDisplayName = mutation({
 // Anonymous -> account carry-over
 //
 // Flow (client, all inside `useAccountAuth` in lib/auth/client.ts, the only
-// way the UI signs up or in):
+// way the UI signs in):
 //   1. While still anonymous: `const ticket = await prepareUpgrade()`, saved
 //      to sessionStorage.
-//   2. Sign up or sign in (the session switches to the real account).
+//   2. Sign in (the session switches to the real account).
 //   3. `claimUpgrade({ ticket })` re-owns the anonymous user's builds, votes
 //      and comments. `AccountSync` runs it once the account session is live,
 //      and again on the next load if the tab reloaded in between.
@@ -265,13 +291,35 @@ export const setRole = internalMutation({
   args: { email: v.string(), role: v.union(v.literal("admin"), v.null()) },
   returns: v.id("users"),
   handler: async (ctx, { email, role }) => {
-    const userId = await ctx.runQuery(components.authUsername.public.getUserIdByUsername, {
-      username: email,
-    });
-    if (userId === null) throw new ConvexError(`No account for ${email}`);
-    const id = ctx.db.normalizeId("users", userId);
-    if (id === null) throw new ConvexError(`Bad user id ${userId}`);
+    const id = await accountByEmail(ctx, normalizeEmail(email));
+    if (id === null) throw new ConvexError(`No account for ${email}`);
     await ctx.db.patch("users", id, { role: role ?? undefined });
     return id;
+  },
+});
+
+/**
+ * One-off: accounts from when the email was a username get it as their email, so
+ * Google or a code for that address opens them. Whoever can read the inbox gets
+ * the account, which is who it belongs to.
+ */
+export const migrateUsernames = internalMutation({
+  args: {},
+  returns: v.object({ moved: v.number(), skipped: v.number() }),
+  handler: async (ctx) => {
+    let moved = 0;
+    let skipped = 0;
+    for await (const user of ctx.db.query("users")) {
+      if (user.isAnonymous === true || user.email !== undefined) continue;
+      const username = await ctx.runQuery(components.authUsername.public.getUsername, { userId: user._id });
+      const email = username === null ? null : normalizeEmail(username);
+      if (email === null || !isEmail(email) || (await accountByEmail(ctx, email)) !== null) {
+        skipped++;
+        continue;
+      }
+      await ctx.db.patch("users", user._id, { email });
+      moved++;
+    }
+    return { moved, skipped };
   },
 });

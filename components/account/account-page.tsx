@@ -19,7 +19,7 @@ const WRAP = 'mx-auto w-full max-w-7xl px-4 pt-8 pb-24 sm:px-6 sm:pt-12 lg:px-8'
 
 /**
  * /account. Accounts see their builds and profile. Anonymous visitors (a silent session made on
- * their first save) see their builds too, with one prompt to sign up and keep them. Visitors
+ * their first save) see their builds too, with one prompt to sign in and keep them. Visitors
  * with no session yet get the sign-in choice.
  */
 export function AccountPage() {
@@ -35,7 +35,7 @@ export function AccountPage() {
         <EmptyState
           icon={FolderOpen}
           title="Sign in to see your builds"
-          description="Or start a build now. It saves on this browser, and signing up later keeps it."
+          description="Or start a build now. It saves on this browser, and signing in later keeps it."
           action={
             <div className="flex flex-col-reverse items-center gap-3 sm:flex-row">
               <Button plain href="/build">
@@ -77,17 +77,14 @@ export function AccountPage() {
       {anonymous && (
         <div className="mt-6 flex flex-col gap-4 rounded-xl bg-accent-soft px-4 py-4 sm:flex-row sm:items-center sm:px-5">
           <div className="min-w-0 flex-1">
-            <p className="text-sm/6 font-medium text-fg">Sign up to keep these builds</p>
+            <p className="text-sm/6 font-medium text-fg">Sign in to keep these builds</p>
             <p className="text-sm/6 text-fg-muted">
               They live on this browser for now and are lost after 90 days away. An account keeps them on every device.
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-2">
-            <Button plain href="/signin?next=%2Faccount">
-              Sign in
-            </Button>
-            <Button href="/signup?next=%2Faccount">Create account</Button>
-          </div>
+          <Button href="/signin" className="shrink-0">
+            Sign in
+          </Button>
         </div>
       )}
 

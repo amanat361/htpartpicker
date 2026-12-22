@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       // Personal and private surfaces: the editable build, the account and the catalog admin.
       // '/build$' and '/build/' rather than '/build', which would also block /builds.
-      disallow: ['/admin', '/account', '/build$', '/build/', '/signin', '/signup', '/auth/'],
+      disallow: ['/admin', '/account', '/build$', '/build/', '/signin', '/auth/'],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
   }

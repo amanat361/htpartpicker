@@ -98,11 +98,13 @@ export default defineSchema({
   users: defineTable({
     /** True for the silent per-visitor account; false once signed up. */
     isAnonymous: v.optional(v.boolean()),
+    /** Lower case, and only set once Google or an emailed code proved it. Accounts are found by it. */
+    email: v.optional(v.string()),
     displayName: v.optional(v.string()),
     role: v.optional(v.literal("admin")),
     /** Set on an anonymous user whose data moved into a real account. */
     mergedInto: v.optional(v.id("users")),
-  }),
+  }).index("by_email", ["email"]),
 
   products: defineTable({
     ...productFields,

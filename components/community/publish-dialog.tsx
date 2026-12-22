@@ -8,7 +8,7 @@
  * Drop it in the build page header. It renders nothing for builds the viewer doesn't own, reads
  * "Publish" or "Published" from the build's state, and opens <PublishDialog>. Publishing needs a
  * real account; anonymous visitors get a sign-in prompt in the dialog instead of the form (their
- * builds carry over when they sign up).
+ * builds carry over when they sign in).
  *
  * Photos: up to 6, resized in the browser (resize-image.ts) and uploaded straight to Convex
  * storage through `uploads.generateUploadUrl` and `uploads.registerUpload`. The first photo is the gallery cover.
@@ -38,9 +38,9 @@ const MAX_PHOTOS = 6
 const MAX_TITLE = 80
 const MAX_DESCRIPTION = 2000
 
-/** Where the sign-in and sign-up pages send people back to. */
-export function signInHref(next: string, page: 'signin' | 'signup' = 'signin'): string {
-  return `/${page}?next=${encodeURIComponent(next)}`
+/** The sign-in page, returning to `next` afterwards. */
+export function signInHref(next: string): string {
+  return `/signin?next=${encodeURIComponent(next)}`
 }
 
 // ---------------------------------------------------------------------------
@@ -120,11 +120,10 @@ function SignInFirst({ onClose }: { onClose: () => void }) {
         <Button plain onClick={onClose}>
           Cancel
         </Button>
-        <Button outline href={signInHref(path)}>
+        <Button href={signInHref(path)}>
           <LogIn data-slot="icon" />
           Sign in
         </Button>
-        <Button href={signInHref(path, 'signup')}>Create account</Button>
       </DialogActions>
     </>
   )

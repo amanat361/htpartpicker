@@ -1,8 +1,7 @@
 /**
  * Account page and sign-in helpers. Build list, rename, duplicate, delete and
  * visibility live in convex/builds.ts (listMine, rename, duplicate, delete,
- * setVisibility); display name in convex/users.ts (setDisplayName); password
- * change in convex/auth.ts (changePassword).
+ * setVisibility); display name in convex/users.ts (setDisplayName).
  */
 import { v } from "convex/values";
 import { query } from "./_generated/server";

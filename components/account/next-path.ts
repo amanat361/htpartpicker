@@ -21,8 +21,3 @@ export function safeNext(raw: string | null | undefined): string {
   if (path === '/signin' || path === '/signup' || path.startsWith('/auth/')) return DEFAULT_NEXT
   return value
 }
-
-/** "/signin" plus the next path when it isn't the default. */
-export function withNext(base: '/signin' | '/signup', next: string): string {
-  return next === DEFAULT_NEXT ? base : `${base}?next=${encodeURIComponent(next)}`
-}

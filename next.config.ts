@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   // Read at run time by app/api/models, so it has to ship with that function.
   outputFileTracingIncludes: { "/api/models": ["./lib/room3d/compiled.json"] },
+  // One page signs people in and up. Old links keep their ?next=.
+  redirects: async () => [{ source: "/signup", destination: "/signin", permanent: true }],
   turbopack: {
     rules: {
       "*.css": {

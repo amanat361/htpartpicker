@@ -7,8 +7,8 @@ import { api } from '@/convex/_generated/api'
  * Who is looking at the page, for the account menu.
  *
  * - signed-out: no session yet. Visitors get a silent anonymous session the first time they save.
- * - anonymous: an anonymous Convex Auth session. Builds are kept; signing up carries them over.
- * - user: signed in with email and password.
+ * - anonymous: an anonymous Convex Auth session. Builds are kept; signing in carries them over.
+ * - user: signed in with Google or an emailed code.
  */
 export type Viewer =
   | { status: 'loading' }

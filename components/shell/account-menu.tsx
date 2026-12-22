@@ -3,7 +3,7 @@
 import * as Headless from '@headlessui/react'
 import { useAuthActions } from '@convex-dev/auth/react'
 import { useQuery } from 'convex/react'
-import { CircleUserRound, FolderOpen, LogIn, LogOut, ShieldCheck, UserPlus } from 'lucide-react'
+import { CircleUserRound, FolderOpen, LogIn, LogOut, ShieldCheck } from 'lucide-react'
 import NextLink from 'next/link'
 import { useRouter } from 'next/navigation'
 import { cn } from '@/lib/ui/cn'
@@ -24,7 +24,6 @@ export function accountLinks(viewer: Viewer) {
       ? [{ label: 'My builds', href: '/account', icon: FolderOpen }]
       : [
           { label: 'Sign in', href: '/signin', icon: LogIn },
-          { label: 'Create account', href: '/signup', icon: UserPlus },
           { label: 'My builds', href: '/account', icon: FolderOpen },
         ],
   }
@@ -81,11 +80,11 @@ export function AccountMenu() {
             </>
           ) : (
             <>
-              <p className="text-sm font-medium text-fg">Sign up to keep your builds</p>
+              <p className="text-sm font-medium text-fg">Sign in to keep your builds</p>
               <p className="mt-0.5 text-xs/[1.1rem] text-fg-subtle">
                 {viewer.status === 'anonymous'
-                  ? 'Builds without an account stay on this browser and are lost after 90 days away. Sign up to keep them, use them on any device, publish and vote.'
-                  : 'Create an account to save builds across devices, publish and vote.'}
+                  ? 'Builds without an account stay on this browser and are lost after 90 days away. Sign in to keep them, use them on any device, publish and vote.'
+                  : 'Save builds across devices, publish and vote.'}
               </p>
             </>
           )}

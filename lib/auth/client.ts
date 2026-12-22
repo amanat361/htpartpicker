@@ -6,24 +6,20 @@
  *   first write (create build, add to build). It waits for auth to hydrate,
  *   recovers a cookie session if the browser has one, and only then signs
  *   the visitor in anonymously through the /auth/signin proxy.
- * - `useAccountAuth()` is the only way the UI signs up or signs in. It checks
- *   the email format, prepares the carry-over ticket while still anonymous
- *   (saved to sessionStorage), then signs in. Signing in over an anonymous
- *   session runs inside the auth client's `withSignInPending`, so the Convex
- *   client picks up the new token right away (see `useAccountAuth`).
+ * - `useAccountAuth()` is the only way the UI signs in to an account, with
+ *   Google or an emailed code. It prepares the carry-over ticket while still
+ *   anonymous (saved to sessionStorage, which survives the trip to Google),
+ *   then signs in.
  * - `<AccountSync />` (mounted once in app/providers.tsx) finishes the
  *   carry-over once the account session is live, retries it on the next load
- *   if the tab reloaded in between, gives new accounts their default display
- *   name, and signs out anonymous sessions whose data moved to an account.
+ *   if the tab reloaded in between, and signs out anonymous sessions whose data
+ *   moved to an account.
  */
+import { REFRESH_TOKEN_STORAGE_KEY, runWithMutex } from "@convex-dev/auth/browser";
 import { useAuthActions } from "@convex-dev/auth/react";
-import {
-  useSignInWithUsernamePassword,
-  useSignUpWithUsernamePassword,
-} from "@convex-dev/auth/methods/username-password/react";
+import { useSignInWithGoogle } from "@convex-dev/auth/methods/google/react";
 import { ConvexHttpClient } from "convex/browser";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
-import { ConvexError } from "convex/values";
 import { useCallback, useContext, useEffect, useRef } from "react";
 import { api } from "@/convex/_generated/api";
 // Not an entry point of the package; the same module the provider's file-path
@@ -40,26 +36,6 @@ const TICKET_KEY = "ht-carry-over-ticket";
 // ---------------------------------------------------------------------------
 // Small helpers
 // ---------------------------------------------------------------------------
-
-/** The `code` of a ConvexError thrown by our functions ("MERGED", ...), else null. */
-export function convexErrorCode(error: unknown): string | null {
-  if (!(error instanceof ConvexError)) return null;
-  const data: unknown = error.data;
-  if (typeof data === "object" && data !== null && "code" in data && typeof data.code === "string") {
-    return data.code;
-  }
-  return null;
-}
-
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-/**
- * Client-side email check. The server stores whatever username it is given
- * (see convex/auth.ts), so this is the only format check there is.
- */
-export function isEmail(value: string): boolean {
-  return value.length <= 100 && EMAIL_RE.test(value);
-}
 
 function readTicket(): string | null {
   try {
@@ -101,6 +77,15 @@ async function recoverCookieSession(): Promise<SlimTokens | null> {
   } catch {
     return null;
   }
+}
+
+/**
+ * Same wire format the package's hooks use: a ConvexHttpClient aimed at our
+ * proxy route, which keeps the refresh token in an httpOnly cookie and returns
+ * an access-only bundle.
+ */
+function signInProxy(): ConvexHttpClient {
+  return new ConvexHttpClient(`${SIGN_IN_ROUTE}?path=`, { skipConvexDeploymentUrlCheck: true });
 }
 
 /** Resolves once Convex auth has hydrated (isLoading false). */
@@ -167,13 +152,7 @@ export function useEnsureSession() {
         if (recovered !== null) {
           await setSession(recovered);
         } else {
-          // Same wire format the method hooks use: a ConvexHttpClient aimed at
-          // the proxy, which keeps the refresh token in an httpOnly cookie and
-          // returns an access-only bundle.
-          const proxy = new ConvexHttpClient(`${SIGN_IN_ROUTE}?path=`, {
-            skipConvexDeploymentUrlCheck: true,
-          });
-          const result = (await proxy.mutation(api.auth.signInAnonymously, {})) as unknown as SlimSignIn;
+          const result = (await signInProxy().mutation(api.auth.signInAnonymously, {})) as unknown as SlimSignIn;
           await setSession(result.tokens);
         }
         sessionReady.current = true;
@@ -187,46 +166,63 @@ export function useEnsureSession() {
 }
 
 // ---------------------------------------------------------------------------
-// Sign up / sign in with carry-over
+// Sign in with carry-over
 // ---------------------------------------------------------------------------
 
-type ClientError =
-  | { status: "error"; userError: { error: "INVALID_EMAIL" } }
-  | { status: "error"; userError: { error: "RATE_LIMITED"; retryAfterMs: number } }
-  | { status: "error"; userError: { error: "NETWORK_ERROR" } };
+/** What the browser keeps while someone fetches their code from their inbox. */
+export type PendingCode = { email: string; browserSecret: string; expiresAt: number };
 
-type MethodResult = { status: "complete" } | { status: "error"; userError: { error: string; cause?: unknown } };
+const PENDING_KEY = "ht-email-code";
 
 /**
- * Turn a thrown call (folded into `OTHER_ERROR` by the method hooks) into an
- * error the form can explain: the sign-up throttle in convex/auth.ts throws a
- * `RATE_LIMITED` ConvexError, and a failed fetch means the network.
+ * Kept in localStorage so the emailed link, which opens a new tab, and a page
+ * the phone reloaded while the mail app was open can both finish the sign-in.
  */
-export function explainThrown<R extends MethodResult>(result: R): R | ClientError {
-  if (result.status !== "error" || result.userError.error !== "OTHER_ERROR") return result;
-  const cause = result.userError.cause;
-  if (convexErrorCode(cause) === "RATE_LIMITED") {
-    const data: unknown = (cause as ConvexError<Record<string, never>>).data;
-    const ms = typeof data === "object" && data !== null && "retryAfterMs" in data ? data.retryAfterMs : null;
-    const retryAfterMs = typeof ms === "number" ? ms : 60_000;
-    return { status: "error", userError: { error: "RATE_LIMITED", retryAfterMs } };
+export function readPendingCode(): PendingCode | null {
+  try {
+    const raw = localStorage.getItem(PENDING_KEY);
+    if (raw === null) return null;
+    const p = JSON.parse(raw) as Partial<PendingCode>;
+    if (typeof p.email !== "string" || typeof p.browserSecret !== "string" || typeof p.expiresAt !== "number") return null;
+    return p.expiresAt > Date.now() ? (p as PendingCode) : null;
+  } catch {
+    return null;
   }
-  if (cause instanceof TypeError || (typeof navigator !== "undefined" && navigator.onLine === false)) {
-    return { status: "error", userError: { error: "NETWORK_ERROR" } };
+}
+
+export function writePendingCode(pending: PendingCode | null) {
+  try {
+    if (pending === null) localStorage.removeItem(PENDING_KEY);
+    else localStorage.setItem(PENDING_KEY, JSON.stringify(pending));
+  } catch {
+    // Storage blocked: typing the code on this page still works.
   }
-  return result;
+}
+
+export type EmailCodeError = "WRONG_CODE" | "EXPIRED" | "TOO_MANY_TRIES";
+type SlimEmailResult = SlimSignIn | { status: "error"; userError: { error: EmailCodeError } };
+
+/** The key AuthClient refreshes under. `storage` is internal to the package but there at run time. */
+function refreshLockKey(client: object): string {
+  const { storage } = client as { storage: { key(name: string): string } };
+  return storage.key(REFRESH_TOKEN_STORAGE_KEY);
 }
 
 /**
- * `signUp(email, password)` and `signIn(email, password)`. The result is the
- * method hook's result (check `status`, map `userError.error` to a message),
- * plus `INVALID_EMAIL` from the client-side check. On success the anonymous
- * visitor's builds, votes and comments carry over (see AccountSync).
+ * Sign in to an account. Either way the anonymous visitor's builds, votes and
+ * comments carry over (see AccountSync). Calls throw on network failure.
+ *
+ * - `startGoogle(returnTo)` leaves for Google, which sends people back to
+ *   `returnTo` on this site. The package finishes the sign-in on that page;
+ *   failures there show up in its `useOauth().flowError`.
+ * - `submitCode(pending, code)` resolves to null once signed in, else to why
+ *   the code was refused.
  */
 export function useAccountAuth() {
-  const { signUp: rawSignUp, pending: signUpPending } = useSignUpWithUsernamePassword(api.auth);
-  const { signIn: rawSignIn, pending: signInPending } = useSignInWithUsernamePassword(api.auth);
+  const { signIn: googleSignIn } = useSignInWithGoogle(api.auth);
+  const { setSession } = useAuthActions();
   const authClient = useContext(AuthClientContext);
+  if (authClient === undefined) throw new Error("useAccountAuth needs ConvexClientProvider above it.");
   const prepareUpgrade = useMutation(api.users.prepareUpgrade);
   const { isAuthenticated } = useConvexAuth();
   const hydrated = useAuthHydrated();
@@ -235,58 +231,53 @@ export function useAccountAuth() {
 
   const prepare = useCallback(async () => {
     await hydrated();
-    if (!authRef.current) return null;
+    if (!authRef.current) return;
     try {
       const ticket = await prepareUpgrade({});
       if (ticket !== null) writeTicket(ticket);
-      return ticket;
     } catch {
       // Nothing to carry over (or a merged session): sign in anyway.
-      return null;
     }
   }, [hydrated, prepareUpgrade]);
 
-  /**
-   * Run a method call that may replace the session. Over an existing
-   * (anonymous) session the token changes but `isAuthenticated` stays true,
-   * and `ConvexProviderWithAuth` only re-reads the token when its auth state
-   * changes, so the websocket kept the anonymous identity until its next
-   * scheduled refresh (up to ~50s with 60s access tokens): the form sat on
-   * "Creating account…" all that time. `withSignInPending` reports loading
-   * for the call, which makes the provider re-authenticate with the new token
-   * as soon as it lands.
-   */
-  const swapSession = useCallback(
-    async <R,>(run: () => Promise<R>): Promise<R> =>
-      authRef.current && authClient !== undefined ? await authClient.withSignInPending(run) : await run(),
-    [authClient],
-  );
-
-  const signUp = useCallback(
-    async (email: string, password: string) => {
-      const username = email.trim().toLowerCase();
-      if (!isEmail(username)) return { status: "error", userError: { error: "INVALID_EMAIL" } } as ClientError;
-      const ticket = await prepare();
-      const result = explainThrown(await swapSession(() => rawSignUp({ username, password })));
-      if (result.status !== "complete" && ticket !== null) writeTicket(null);
-      return result;
+  const startGoogle = useCallback(
+    async (returnTo: string) => {
+      await prepare();
+      const result = await googleSignIn({ redirectTo: new URL(returnTo, window.location.origin).toString() });
+      if (result.status === "error") throw result.userError.cause;
     },
-    [prepare, rawSignUp, swapSession],
+    [prepare, googleSignIn],
   );
 
-  const signIn = useCallback(
-    async (email: string, password: string) => {
-      const username = email.trim().toLowerCase();
-      if (!isEmail(username)) return { status: "error", userError: { error: "INVALID_EMAIL" } } as ClientError;
-      const ticket = await prepare();
-      const result = explainThrown(await swapSession(() => rawSignIn({ username, password })));
-      if (result.status !== "complete" && ticket !== null) writeTicket(null);
-      return result;
+  const submitCode = useCallback(
+    async (pending: PendingCode, code: string): Promise<EmailCodeError | null> => {
+      await prepare();
+      const run = async () => {
+        const result = (await signInProxy().mutation(api.auth.signInWithEmailCode, {
+          browserSecret: pending.browserSecret,
+          code,
+        })) as unknown as SlimEmailResult;
+        if (result.status === "error") return result.userError.error;
+        await setSession(result.tokens);
+        return null;
+      };
+      // Take the lock the client refreshes tokens under (in every tab). Without
+      // it, a refresh of the anonymous session that is still in flight can land
+      // after the sign-in and put the anonymous session back, cookie included.
+      const locked = () => runWithMutex(refreshLockKey(authClient), run);
+      // Over an anonymous session the token changes but `isAuthenticated` stays
+      // true, and ConvexProviderWithAuth only re-reads the token when its auth
+      // state changes, so the socket would keep the anonymous identity until its
+      // next refresh (up to ~50s). `withSignInPending` reports loading for the
+      // call, which makes it re-authenticate as soon as the new token lands.
+      const error = authRef.current ? await authClient.withSignInPending(locked) : await locked();
+      if (error === null) writePendingCode(null);
+      return error;
     },
-    [prepare, rawSignIn, swapSession],
+    [prepare, setSession, authClient],
   );
 
-  return { signUp, signIn, pending: signUpPending || signInPending };
+  return { startGoogle, submitCode };
 }
 
 // ---------------------------------------------------------------------------
@@ -297,14 +288,12 @@ export function useAccountAuth() {
  * Mount once inside the Convex provider. Runs when the viewer changes:
  * - merged anonymous session (left open after signing up elsewhere): sign out;
  * - account session with a saved ticket: claim it (after sign-in, or on the
- *   next load if the tab reloaded first);
- * - account without a display name: set the default from the email.
+ *   next load if the tab reloaded first).
  */
 export function AccountSync() {
   const { isAuthenticated } = useConvexAuth();
   const viewer = useQuery(api.users.viewer, isAuthenticated ? {} : "skip");
   const claimUpgrade = useMutation(api.users.claimUpgrade);
-  const ensureProfile = useMutation(api.users.ensureProfile);
   const { signOut } = useAuthActions();
   const busy = useRef(false);
   const tried = useRef(new Set<string>());
@@ -320,29 +309,17 @@ export function AccountSync() {
     }
     if (viewer.isAnonymous) return;
     const ticket = currentTicket();
-    const claim = ticket !== null && !tried.current.has(ticket) ? ticket : null;
-    const profile = viewer.displayName === null && !tried.current.has(`profile:${viewer.id}`);
-    if (claim === null && !profile) return;
+    if (ticket === null || tried.current.has(ticket)) return;
     busy.current = true;
-    void (async () => {
-      try {
-        if (claim !== null) {
-          tried.current.add(claim);
-          // Expired or already-used tickets return zeros; either way it's done.
-          await claimUpgrade({ ticket: claim });
-          writeTicket(null);
-        }
-        if (profile) {
-          tried.current.add(`profile:${viewer.id}`);
-          await ensureProfile({});
-        }
-      } catch (error) {
-        console.error("Account sync failed", error);
-      } finally {
+    tried.current.add(ticket);
+    // Expired or already-used tickets return zeros; either way it's done.
+    void claimUpgrade({ ticket })
+      .then(() => writeTicket(null))
+      .catch((error: unknown) => console.error("Account sync failed", error))
+      .finally(() => {
         busy.current = false;
-      }
-    })();
-  }, [viewer, claimUpgrade, ensureProfile, signOut]);
+      });
+  }, [viewer, claimUpgrade, signOut]);
 
   return null;
 }

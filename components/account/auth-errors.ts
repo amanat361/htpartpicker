@@ -1,57 +1,48 @@
-/**
- * Sign-in, sign-up and password-change errors in plain words, attached to the field they are
- * about. Wrong email and wrong password read the same on purpose: saying which one was wrong
- * would tell anyone whether an email has an account.
- */
-export type AuthField = 'email' | 'password' | 'currentPassword' | 'newPassword' | 'form'
+/** Sign-in errors in plain words: what happened and what to do next. */
 
-export type AuthError = { field: AuthField; message: string; signInInstead?: boolean }
+export type AuthErrorCode =
+  | 'INVALID_EMAIL'
+  | 'RATE_LIMITED'
+  | 'WRONG_CODE'
+  | 'EXPIRED'
+  | 'TOO_MANY_TRIES'
+  | 'GOOGLE_CANCELLED'
+  | 'GOOGLE_FAILED'
+  | 'NETWORK_ERROR'
+  | 'OTHER_ERROR'
 
-type UserError = { error: string; minimumLength?: number; maximumLength?: number; retryAfterMs?: number }
-
-function seconds(ms: number | undefined): string {
-  const s = Math.max(1, Math.ceil((ms ?? 30_000) / 1000))
-  return s >= 90 ? `${Math.ceil(s / 60)} minutes` : `${s} seconds`
+function wait(ms: number | undefined): string {
+  const s = Math.max(1, Math.ceil((ms ?? 60_000) / 1000))
+  if (s < 90) return `${s} seconds`
+  const m = Math.ceil(s / 60)
+  return m < 90 ? `${m} minutes` : `${Math.ceil(m / 60)} hours`
 }
 
-export function authErrorOf(
-  mode: 'signin' | 'signup' | 'change',
-  e: UserError
-): AuthError {
-  const pw: AuthField = mode === 'change' ? 'newPassword' : 'password'
-  switch (e.error) {
+export function authMessage(code: AuthErrorCode, retryAfterMs?: number): string {
+  switch (code) {
     case 'INVALID_EMAIL':
-    case 'USERNAME_TOO_SHORT':
-    case 'USERNAME_TOO_LONG':
-    case 'USERNAME_HAS_SURROUNDING_WHITESPACE':
-    case 'USERNAME_HAS_INVALID_CHARACTERS':
-      return { field: 'email', message: 'Enter an email like you@example.com.' }
-    case 'USERNAME_TAKEN':
-      return { field: 'email', message: 'There is already an account for this email.', signInInstead: true }
-    case 'INVALID_CREDENTIALS':
-    case 'USER_NOT_FOUND':
-      return mode === 'change'
-        ? { field: 'currentPassword', message: "That isn't your current password." }
-        : { field: 'form', message: "That email and password don't match. Check both and try again." }
-    case 'PASSWORD_TOO_SHORT':
-      return mode === 'signin'
-        ? { field: 'form', message: "That email and password don't match. Check both and try again." }
-        : { field: pw, message: `Use at least ${e.minimumLength ?? 10} characters.` }
-    case 'PASSWORD_TOO_LONG':
-      return { field: pw, message: `Use at most ${e.maximumLength ?? 64} characters.` }
-    case 'PASSWORD_HAS_SURROUNDING_WHITESPACE':
-      return { field: pw, message: 'Remove the spaces at the start or end.' }
-    case 'PASSWORD_TOO_COMMON':
-      return { field: pw, message: 'That password is too common. Pick one that is harder to guess.' }
+      return 'Enter an email like you@example.com.'
     case 'RATE_LIMITED':
-      return mode === 'signup'
-        ? { field: 'form', message: `Too many new accounts right now. Wait ${seconds(e.retryAfterMs)} and try again.` }
-        : { field: 'form', message: `Too many tries. Wait ${seconds(e.retryAfterMs)} and try again.` }
-    case 'NOT_LOGGED_IN':
-      return { field: 'form', message: 'Your session ended. Sign in again, then change your password.' }
+      return `Too many codes asked for. Wait ${wait(retryAfterMs)}, or continue with Google.`
+    case 'WRONG_CODE':
+      return "That isn't the code we sent. Check the newest email and try again."
+    case 'EXPIRED':
+      return 'That code has expired. Send a new one.'
+    case 'TOO_MANY_TRIES':
+      return 'Too many wrong tries. Send a new code.'
+    case 'GOOGLE_CANCELLED':
+      return 'You left Google before finishing. Try again, or use your email.'
+    case 'GOOGLE_FAILED':
+      return "Google sign-in didn't finish. Try again, or use your email."
     case 'NETWORK_ERROR':
-      return { field: 'form', message: "We couldn't reach the server. Check your connection and try again." }
+      return "We couldn't reach the server. Check your connection and try again."
     default:
-      return { field: 'form', message: 'Something went wrong on our side. Try again in a moment.' }
+      return 'Something went wrong on our side. Try again in a moment.'
   }
+}
+
+/** A thrown call: a failed fetch means the network, anything else is ours. */
+export function thrownCode(error: unknown): AuthErrorCode {
+  const offline = typeof navigator !== 'undefined' && navigator.onLine === false
+  return offline || error instanceof TypeError ? 'NETWORK_ERROR' : 'OTHER_ERROR'
 }

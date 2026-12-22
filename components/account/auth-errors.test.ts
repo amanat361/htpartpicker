@@ -1,30 +1,37 @@
 import { expect, test } from 'bun:test'
-import { authErrorOf } from './auth-errors'
+import { isEmail, normalizeEmail } from '@/convex/lib/email'
+import { signInEmail, signInLink } from '@/convex/lib/signInEmail'
+import { authMessage, thrownCode } from './auth-errors'
 
-test('wrong email and wrong password read the same on sign in', () => {
-  const a = authErrorOf('signin', { error: 'INVALID_CREDENTIALS' })
-  const b = authErrorOf('signin', { error: 'USER_NOT_FOUND' })
-  expect(a).toEqual(b)
-  expect(a.field).toBe('form')
+test('rate limits say how long to wait', () => {
+  expect(authMessage('RATE_LIMITED', 4200)).toContain('Wait 5 seconds')
+  expect(authMessage('RATE_LIMITED', 600_000)).toContain('Wait 10 minutes')
+  expect(authMessage('RATE_LIMITED', 5 * 3_600_000)).toContain('Wait 5 hours')
 })
 
-test('sign up errors land on their field', () => {
-  expect(authErrorOf('signup', { error: 'USERNAME_TAKEN' })).toMatchObject({ field: 'email', signInInstead: true })
-  expect(authErrorOf('signup', { error: 'PASSWORD_TOO_SHORT', minimumLength: 10 }).message).toBe('Use at least 10 characters.')
-  expect(authErrorOf('change', { error: 'PASSWORD_TOO_COMMON' }).field).toBe('newPassword')
-  expect(authErrorOf('change', { error: 'INVALID_CREDENTIALS' }).field).toBe('currentPassword')
+test('network and server failures read differently', () => {
+  expect(authMessage(thrownCode(new TypeError('fetch failed')))).toContain('Check your connection')
+  expect(authMessage(thrownCode(new Error('boom')))).toContain('Something went wrong on our side')
 })
 
-test('rate limit and unknown', () => {
-  expect(authErrorOf('signin', { error: 'RATE_LIMITED', retryAfterMs: 4200 }).message).toBe('Too many tries. Wait 5 seconds and try again.')
-  expect(authErrorOf('signin', { error: 'RATE_LIMITED', retryAfterMs: 600_000 }).message).toContain('10 minutes')
-  expect(authErrorOf('signin', { error: 'OTHER_ERROR' }).field).toBe('form')
+test('emails are matched whatever their case', () => {
+  expect(normalizeEmail('  Someone@Example.COM ')).toBe('someone@example.com')
 })
 
-test('sign-up throttle, network and server failures read differently', () => {
-  expect(authErrorOf('signup', { error: 'RATE_LIMITED', retryAfterMs: 120_000 }).message).toBe(
-    'Too many new accounts right now. Wait 2 minutes and try again.'
-  )
-  expect(authErrorOf('signin', { error: 'NETWORK_ERROR' }).message).toContain('Check your connection')
-  expect(authErrorOf('signup', { error: 'OTHER_ERROR' }).message).toBe('Something went wrong on our side. Try again in a moment.')
+test('isEmail catches typos and characters the mail service refuses', () => {
+  for (const ok of ['a@b.co', 'first.last+tag@mail.example.com']) expect(isEmail(ok)).toBe(true)
+  for (const bad of ['', 'a', 'a@b', 'a@b.', '@b.co', 'a b@c.co', 'a@b@c.co', 'é@b.co', 'a@[127.0.0.1]', `${'a'.repeat(250)}@b.co`]) {
+    expect(isEmail(bad)).toBe(false)
+  }
+})
+
+test('the sign-in email carries the code as text and in a link that keeps it out of server logs', () => {
+  const link = signInLink('https://www.htpartpicker.com/', '012345')
+  expect(link).toBe('https://www.htpartpicker.com/signin#code=012345')
+  const mail = signInEmail('https://www.htpartpicker.com', '012345')
+  expect(mail.subject).toStartWith('012345')
+  for (const body of [mail.text, mail.html]) {
+    expect(body).toContain('012345')
+    expect(body).toContain(link)
+  }
 })

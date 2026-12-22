@@ -12,8 +12,8 @@ export const auth = setupConvexAuthServer({
   // Every function that creates a session. The sign-in route refuses others.
   signIn: [
     api.auth.signInAnonymously,
-    api.auth.signUpWithUsernamePassword,
-    api.auth.signInWithUsernamePassword,
+    api.auth.signInWithEmailCode,
+    api.auth.completeSignInWithGoogle,
   ],
   cookieOptions: { secure: process.env.NODE_ENV === "production" },
 });

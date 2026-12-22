@@ -16,12 +16,15 @@ import type * as builds from "../builds.js";
 import type * as catalogStats from "../catalogStats.js";
 import type * as community from "../community.js";
 import type * as crons from "../crons.js";
+import type * as email from "../email.js";
 import type * as guided from "../guided.js";
 import type * as http from "../http.js";
 import type * as images from "../images.js";
+import type * as lib_email from "../lib/email.js";
 import type * as lib_names from "../lib/names.js";
 import type * as lib_productImage from "../lib/productImage.js";
 import type * as lib_session from "../lib/session.js";
+import type * as lib_signInEmail from "../lib/signInEmail.js";
 import type * as products from "../products.js";
 import type * as seed from "../seed.js";
 import type * as sitemap from "../sitemap.js";
@@ -43,12 +46,15 @@ declare const fullApi: ApiFromModules<{
   catalogStats: typeof catalogStats;
   community: typeof community;
   crons: typeof crons;
+  email: typeof email;
   guided: typeof guided;
   http: typeof http;
   images: typeof images;
+  "lib/email": typeof lib_email;
   "lib/names": typeof lib_names;
   "lib/productImage": typeof lib_productImage;
   "lib/session": typeof lib_session;
+  "lib/signInEmail": typeof lib_signInEmail;
   products: typeof products;
   seed: typeof seed;
   sitemap: typeof sitemap;
@@ -84,8 +90,9 @@ export declare const internal: FilterApi<
 
 export declare const components: {
   auth: import("@convex-dev/auth/_generated/component.js").ComponentApi<"auth">;
-  authPassword: import("@convex-dev/auth/components/password/_generated/component.js").ComponentApi<"authPassword">;
+  authGoogle: import("@convex-dev/auth/components/google/_generated/component.js").ComponentApi<"authGoogle">;
+  authEmailCode: import("../components/authEmailCode/_generated/component.js").ComponentApi<"authEmailCode">;
+  authAnonymous: import("../components/authAnonymous/_generated/component.js").ComponentApi<"authAnonymous">;
   authUsername: import("@convex-dev/auth/components/username/_generated/component.js").ComponentApi<"authUsername">;
   rateLimiter: import("@convex-dev/rate-limiter/_generated/component.js").ComponentApi<"rateLimiter">;
-  authAnonymous: import("../components/authAnonymous/_generated/component.js").ComponentApi<"authAnonymous">;
 };

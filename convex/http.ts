@@ -1,8 +1,7 @@
 import { httpRouter } from "convex/server";
 import { httpAction } from "./_generated/server";
 
-// Username + password and anonymous sign-in need no HTTP routes. OAuth
-// (Google, planned) will mount its callback routes here.
+// Google's callback is served by its component (convex/convex.config.ts).
 const http = httpRouter();
 
 http.route({

@@ -1,28 +1,22 @@
 'use client'
 
-import { DEFAULT_MIN_PASSWORD_LENGTH } from '@convex-dev/auth/methods/username-password'
 import { useMutation } from 'convex/react'
 import { LogOut } from 'lucide-react'
 import { useState } from 'react'
 import { Button } from '@/components/catalyst/button'
-import { Checkbox, CheckboxField } from '@/components/catalyst/checkbox'
-import { Dialog, DialogActions, DialogBody, DialogTitle } from '@/components/catalyst/dialog'
-import { Description, ErrorMessage, Field, FieldGroup, Label } from '@/components/catalyst/fieldset'
+import { Description, ErrorMessage, Field, Label } from '@/components/catalyst/fieldset'
 import { Input } from '@/components/catalyst/input'
 import { errorMessage, showBuildToast } from '@/components/build/build-toast'
 import { useSignOut } from '@/components/shell/account-menu'
 import { api } from '@/convex/_generated/api'
-import { authErrorOf, type AuthError, type AuthField } from './auth-errors'
-import { PasswordInput } from './password-input'
 
 const MAX_NAME = 40
 
 /**
  * Account settings as one inset panel of rows: display name (edited in place), email (read only:
- * it is the sign-in name), password (dialog) and sign out.
+ * it is what they sign in with) and sign out.
  */
 export function ProfilePanel({ email, displayName }: { email: string | null; displayName: string | null }) {
-  const [passwordOpen, setPasswordOpen] = useState(false)
   const signOut = useSignOut()
   const [signingOut, setSigningOut] = useState(false)
 
@@ -42,15 +36,6 @@ export function ProfilePanel({ email, displayName }: { email: string | null; dis
             {email ?? 'Not set'}
           </p>
         </div>
-        <div className="flex items-center justify-between gap-4 p-4">
-          <div className="min-w-0">
-            <p className="text-sm/6 font-medium text-fg">Password</p>
-            <p className="text-sm/6 text-fg-muted">No reset by email yet</p>
-          </div>
-          <Button outline onClick={() => setPasswordOpen(true)} className="shrink-0">
-            Change
-          </Button>
-        </div>
         <div className="p-4">
           <Button
             outline
@@ -66,7 +51,6 @@ export function ProfilePanel({ email, displayName }: { email: string | null; dis
           </Button>
         </div>
       </div>
-      <ChangePasswordDialog open={passwordOpen} onClose={() => setPasswordOpen(false)} />
     </section>
   )
 }
@@ -134,103 +118,6 @@ function DisplayNameField({ initial }: { initial: string }) {
         </div>
         {error && <ErrorMessage>{error}</ErrorMessage>}
       </Field>
-    </form>
-  )
-}
-
-function ChangePasswordDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
-  return (
-    <Dialog open={open} onClose={onClose} size="sm">
-      {open && <ChangePasswordForm onDone={onClose} />}
-    </Dialog>
-  )
-}
-
-function ChangePasswordForm({ onDone }: { onDone: () => void }) {
-  const changePassword = useMutation(api.auth.changePassword)
-  const [current, setCurrent] = useState('')
-  const [next, setNext] = useState('')
-  const [signOutOthers, setSignOutOthers] = useState(true)
-  const [errors, setErrors] = useState<Partial<Record<AuthField, AuthError>>>({})
-  const [saving, setSaving] = useState(false)
-
-  async function onSubmit(e: React.FormEvent) {
-    e.preventDefault()
-    if (saving) return
-    if (current === '') return setErrors({ currentPassword: { field: 'currentPassword', message: 'Enter your current password.' } })
-    if (next.length < DEFAULT_MIN_PASSWORD_LENGTH) {
-      return setErrors({ newPassword: authErrorOf('change', { error: 'PASSWORD_TOO_SHORT', minimumLength: DEFAULT_MIN_PASSWORD_LENGTH }) })
-    }
-    if (next === current) return setErrors({ newPassword: { field: 'newPassword', message: 'Pick a password you haven’t used here.' } })
-    setErrors({})
-    setSaving(true)
-    try {
-      const result = await changePassword({ currentPassword: current, newPassword: next, signOutOtherSessions: signOutOthers })
-      if (result.success) {
-        showBuildToast({ message: signOutOthers ? 'Password changed. Other devices are signed out.' : 'Password changed' })
-        onDone()
-        return
-      }
-      const err = authErrorOf('change', result.userError)
-      setErrors({ [err.field]: err })
-    } catch {
-      setErrors({ form: authErrorOf('change', { error: 'OTHER_ERROR' }) })
-    } finally {
-      setSaving(false)
-    }
-  }
-
-  return (
-    <form onSubmit={onSubmit} noValidate>
-      <DialogTitle>Change password</DialogTitle>
-      <DialogBody>
-        {errors.form && (
-          <p role="alert" className="mb-5 rounded-lg bg-err-soft px-3.5 py-2.5 text-sm/5 text-fg">
-            {errors.form.message}
-          </p>
-        )}
-        <FieldGroup className="space-y-6">
-          <Field>
-            <Label>Current password</Label>
-            <PasswordInput
-              autoComplete="current-password"
-              value={current}
-              invalid={!!errors.currentPassword}
-              onChange={(e) => {
-                setCurrent(e.target.value)
-                setErrors({})
-              }}
-            />
-            {errors.currentPassword && <ErrorMessage>{errors.currentPassword.message}</ErrorMessage>}
-          </Field>
-          <Field>
-            <Label>New password</Label>
-            {!errors.newPassword && <Description>At least {DEFAULT_MIN_PASSWORD_LENGTH} characters.</Description>}
-            <PasswordInput
-              autoComplete="new-password"
-              value={next}
-              invalid={!!errors.newPassword}
-              onChange={(e) => {
-                setNext(e.target.value)
-                setErrors({})
-              }}
-            />
-            {errors.newPassword && <ErrorMessage>{errors.newPassword.message}</ErrorMessage>}
-          </Field>
-          <CheckboxField>
-            <Checkbox checked={signOutOthers} onChange={setSignOutOthers} />
-            <Label>Sign out other devices</Label>
-          </CheckboxField>
-        </FieldGroup>
-      </DialogBody>
-      <DialogActions>
-        <Button plain onClick={onDone}>
-          Cancel
-        </Button>
-        <Button type="submit" disabled={saving}>
-          {saving ? 'Saving…' : 'Change password'}
-        </Button>
-      </DialogActions>
     </form>
   )
 }

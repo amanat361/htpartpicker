@@ -17,7 +17,6 @@
  */
 import { paginationOptsValidator } from "convex/server";
 import { ConvexError, v } from "convex/values";
-import { components } from "./_generated/api";
 import type { Doc, Id } from "./_generated/dataModel";
 import {
   internalMutation,
@@ -116,11 +115,9 @@ function authorLookup(ctx: QueryCtx) {
       hit = (async () => {
         const user = await ctx.db.get("users", userId);
         const name = user?.displayName?.trim() || "Member";
-        let isStaff = false;
-        if (user !== null && user.isAnonymous !== true && user.displayName === STAFF_NAME) {
-          const username = await ctx.runQuery(components.authUsername.public.getUsername, { userId });
-          isStaff = username === null;
-        }
+        // Real accounts have an email and can't take the reserved name; the seeded staff user has neither.
+        const isStaff =
+          user !== null && user.isAnonymous !== true && user.displayName === STAFF_NAME && user.email === undefined;
         return { name, isStaff };
       })();
       cache.set(userId, hit);
@@ -627,10 +624,7 @@ async function staffUser(ctx: MutationCtx): Promise<Id<"users">> {
   // The staff user is made by the first seed, so it sits near the start of
   // the table: an ascending scan finds it quickly.
   for await (const u of ctx.db.query("users")) {
-    if (u.displayName === STAFF_NAME && u.isAnonymous === false) {
-      const username = await ctx.runQuery(components.authUsername.public.getUsername, { userId: u._id });
-      if (username === null) return u._id;
-    }
+    if (u.displayName === STAFF_NAME && u.isAnonymous === false && u.email === undefined) return u._id;
   }
   return await ctx.db.insert("users", { isAnonymous: false, displayName: STAFF_NAME });
 }
