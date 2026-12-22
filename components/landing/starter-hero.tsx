@@ -1,8 +1,8 @@
 'use client'
 
 /**
- * The homepage's opening: set a budget, pick a TV or a projector, and see a complete build drawn to
- * scale with every part and the total. "Use this build" copies it into the visitor's build list.
+ * The homepage's opening: set a budget, pick a TV or a projector, and see a complete build in a
+ * rendered room with every part and the total. "Use this build" copies it into the visitor's build list.
  */
 import { useMutation } from 'convex/react'
 import { ArrowRight, Check } from 'lucide-react'
@@ -16,6 +16,7 @@ import type { Id } from '@/convex/_generated/dataModel'
 import { setCurrentBuildId } from '@/hooks/useCurrentBuild'
 import { useEnsureSession } from '@/lib/auth/client'
 import { cn } from '@/lib/ui/cn'
+import type { Slot } from '@/lib/catalog/types'
 import type { Starter } from './data'
 import { RoomStage } from './room-stage'
 
@@ -28,6 +29,7 @@ export function StarterHero({ starters }: { starters: Starter[] }) {
   const createFromPlan = useMutation(api.guided.createFromPlan)
   const [display, setDisplay] = useState<Starter['display']>('tv')
   const [budget, setBudget] = useState(6000)
+  const [spot, setSpot] = useState<Slot | null>(null)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState(false)
 
@@ -120,7 +122,7 @@ export function StarterHero({ starters }: { starters: Starter[] }) {
 
       {starter && (
         <div className="mt-9 overflow-hidden rounded-2xl bg-panel shadow-card ring-1 ring-border max-sm:-mx-4 max-sm:rounded-none">
-          <RoomStage starter={starter} className="aspect-[206/90]" />
+          <RoomStage starter={starter} neighbors={[options[index - 1], options[index + 1]]} active={spot} onActive={setSpot} />
           <div className="grid gap-x-10 gap-y-6 p-5 sm:p-7 lg:grid-cols-[13rem_1fr]">
             <div className="flex flex-col max-lg:flex-row max-lg:items-end max-lg:justify-between">
               <div>
@@ -141,10 +143,17 @@ export function StarterHero({ starters }: { starters: Starter[] }) {
             </div>
             <ul className="grid content-start gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
               {starter.lines.map((l) => (
-                <li key={l.slot} className="flex min-w-0 items-baseline justify-between gap-3">
+                <li
+                  key={l.slot}
+                  onMouseEnter={() => setSpot(l.slot)}
+                  onMouseLeave={() => setSpot(null)}
+                  onFocus={() => setSpot(l.slot)}
+                  onBlur={() => setSpot(null)}
+                  className="flex min-w-0 items-baseline justify-between gap-3"
+                >
                   <div className="min-w-0">
                     <p className="text-xs/4 text-fg-subtle">{l.label}</p>
-                    <p className="mt-0.5 truncate text-sm/5 font-medium text-fg">
+                    <p className="mt-0.5 line-clamp-2 text-sm/5 font-medium text-fg">
                       <NextLink href={`/product/${l.slug}`} className="rounded-sm hover:underline hover:decoration-fg-subtle hover:underline-offset-2">
                         {l.name}
                       </NextLink>

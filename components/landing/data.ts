@@ -6,11 +6,12 @@ import { fetchQuery } from 'convex/nextjs'
 import { cacheLife, cacheTag } from 'next/cache'
 import { api } from '@/convex/_generated/api'
 import landing from '@/data/landing.json'
+import scene from '@/data/landing-scene.json'
 import { lineCost } from '@/lib/build'
 import { SLOTS, type Slot } from '@/lib/catalog/types'
 
-/** A photo in the room, with the product's real size in inches so it can be drawn to scale. */
-export type StagePhoto = { slug: string; w: number; h: number; wIn: number | null; hIn: number | null }
+/** Where a part sits in the rendered room: left, top, right, bottom as fractions of the picture. */
+export type Spot = [number, number, number, number]
 
 export type StarterLine = { slot: Slot; label: string; id: string; slug: string; name: string; qty: number; note: string | null; cost: number }
 
@@ -20,16 +21,12 @@ export type Starter = {
   layout: string
   total: number
   lines: StarterLine[]
-  /** The TV or the projector screen, in inches. */
-  screen: { wIn: number; hIn: number }
-  /** Bookshelf fronts stand on stands; towers on the floor. */
-  frontOnStand: boolean
-  photos: Partial<Record<'receiver' | 'soundbar' | 'front' | 'center' | 'subwoofer', StagePhoto>>
-  subs: number
+  /** The rendered room, public/landing/scene/<scene>-day.webp and -night.webp. */
+  scene: string
+  spots: Partial<Record<Slot, Spot[]>>
 }
 
-const PHOTO_SLOTS = ['receiver', 'soundbar', 'front', 'center', 'subwoofer'] as const
-const photos = landing.photos as Record<string, Omit<StagePhoto, 'slug'>>
+const scenes = scene as unknown as Record<string, Starter['spots']>
 
 export async function getStarters(): Promise<Starter[]> {
   'use cache'
@@ -58,13 +55,8 @@ export async function getStarters(): Promise<Starter[]> {
           cost,
         })
       }
-      const surface = bySlug.get((plan.lines.find((l) => l.slot === 'screen') ?? plan.lines.find((l) => l.slot === 'display'))!.slug)!
-      const front = plan.lines.find((l) => l.slot === 'front')
-      const stage: Starter['photos'] = {}
-      for (const slot of PHOTO_SLOTS) {
-        const slug = plan.lines.find((l) => l.slot === slot)?.slug
-        if (slug && photos[slug]) stage[slot] = { slug, ...photos[slug] }
-      }
+      const key = `${plan.display}-${plan.budget}`
+      if (!scenes[key]) return []
       return [
         {
           budget: plan.budget,
@@ -72,10 +64,8 @@ export async function getStarters(): Promise<Starter[]> {
           layout: plan.layout,
           total: lines.reduce((sum, l) => sum + l.cost, 0),
           lines,
-          screen: { wIn: Number(surface.specs.widthIn ?? 57), hIn: Number(surface.specs.heightIn ?? 33) },
-          frontOnStand: front !== undefined && bySlug.get(front.slug)?.specs.role !== 'tower',
-          photos: stage,
-          subs: plan.lines.find((l) => l.slot === 'subwoofer')?.qty ?? 0,
+          scene: key,
+          spots: scenes[key],
         },
       ]
     })
