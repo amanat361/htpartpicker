@@ -73,6 +73,7 @@ export function EditProduct({ id }: { id: string }) {
       id={product._id}
       initial={draftFromProduct(product)}
       hasUploadedImage={product.hasUploadedImage}
+      previewImageUrl={product.previewImageUrl}
     />
   )
 }
@@ -92,10 +93,12 @@ function ProductForm({
   id,
   initial,
   hasUploadedImage,
+  previewImageUrl,
 }: {
   id: Id<'products'> | null
   initial: ProductDraft
   hasUploadedImage: boolean
+  previewImageUrl?: string | null
 }) {
   const router = useRouter()
   const save = useMutation(api.admin.saveProduct)
@@ -438,7 +441,7 @@ function ProductForm({
         {/* Side column: image, visibility, save */}
         <aside className="space-y-6 lg:sticky lg:top-20 lg:self-start">
           <Panel title="Image">
-            <ImagePreview src={draft.imageUrl.trim() || null} category={draft.category} name={draft.name} />
+            <ImagePreview src={draft.imageUrl === initial.imageUrl ? previewImageUrl ?? (draft.imageUrl.trim() || null) : draft.imageUrl.trim() || null} category={draft.category} name={draft.name} />
             <div className="mt-4">
               <TextField
                 path="imageUrl"

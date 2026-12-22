@@ -184,6 +184,7 @@ if (import.meta.main) {
       const res = await run<string>("images:setProductImage", { slug: p.slug, storageId });
       if (res !== "ok") throw new Error(`setProductImage: ${res}`);
       ok++;
+      console.log(`  OK ${p.slug}`);
     } catch (e) {
       failures.push({ slug: p.slug, imageUrl: src, reason: (e as Error).message.split("\n")[0]! });
     }

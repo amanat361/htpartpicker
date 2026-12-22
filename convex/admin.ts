@@ -130,7 +130,7 @@ export const listProducts = query({
   },
 });
 
-/** One product exactly as stored (raw imageUrl, every price), for the editor. */
+/** Raw source imageUrl for editing, plus the served preview URL and every price. */
 export const getProduct = query({
   args: { id: v.id("products") },
   returns: v.union(
@@ -142,6 +142,7 @@ export const getProduct = query({
       bestPrice: v.union(v.number(), v.null()),
       /** True when the image pipeline uploaded a copy; it wins over imageUrl on the site. */
       hasUploadedImage: v.boolean(),
+      previewImageUrl: v.union(v.string(), v.null()),
     }),
   ),
   handler: async (ctx, { id }) => {
@@ -169,6 +170,7 @@ export const getProduct = query({
       hidden: p.hidden,
       bestPrice: p.bestPrice,
       hasUploadedImage: p.imageStorageId !== undefined,
+      previewImageUrl: await productImageUrl(ctx, p),
     };
   },
 });
